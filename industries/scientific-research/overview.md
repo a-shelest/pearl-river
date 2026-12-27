@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 21
+independent_sources: 28
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -21,6 +21,7 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 ## What is known
 
 - Teams of agents proposed existing drugs for new diseases, and laboratory tests on cells confirmed some. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
+- A team of agents led by a person designed 92 small antibodies against new variants of the coronavirus, and two bound better in the laboratory. ([the Virtual Lab](../../sources/papers/doi.org-10.1038-s41586-025-09442-9-e0eefd.md)) Another agent planned gene edits in human cells that worked. ([CRISPR-GPT](../../sources/papers/doi.org-10.1038-s41551-025-01463-z-f49002.md))
 - Running a microscope, leading models of 2025 struggled with basic tasks. Good answers about materials did not mean good laboratory work. ([agents on a microscope](../../sources/papers/doi.org-10.1038-s41467-025-64105-7-16e5b2.md))
 - A team of agents ran a commercial hardness tester through its normal software. Fixed rules decided whether to go on, and the model never overruled them in 113 decisions. ([nanoindentation](../../sources/papers/2612.11787.md))
 - An agent that learned from a million simulated samples measured 118 real thin layers as well as experts, in half the time. ([measuring thin layers](../../sources/papers/2612.40791.md))
@@ -29,13 +30,17 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
 - An early system wrote whole papers for under 15 dollars each. Only its makers' own program judged them. ([the AI Scientist](../../sources/papers/2408.06292.md))
 - A coding agent by Google worked on 67 open problems in mathematics. It mostly found the best known answer, and a better one for several. ([AlphaEvolve on 67 problems](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md))
+- The same kind of agent found better ways to plan work in Google's data centres and proven new algorithms. It needs a program that scores each try. ([AlphaEvolve](../../sources/papers/2506.13131.md))
 - A paper can be turned into tools that an agent calls. In case studies such tools repeated the results of three papers. ([papers that answer questions](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md))
 - An outside test of that system found that 5 of 12 experiments failed, that known ideas were called new, and that some numbers were invented. ([outside test of the AI Scientist](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md))
+- Agents that must reach a known finding by their own experiments stayed under 50 of 100 points. ([finding known results again](../../sources/papers/2602.02905.md)) The best agent could add an experiment to a published study in about 33% of cases. ([extending published research](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.745-7d3152.md))
+- Typical failures: drifting from the plan, forgetting, choosing weak experiments, and calling a failure a success. ([four tries at automatic research](../../sources/papers/2601.03315.md))
 - At the end of 2026 agents could repeat published AI experiments properly in 23.9% of 423 runs. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
 - Of 24 systems that do research by themselves, none showed an outside check of its results. ([checking AI scientists](../../sources/papers/2608.05179.md))
 - On real data four coding agents did the analysis well but mostly left out controls and tests of robustness. ([agents that look for findings](../../sources/papers/2609.05079.md))
 - In mathematics a plain agent with a proof checker solved all 12 problems of a hard contest for 1.28 dollars each. ([proofs with a plain agent](../../sources/papers/2610.17331.md))
 - In chemistry a plain agent beat a special search program by 16 to 29 points at a quarter of the cost, when both planned how to make new molecules. ([simple agent plans chemistry](../../sources/papers/2612.38860.md))
+- Written skills carry over. A small model rose from 72.8 to 96.6% on tasks in chemistry and materials with skills written by a strong one. ([skills that build up](../../sources/papers/doi.org-10.1038-s42256-026-01350-5-d6386d.md))
 - Passing the proof checker is not enough. People had to correct what some statements meant in proofs made from 20 papers. ([papers to checked proofs](../../sources/papers/2611.26272.md))
 - Models are poor stand-ins for people in studies. In one well-known game nearly all setups failed to answer as people do. ([models in place of people](../../sources/papers/doi.org-10.1073-pnas.2501660122-c3f448.md))
 - An agent passed 99.8% of the checks that online surveys use to find robots. ([robots that answer surveys](../../sources/papers/doi.org-10.1073-pnas.2518075122-933b6d.md))
@@ -102,3 +107,10 @@ Confidence is low for each single row, which rests on one to three studies.
 - [Mathematical discovery and exploration can be done at scale](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md), grade A
 - [Reimagining research papers as interactive and reliable AI agents](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md), grade A
 - [The potential existential threat of large language models to online survey research](../../sources/papers/doi.org-10.1073-pnas.2518075122-933b6d.md), grade A
+- [The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies](../../sources/papers/doi.org-10.1038-s41586-025-09442-9-e0eefd.md), grade A
+- [CRISPR-GPT for agentic automation of gene-editing experiments](../../sources/papers/doi.org-10.1038-s41551-025-01463-z-f49002.md), grade A
+- [AlphaEvolve: A coding agent for scientific and algorithmic discovery](../../sources/papers/2506.13131.md), grade C
+- [FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights](../../sources/papers/2602.02905.md), grade A
+- [RExBench: Can coding agents autonomously implement AI research extensions?](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.745-7d3152.md), grade A
+- [Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts](../../sources/papers/2601.03315.md), grade B
+- [Cumulative agentic skill creation through autonomous development and evolution](../../sources/papers/doi.org-10.1038-s42256-026-01350-5-d6386d.md), grade A

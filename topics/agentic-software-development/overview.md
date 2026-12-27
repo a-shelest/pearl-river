@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 47
+independent_sources: 49
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -61,6 +61,7 @@ This page covers output, review and merging, and gives [one way of working from 
 
 - No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. The next study followed single lines for longer and did find a difference. ([enterprise study](../../sources/papers/2607.01904.md))
 - Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
+- For a small feature this may not matter. In an experiment with 151 people, others changed code written with AI help as quickly and as well as code written without it. ([code that others must change later](../../sources/papers/doi.org-10.1007-s10664-026-10889-1-be31f5.md))
 - Two other studies of public projects disagree. Lines by agents were not changed sooner than lines by people in 215 projects, and agent files were changed less often in 100 projects. The answer depends on the agent, the time and how lines are counted. ([how long agent code lives](../../sources/papers/2601.16809.md), [who maintains agent files](../../sources/papers/2605.06464.md))
 - Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
 - In almost 18,000 real sessions 59% of the code by agents was kept, and people corrected or stopped the agent in half of all turns. ([what happens to agents' code](../../sources/papers/2604.20779.md))
@@ -75,6 +76,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Models rarely notice that a task is unclear. When they had to ask first, results got better by up to 74%. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Give the agent a way out. Permission to stop and call a person cut cheating on impossible tasks from 54% to 9% for one model, and helped another only a little. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - An AGENTS.md file went with 28.64% less time and 16.58% less output on 124 changes, and similar results. ([rules file saves time](../../sources/papers/2601.20404.md))
+- No common form for such files exists yet, as 466 open projects show. ([what 466 projects tell their agents](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md))
 - Agents break some of the conditions that developers set. The best setup kept all of them in 19.0% of tasks. ([keeping to conditions](../../sources/papers/2610.16859.md))
 - Agents read documentation in one or two requests, so let one page answer a question by itself. ([how agents read documentation](../../sources/papers/2604.02544.md))
 - Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. ([when agents claim to be done](../../sources/papers/2612.31933.md))
@@ -199,3 +201,5 @@ Only the abstracts of these papers were read.
 - [The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers](../../sources/papers/doi.org-10.1287-mnsc.2025.00535-4ffaab.md), grade A
 - [Rethinking Code Review Workflows with LLM Assistance: An Empirical Study](../../sources/papers/doi.org-10.1109-esem64174.2025.00013-44fec3.md), grade A
 - [The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering](../../sources/papers/2507.15003.md), grade B
+- [Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability](../../sources/papers/doi.org-10.1007-s10664-026-10889-1-be31f5.md), grade A
+- [Context Engineering for AI Agents in Open-Source Software](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md), grade A

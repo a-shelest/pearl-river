@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 28
+independent_sources: 33
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -34,6 +34,10 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Giving codes to records.** Letting a second agent revise the instructions from real errors raised the score by 6.5 to 9.9 points. ([self-revised coding of diagnoses](../../sources/papers/2612.21618.md))
 - **Asking and ordering.** Exam scores of about 85% fell to 40 to 46% when the agent had to question the patient. All twelve strong models ordered too many tests. ([asking the patient](../../sources/papers/2612.30413.md), [doctors' orders by agents](../../sources/papers/2612.03266.md))
 - **Exams against conversations.** Accuracy fell to under a tenth in the worst case when models had to talk to a simulated patient and order tests. ([AgentClinic](../../sources/papers/doi.org-10.1038-s41746-026-02674-7-fb685b.md))
+- **Reasoning on hard cases.** In five experiments a model of 2024 did better than hundreds of physicians, and also as a second opinion on patients of an emergency room. The authors ask for trials with patients. ([a model against physicians](../../sources/papers/doi.org-10.1126-science.adz4433-60e405.md))
+- **Physicians with a model.** After a short training, 58 physicians in Pakistan scored 71.4% with a model and 42.6% without, on written cases. ([trained physicians with a model](../../sources/papers/doi.org-10.1038-s44360-025-00007-8-576202.md)) In another trial a view of where person and model differ raised accuracy from 75 to 82 and 85%. ([first think, then compare](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md))
+- **Wrong advice sticks.** Physicians trained in AI fell from 84.9 to 73.3% when half of the advice was wrong, although they could ignore it. ([wrong advice sticks](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md))
+- **Papers before an operation.** In a trial in Singapore a model did not save time overall, but its notes were liked slightly more. ([papers before an operation](../../sources/papers/doi.org-10.1038-s41746-025-01858-x-b021ac.md))
 - **Rare diseases.** A system with more than 40 tools named the right disease first in 57.18% of cases, almost 24 points above the next best method. ([rare diseases](../../sources/papers/doi.org-10.1038-s41586-025-10097-9-3e04eb.md))
 - **Fitness watches.** An agent that calculates with code answered 84% of number questions about personal data correctly. ([questions to a fitness watch](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md))
 - **Checking summaries.** A model scored summaries of records nearly as experts did, in 22 seconds each. ([judging medical summaries](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md))
@@ -112,3 +116,8 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [Vulnerability of Large Language Models to Prompt Injection When Providing Medical Advice](../../sources/papers/doi.org-10.1001-jamanetworkopen.2025.49963-7e4f3f.md), grade A
 - [Artificial intelligence agents in healthcare research: A scoping review](../../sources/papers/doi.org-10.1371-journal.pone.0342182-4a8364.md), grade A
 - [Between Help and Harm: An Evaluation Study of Mental Health Crisis Handling by Large Language Models](../../sources/papers/doi.org-10.2196-88435-ce6e22.md), grade A
+- [Performance of a large language model on the reasoning tasks of a physician](../../sources/papers/doi.org-10.1126-science.adz4433-60e405.md), grade A
+- [Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial](../../sources/papers/doi.org-10.1038-s44360-025-00007-8-576202.md), grade A
+- [From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md), grade A
+- [Automation Bias in Large Language Model–Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md), grade A
+- [Clinical and economic impact of a large language model in perioperative medicine: a randomized crossover trial](../../sources/papers/doi.org-10.1038-s41746-025-01858-x-b021ac.md), grade A

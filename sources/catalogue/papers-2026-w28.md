@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2607.05391 | LLM-as-a-Verifier: A General-Purpose Verification Framework | 2026-07-06 | https://arxiv.org/abs/2607.05391 | evaluation | high | noted |
 | arxiv:2607.05677 | From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software | 2026-07-06 | https://arxiv.org/abs/2607.05677 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2607.05785 | Can Large Language Models Generate Observability-Aware Code? | 2026-07-07 | https://arxiv.org/abs/2607.05785 | practice, operations-and-cost, agentic-software-development | high | noted |
 | arxiv:2607.06101 | Agents That Teach: Towards Designing Incidental Learning Back into AI-Assisted Software Development | 2026-07-07 | https://arxiv.org/abs/2607.06101 | industry-education, agentic-software-development, operations-and-cost | medium | catalogued |

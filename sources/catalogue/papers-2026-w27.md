@@ -8,6 +8,7 @@
 | arxiv:2606.30783 | Security--Fidelity Tradeoffs: The Hidden Cost of Prompt Injection Defense | 2026-06-29 | https://arxiv.org/abs/2606.30783 | safety-and-security, evaluation | high | noted |
 | arxiv:2608.05179 | Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap | 2026-06-29 | https://arxiv.org/abs/2608.05179 | industry-scientific-research, evaluation | high | noted |
 | arxiv:2607.02577 | Benchmarking the Benchmarks: A Validity Audit of Tool-Calling Evaluation | 2026-06-30 | https://arxiv.org/abs/2607.02577 | tools-and-protocols, evaluation | medium | catalogued |
+| web:doi.org/10.1145/3797142 | Deployability-Centric Infrastructure-as-Code Generation: Fail, Learn, Refine, and Succeed through LLM-Empowered DevOps Simulation | 2026-06-30 | https://doi.org/10.1145/3797142 | languages, cloud, practice | high | noted |
 | web:doi.org/10.1145/3808103 | AgentBound: Securing Execution Boundaries of AI Agents | 2026-06-30 | https://doi.org/10.1145/3808103 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2603.27517 | A Security Analysis of the OpenClaw AI Agent Framework | 2026-07-01 | https://arxiv.org/abs/2603.27517 | safety-and-security, personal-assistants | high | noted |
 | arxiv:2607.00911 | From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained | 2026-07-01 | https://arxiv.org/abs/2607.00911 | tools-and-protocols, agentic-software-development, practice | high | noted |

@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 73
+independent_sources: 74
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -45,6 +45,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ### Who should judge
 
 - Two models that agree with each other are not proof. They agreed with each other much more than with human experts. ([judges and experts](../../sources/papers/2612.27710.md))
+- A judge gets better when it answers several small questions and takes the average, and does not give one mark. ([a finer judge](../../sources/papers/2607.05391.md))
 - Models found less than 55% of the faults placed in the work of research agents. ([research judges](../../sources/papers/2605.19196.md))
 - For voice conversations, models could judge some qualities well and others not. ([voice judges](../../sources/papers/2608.24314.md))
 - People are not a perfect measure either. Maintainers accepted only 68% of human changes that had really been merged, so include human work as a baseline. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
@@ -223,3 +224,4 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents](../../sources/papers/2511.07685.md), grade A
 - [APEX Benchmarks: AI Productivity Index Leaderboards](../../sources/articles/mercor.com-apex-dbfcb7.md), grade B
 - [Benchmark Reviews | Epoch AI](../../sources/articles/epoch.ai-benchmarks-reviews-0613ba.md), grade B
+- [LLM-as-a-Verifier: A General-Purpose Verification Framework](../../sources/papers/2607.05391.md), grade B

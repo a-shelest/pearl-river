@@ -37,7 +37,7 @@ Confidence is low, because the comparison rests on the suppliers' own guides. A 
 | Who changed what | CloudTrail | Activity log, not studied yet | None checked |
 | Agents | AgentCore, see [agent hosting](models-and-agent-hosting.md) | Application Insights | [Projects for agents](../../topics/operations-and-cost/overview.md) |
 
-Google Cloud and Alibaba Cloud were not checked.
+Google Cloud has Cloud Logging, Cloud Monitoring and Cloud Trace. Only their prices were checked. Alibaba Cloud was not checked.
 
 What a small system pays in a month in US East, by our own sums from list prices, for 20 gigabytes of logs, 30 own measures and 10 alarms:
 
@@ -84,3 +84,4 @@ Nothing yet.
 - [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](../../sources/papers/2612.29465.md), grade C
 - [Google Cloud Observability pricing](../../sources/articles/cloud.google.com-products-observability-pricing-290200.md), grade C
 - [Azure Retail Prices REST API](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md), grade C
+- [Amazon CloudWatch Pricing](../../sources/articles/aws.amazon.com-cloudwatch-pricing-6be871.md), grade C

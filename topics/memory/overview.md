@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 30
+independent_sources: 31
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -57,6 +57,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Good recall can go with poor privacy. One system gave helpful answers on 95% of the privacy tasks and leaked private facts on 72%. ([HEAMS](../../sources/papers/2611.20144.md))
 - A poisoned record steers later answers. Rules about what may be stored cut the share of poisoned answers from 60 to 15% in one system. ([HEAMS](../../sources/papers/2611.20144.md))
 - Agents that save eagerly are easier to poison, and defences against planted instructions do not cover this. ([ways to poison a memory](../../sources/papers/2606.04329.md))
+- Comparing several related memories before acting cut such attacks by over 95% in its makers' tests. ([memory that checks itself](../../sources/papers/2510.02373.md))
 - Agents that learn from their own work can become less safe. Repeat the safety tests. ([agents that learn bad habits](../../sources/papers/2509.26354.md))
 
 ## Approaches compared
@@ -131,3 +132,4 @@ These were not read, only their titles or abstracts.
 - [Is Grep All You Need? How Agent Harnesses Reshape Agentic Search](../../sources/papers/2605.15184.md), grade B
 - [From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents](../../sources/papers/2606.04329.md), grade B
 - [Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](../../sources/papers/2509.26354.md), grade A
+- [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory](../../sources/papers/2510.02373.md), grade A

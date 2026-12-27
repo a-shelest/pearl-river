@@ -5,7 +5,7 @@ applies_to: "Code that sets up cloud services"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 9
 disagreement: "None found"
 ---
 # Language for infrastructure
@@ -21,6 +21,9 @@ Terraform, or its open twin OpenTofu, because it works for every cloud and agent
 - In 2,645 matched pairs, Terraform by agents and by people had weaknesses in upkeep equally often, 10.4% against 10.3%. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
 - Changes by agents were about four times larger. Those that named the agent were 8.4 points less likely to be merged. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
 - With detailed instructions on security, the best model passed one scanner in 92.5% of cases and another in only 23.1%. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
+- Older models got only 20.8 to 30.2% of setups to deploy at the first try. Feeding back the messages of a real trial run raised this to 54.6 to 91.6%, but only 8.4% met the rules on security. ([settings that really deploy](../../sources/papers/doi.org-10.1145-3797142-3f4299.md))
+- Ordered facts about the settings of each service raised right answers from 27.1 to 62.7%. ([facts about cloud settings](../../sources/papers/doi.org-10.1145-3817608-56fc5b.md))
+- A small model trained with the messages of checking programs beat much larger ones on two of three tests. ([a small model for Terraform](../../sources/papers/doi.org-10.1145-3786583.3786898-943ab4.md))
 - Amazon lets agents write the rules that approve safe changes to its warehouse networks. Two engineers approve each rule. ([network rules](../../sources/papers/2612.20439.md))
 - Agents miss things in a live cloud. With the usual tools they stopped by choice in 70 to 100% of unfinished runs, before they had found every resource. Showing the cloud as folders, with a check before each change, helped every model. ([cloud as files](../../sources/papers/2612.23711.md))
 - The best of 18 setups finished 61% of 45 cloud tasks on a copy of AWS, and most finished fewer than half. In 84% of failures the agent had looked at only part of the account. ([agents on cloud tasks](../../sources/papers/2612.35297.md))
@@ -77,3 +80,6 @@ Nothing yet.
 - [CloudFS: An Agent-Native Interface for Cloud Infrastructure Management](../../sources/papers/2612.23711.md), grade B
 - [CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks](../../sources/papers/2612.35297.md), grade B
 - [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B
+- [Deployability-Centric Infrastructure-as-Code Generation: Fail, Learn, Refine, and Succeed through LLM-Empowered DevOps Simulation](../../sources/papers/doi.org-10.1145-3797142-3f4299.md), grade A
+- [IaC Generation with LLMs: An Error Taxonomy and A Study on Configuration Knowledge Injection](../../sources/papers/doi.org-10.1145-3817608-56fc5b.md), grade A
+- [TerraFormer: Automated Infrastructure-as-Code with LLMs Fine-Tuned via Policy-Guided Verifier Feedback](../../sources/papers/doi.org-10.1145-3786583.3786898-943ab4.md), grade A

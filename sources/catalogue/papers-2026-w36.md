@@ -12,6 +12,7 @@
 | arxiv:2609.00384 | RestoreBench: Can AI Agents Restore Power Flow Convergence? | 2026-08-31 | https://arxiv.org/abs/2609.00384 |  |  | catalogued |
 | arxiv:2607.01852 | Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts | 2026-09-01 | https://arxiv.org/abs/2607.01852 | retrieval-and-rag | high | noted |
 | arxiv:2609.00595 | SoK: When Safe Agents Fail Together: The Security of Multi Agent LLM Systems | 2026-09-01 | https://arxiv.org/abs/2609.00595 | safety-and-security | medium | catalogued |
+| arxiv:2609.01437 | HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness? | 2026-09-01 | https://arxiv.org/abs/2609.01437 | frameworks-and-platforms, evaluation | high | noted |
 | web:doi.org/10.1016/j.array.2026.101213 | Thinking in transit: integrating LLMs and multi-agent systems for agile port-centred container logistics | 2026-09-01 | https://doi.org/10.1016/j.array.2026.101213 | industry-logistics, multi-agent-systems | high | noted |
 | web:doi.org/10.5753/sbseg.2026.29299 | Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation | 2026-09-01 | https://doi.org/10.5753/sbseg.2026.29299 | practice, safety-and-security | high | noted |
 | arxiv:2609.02272 | PaperCompiler: Faithful Paper-to-Code Generation via Repository-Level Specification Compilation | 2026-09-02 | https://arxiv.org/abs/2609.02272 | agentic-software-development | medium | catalogued |

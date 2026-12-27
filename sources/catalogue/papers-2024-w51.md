@@ -7,4 +7,5 @@
 | arxiv:2412.13501 | GUI Agents: A Survey | 2024-12-18 | https://arxiv.org/abs/2412.13501 | tools-and-protocols, foundations | medium | catalogued |
 | arxiv:2412.14161 | TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks | 2024-12-18 | https://arxiv.org/abs/2412.14161 | evaluation, practice | high | noted |
 | arxiv:2412.15135 | Probabilistic Strategy Logic with Degrees of Observability | 2024-12-19 | https://arxiv.org/abs/2412.15135 | operations-and-cost | medium | catalogued |
+| arxiv:2412.15701 | Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration | 2024-12-20 | https://arxiv.org/abs/2412.15701 | human-oversight | high | noted |
 | arxiv:2412.17049 | Modular Conversational Agents for Surveys and Interviews | 2024-12-22 | https://arxiv.org/abs/2412.17049 | foundations | medium | catalogued |

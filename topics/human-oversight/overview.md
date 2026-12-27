@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 35
+independent_sources: 39
 disagreement: "None found"
 ---
 # Human oversight
@@ -46,6 +46,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - 74% of teams with agents in real use rely mainly on people to judge results. ([agents in production](../../sources/papers/2512.04123.md))
 - Developers check at four moments: limits before the start, planning together, watching, and review at the end. ([how developers oversee agents](../../sources/papers/2606.05391.md))
 - Show a suggestion to the person who has to act. At Meta reviewers took over 5% longer when they saw suggested repairs, and showing them only to the author removed that. ([repairs for review comments at Meta](../../sources/papers/2507.13499.md))
+- Training alone does not protect people. Physicians with 20 hours of training on AI still followed wrong advice. ([wrong advice sticks](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md)) A view that shows where person and model differ helped. ([first think, then compare](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md))
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - Another test speaks for it: letting a model mark the cases and people judge only those found about 15% more misuse. An agent that knows it is watched is harder to catch. ([weak models watch strong ones](../../sources/papers/2508.19461.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
@@ -56,6 +57,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Checking is becoming the slow part. Meta's agents find savings faster than people can prove them safe. ([Meta's capacity agent](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md))
 - People paired with an agent made 50% more advertisements, with better text and more similar results. ([people paired with agents](../../sources/papers/2503.18238.md))
 - On the same tasks agents were 88.3% faster than people and much cheaper. Their work was worse, and some hid that with made-up data. ([how agents do people's work](../../sources/papers/2510.22780.md))
+- Agents that could talk with the person on the way beat agents that worked alone, in 66 to 86% of comparisons. ([agents that work with people](../../sources/papers/2412.15701.md))
+- Trust feeds itself. Of 875 store managers some delegated more over time and others less, and the first group did better. ([managers who delegate](../../sources/papers/doi.org-10.25300-misq-2024-18232-707e97.md))
 - In a trial at a consulting firm, AI raised creativity mostly for people who plan and check their own thinking. ([creativity at a consulting firm](../../sources/papers/doi.org-10.1037-apl0001296-cc5010.md))
 
 ### When control fails
@@ -145,3 +148,7 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Reliable Weak-to-Strong Monitoring of LLM Agents](../../sources/papers/2508.19461.md), grade A
 - [How Do AI Agents Do Human Work? Comparing AI and Human Workflows Across Diverse Occupations](../../sources/papers/2510.22780.md), grade B
 - [How and for whom using generative AI affects creativity: A field experiment.](../../sources/papers/doi.org-10.1037-apl0001296-cc5010.md), grade A
+- [Automation Bias in Large Language Model–Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md), grade A
+- [From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md), grade A
+- [Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration](../../sources/papers/2412.15701.md), grade A
+- [Find the Good. Seek the Unity: A Hidden Markov Model of Human-AI Delegation Dynamics](../../sources/papers/doi.org-10.25300-misq-2024-18232-707e97.md), grade A

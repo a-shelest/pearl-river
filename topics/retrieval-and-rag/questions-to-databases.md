@@ -6,7 +6,7 @@ disagreement: "Whether a layer of defined measures is needed, or a short documen
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 16
 ---
 # Questions to databases
 
@@ -26,6 +26,7 @@ Do not give managers numbers that nobody checked. With the tables alone, strong 
 - By 2026 an agent that looks at the data first reached about 60% on versions of that test. ([look at the data, then ask](../../sources/papers/2606.05836.md))
 - Experts judged 53% of the answers of LinkedIn's chatbot correct or close. More than 300 people use it each week. ([LinkedIn's data chatbot](../../sources/papers/2507.14372.md))
 - With unclear requests and follow-up questions, GPT-5 finished 9% to 17% of the tasks. ([data questions with follow-ups](../../sources/papers/2510.05318.md))
+- When a question joins several databases and texts, the best agent got 57% of 104 cases right. ([data questions across systems](../../sources/papers/doi.org-10.18653-2026.emnlp-main.1872-f641dd.md))
 - Two well-known tests have mistakes in more than half of their tasks. Correcting them moved agents by up to nine places. ([wrong answers in SQL tests](../../sources/papers/2601.08778.md))
 
 ### What helps
@@ -98,3 +99,4 @@ All tests of defined measures that we found come from companies that sell them. 
 - [When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools](../../sources/papers/2612.04866.md), grade B
 - [Cost Trade-offs of Reasoning and Non-Reasoning Large Language Models in Text-to-SQL](../../sources/papers/2512.22364.md), grade B
 - [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](../../sources/papers/2611.36888.md), grade B
+- [Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents](../../sources/papers/doi.org-10.18653-2026.emnlp-main.1872-f641dd.md), grade A

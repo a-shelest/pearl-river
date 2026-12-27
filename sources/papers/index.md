@@ -51,6 +51,7 @@ Built by `scripts/run.py`. Do not edit.
 | [RE-Bench: Evaluating frontier AI R&amp;D capabilities of language model agents against human experts](2411.15114.md) | 2024-11-22 | A | evaluation, industry-science |
 | [TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](2412.14161.md) | 2024-12-18 | B | evaluation, practice |
 | [Memory-Augmented Agent Training for Business Document Understanding](2412.15274.md) | 2024-12-17 | B | industry-logistics, memory |
+| [Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration](2412.15701.md) | 2024-12-20 | A | human-oversight |
 | [ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks](2502.05352.md) | 2025-02-07 | A | evaluation, practice, industry-software |
 | [RAG vs. GraphRAG: A Systematic Evaluation and Key Insights](2502.11371.md) | 2025-02-17 | B | retrieval-and-rag, knowledge-graphs |
 | [SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?](2502.12115.md) | 2025-02-17 | B | evaluation, agentic-software-development |
@@ -79,6 +80,7 @@ Built by `scripts/run.py`. Do not edit.
 | [BIMgent: Towards Autonomous Building Modeling via Computer-use Agents](2506.07217.md) | 2025-06-08 | B | industry-construction, tools-and-protocols |
 | [$τ^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment](2506.07982.md) | 2025-06-09 | A | evaluation, industry-customer-service |
 | [Design Patterns for Securing LLM Agents against Prompt Injections](2506.08837.md) | 2025-06-10 | B | safety-and-security, workflows-and-orchestration |
+| [AlphaEvolve: A coding agent for scientific and algorithmic discovery](2506.13131.md) | 2025-06-16 | C | industry-science, agentic-software-development |
 | [OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety](2507.06134.md) | 2025-07-08 | A | safety-and-security, evaluation |
 | [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](2507.09089.md) | 2025-07-12 | B | agentic-software-development, human-oversight |
 | [AI-Assisted Fixes to Code Review Comments at Scale](2507.13499.md) | 2025-07-17 | C | agentic-software-development, human-oversight |
@@ -103,6 +105,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](2509.26354.md) | 2025-09-30 | A | safety-and-security, memory |
 | [ACON: Optimizing Context Compression for Long-horizon LLM Agents](2510.00615.md) | 2025-10-01 | A | memory, operations-and-cost |
 | [Scaling Agents for Computer Use](2510.02250.md) | 2025-10-02 | A | tools-and-protocols, evaluation |
+| [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory](2510.02373.md) | 2025-09-29 | A | safety-and-security, memory |
 | [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](2510.04618.md) | 2025-10-06 | A | memory, reasoning-and-planning |
 | [Indirect Prompt Injections: Are Firewalls All You Need, or Stronger Benchmarks?](2510.05244.md) | 2025-10-06 | A | safety-and-security, evaluation |
 | [BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation for Large Language Models via Lens of Dynamic Interactions](2510.05318.md) | 2025-10-06 | B | evaluation, retrieval-and-rag |
@@ -150,6 +153,7 @@ Built by `scripts/run.py`. Do not edit.
 | [AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms](2512.23633.md) | 2025-12-29 | C | industry-education |
 | [Enforcing Temporal Constraints for LLM Agents](2512.23738.md) | 2025-12-25 | B | safety-and-security, industry-customer-service |
 | [Early-Stage Prediction of Review Effort in AI-Generated Pull Requests](2601.00753.md) | 2026-01-02 | B | agentic-software-development |
+| [Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts](2601.03315.md) | 2026-01-06 | B | industry-science |
 | [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](2601.04748.md) | 2026-01-08 | B | multi-agent-systems, tools-and-protocols |
 | [Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems](2601.07072.md) | 2026-01-11 | A | safety-and-security, retrieval-and-rag |
 | [Is Agentic RAG worth it? An experimental comparison of RAG approaches](2601.07711.md) | 2026-01-12 | B | retrieval-and-rag, workflows-and-orchestration, operations-and-cost |
@@ -162,6 +166,7 @@ Built by `scripts/run.py`. Do not edit.
 | [CooperBench: Why Coding Agents Cannot be Your Teammates Yet](2601.13295.md) | 2026-01-19 | B | multi-agent-systems, agentic-software-development |
 | [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](2601.13597.md) | 2026-01-20 | B | agentic-software-development, evaluation |
 | [Unpacking Security Scanners for GitHub Actions Workflows](2601.14455.md) | 2026-01-20 | B | practice, safety-and-security |
+| [Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering](2601.14470.md) | 2026-01-20 | B | operations-and-cost, multi-agent-systems, agentic-software-development |
 | [Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub](2601.15195.md) | 2026-01-21 | B | agentic-software-development |
 | [SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents](2601.16746.md) | 2026-01-23 | B | operations-and-cost, agentic-software-development |
 | [Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source](2601.16809.md) | 2026-01-23 | B | agentic-software-development, practice |
@@ -170,6 +175,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Specialists or Generalists? Multi-Agent and Single-Agent LLMs for Essay Grading](2601.22386.md) | 2026-01-29 | B | industry-education, multi-agent-systems |
 | [Are Coding Agents Generating Over-Mocked Tests? An Empirical Study](2602.00409.md) | 2026-01-30 | B | agentic-software-development, practice |
 | [MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers](2602.00933.md) | 2026-01-31 | B | evaluation, tools-and-protocols |
+| [FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights](2602.02905.md) | 2026-02-02 | A | industry-science, evaluation |
 | [AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments?](2602.03117.md) | 2026-02-03 | B | safety-and-security, evaluation |
 | [A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces](2602.03442.md) | 2026-02-03 | B | retrieval-and-rag |
 | [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](2602.06052.md) | 2026-01-14 | B | memory, foundations |
@@ -301,6 +307,7 @@ Built by `scripts/run.py`. Do not edit.
 | [AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise "2x" Mandate](2607.01904.md) | 2026-07-02 | B | agentic-software-development |
 | [Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions](2607.02294.md) | 2026-07-02 | B | agentic-software-development, safety-and-security |
 | [Shortening agent skills leaves LLM agent cost unchanged](2607.03048.md) | 2026-07-03 | B | operations-and-cost, tools-and-protocols |
+| [LLM-as-a-Verifier: A General-Purpose Verification Framework](2607.05391.md) | 2026-07-06 | B | evaluation |
 | [Can Large Language Models Generate Observability-Aware Code?](2607.05785.md) | 2026-07-07 | B | practice, operations-and-cost, agentic-software-development |
 | [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](2607.07946.md) | 2026-07-08 | B | evaluation, agentic-software-development |
 | [3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse](2607.07980.md) | 2026-07-08 | B | agentic-software-development, human-oversight |
@@ -334,6 +341,7 @@ Built by `scripts/run.py`. Do not edit.
 | [A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents](2608.09072.md) | 2026-08-10 | B | agentic-software-development, evaluation, practice |
 | [SpecPath: Testing Coding Agents Across Contract-Equivalent Specification Histories](2608.09799.md) | 2026-08-10 | B | agentic-software-development, practice |
 | [SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring](2608.09802.md) | 2026-08-10 | B | agentic-software-development, evaluation |
+| [Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents](2608.11888.md) | 2026-08-12 | B | tools-and-protocols |
 | [CTBench: Evaluating Troubleshooting Capabilities of AI Agents in Realistic Telecom Network Operations](2608.12002.md) | 2026-08-12 | B | evaluation, industry-telecoms |
 | [Specification-first convergence with an AI coding agent: a case study of dismantling a core architectural invariant across 189 files in a 717k-line codebase with no test oracle and no human code review](2608.12440.md) | 2026-08-12 | B | agentic-software-development |
 | [MemoryLake on MemoryArena: A Matched Study of Agent Memory Backends](2608.13883.md) | 2026-08-14 | C | memory, evaluation |
@@ -352,6 +360,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Update from Hell: Can Coding Agents Survive Hidden Breakage in Dependency Upgrades?](2608.30300.md) | 2026-08-31 | B | practice, evaluation, agentic-software-development |
 | [SilentProbe: Measuring Silent Failure in Production APIs Used as Agent Tools](2609.00035.md) | 2026-08-29 | B | tools-and-protocols, evaluation |
 | [Don't Let the Model Write the YAML: Deterministic, Minimal-Diff GitOps Remediation from LLM-Proposed Field Changes](2609.00227.md) | 2026-08-31 | B | operations-and-cost, practice, agentic-software-development |
+| [HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?](2609.01437.md) | 2026-09-01 | B | frameworks-and-platforms, evaluation |
 | [Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions](2609.03028.md) | 2026-09-02 | B | agentic-software-development, practice |
 | [PatchBench: Evaluating AI Agents for Vulnerability Patching](2609.04075.md) | 2026-09-03 | B | industry-cybersecurity, evaluation |
 | [TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents](2609.05079.md) | 2026-09-04 | B | evaluation, industry-scientific-research |
@@ -664,6 +673,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Evidence-Driven Reasoning for Industrial Maintenance Using Heterogeneous Data](aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md) | unknown | C | retrieval-and-rag, industry-manufacturing |
 | [The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial](docs.iza.org-dp18989.pdf-de13a5.md) | unknown | B | industry-education |
 | [Vulnerability of Large Language Models to Prompt Injection When Providing Medical Advice](doi.org-10.1001-jamanetworkopen.2025.49963-7e4f3f.md) | 2025-12-19 | A | industry-health, safety-and-security |
+| [Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability](doi.org-10.1007-s10664-026-10889-1-be31f5.md) | 2026-06-09 | A | agentic-software-development, practice |
 | [From MOOC to MAIC: Reimagine Online Teaching and Learning Through LLM-Driven Agents](doi.org-10.1007-s11390-025-6000-0-3773f7.md) | 2026-01-01 | A | industry-education, multi-agent-systems |
 | [Thinking in transit: integrating LLMs and multi-agent systems for agile port-centred container logistics](doi.org-10.1016-j.array.2026.101213-cafa67.md) | 2026-09-01 | A | industry-logistics, multi-agent-systems |
 | [CottonBot: An AI-driven cotton farming assistant and irrigation advisor using LLM-RAG and agentic AI tools](doi.org-10.1016-j.atech.2025.101640-757a18.md) | 2025-11-19 | A | industry-agriculture, retrieval-and-rag |
@@ -672,14 +682,22 @@ Built by `scripts/run.py`. Do not edit.
 | [Evaluating large language model agents for automation of atomic force microscopy](doi.org-10.1038-s41467-025-64105-7-16e5b2.md) | 2025-10-14 | A | tools-and-protocols, evaluation, multi-agent-systems |
 | [Transforming wearable data into personal health insights using large language model agents](doi.org-10.1038-s41467-025-67922-y-abbea1.md) | 2026-01-12 | A | industry-health |
 | [Supervising the search process produces reliable and generalizable information-seeking agents](doi.org-10.1038-s41467-026-78807-z-8505bb.md) | 2026-10-28 | A | retrieval-and-rag |
+| [CRISPR-GPT for agentic automation of gene-editing experiments](doi.org-10.1038-s41551-025-01463-z-f49002.md) | 2025-07-30 | A | industry-science, industry-health |
+| [The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies](doi.org-10.1038-s41586-025-09442-9-e0eefd.md) | 2025-07-29 | A | industry-science, industry-health, multi-agent-systems |
 | [An agentic system for rare disease diagnosis with traceable reasoning](doi.org-10.1038-s41586-025-10097-9-3e04eb.md) | 2026-02-18 | A | industry-health, retrieval-and-rag |
 | [Reimagining research papers as interactive and reliable AI agents](doi.org-10.1038-s41586-026-11044-y-34106d.md) | 2026-09-16 | A | industry-science, tools-and-protocols |
 | [An LLM chatbot to facilitate primary-to-specialist care transitions: a randomized controlled trial](doi.org-10.1038-s41591-025-04176-7-4c8f5b.md) | 2026-01-19 | A | human-oversight, industry-health-and-life-sciences |
 | [Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial](doi.org-10.1038-s41591-026-04503-6-5ae0c4.md) | 2026-06-26 | A | human-oversight |
 | [AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting](doi.org-10.1038-s41598-025-97652-6-7ccf4a.md) | 2025-06-03 | A | human-oversight |
+| [A large language model digital patient system enhances ophthalmology history taking skills](doi.org-10.1038-s41746-025-01841-6-66e2d5.md) | 2025-08-04 | A | industry-health, industry-education |
+| [Clinical and economic impact of a large language model in perioperative medicine: a randomized crossover trial](doi.org-10.1038-s41746-025-01858-x-b021ac.md) | 2025-07-21 | A | industry-health |
 | [Evaluating clinical AI summaries with large language models as judges](doi.org-10.1038-s41746-025-02005-2-da6ffb.md) | 2025-11-05 | A | industry-health, evaluation |
 | [The role of agentic artificial intelligence in healthcare: a scoping review](doi.org-10.1038-s41746-026-02517-5-e2dd93.md) | 2026-03-14 | A | industry-health |
+| [From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis](doi.org-10.1038-s41746-026-02545-1-8b9d25.md) | 2026-03-18 | A | industry-health, human-oversight |
 | [AgentClinic: a multimodal benchmark for tool-using clinical AI agents](doi.org-10.1038-s41746-026-02674-7-fb685b.md) | 2026-04-27 | A | industry-health, evaluation |
+| [Cumulative agentic skill creation through autonomous development and evolution](doi.org-10.1038-s42256-026-01350-5-d6386d.md) | 2026-12-16 | A | industry-science, tools-and-protocols, memory |
+| [Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial](doi.org-10.1038-s44360-025-00007-8-576202.md) | 2026-02-06 | A | industry-health |
+| [Automation Bias in Large Language Model–Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial](doi.org-10.1056-aioa2501001-fbe280.md) | 2026-04-23 | A | industry-health, human-oversight |
 | [Generative AI without guardrails can harm learning: Evidence from high school mathematics](doi.org-10.1073-pnas.2422633122-c17165.md) | 2025-06-25 | A | human-oversight |
 | [Take caution in using LLMs as human surrogates](doi.org-10.1073-pnas.2501660122-c3f448.md) | 2025-06-13 | A | industry-scientific-research, evaluation |
 | [The potential existential threat of large language models to online survey research](doi.org-10.1073-pnas.2518075122-933b6d.md) | 2025-11-20 | A | industry-science |
@@ -689,8 +707,10 @@ Built by `scripts/run.py`. Do not edit.
 | [Dependency Hygiene in Agent-Authored Pull Requests](doi.org-10.1109-access.2026.3764482-b6230e.md) | unknown | A | practice, safety-and-security |
 | [Are We SOLID Yet? An Empirical Study on Prompting LLMs to Detect Design Principle Violations](doi.org-10.1109-ase63991.2025.00350-6d7bca.md) | 2025-11-16 | A | practice |
 | [Rethinking Code Review Workflows with LLM Assistance: An Empirical Study](doi.org-10.1109-esem64174.2025.00013-44fec3.md) | 2025-10-02 | A | agentic-software-development, practice |
+| [Human-Written vs. AI-Generated Code: A Large-Scale Study of Defects, Vulnerabilities, and Complexity](doi.org-10.1109-issre66568.2025.00035-4b2cf9.md) | 2025-10-21 | A | practice, safety-and-security |
 | [Parasites in the Toolchain: A Large-Scale Analysis of Attacks on the MCP Ecosystem](doi.org-10.1109-sp63933.2026.00154-20766f.md) | 2026-05-18 | A | safety-and-security, tools-and-protocols |
 | [Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents](doi.org-10.1109-tse.2026.3667895-d2c90a.md) | 2026-02-25 | A | industry-manufacturing, multi-agent-systems |
+| [Performance of a large language model on the reasoning tasks of a physician](doi.org-10.1126-science.adz4433-60e405.md) | 2026-04-30 | A | industry-health |
 | [Modular Monolith: Is This the Trend in Software Architecture?](doi.org-10.1145-3643657.3643911-445620.md) | 2024-04-14 | A | practice |
 | [AddrLLM: Address Rewriting via Large Language Model on Nationwide Logistics Data](doi.org-10.1145-3690624.3709425-ed20a3.md) | 2025-07-20 | A | industry-logistics, retrieval-and-rag |
 | [Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study](doi.org-10.1145-3744916.3764576-ec9ed0.md) | 2026-04-12 | A | evaluation, agentic-software-development |
@@ -700,14 +720,18 @@ Built by `scripts/run.py`. Do not edit.
 | [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](doi.org-10.1145-3770855.3818488-5edaa9.md) | 2026-08-08 | A | practice, evaluation |
 | [Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows](doi.org-10.1145-3772318.3790850-d6b8a7.md) | 2026-04-13 | A | agentic-software-development, human-oversight |
 | [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](doi.org-10.1145-3786583.3786882-affaf6.md) | 2026-04-12 | A | evaluation, models-for-agents |
+| [TerraFormer: Automated Infrastructure-as-Code with LLMs Fine-Tuned via Policy-Guided Verifier Feedback](doi.org-10.1145-3786583.3786898-943ab4.md) | 2026-04-12 | A | languages, cloud, models-for-agents |
 | [Reducing False Positives in Static Bug Detection with LLMs: An Empirical Study in Industry](doi.org-10.1145-3786583.3786910-a4773d.md) | 2026-04-12 | A | practice, industry-software |
 | [Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects](doi.org-10.1145-3793302.3793349-fd4ef4.md) | 2026-04-13 | A | agentic-software-development, practice |
+| [Context Engineering for AI Agents in Open-Source Software](doi.org-10.1145-3793302.3793350-8d1cf5.md) | 2026-04-13 | A | agentic-software-development, practice |
 | [Bridging Design and Implementation: A Study of Multi-Agent LLM Architectures for Automated Front-End Generation](doi.org-10.1145-3793302.3793371-a72d15.md) | 2026-04-13 | A | practice, multi-agent-systems, operations-and-cost |
 | [On the Reliability of Agentic AI in Continuous Integration Pipelines](doi.org-10.1145-3793302.3793585-e75463.md) | 2026-04-13 | A | practice, agentic-software-development |
+| [Deployability-Centric Infrastructure-as-Code Generation: Fail, Learn, Refine, and Succeed through LLM-Empowered DevOps Simulation](doi.org-10.1145-3797142-3f4299.md) | 2026-06-30 | A | languages, cloud, practice |
 | [On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub](doi.org-10.1145-3798166-cb6848.md) | 2026-09-16 | A | agentic-software-development |
 | [The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems](doi.org-10.1145-3805689.3806728-30a4d2.md) | 2026-06-25 | A | foundations, safety-and-security, frameworks-and-platforms |
 | [AgentBound: Securing Execution Boundaries of AI Agents](doi.org-10.1145-3808103-c0c15b.md) | 2026-06-30 | A | safety-and-security, tools-and-protocols |
 | [Model Context Protocol (MCP) at First Glance: Studying the Security and Maintainability of MCP Servers](doi.org-10.1145-3814959-503767.md) | 2026-05-12 | A | safety-and-security, tools-and-protocols |
+| [IaC Generation with LLMs: An Error Taxonomy and A Study on Configuration Knowledge Injection](doi.org-10.1145-3817608-56fc5b.md) | 2026-05-25 | A | languages, cloud, retrieval-and-rag |
 | [Agentic Much? Adoption of Coding Agents on GitHub](doi.org-10.1145-3822180-5e1aac.md) | 2026-11-04 | A | agentic-software-development |
 | [GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices](doi.org-10.1145-3832783.3834335-f67ed4.md) | 2026-10-07 | A | practice, operations-and-cost |
 | [Understanding Bugs in Modern Agentic Frameworks](doi.org-10.1145-3832783.3834378-d9beca.md) | 2026-10-07 | A | frameworks-and-platforms |
@@ -720,16 +744,20 @@ Built by `scripts/run.py`. Do not edit.
 | [EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System](doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md) | 2025-11-23 | B | safety-and-security |
 | [Agent Benchmarks Fail Public Sector Requirements](doi.org-10.1609-iaseai.v2i1.43059-90bae5.md) | 2026-07-15 | A | evaluation |
 | [Deploying LLM Agents for Auditable Complaint Investigation in Banking](doi.org-10.18653-2026.emnlp-industry.227-3c02de.md) | 2026-01-01 | A | industry-finance, industry-customer-service, tools-and-protocols |
+| [Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents](doi.org-10.18653-2026.emnlp-main.1872-f641dd.md) | 2026-01-01 | A | retrieval-and-rag, evaluation |
 | [SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces](doi.org-10.18653-2026.emnlp-main.211-d471fb.md) | 2026-01-01 | A | safety-and-security, agentic-software-development |
 | [AgentRx: Diagnosing AI Agent Failures from Execution Trajectories](doi.org-10.18653-2026.findings-emnlp.598-0602f1.md) | 2026-01-01 | A | operations-and-cost, evaluation |
+| [CI-Work: Benchmarking Contextual Integrity in Enterprise LLM Agents](doi.org-10.18653-v1-2026.acl-industry.103-fc0da5.md) | 2026-01-01 | A | safety-and-security |
 | [SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios](doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md) | 2026-01-01 | A | safety-and-security, agentic-software-development, practice |
 | [Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks](doi.org-10.18653-v1-2026.acl-long.1412-2b823a.md) | 2026-01-01 | A | industry-education, safety-and-security |
 | [How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior](doi.org-10.18653-v1-2026.acl-long.27-2df1d2.md) | 2026-01-01 | A | memory |
 | [MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments](doi.org-10.18653-v1-2026.acl-long.278-1e233c.md) | 2026-01-01 | A | tools-and-protocols, evaluation |
+| [RExBench: Can coding agents autonomously implement AI research extensions?](doi.org-10.18653-v1-2026.acl-long.745-7d3152.md) | 2026-01-01 | A | industry-science, evaluation |
 | [Teams of LLM Agents can Exploit Zero-Day Vulnerabilities](doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md) | 2026-01-01 | A | safety-and-security, multi-agent-systems, industry-cybersecurity |
 | [Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows](doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md) | 2026-01-01 | A | industry-finance, evaluation |
 | [Generative AI and Agricultural Productivity: Evidence from Peanut Farmers in China](doi.org-10.21203-rs.3.rs-10522514-v1-26600f.md) | 2026-08-26 | B | industry-agriculture |
 | [Between Help and Harm: An Evaluation Study of Mental Health Crisis Handling by Large Language Models](doi.org-10.2196-88435-ce6e22.md) | 2026-06-11 | A | industry-health, safety-and-security |
+| [Find the Good. Seek the Unity: A Hidden Markov Model of Human-AI Delegation Dynamics](doi.org-10.25300-misq-2024-18232-707e97.md) | 2025-09-01 | A | human-oversight, industry-retail |
 | [From Prompts to Patterns: How Architectural Constraints Improve LLM-Generated Code](doi.org-10.32604-cmc.2026.086004-b40fba.md) | unknown | A | practice |
 | [One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment](doi.org-10.3386-w35620-7edc2f.md) | 2026-08-01 | B | industry-education |
 | [Taxpayer Behavior in the Age of AI: A Field Experiment on Property Tax Appeals](doi.org-10.3386-w35632-65c877.md) | 2026-08-11 | B | industry-public-sector, industry-legal |

@@ -12,6 +12,7 @@
 | arxiv:2604.27233 | Reinforced Agent: Inference-Time Feedback for Tool-Calling Agents | 2026-04-29 | https://arxiv.org/abs/2604.27233 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2604.27707 | Contextual Agentic Memory is a Memo, Not True Memory | 2026-04-30 | https://arxiv.org/abs/2604.27707 | memory | medium | catalogued |
 | arxiv:2605.00058 | Autoformalizing Memory Specifications with Agents | 2026-04-30 | https://arxiv.org/abs/2605.00058 | memory, agentic-software-development | medium | catalogued |
+| web:doi.org/10.1126/science.adz4433 | Performance of a large language model on the reasoning tasks of a physician | 2026-04-30 | https://doi.org/10.1126/science.adz4433 | industry-health | high | noted |
 | arxiv:2605.01047 | LLM Ghostbusters: Surgical Package Hallucination Suppression via Adaptive Unlearning | 2026-05-01 | https://arxiv.org/abs/2605.01047 | practice, safety-and-security | high | noted |
 | arxiv:2605.01133 | When Embedding-Based Defenses Fail: Rethinking Safety in LLM-Based Multi-Agent Systems | 2026-05-01 | https://arxiv.org/abs/2605.01133 | multi-agent-systems, safety-and-security | medium | catalogued |
 | arxiv:2605.01160 | The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development | 2026-05-01 | https://arxiv.org/abs/2605.01160 | agentic-software-development, practice | high | noted |

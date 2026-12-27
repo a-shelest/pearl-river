@@ -5,7 +5,7 @@ applies_to: "Software written with coding agents, and the pipeline that builds i
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 18
 disagreement: "Two studies seem to differ on invented packages. See What is known"
 ---
 # Security in the development process
@@ -21,6 +21,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 ### The code
 
 - In tasks where people had once made a security mistake, the best agent made 57% of the features work, but only 11.8% were also safe. Hints in the request did not solve it. ([unsafe features](../../sources/papers/2512.03262.md))
+- Of 500,000 pieces of code, those by models had more serious weaknesses than those by people, although they were simpler. ([half a million pieces of code](../../sources/papers/doi.org-10.1109-issre66568.2025.00035-4b2cf9.md))
 - In 307 tasks with tests for both, the best of 10 models gave code that was correct and safe in under 15% of cases. Longer thinking did not reliably help. ([correct and safe at once](../../sources/papers/2511.20709.md))
 - In old C and C++ projects the best of five agents gave correct and safe code in 23.8% of 105 tasks. ([secure code in old projects](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md))
 - As reviewers of real commits leading models found 32.5 to 78.1% of security holes. ([security review of real commits](../../sources/papers/2610.33509.md))
@@ -104,3 +105,4 @@ Nothing yet.
 - [PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?](../../sources/papers/2612.13924.md), grade B
 - [Unpacking Security Scanners for GitHub Actions Workflows](../../sources/papers/2601.14455.md), grade B
 - [SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md), grade A
+- [Human-Written vs. AI-Generated Code: A Large-Scale Study of Defects, Vulnerabilities, and Complexity](../../sources/papers/doi.org-10.1109-issre66568.2025.00035-4b2cf9.md), grade A

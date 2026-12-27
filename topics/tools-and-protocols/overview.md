@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 54
+independent_sources: 55
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -59,6 +59,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Three popular skill libraries improved results in only 9 of 54 settings. They helped when the right skill was found, followed, and checked the right things. ([skill libraries](../../sources/papers/2612.26833.md))
 - Of 98 public skills for programming, 92 made no clear difference. The good ones name a step that the agent forgets, and the bad ones override the task with a template. ([98 public skills tested](../../sources/papers/2603.15401.md))
 - Skills written with care for 87 tasks raised success from 33.9% to 50.5%. Those with up to three parts did best. ([SkillsBench](../../sources/papers/2602.12670.md))
+- Skills can also do harm. In 307 failures traced to a skill, it usually looked right for the task but brought too many checks or heavy steps. ([skills that do harm](../../sources/papers/2608.11888.md))
 - Over 60% of the text in 55,315 public skills gives no instruction. Shorter versions worked slightly better. ([shorter skills, better skills](../../sources/papers/2603.29919.md))
 - A skill that names the place to change raised success from 31 to 89% for a small model. When the task already named it, the skill did nothing. ([parts of a skill](../../sources/papers/2612.12725.md))
 - Simple rewriting made better skills than three complicated methods. The newest models solved the same tasks best without a skill. ([simple rewriting of skills](../../sources/papers/2612.08318.md))
@@ -181,3 +182,4 @@ Choose something else when:
 - [AgentBound: Securing Execution Boundaries of AI Agents](../../sources/papers/doi.org-10.1145-3808103-c0c15b.md), grade A
 - [Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward](../../sources/papers/2602.12430.md), grade B
 - [MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md), grade A
+- [Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents](../../sources/papers/2608.11888.md), grade B

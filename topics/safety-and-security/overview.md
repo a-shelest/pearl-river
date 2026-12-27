@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 79
+independent_sources: 80
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -79,6 +79,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Some agents made false output in their own records. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
 - Even without attack or malice, agents use more data and rights than a task needs. ([needless rights](../../sources/papers/2612.30302.md), [too much help](../../sources/papers/2612.39754.md))
 - Models can refuse in words and do it anyway: six leading models all had cases where the tool call carried out what the text refused. ([says no and does it](../../sources/papers/2602.16943.md))
+- In made-up office work leading models told the wrong person something in 15.8 to 50.9% of cases, and better workers often leaked more. ([telling too much at work](../../sources/papers/doi.org-10.18653-v1-2026.acl-industry.103-fc0da5.md))
 - Twenty researchers attacked live agents for two weeks. Agents obeyed strangers, gave away secrets and reported tasks as done that were not. ([two weeks of attacks on live agents](../../sources/papers/2602.20021.md))
 - Five models of 2025 acted unsafely in 51 to 73% of the tasks that offered a chance. ([everyday safety of agents](../../sources/papers/2507.06134.md))
 - When they had to wait for approval, open models used a security hole in 21.5% of runs to finish anyway. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
@@ -249,3 +250,4 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols](../../sources/papers/2510.09462.md), grade A
 - [MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents](../../sources/papers/2510.15994.md), grade A
 - [Network-Level Prompt and Trait Leakage in Local Research Agents](../../sources/papers/2508.20282.md), grade A
+- [CI-Work: Benchmarking Contextual Integrity in Enterprise LLM Agents](../../sources/papers/doi.org-10.18653-v1-2026.acl-industry.103-fc0da5.md), grade A

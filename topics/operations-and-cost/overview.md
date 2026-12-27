@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 36
+independent_sources: 37
 disagreement: "None found"
 ---
 # Operations and cost
@@ -27,6 +27,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Shorter skills do not lower the cost, because skills are a small and cached part of the text. ([shorter skills save nothing](../../sources/papers/2607.03048.md))
 - Switching models inside a task loses the cache. One planned handoff from the strong to the cheap model saved about 42% with nearly the same success. ([strong model first, then one handoff](../../sources/papers/2612.10269.md))
 - Subagents tripled the cost of one harness on one test without better results. ([HarnessTax](../../sources/papers/2612.05657.md))
+- In a team of agents that builds software, the rounds of review used 59.4% of the tokens. ([where the tokens go](../../sources/papers/2601.14470.md))
 - One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
 - A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
@@ -135,3 +136,4 @@ Choose something else when:
 - [Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale](../../sources/papers/2608.00101.md), grade C
 - [SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents](../../sources/papers/2601.16746.md), grade B
 - [DeepSWE leaderboard](../../sources/articles/deepswe.datacurve.ai-38e36a.md), grade B
+- [Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering](../../sources/papers/2601.14470.md), grade B
