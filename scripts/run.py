@@ -16,8 +16,8 @@ from scripts.pearl.catalogue import KINDS, add_items, item_id, load_catalogue, n
 from scripts.pearl.checks import build_indexes, final_checks, pages  # noqa: E402
 from scripts.pearl.files import load_config, read_page, write_text  # noqa: E402
 from scripts.pearl.ledger import (FINAL, close_dead_runs, drop, finish_run, log_item, new_run_id,  # noqa: E402
-                                  note_gap, plan_more, put, remember_rescue, replay_run, rescued, run_file, stamp,
-                                  start_run, take)
+                                  local_date, note_gap, plan_more, put, remember_rescue, replay_run, rescued,
+                                  run_file, stamp, start_run, take)
 from scripts.pearl.lock import LockBusy, acquire, fetch, holder  # noqa: E402
 from scripts.pearl.safety import run_git  # noqa: E402
 from scripts.pearl.sources import FetchFailed, arxiv_search, github_search  # noqa: E402
@@ -107,7 +107,7 @@ class Runner:
         self.remember(run=run_id, planned=True, minutes=args.minutes, started=now.isoformat(), saved=now.isoformat(),
                       base=base, merged=merged)
         self.push(f"Plan {run_id}")
-        print(f"Run {run_id} has {args.minutes} minutes.")
+        print(f"Run {run_id} has {args.minutes} minutes. Today is {local_date(now)} for dates on pages.")
         self.show_items(items)
         return OK
 
@@ -158,7 +158,7 @@ class Runner:
             return USAGE
         try:
             if args.source == "arxiv":
-                items = arxiv_search(args.query, args.start, args.count)
+                items = arxiv_search(args.query, args.start, args.count, args.sort)
             else:
                 items = github_search(args.query, args.count, page + 1)
         except FetchFailed as error:
@@ -168,7 +168,9 @@ class Runner:
         print(f"{len(new)} new, {len(known)} already known.")
         for item in items:
             if item["id"] in new:
-                print(f"\n- {item['id']} ({item['date']}): {item['title']}\n  {item['summary']}")
+                print(f"- {item['id']} ({item['date']}): {item['title']}")
+                if args.summaries:
+                    print(f"  {item['summary']}\n")
         return OK
 
     def add(self, args):
@@ -284,6 +286,8 @@ def read_arguments(argv):
     fetch.add_argument("query")
     fetch.add_argument("--count", type=int, default=20)
     fetch.add_argument("--start", type=int, default=0)
+    fetch.add_argument("--sort", choices=["newest", "relevance"], default="newest", help="arXiv only")
+    fetch.add_argument("--summaries", action="store_true", help="also print the summary of each new item")
     add = command("add", "Catalogue one page, paper or project.")
     add.add_argument("url")
     add.add_argument("--title", required=True)

@@ -317,9 +317,10 @@ class Run(unittest.TestCase):
         self.assertEqual(self.call(self.one, "known", paper["url"]), 1)
         with mock.patch.object(run, "arxiv_search", return_value=[paper]) as search:
             self.assertEqual(self.call(self.one, "fetch", "arxiv", "ti:agent", "--count", "7"), 0)
-            self.assertEqual(search.call_args.args, ("ti:agent", 0, 7))
+            self.assertEqual(search.call_args.args, ("ti:agent", 0, 7, "newest"))
         self.assertIn("1 new, 0 already known", self.output)
-        self.assertIn("About agents.", self.output)
+        self.assertIn("- arxiv:2612.00001 (2026-12-20): Agents\n", self.output)
+        self.assertNotIn("About agents.", self.output)
         self.assertEqual(self.call(self.one, "known", paper["url"]), 0)
         self.assertIn("sources/papers/2612.00001.md", self.output)
         self.assertEqual(self.call(self.one, "tag", paper["id"], "--topics", "memory, planning", "--importance", "high",
@@ -331,6 +332,19 @@ class Run(unittest.TestCase):
                                    "--date", "2026-12-01", "--kind", "courses"), 0)
         self.assertIn("sources/courses/", self.output)
         self.assertEqual(self.call(self.one, "known", "https://learn.example.org/agents/"), 0)
+
+    def test_fetch_can_show_summaries_and_sort_by_relevance(self):
+        self.start(self.one)
+        paper = {"id": "arxiv:2612.00001", "title": "Agents", "date": "2026-12-20", "summary": "About agents.",
+                 "url": "https://arxiv.org/abs/2612.00001", "topics": [], "importance": "", "status": "catalogued"}
+        with mock.patch.object(run, "arxiv_search", return_value=[paper]) as search:
+            self.call(self.one, "fetch", "arxiv", "ti:agent", "--count", "7", "--sort", "relevance", "--summaries")
+            self.assertEqual(search.call_args.args, ("ti:agent", 0, 7, "relevance"))
+        self.assertIn("About agents.", self.output)
+
+    def test_the_date_for_pages_is_the_owners(self):
+        self.start(self.one)
+        self.assertIn("Today is 2026-12-28 for dates on pages.", self.output)
 
     def test_failed_source(self):
         self.start(self.one)

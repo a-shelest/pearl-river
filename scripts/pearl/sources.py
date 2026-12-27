@@ -13,6 +13,7 @@ ARXIV = "https://export.arxiv.org/api/query"
 GITHUB = "https://api.github.com/search/repositories"
 WAITS = [3, 9, 27, 81]
 ATOM = "{http://www.w3.org/2005/Atom}"
+ORDERS = {"newest": "submittedDate", "relevance": "relevance"}
 TOTAL = "{http://a9.com/-/spec/opensearch/1.1/}totalResults"
 
 
@@ -69,9 +70,9 @@ def _read_arxiv(body):
     return items
 
 
-def arxiv_search(query, start, count, get=http_get, sleep=time.sleep):
+def arxiv_search(query, start, count, order="newest", get=http_get, sleep=time.sleep):
     url = f"{ARXIV}?" + urlencode({"search_query": query, "start": start, "max_results": count,
-                                   "sortBy": "submittedDate", "sortOrder": "descending"})
+                                   "sortBy": ORDERS[order], "sortOrder": "descending"})
     items = _fetch(url, _read_arxiv, get, sleep)
     sleep(WAITS[0])
     return items
