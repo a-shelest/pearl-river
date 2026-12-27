@@ -5,7 +5,7 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 7
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -28,6 +28,8 @@ This page covers output, review and merging. It says nothing yet about languages
 - Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
 - Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
 - Projects that merged more changes without any review had more upkeep of agent code. This is a link and not proof of a cause. ([after the merge](../../sources/papers/2607.09902.md))
+- A merge in public does not show that somebody checked. 73.4% of 325,523 public pull requests by agents had no visible review or comment from anyone but the author. For people's changes it was nearly the same. ([public pull requests](../../sources/papers/2612.33959.md))
+- Two large companies let chosen low-risk changes merge without a person. At Meta these changes spent 35% less time in review at the median, and were reverted at a third of the usual rate. They were picked for being low risk, so this does not show what skipping review does to other changes. ([Meta](../../sources/papers/2605.30208.md), [Roblox](../../sources/papers/2612.17494.md))
 - Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
 - People and review agents miss different things. Agents were better at severe bugs, people at maintainability. Agents did worst on large or mixed changes, on bug fixes, and on bugs that need knowledge from outside the change. ([review agents](../../sources/papers/2610.13668.md))
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
@@ -39,17 +41,17 @@ This page covers output, review and merging. It says nothing yet about languages
 |---|---|---|---|
 | A person reads every change | Maintainability and knowledge of the project | Did not keep pace in the one company studied | [enterprise study](../../sources/papers/2607.01904.md), [review agents](../../sources/papers/2610.13668.md) |
 | An agent reviews alone | Small changes with low consequences, at about $3 each with the best agent | Missed 28% of known bugs, and more in private code | [review agents](../../sources/papers/2610.13668.md) |
-| An agent reviews everything, and a person approves by risk | Most teams | No study read here has compared its results with the other ways | [review agents](../../sources/papers/2610.13668.md) |
-| No review | Nothing found so far | Goes together with more upkeep of agent code | [after the merge](../../sources/papers/2607.09902.md) |
+| An agent reviews everything, and a person approves by risk | Most teams | Needs a way to judge risk, strong tests and a way to stop. Only the companies that built such systems have measured them | [review agents](../../sources/papers/2610.13668.md), [Meta](../../sources/papers/2605.30208.md), [Roblox](../../sources/papers/2612.17494.md) |
+| No review | Nothing found so far | Common in public projects. Goes together with more upkeep of agent code | [after the merge](../../sources/papers/2607.09902.md) |
 
 ## Best choice for each type of job
 
-**Reviewing changes written by agents.** Default: one agent reviews every change, and a person approves everything except small, single-purpose changes that would do little harm if wrong. Confidence is low, because this follows from what people and agents each miss, not from a comparison of teams. ([review agents](../../sources/papers/2610.13668.md), [after the merge](../../sources/papers/2607.09902.md))
+**Reviewing changes written by agents.** Default: one agent reviews every change, and a person approves everything except small, single-purpose changes that would do little harm if wrong. To judge the harm, ask how far a fault would spread, how serious it would be, and how easily it can be undone. Confidence is low, because this follows from what people and agents each miss and from two companies' reports on their own systems, not from a comparison of teams. ([Roblox](../../sources/papers/2612.17494.md), [Meta](../../sources/papers/2605.30208.md), [review agents](../../sources/papers/2610.13668.md), [after the merge](../../sources/papers/2607.09902.md))
 
 | If this matters most | Change the default like this |
 |---|---|
 | Correctness and security | A person approves every change. Scan each one for security problems and vulnerable dependencies |
-| Delivery speed | Make changes smaller first, so that more of them count as low risk. Do not start by dropping review |
+| Delivery speed | Make changes smaller first, so that more of them count as low risk. Then let a very small share merge without a person, and widen it only while reverts stay low ([Meta](../../sources/papers/2605.30208.md)) |
 | Running cost | Use a small model for simple changes. One found 78% as many bugs as the best model for 21% of the cost ([review agents](../../sources/papers/2610.13668.md)) |
 | Large private code | Expect the agent to miss more. Give it notes on the project, and test it on your own past bugs |
 
@@ -61,10 +63,13 @@ There is no default yet for languages, architecture, testing or release.
 
 - A software company with several hundred engineers gave 84% of changes an automated review and let some merge without a person's approval. Waiting times came down in 2026 mainly because more changes skipped human review, not because review got faster. ([enterprise study](../../sources/papers/2607.01904.md))
 
+- Meta merged 331,720 changes without a person's review. Each had to pass fixed rules, a risk score, an AI reviewer and tests. ([Meta](../../sources/papers/2605.30208.md))
+- Roblox let its review agent merge more than 15,000 changes in five months, only in projects whose owners chose it. ([Roblox](../../sources/papers/2612.17494.md))
+
 ## Open questions
 
 - Is human review also the limit in other companies? This is [an open hypothesis](../../hypotheses/human-review-limits-delivery.md).
-- Which changes can safely skip a human review? "Small and low consequence" is the advice of one paper's authors, and no study read here tests where the line should be.
+- Which changes can safely skip a human review? "Small and low consequence" is what the authors of one benchmark advise, and Meta and Roblox each drew their own line. No independent study read here tests where it should be.
 - Would more review have prevented the extra fixes to agent code? This is [an open hypothesis](../../hypotheses/unreviewed-agent-changes-need-more-fixes.md).
 - What happens to agent code in companies after the merge? The one study read here covers open source for one year.
 - Which languages, architectures and test methods help agents most?
@@ -75,7 +80,6 @@ Only the abstracts of these papers were read.
 
 - [Measuring the Impact of Early-2025 AI](https://arxiv.org/abs/2507.09089) is the original trial in which experienced open-source developers were slower with AI.
 - [Rebuilding an Enterprise Software Development Lifecycle](https://arxiv.org/abs/2612.15607) describes one team that dropped sprints and estimates, and what it did instead.
-- [Characterizing Human-Agent Dynamics](https://arxiv.org/abs/2612.33959) shows how 325,523 public pull requests by agents were reviewed, or not.
 - [The Road to Merge](https://arxiv.org/abs/2612.32253) covers what makes a pull request by an agent more likely to be accepted.
 - [Spec-Driven Development as Prescribed and as Practiced](https://arxiv.org/abs/2608.25202) shows how developers really use written specifications with agents, and what it costs them.
 - [The Best Programming Language for Tokenmaxxing](https://arxiv.org/abs/2607.22807) compares what the same tasks cost agents in Python, Java, Rust and OCaml.
@@ -88,3 +92,6 @@ Only the abstracts of these papers were read.
 - [Many SWE-bench-Passing PRs Would Not Be Merged into Main](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md), grade B
 - [Measuring the Post-Merge Fate of Agentic Code](../../sources/papers/2607.09902.md), grade B
 - [Benchmarking Code Review Agents on Bug Detection](../../sources/papers/2610.13668.md), grade B
+- [Characterizing Human-Agent Dynamics in Agent-authored Pull Requests](../../sources/papers/2612.33959.md), grade B
+- [Automating Low-Risk Code Review at Meta](../../sources/papers/2605.30208.md), grade C
+- [Scaling Engineering Judgment at Roblox](../../sources/papers/2612.17494.md), grade C

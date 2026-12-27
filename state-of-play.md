@@ -2,7 +2,7 @@
 
 Where agentic AI is going, updated once a week. What is measured is kept apart from what is only popular.
 
-First edition, 2026-12-28. It rests on ten notes, most of them about coding agents, so it is not yet a picture of the whole field. All catalogue entries were collected on one day, so there are no earlier weeks to compare with and no trend can be claimed.
+First edition, 2026-12-28. It rests on eleven notes, most of them about coding agents, so it is not yet a picture of the whole field. All catalogue entries were collected on one day, so there are no earlier weeks to compare with and no trend can be claimed.
 
 ## Research
 

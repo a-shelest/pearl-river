@@ -23,7 +23,7 @@ If teams only keep pace by dropping human review, and defects then rise, that su
 
 ## Evidence for
 
-Nothing yet.
+- [Meta's report on low-risk changes](../sources/papers/2605.30208.md), grade C. The share of changes reviewed within 24 hours fell while agents raised output. Low-risk changes that skipped a person spent 35% less time in review at the median. This is weak support: they were chosen for being simple, and the paper does not say what share of the total time review takes.
 
 ## Evidence against
 
@@ -32,3 +32,5 @@ Nothing yet.
 ## History
 
 - 2026-12-28: opened. The abstract of [a study of public pull requests by agents](https://arxiv.org/abs/2612.33959) had already been seen. It says most of them get no visible review, so it is a good first test.
+- 2026-12-28: read [that study](../sources/papers/2612.33959.md). It counts for neither side, because it does not measure waiting time and cannot say why review was missing.
+- 2026-12-28: read [Roblox's report](../sources/papers/2612.17494.md). Its authors believe that waiting for approval is the limit, but they give no times, so it does not count as evidence.
