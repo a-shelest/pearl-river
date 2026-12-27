@@ -131,6 +131,7 @@ README.md            overview, where we are, links
 AGENTS.md            how an agent finds answers here, and the rules for runs
 state-of-play.md     latest trends in research, industry and open source
 coverage.md          every topic and its status
+glossary.md          agentic AI jargon in plain words
 best-fit.md          the best choice for each type of job, with evidence
 topics/              one folder per area, one page per topic
 hypotheses/          one file per hypothesis, with evidence and history
@@ -173,6 +174,17 @@ Each studied project gets one note in `sources/repos/`: how it is built, how it 
 ### Topic page
 
 Each page has: a short answer, what is known, approaches compared, the best choice for each type of job, practical examples, open questions, where to look next, and sources. The top of the page records status, confidence, last review date and next review date.
+
+### Jargon dictionary
+
+Alexy asked for a dictionary of agentic AI jargon. It is one file, `glossary.md`, in alphabetical order and linked from the README. The rules below are Claude's proposal.
+
+- **Each entry has:** a meaning in one or two plain sentences, other names for the same thing, a source, and a link to its topic page.
+- **Disagreements are shown.** Where sources use a word differently, such as "agent" or "memory", the entry says who means what.
+- **Labels:** common, new, one company's term, or outdated.
+- **What gets in:** a term used by at least two independent sources, or one a reader needs to understand a page here. This keeps out words that only appear in one paper or advert.
+- **Who maintains it:** every research run adds the terms it meets. The weekly trends run merges duplicates and updates labels. There is no extra scheduled task.
+- **It also helps find duplicates.** Runs search under every known name, so the same idea under two names is not stored twice.
 
 ### Status rules **(call)**
 
@@ -263,6 +275,7 @@ A ledger file records: start and end, items processed with links, pages changed,
 - Every note has a source link, date and evidence grade.
 - Every claim on a changed topic page links to a note.
 - No item is catalogued twice.
+- New jargon on a changed page is in the glossary and linked from its first use.
 - No broken internal links, and indexes match the files.
 - Every attachment has a recorded licence that allows it.
 - No secrets or personal details.
