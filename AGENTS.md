@@ -49,10 +49,10 @@ A run follows one file in `tasks/`. These rules apply to every run.
 Take one item at a time:
 
 1. Check it first with `python3 scripts/run.py known https://arxiv.org/abs/2601.00001`. Exit code 1 means it is new. Look for the same idea under its other names in the glossary too.
-2. Catalogue it with `fetch`, or with `python3 scripts/run.py add https://example.org/page --title "Page title" --date 2026-01-31`. Then set its topics and importance with `python3 scripts/run.py tag ITEM --topics memory,evaluation --importance high`. It takes several items at once.
+2. Catalogue it with `fetch`, which prints titles. Add `--summaries` when a title is not enough, and `--sort relevance` when you research a topic and not the news. For anything else, use `python3 scripts/run.py add https://example.org/page --title "Page title" --date 2026-01-31`. Then set its topics and importance with `python3 scripts/run.py tag ITEM --topics memory,evaluation --importance high`. It takes several items at once.
 3. Read it. If it is worth a note, copy [the note template](templates/note.md) to the file name that `known` prints. Fill in every section in your own words. Quote a sentence at most.
 4. Compare it with the topic page. Add what is new or conflicting. If it only repeats what is known, add it as another source.
-5. Record it with `python3 scripts/run.py done ITEM --result "Note written. Memory page now covers forgetting."`.
+5. A topic is done when its page is useful, its status is honest, and each important thing it lacks is a gap in the queue. It does not have to be "Answered". Record it with `python3 scripts/run.py done ITEM --result "Note written. Memory page now covers forgetting."`.
 6. Record what is missing with `python3 scripts/run.py gap --reason 3 --what "No independent test of agent memory"`. The reasons are in [the queue](ledger/queue.md). Give a gap that later runs may find again a fixed name, such as `--id gap:test-f2`, so that it stays one item.
 7. Save after each small batch, at least every ten minutes: `python3 scripts/run.py save -m "Add three notes on memory"`.
 8. Look at the clock between items: `python3 scripts/run.py time`. When it says `close`, stop researching.
@@ -74,6 +74,7 @@ An item that starts with `rescue:` is work from an interrupted run that clashed 
 - Use plain words. Add new jargon to [glossary.md](glossary.md) and link its first use on the page.
 - Keep downloads and drafts outside this repository. A run publishes only .md pages in the knowledge folders, and `save` refuses anything else.
 - Name files in lower case with dashes. Use `overview.md` for the main page of a topic folder.
+- Use the date that `start` prints. It is the date in Brisbane, where the owner is.
 - Do not edit `index.md` files or `coverage.md`. They are built from the pages.
 
 ### Grade the evidence

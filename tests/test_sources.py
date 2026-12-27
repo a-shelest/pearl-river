@@ -38,6 +38,12 @@ class Sources(unittest.TestCase):
                                   "topics": [], "importance": "", "status": "catalogued"})
         self.assertEqual(len(got), 2)
 
+    def test_order_of_results(self):
+        for order, expected in (("newest", "sortBy=submittedDate"), ("relevance", "sortBy=relevance")):
+            replies = Replies((200, OK))
+            arxiv_search("ti:agent", 0, 2, order, get=replies, sleep=self.waits.append)
+            self.assertIn(expected, replies.urls[0])
+
     def test_always_waits_three_seconds(self):
         self.search(Replies((200, OK)))
         self.assertEqual(self.waits, [3])

@@ -33,8 +33,17 @@ def stamp(now):
     return now.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def _local(now):
+    return now.astimezone(zoneinfo.ZoneInfo("Australia/Brisbane"))
+
+
+def local_date(now):
+    """The date for pages. The machines that do the research are usually still on the day before."""
+    return _local(now).date().isoformat()
+
+
 def new_run_id(task, now):
-    local = now.astimezone(zoneinfo.ZoneInfo("Australia/Brisbane"))
+    local = _local(now)
     return f"{local:%Y-%m-%d-%H%M}-{task}-{secrets.token_hex(2)}"
 
 
