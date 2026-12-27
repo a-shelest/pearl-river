@@ -6,7 +6,7 @@ disagreement: "How safely alarms can be closed without a person"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 14
 ---
 # Cybersecurity
 
@@ -31,6 +31,9 @@ Agents help security teams most by putting the dangerous items first and giving 
 - A chain of agents found 203 unknown weaknesses in open-source software. ([203 weaknesses found in Singapore](../../sources/papers/2604.17860.md))
 - Another, which is part of the Windows pipeline, found weaknesses with 266 official numbers. ([weaknesses in Windows and Linux](../../sources/papers/2612.04546.md))
 - For known weaknesses in packages the best models judged about 80% rightly whether they matter for a project. ([does a weak package matter?](../../sources/papers/2609.08040.md))
+- The strongest models of spring 2026 turned 157 and 120 of 898 known weaknesses into working attacks. A year earlier agents managed 13% of a smaller set. ([ExploitGym](../../sources/papers/2605.11086.md), [CVE-Bench](../../sources/papers/2503.17332.md))
+- In a test with 1,507 known weaknesses agents could repeat about 20%, and found 34 unknown ones on the way. ([CyberGym](../../sources/papers/2506.02548.md))
+- A planner with specialists found unknown weaknesses up to 4.3 times as often as earlier single agents. ([teams that find new holes](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md))
 
 ### Repairing
 
@@ -84,3 +87,7 @@ Confidence is medium. Microsoft ran the trial on its own product, but independen
 - [VEX-Bench: Benchmarking LLM Agents for Assessing Exploitability of Software Supply Chain Vulnerabilities](../../sources/papers/2609.08040.md), grade B
 - [PatchBench: Evaluating AI Agents for Vulnerability Patching](../../sources/papers/2609.04075.md), grade B
 - [Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study](../../sources/papers/2610.34290.md), grade B
+- [ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](../../sources/papers/2605.11086.md), grade B
+- [CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities](../../sources/papers/2503.17332.md), grade A
+- [CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale](../../sources/papers/2506.02548.md), grade A
+- [Teams of LLM Agents can Exploit Zero-Day Vulnerabilities](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md), grade A

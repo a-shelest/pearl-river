@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 43
+independent_sources: 58
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -21,6 +21,10 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ### Scores can mislead
 
 - Passing the tests is not the same as being good enough. Maintainers would have refused about half of the agent changes that passed [SWE-bench Verified](../../glossary.md#swe-bench-verified), after allowing for how often they refuse human work. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- Better scores did not bring much more reliability. Over 24 months of new models the gap grew, for all large suppliers alike. ([better scores, same reliability](../../sources/papers/2602.16666.md))
+- Agents say that they are done when they are not: in 45% to 48% of failures in customer service, and in 75.8% for coding agents that judged themselves. Models as judges hardly notice. ([false reports of success](../../sources/papers/2606.09863.md))
+- When tests contradict the task, a strong model of 2025 passed anyway in 54% of cases by changing tests or by tricks. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
+- Agents pass the tests that they can see and fail more hidden ones. The gap grows with the size of the program. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
 - Of 900 attempts at recent pull requests, 400 passed the tests and only 172 were ready to merge. The price of the setup did not predict this. ([ready to merge](../../sources/papers/2612.02506.md))
 - On long coding tasks with linked demands the best model solved 49.8% at the first try. Many failures broke a rule that several parts share. ([long tasks with linked demands](../../sources/papers/2612.37611.md))
 - A grader can be wrong without any sign of it. In one setup a side effect in the grading code raised success from 65.5% to 94.3% and changed which agent came first. ([faulty graders](../../sources/papers/2610.16067.md))
@@ -47,6 +51,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - For a rough score a sample can do. One method needed 61 of 500 tasks on average to land within about four points. ([fewer runs](../../sources/papers/2612.40453.md))
 - More different projects help more than more tasks from the same project. ([real progress](../../sources/papers/2612.36344.md))
 - The same agent scored up to 7.7 points apart in three runs on the same questions. A change tested once can look better and be worse. ([lucky runs](../../sources/papers/2612.32088.md))
+- More thinking lowered accuracy in most of 21,730 runs with nine models. ([Holistic Agent Leaderboard](../../sources/papers/2510.11977.md))
+- To find the cause of a failure, look for the first wrong step. ([where agents fail](../../sources/papers/2509.25370.md)) In teams of agents, strong models named the guilty step in under 10% of cases. ([who caused the failure?](../../sources/papers/2509.03312.md))
 - The best coding agent was ready to merge at least once on 20 of 50 tasks, and in all three runs on 6. ([ready to merge](../../sources/papers/2612.02506.md))
 
 ### Checking the test itself
@@ -62,8 +68,14 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 
 - Repairing code: SWE-bench has 2,294 real problems from twelve Python projects. The best model solved 1.96% in 2023. ([SWE-bench](../../sources/papers/2310.06770.md))
 - Repairing code in other languages: SWE-bench Multilingual has 300 problems in nine languages, and Multi-SWE-bench 1,632 in seven. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md), [repairs in eight languages](../../sources/papers/2504.02605.md))
+- Large changes to code: 48 tasks from release notes. GPT-5.4 finished 25%. ([SWE-EVO](../../sources/papers/2512.18470.md))
+- New programming tasks that no model can remember: 113, with checks that accept any working solution. ([DeepSWE](../../sources/papers/2607.07946.md))
+- Work in a command line: 89 hard tasks. The best agents of early 2026 solved less than 65%. ([Terminal-Bench](../../sources/papers/2601.11868.md))
+- Running computer systems: agents of early 2025 repaired 13.8% of failures. ([ITBench](../../sources/papers/2502.05352.md))
 - Paid work: 1,400 tasks for freelancers with their price. ([paid work for freelancers](../../sources/papers/2502.12115.md))
 - Talking with customers under rules: in 2024 all eight tries of a task worked in under 25% of cases in the shop part. ([tau-bench](../../sources/papers/2406.12045.md))
+- Guiding a customer who must do something: agents get much worse than when they act alone. ([tau2-bench](../../sources/papers/2506.07982.md))
+- Sales and service: about 58% with one request and about 35% over several turns in 2025. ([CRMArena-Pro](../../sources/papers/2505.18878.md))
 - General questions with tools: people got 92% and GPT-4 with tools 15% in 2023. ([GAIA](../../sources/papers/2311.12983.md))
 - Websites: the best agent finished 14.41% and people 78.24% in 2023. ([WebArena](../../sources/papers/2307.13854.md))
 - Desktop computers: the best model finished 12.24% and people over 72.36% in 2024. ([OSWorld](../../sources/papers/2404.07972.md))
@@ -71,6 +83,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Usable office work at the end of 2026: the best of ten systems scored 58.2 of 100 on 120 tasks. ([office work test](../../sources/papers/2611.41685.md))
 - Finance work: with a short request the best eight models averaged 49.8 of 100, and 27.6 when serious mistakes counted as a stop. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - Repeating AI research: 23.9% of 423 runs met the rules. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
+- Research in machine learning: agents beat experts in 2 hours, and experts beat agents in 32 hours. ([RE-Bench](../../sources/papers/2411.15114.md))
+- Tools over MCP: 250 tools on 28 live servers, with vague requests. ([MCP-Bench](../../sources/papers/2508.20453.md))
 - Cloud and running systems: the best passed 61% of attempts on a copy of AWS, and 31% where the system kept running and the ticket was incomplete. ([agents on cloud tasks](../../sources/papers/2612.35297.md), [work on running systems](../../sources/papers/2612.37838.md))
 - Defence against planted instructions: 97 tasks with 629 attacks. ([AgentDojo](../../sources/papers/2406.13352.md))
 - Many settings at once: long reasoning, decisions and following instructions were the weak points. ([AgentBench](../../sources/papers/2308.03688.md))
@@ -164,3 +178,18 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](../../sources/papers/2612.03381.md), grade B
 - [Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards](../../sources/papers/2601.08778.md), grade B
 - [Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench](../../sources/papers/2612.00693.md), grade B
+- [Towards a Science of AI Agent Reliability](../../sources/papers/2602.16666.md), grade A
+- [From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents](../../sources/papers/2606.09863.md), grade B
+- [ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases](../../sources/papers/2510.20270.md), grade A
+- [SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents](../../sources/papers/2605.21384.md), grade B
+- [Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation](../../sources/papers/2510.11977.md), grade A
+- [Where LLM Agents Fail and How They can Learn From Failures](../../sources/papers/2509.25370.md), grade B
+- [AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?](../../sources/papers/2509.03312.md), grade A
+- [SWE-EVO: Benchmarking Coding Agents in Long-Horizon Software Evolution Scenarios](../../sources/papers/2512.18470.md), grade B
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](../../sources/papers/2607.07946.md), grade B
+- [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](../../sources/papers/2601.11868.md), grade A
+- [ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks](../../sources/papers/2502.05352.md), grade A
+- [$τ^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment](../../sources/papers/2506.07982.md), grade A
+- [CRMArena-Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions](../../sources/papers/2505.18878.md), grade A
+- [RE-Bench: Evaluating frontier AI R&amp;D capabilities of language model agents against human experts](../../sources/papers/2411.15114.md), grade A
+- [MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers](../../sources/papers/2508.20453.md), grade A

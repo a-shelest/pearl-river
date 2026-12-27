@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 25
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -31,10 +31,15 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Getting facts out of records.** At the university hospital in Essen, doctors accepted 96.5% of 7,326 values that an agent took from patient records, each with its source. ([records search in Essen](../../sources/papers/2606.19602.md))
 - **Giving codes to records.** Letting a second agent revise the instructions from real errors raised the score by 6.5 to 9.9 points. ([self-revised coding of diagnoses](../../sources/papers/2612.21618.md))
 - **Asking and ordering.** Exam scores of about 85% fell to 40 to 46% when the agent had to question the patient. All twelve strong models ordered too many tests. ([asking the patient](../../sources/papers/2612.30413.md), [doctors' orders by agents](../../sources/papers/2612.03266.md))
+- **Exams against conversations.** Accuracy fell to under a tenth in the worst case when models had to talk to a simulated patient and order tests. ([AgentClinic](../../sources/papers/doi.org-10.1038-s41746-026-02674-7-fb685b.md))
+- **Rare diseases.** A system with more than 40 tools named the right disease first in 57.18% of cases, almost 24 points above the next best method. ([rare diseases](../../sources/papers/doi.org-10.1038-s41586-025-10097-9-3e04eb.md))
+- **Fitness watches.** An agent that calculates with code answered 84% of number questions about personal data correctly. ([questions to a fitness watch](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md))
+- **Checking summaries.** A model scored summaries of records nearly as experts did, in 22 seconds each. ([judging medical summaries](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md))
 - **Summing up research.** Agents failed in 2.3% of answers when they found an existing review, and in 29.8% when they did not. They often sound too sure. ([evidence summaries](../../sources/papers/2611.37125.md))
 - **Reading tissue images.** Agents said "nothing found" after seeing 1.6% of the tissue. Software that decides what must be looked at raised accuracy from 49 to 64%. ([second signature in pathology](../../sources/papers/2612.37636.md))
 - **Drug trials.** Strong agents analyse trial data well. Over a whole program of decisions, simple fixed rules still did better. ([drug trial decisions](../../sources/papers/2611.30916.md))
 - **The evidence as a whole.** A review of 557 studies found mostly public tests, simulations and old records. Of 8,532 registered trials of AI, 184 test systems that act partly by themselves. ([review of medical agents](../../sources/papers/2607.25489.md), [registered trials of AI](../../sources/papers/2607.22607.md))
+- **Agents that act by themselves.** A review found only seven studies in care, and one with patients. ([review of agents in care](../../sources/papers/doi.org-10.1038-s41746-026-02517-5-e2dd93.md))
 
 ## Approaches compared
 
@@ -96,3 +101,8 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [Evidence-Grounded AI for Musculoskeletal Care](../../sources/papers/2607.12527.md), grade C
 - [First, do NOHARM: a medical safety benchmark and randomized study of physician and AI teaming on clinical consultations](../../sources/papers/2512.01241.md), grade B
 - [Directional AI Advice: Experimental Evidence from Healthcare](../../sources/papers/2607.08706.md), grade B
+- [AgentClinic: a multimodal benchmark for tool-using clinical AI agents](../../sources/papers/doi.org-10.1038-s41746-026-02674-7-fb685b.md), grade A
+- [An agentic system for rare disease diagnosis with traceable reasoning](../../sources/papers/doi.org-10.1038-s41586-025-10097-9-3e04eb.md), grade A
+- [Transforming wearable data into personal health insights using large language model agents](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md), grade A
+- [Evaluating clinical AI summaries with large language models as judges](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md), grade A
+- [The role of agentic artificial intelligence in healthcare: a scoping review](../../sources/papers/doi.org-10.1038-s41746-026-02517-5-e2dd93.md), grade A

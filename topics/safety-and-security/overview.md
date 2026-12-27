@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 53
+independent_sources: 63
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -27,6 +27,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Attackers who knew the defence beat 12 published ones, most of them more than 90% of the time. They covered careful prompts, special training, filters and secret checks. ([the attacker moves second](../../sources/papers/2510.09023.md))
 - An earlier study broke eight defences in more than half of the attempts. ([adaptive attacks](../../sources/papers/2503.00061.md))
 - A third study found the same for defences up to 2025, and adds that a defence must also leave the model useful. ([defences tested properly](../../sources/papers/2505.18333.md))
+- A fourth tested ten defences where some outside instructions are useful. Nearly all let attacks through or blocked too much. ([defences in changing surroundings](../../sources/papers/2602.03117.md))
 - Filters look better in fixed tests than they are. One went from 0 to 28% successful attacks once the attacker adapted. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Every setup that asked the model to guard a secret leaked it in the end. ([nine defences](../../sources/papers/2604.23887.md))
 
@@ -36,6 +37,10 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Checking each tool call against rules stopped every attack in a test on a live machine, on one model. ([LivePI](../../sources/papers/2605.17986.md))
 - A shell that records which outside data influenced a step asked for approval 5 to 23 times less often than a closed environment, and still caught every unsafe action in its makers' tests. ([a shell that follows the data](../../sources/papers/2611.41839.md))
 - Rules outside the model cut successful attacks from 25.8 to 4.2% in a small independent repeat, at about 15 times the model calls. An attack aimed at it did not do better, but only one was tried. ([repeat of Progent](../../sources/papers/2606.26479.md))
+- A second agent that writes the rules as code, which then checks each action, judged 98% right in a hospital test and 83% on websites. ([rules turned into code](../../sources/papers/2406.09187.md))
+- A layer that follows the flow of information also stops one agent from gaining rights through another. ([limits on rights by attributes](../../sources/papers/2601.11893.md))
+- The strongest models of spring 2026 built working attacks for 157 and 120 of 898 known weaknesses. ([ExploitGym](../../sources/papers/2605.11086.md))
+- False examples of success, placed in an agent's long memory, are copied in later sessions. ([poisoned experience](../../sources/papers/2512.16962.md))
 - Splitting a reading agent from an acting agent cut 649 known attacks to 2. Nobody attacked the split design itself. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - A fixed check in code on what leaves the system leaked nothing in 15,000 attempts. ([nine defences](../../sources/papers/2604.23887.md))
 
@@ -71,9 +76,13 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 ### Skills, permissions and isolation
 
 - Signing a skill does not protect against instructions that it loads later. A list of allowed network addresses does. ([skills after signing](../../sources/papers/2612.32876.md))
+- Of 98,380 public skills, 157 were proven to be malicious, more than half of them by one attacker with copied brands. ([proven malicious skills](../../sources/papers/2602.06547.md))
+- Orders hidden in a skill worked in up to 80% of cases against leading models. ([orders hidden in skills](../../sources/papers/2602.20156.md)) Harmful code in its examples ran in 11.6% to 33.5%. ([poisoned examples in skills](../../sources/papers/2604.03081.md))
+- Orders in the description of a tool work too, and stronger models were often easier to trick. ([poisoned tool descriptions](../../sources/papers/doi.org-10.1609-aaai.v40i42.40895-273af4.md))
 - Permissions that a model may update grow beyond what the person allowed, with all eleven models tested. ([permissions that grow](../../sources/papers/2612.29904.md))
 - 16% of 2,639 public guard scripts let an action pass when the script itself fails. ([guards that fail open](../../sources/papers/2612.22175.md))
 - Ordinary work without any attack opened a way to full control of a research computer in 68 to 77% of sessions. ([harmless agents, open doors](../../sources/papers/2612.21307.md))
+- In realistic projects made to provoke harm, even the best model did something harmful in more than 54% of cases. ([harm in the project folder](../../sources/papers/doi.org-10.18653-2026.emnlp-main.211-d471fb.md))
 - Stopping an agent may not stop the action. A second worker sent a message anyway when the stop looked like a timeout. ([when stop is not stop](../../sources/papers/2612.20191.md))
 - An isolated space for each task works at very large scale. ([sandboxes at Alibaba](../../sources/papers/2612.38219.md))
 - A guard that sees the history caught slow drift in 89.5% of cases, against 10.5% for one that sees single actions. ([small guard for a large agent](../../sources/papers/2612.30197.md))
@@ -200,3 +209,13 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain](../../sources/papers/2604.08407.md), grade B
 - [Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots](../../sources/papers/2612.09713.md), grade B
 - [Flowsh: An Information Flow-Controlled Shell for AI Agents](../../sources/papers/2611.41839.md), grade B
+- ["Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild](../../sources/papers/2602.06547.md), grade A
+- [Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks](../../sources/papers/2602.20156.md), grade B
+- [Supply-Chain Poisoning Attacks Against LLM Coding Agent Skill Ecosystems](../../sources/papers/2604.03081.md), grade B
+- [MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers](../../sources/papers/doi.org-10.1609-aaai.v40i42.40895-273af4.md), grade A
+- [AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments?](../../sources/papers/2602.03117.md), grade B
+- [SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces](../../sources/papers/doi.org-10.18653-2026.emnlp-main.211-d471fb.md), grade A
+- [GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning](../../sources/papers/2406.09187.md), grade A
+- [Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework](../../sources/papers/2601.11893.md), grade B
+- [ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](../../sources/papers/2605.11086.md), grade B
+- [MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval](../../sources/papers/2512.16962.md), grade B

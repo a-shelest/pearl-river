@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 32
+independent_sources: 34
 disagreement: "None found"
 ---
 # Operations and cost
@@ -21,6 +21,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 ### Where the money goes
 
 - For the same model and nearly the same success, one coding harness cost up to 2.1 times as much as another. ([HarnessTax](../../sources/papers/2612.05657.md))
+- Most of the cost of coding agents is text that they read. Two runs of the same task can differ by twice the cost, and paying more did not bring better results. An estimate before the start allowed a stop that saved about 31%. ([how agents spend tokens](../../sources/papers/2604.22750.md))
 - Over seven models the dearest harness cost from under 10% to 3 or 4 times more than the cheapest, and which one was cheapest changed with the model. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - A third study agrees: the harness hardly changes success, but can change the cost 2.6 times. Added savings cut up to 35% more. ([savings in the program around the model](../../sources/papers/2611.12122.md))
 - Shorter skills do not lower the cost, because skills are a small and cached part of the text. ([shorter skills save nothing](../../sources/papers/2607.03048.md))
@@ -37,6 +38,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 ### Keeping the cache
 
 - Text behind an unchanged start costs 10 to 50 times less. Every edit to old text loses that discount for what follows. ([clearing context](../../sources/papers/2612.28038.md))
+- In GitHub Copilot the stored text was used again in 90% of cases inside a turn, 52% between turns and 6% after a change of model. ([how people use Copilot](../../sources/papers/2608.00101.md))
 - Clearing old results after every step cost 2.35 times the best possible in one recorded session. One rare, large sweep came within 1%. ([clearing context](../../sources/papers/2612.28038.md))
 - Counting tokens misleads. Without the discount for stored text the comparison had the wrong sign for three of six models, and one setting made the same work 3.4 times cheaper. ([six cost mistakes](../../sources/papers/2612.15434.md))
 - Loading about 100 tool descriptions adds some 20,000 tokens to every call. Let the agent search for tools when there are many. ([rebuilding an agent safely](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md))
@@ -127,3 +129,5 @@ Choose something else when:
 - [System Optimizations for Cost-Efficient Agent Harnesses](../../sources/papers/2611.12122.md), grade B
 - [Shortening agent skills leaves LLM agent cost unchanged](../../sources/papers/2607.03048.md), grade B
 - [Relay-Router: A Model Routing System for Real-World Agents](../../sources/papers/2612.10269.md), grade B
+- [How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks](../../sources/papers/2604.22750.md), grade B
+- [Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale](../../sources/papers/2608.00101.md), grade C

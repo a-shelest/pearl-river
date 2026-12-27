@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 42
+independent_sources: 46
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -54,6 +54,9 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 
 - A [skill](../../glossary.md#agent-skill) written by people helped in one benchmark (+16.2 points), and skills written by the model did not (-1.3 points). ([skills survey](../../sources/papers/2602.20867.md))
 - Three popular skill libraries improved results in only 9 of 54 settings. They helped when the right skill was found, followed, and checked the right things. ([skill libraries](../../sources/papers/2612.26833.md))
+- Of 98 public skills for programming, 92 made no clear difference. The good ones name a step that the agent forgets, and the bad ones override the task with a template. ([98 public skills tested](../../sources/papers/2603.15401.md))
+- Skills written with care for 87 tasks raised success from 33.9% to 50.5%. Those with up to three parts did best. ([SkillsBench](../../sources/papers/2602.12670.md))
+- Over 60% of the text in 55,315 public skills gives no instruction. Shorter versions worked slightly better. ([shorter skills, better skills](../../sources/papers/2603.29919.md))
 - A skill that names the place to change raised success from 31 to 89% for a small model. When the task already named it, the skill did nothing. ([parts of a skill](../../sources/papers/2612.12725.md))
 - Simple rewriting made better skills than three complicated methods. The newest models solved the same tasks best without a skill. ([simple rewriting of skills](../../sources/papers/2612.08318.md))
 - In a library of 112 skills an agent seldom opened the right ones. Choose them for the agent before it starts. ([skills lost in a library](../../sources/papers/2612.10543.md))
@@ -65,6 +68,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Short lessons kept from repairs that were proven to work raised success by 10.6 and 12.0 points, in the makers' test. ([repairs kept as lessons](../../sources/papers/2612.07455.md))
 - Of 1.18 million public skills, 85.7% state no licence, so you may have no right to use them. ([licences of skills](../../sources/papers/2612.36540.md))
 - Attackers placed nearly 1,200 malicious skills in one marketplace. ([skills survey](../../sources/papers/2602.20867.md))
+- Of 31,132 public skills, 26.1% had a weakness. ([flaws in public skills](../../sources/papers/2601.10338.md))
 
 ### Operating websites and computers
 
@@ -158,3 +162,7 @@ Choose something else when:
 - [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](../../sources/papers/2601.04748.md), grade B
 - [From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained](../../sources/papers/2607.00911.md), grade B
 - [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](../../sources/papers/2612.04217.md), grade B
+- [SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?](../../sources/papers/2603.15401.md), grade B
+- [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](../../sources/papers/2602.12670.md), grade B
+- [SkillReducer: Optimizing LLM Agent Skills for Token Efficiency](../../sources/papers/2603.29919.md), grade B
+- [Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale](../../sources/papers/2601.10338.md), grade B

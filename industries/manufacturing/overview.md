@@ -5,7 +5,7 @@ applies_to: "Agents that read monitoring data to support maintenance and quality
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 9
 disagreement: "none found"
 ---
 # Manufacturing
@@ -27,6 +27,7 @@ An agent can answer maintenance questions from an existing monitoring system, if
 - On made-up faults in chip production, an agent plus a check with fixed statistics named the right machine in 95.6%. ([faults in chip making](../../sources/papers/2612.19555.md))
 - In a simulated aerospace plant, exact planning software that acts on facts stated by the agent did better than an agent that only asks it for advice. ([solver in control](../../sources/papers/2612.23805.md))
 - At Amazon's warehouses, agents write fixed rules for network changes and people approve them. New rules per week more than tripled. Amazon measured this itself. ([Amazon network rules](../../sources/papers/2612.20439.md))
+- For control programs of machines, a team of agents can write the program, check it against formal rules and repair it. The summary gives no numbers. ([control programs with proof](../../sources/papers/doi.org-10.1109-tse.2026.3667895-d2c90a.md))
 
 ## Approaches compared
 
@@ -60,3 +61,4 @@ The evidence is too thin to name a default.
 - [Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges](../../sources/papers/2605.02592.md), grade B
 - [Evidence-Driven Reasoning for Industrial Maintenance Using Heterogeneous Data](../../sources/papers/aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md), grade C
 - [LLM-Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices](../../sources/papers/doi.org-10.3390-make8120414-063ec3.md), grade A
+- [Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents](../../sources/papers/doi.org-10.1109-tse.2026.3667895-d2c90a.md), grade A

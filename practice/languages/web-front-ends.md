@@ -5,7 +5,7 @@ applies_to: "Websites and web applications in the browser that agents mostly wri
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 9
 disagreement: "None found"
 ---
 # Language for web front ends
@@ -25,6 +25,7 @@ Confidence is low. React as a default is our own judgement, and no comparison of
 - Turning a picture of a page into code is harder for React, Vue and Angular than for plain HTML, because the project must also compile. ([page from a picture](../../sources/papers/2611.01383.md))
 - Applications met 87.69% of the task scores on average, but only 51.52% passed all their main tasks. ([front ends that must work as a whole](../../sources/papers/2611.14952.md))
 - From a design to a working web application the best of 14 agents scored 0.553. Dead buttons were found in 90.1% of results, and 44.5% of runs never opened the pictures. ([from design to working app](../../sources/papers/2605.26144.md))
+- From user stories and designs, agents built React applications with 54% of the functions complete. A fixed order of steps gave nearly the same quality for 21 to 65% fewer tokens. ([from design to web page](../../sources/papers/doi.org-10.1145-3793302.3793371-a72d15.md))
 - Rebuilding a whole finished application within eight hours, the best setup reached 69.1 of 100. Agents misjudged when they were done. ([rebuilding whole programs](../../sources/papers/2612.33947.md))
 - Vue was difficult for models throughout one test, while React and plain HTML did better. The look of the page stayed the weakest point. ([web work in seven kinds of task](../../sources/papers/2604.18224.md))
 - None of 90 websites made by agents was fully usable for people with disabilities. Skills for this helped but did not remove all faults. ([websites not for everyone](../../sources/papers/2611.29822.md))
@@ -73,3 +74,4 @@ Nothing yet.
 - [WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models](../../sources/papers/2604.18224.md), grade B
 - [VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents](../../sources/papers/2605.26144.md), grade B
 - [ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?](../../sources/papers/2612.33947.md), grade B
+- [Bridging Design and Implementation: A Study of Multi-Agent LLM Architectures for Automated Front-End Generation](../../sources/papers/doi.org-10.1145-3793302.3793371-a72d15.md), grade A

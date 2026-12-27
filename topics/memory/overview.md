@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 25
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -28,6 +28,9 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
+- For learning from old work, a coding agent that searches raw records as files was right in 72.5% and search by meaning in 48.5%. It takes longer. ([experience as files](../../sources/papers/2605.12493.md))
+- A side path for each part of a long task, of which only the result is kept, matched normal agents with a text ten times smaller. The model was trained for this. ([side work folded away](../../sources/papers/2510.11967.md))
+- Rules for shortening that were improved after failed runs cut the text by 26 to 54% and beat other ways of shortening. ([rules for shortening learned from failures](../../sources/papers/2510.00615.md))
 - Over long streams of work, stores for memory lowered cost but did not reliably raise success. Runs differed a lot. ([learning over long work](../../sources/papers/2612.10884.md))
 - Lessons that were tested several times before the agent kept them raised results by 4.8 to 10 points. Tested once, they could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - Meta keeps knowledge in files with tests. A correction becomes a change that must pass all older cases, and a person approves it. ([Meta's second brain](../../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
@@ -38,6 +41,8 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Dropping old messages is costly. Success fell from 56.7 to 22.0% in one simulated task, and saving only the plan did not repair it. ([plans fade fast](../../sources/papers/2606.22953.md))
 - A summary can lose the direction of the work. After one, a coding agent switched from its solution to a workaround. Write decisions into a file first. ([direction lost in summaries](../../sources/papers/2611.38421.md))
 - A wrong record can cost more than no memory. Read first and with no test afterwards, it cut the number of solved functions by 44% and 78% for two small models. ([memory in the last place](../../sources/papers/2612.41406.md))
+- Agents repeat what they did in a stored case that looks similar, so mistakes spread. Results of later tasks show which records to delete. ([agents follow their memories](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.27-2df1d2.md))
+- When a later event silently made a memory wrong, the best model handled 55.2% of the questions. ([memories that are out of date](../../sources/papers/2605.06527.md))
 - Agents trust their own notes. Four strong models failed long work with easy steps, some on wrong values from their own records, and one followed a record that had been changed in secret. ([records nobody checks](../../sources/papers/2612.11030.md))
 - Lessons that an agent draws from its own work often do nothing. Of seven that could be tested, two solved the problem and four had no effect. ([lessons that do not help](../../sources/papers/2610.34938.md))
 - About a quarter of stored lessons were out of date after a website changed. Repair the lesson behind a failed run. ([old memories of changed websites](../../sources/papers/2612.11614.md))
@@ -111,3 +116,8 @@ These were not read, only their titles or abstracts.
 - [Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It](../../sources/papers/2612.11030.md), grade B
 - [How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation](../../sources/papers/2610.34938.md), grade B
 - [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift](../../sources/papers/2612.11614.md), grade B
+- [LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues](../../sources/papers/2605.12493.md), grade B
+- [Scaling Long-Horizon LLM Agent via Context-Folding](../../sources/papers/2510.11967.md), grade A
+- [ACON: Optimizing Context Compression for Long-horizon LLM Agents](../../sources/papers/2510.00615.md), grade A
+- [How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.27-2df1d2.md), grade A
+- [STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?](../../sources/papers/2605.06527.md), grade B

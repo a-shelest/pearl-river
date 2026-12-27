@@ -146,7 +146,7 @@ Built by `scripts/run.py`. Do not edit.
 | ["Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild](2602.06547.md) | 2026-02-06 | A | safety-and-security, tools-and-protocols |
 | [Filtered Approximate Nearest Neighbor Search in Vector Databases: System Design and Performance Analysis](2602.11443.md) | 2026-02-11 | B | retrieval-and-rag, practice |
 | [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](2602.11988.md) | 2026-02-12 | B | agentic-software-development, evaluation |
-| [On the Adoption of AI Coding Agents in Open-source Android and iOS Development](2602.12144.md) | 2026-02-12 | B | agentic-software-development, practice |
+| [On the Adoption of AI Coding Agents in Open-source Android and iOS Development](2602.12144.md) | 2026-02-12 | A | agentic-software-development, practice |
 | [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](2602.12670.md) | 2026-02-13 | B | tools-and-protocols, evaluation |
 | [Towards a Science of AI Agent Reliability](2602.16666.md) | 2026-02-18 | A | evaluation, operations-and-cost |
 | [Wink: Recovering from Misbehaviors in Coding Agents](2602.17037.md) | 2026-02-19 | B | operations-and-cost, agentic-software-development |
@@ -634,7 +634,6 @@ Built by `scripts/run.py`. Do not edit.
 | [Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects](doi.org-10.1145-3793302.3793349-fd4ef4.md) | 2026-04-13 | A | agentic-software-development, practice |
 | [Bridging Design and Implementation: A Study of Multi-Agent LLM Architectures for Automated Front-End Generation](doi.org-10.1145-3793302.3793371-a72d15.md) | 2026-04-13 | A | practice, multi-agent-systems, operations-and-cost |
 | [On the Reliability of Agentic AI in Continuous Integration Pipelines](doi.org-10.1145-3793302.3793585-e75463.md) | 2026-04-13 | A | practice, agentic-software-development |
-| [On the Adoption of AI Coding Agents in Open-source Android and iOS Development](doi.org-10.1145-3793302.3793596-8203ab.md) | 2026-04-13 | A | practice, agentic-software-development |
 | [On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub](doi.org-10.1145-3798166-cb6848.md) | 2026-09-16 | A | agentic-software-development |
 | [The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems](doi.org-10.1145-3805689.3806728-30a4d2.md) | 2026-06-25 | A | foundations, safety-and-security, frameworks-and-platforms |
 | [Agentic Much? Adoption of Coding Agents on GitHub](doi.org-10.1145-3822180-5e1aac.md) | 2026-11-04 | A | agentic-software-development |

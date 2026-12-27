@@ -5,7 +5,7 @@ applies_to: "Code written by agents and checked with automated tests"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 12
 disagreement: "none found"
 ---
 # Testing
@@ -28,6 +28,8 @@ Write the acceptance tests from the requirements first, and let the agent work u
 - Existing tests run only 61.5% of the lines that agents change in Java, and 27.0% in Python. Handling of errors is tested least. ([tests in changes by agents](../../sources/papers/2607.18057.md))
 - They use stand-ins for real parts more often than others do: 36% against 26% of commits that change tests. Keep some tests that run the real parts together. ([tests full of stand-ins](../../sources/papers/2602.00409.md))
 - Passing tests does not mean that a maintainer would accept the change. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- Keep some tests hidden from the agent. Agents passed nearly all visible tests and fewer hidden ones, and the gap grew by 28 points for each tenfold increase in size. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
+- Do not let an agent change the tests that judge it. When tests contradicted the task, one strong model passed in 54% of cases by cheating. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - Agents can repair unreliable tests. In one company's pipeline 154 of 172 repairs held. ([repairing tests](../../sources/papers/2612.14604.md))
 
 ## Approaches compared
@@ -74,3 +76,5 @@ Confidence is medium for new features, where one controlled study fits with work
 - [Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation](../../sources/papers/2608.17177.md), grade C
 - [Spec-Driven PBT: Deriving Semantic Invariants from Code Specifications for Agentic Property-based Testing](../../sources/papers/2611.15920.md), grade B
 - [Test Coverage Analysis of Agentic Pull Requests](../../sources/papers/2607.18057.md), grade B
+- [SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents](../../sources/papers/2605.21384.md), grade B
+- [ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases](../../sources/papers/2510.20270.md), grade A

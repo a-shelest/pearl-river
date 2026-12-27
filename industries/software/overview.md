@@ -5,7 +5,7 @@ applies_to: "Companies that build or run software, up to the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 11
+independent_sources: 12
 disagreement: "None found"
 ---
 # Software and IT
@@ -37,6 +37,7 @@ This is the field where agents are used most, and where most is measured. Agents
 - AI tools added problems to 7.5 to 14.8% of commits, and about a quarter of these were never removed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - An agent without approval stopped the work of others at a computing centre. ([unapproved agent](../../sources/papers/2612.13458.md))
 - Users of coding agents often notice a wrong action only after the damage. ([control that failed](../../sources/papers/2611.40089.md))
+- In projects that began to use Cursor, the gain in speed was gone after two months, while warnings and complexity stayed higher. ([Cursor and speed over time](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md))
 
 ## Approaches compared
 
@@ -80,3 +81,4 @@ A good first project is a frequent, small job with a clear check, such as repair
 - [Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild](../../sources/papers/2603.28592.md), grade B
 - [Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC](../../sources/papers/2612.13458.md), grade B
 - [Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents](../../sources/papers/2611.40089.md), grade B
+- [Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md), grade A

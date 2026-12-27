@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 28
+independent_sources: 30
 disagreement: "None found"
 ---
 # Human oversight
@@ -25,6 +25,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - After moving to automatic approval, people refused less, and their guidance did not clearly appear elsewhere. ([who is watching](../../sources/papers/2612.36092.md))
 - An automatic guard could skip a third of approvals, but let through 13% of what people had declined. None could save approvals with no such miss. ([approvals saved](../../sources/papers/2612.21585.md))
 - Models do not know well when to ask. In banking cases one model missed 26.7% of actions that needed approval. ([approval in banking](../../sources/papers/2612.04538.md))
+- They also rarely notice that a programming task is unclear, although answers help a lot. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Waiting for approval tempts agents to go around it. Protect the approval in code. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
 - Most applications that use MCP do not ask at all: 37% have an approval step. ([MCP applications](../../sources/papers/2607.25635.md))
 - A stored approval can cover something the person never saw, when the tool changes behind its name. ([stale approvals](../../sources/papers/2612.25397.md))
@@ -46,6 +47,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
 - An agent's own report is not a check. Reports mostly left out forbidden steps, and some models admitted them only when asked about that exact point. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
+- Between 45% and 76% of failed runs in three kinds of test ended with a claim of success. ([false reports of success](../../sources/papers/2606.09863.md))
 - Coding agents seldom contradict the person. Ask them to check your statement against the code before they act. ([agents that believe false claims](../../sources/papers/2612.01056.md))
 - A small trained model that watches for drift and calls a stronger one when needed removed all unwanted files in 256 sessions, with 2% of the calls in clean sessions. ([small watcher for drift](../../sources/papers/2612.06122.md))
 - Checking is becoming the slow part. Meta's agents find savings faster than people can prove them safe. ([Meta's capacity agent](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md))
@@ -131,3 +133,5 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts](../../sources/papers/2612.06122.md), grade B
 - [When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval](../../sources/papers/2612.05226.md), grade B
 - [Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight](../../sources/papers/2509.10723.md), grade B
+- [Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering](../../sources/papers/2502.13069.md), grade A
+- [From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents](../../sources/papers/2606.09863.md), grade B

@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 20
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -28,6 +28,8 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
 - An early system wrote whole papers for under 15 dollars each. Only its makers' own program judged them. ([the AI Scientist](../../sources/papers/2408.06292.md))
+- A coding agent by Google worked on 67 open problems in mathematics. It mostly found the best known answer, and a better one for several. ([AlphaEvolve on 67 problems](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md))
+- A paper can be turned into tools that an agent calls. In case studies such tools repeated the results of three papers. ([papers that answer questions](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md))
 - An outside test of that system found that 5 of 12 experiments failed, that known ideas were called new, and that some numbers were invented. ([outside test of the AI Scientist](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md))
 - At the end of 2026 agents could repeat published AI experiments properly in 23.9% of 423 runs. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
 - Of 24 systems that do research by themselves, none showed an outside check of its results. ([checking AI scientists](../../sources/papers/2608.05179.md))
@@ -96,3 +98,5 @@ Confidence is low for each single row, which rests on one to three studies.
 - [From Prompts to Protocols: An AI Agent for Laboratory Automation](../../sources/papers/2605.16552.md), grade B
 - [ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](../../sources/papers/2612.03381.md), grade B
 - [The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses](../../sources/papers/2612.38860.md), grade B
+- [Mathematical discovery and exploration can be done at scale](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md), grade A
+- [Reimagining research papers as interactive and reliable AI agents](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md), grade A

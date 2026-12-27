@@ -5,7 +5,7 @@ applies_to: "Code by agents in public projects, checked with automatic tools"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 19
 disagreement: "none found"
 ---
 # Coding and code quality
@@ -21,6 +21,8 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - Code checkers found at least one new problem in 7.5 to 14.8% of commits by five AI tools. 89% of the problems were about style and structure, and the tools added about 1.5 times as many security problems as they fixed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - About a quarter of those problems were never removed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - After agents arrived, warnings rose by about 18% and complexity by about 39%, also in projects where the extra speed soon faded. ([impact of coding agents](../../sources/papers/2601.13597.md))
+- A second comparison of projects finds the same: warnings up by about 30%, complexity by about 41%, and this slowed the projects later. ([Cursor and speed over time](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md))
+- Asking for quality at the start does not stop decay. The structure of programs that agents extended step by step got worse in 77% of runs. ([code that gets worse](../../sources/papers/2603.24755.md))
 - Projects with written rules for their AI tools saw about half the growth in complexity. ([a few pages of Markdown](../../sources/papers/2608.25241.md))
 - One expert kept a very large build under control by turning each repeated failure into a permanent check. The checks and tests became larger than the product. ([cheap code, costly judgment](../../sources/papers/2607.01087.md))
 - With strong models, simple software around the model is enough: a command line, a plan and simple rules for dropping old output. ([harness design](../../sources/papers/2609.20804.md))
@@ -86,3 +88,5 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 - [Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code](../../sources/papers/2612.01056.md), grade B
 - [Type-Error Ablation and AI Coding Agents](../../sources/papers/2606.01522.md), grade B
 - [Self-Improving AI Coding Agents Through Accumulated Behavioral Rules: A Closed-Loop Framework](../../sources/papers/2607.13091.md), grade B
+- [Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md), grade A
+- [SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks](../../sources/papers/2603.24755.md), grade B
