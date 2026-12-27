@@ -1,11 +1,11 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Drafting, research and long legal tasks, mostly American law, up to the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 7
 disagreement: "One trial shows large gains with an assistant, and tests show that agents seldom finish a whole task alone. The two measure different things"
 ---
 # Legal
@@ -21,6 +21,9 @@ For drafting and analysis, use a tool that searches trusted legal sources, toget
 - Law students with AI produced better work in five of six tasks, 50 to 130% more productively. The tool that searched sources did not add made-up facts. ([AI-powered lawyering](../../sources/papers/doi.org-10.1177-2755323x261427048-977060.md))
 - In a strict test of long tasks, the best model finished 7.1%, at about 50 dollars a task. A seller of legal software made the test. ([Harvey's legal test](../../sources/articles/harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md))
 - Other researchers ran 12,510 attempts on it. Stronger models get more single points right, but hardly finish more whole matters. Checks for dates, numbers and sources helped. ([second look at the legal test](../../sources/papers/2606.04602.md))
+- In early 2025 legal tools beat lawyers at questions about documents and at summaries. Lawyers were better at changing contracts. ([legal tools beside lawyers](../../sources/articles/vals.ai-vlair-1a502b.md))
+- Over 1,000 court papers contain citations that do not exist. The best agent found 84.4% of such errors in a test, with many false alarms. ([made-up citations in court](../../sources/papers/2606.21155.md))
+- Legal agents often reach the right answer with wrong reasons or sources. ([right answers for wrong reasons in law](../../sources/papers/2609.09754.md))
 - In the USA more people go to court without a lawyer, and the jobs of lawyers have not clearly moved. ([AI and law firms](../../sources/papers/2611.23354.md))
 
 ## Approaches compared
@@ -28,6 +31,7 @@ For drafting and analysis, use a tool that searches trusted legal sources, toget
 | Approach | Result | Limit |
 |---|---|---|
 | A person with an assistant that searches sources | Better and faster in five of six tasks | Students, not practising lawyers |
+| Tools beside lawyers, task by task | Tools better at questions and summaries, lawyers at changing contracts | February 2025, tasks chosen by the sellers |
 | An agent alone on a whole matter | Most points right, few matters complete | Every miss needs a lawyer to find it |
 
 ## Best choice for each type of job
@@ -35,6 +39,7 @@ For drafting and analysis, use a tool that searches trusted legal sources, toget
 | Job | Default | Choose something else when |
 |---|---|---|
 | Drafting and research | An assistant that searches trusted sources, with a lawyer who checks | The matter is confidential and the tool stores data: use one on your own systems |
+| Citations | A program or a person looks up each one in the official source | Never leave this to a second model |
 | Long files | An agent that prepares, with checks for dates, numbers and sources in code | There is no time to check: do not use an agent |
 
 ## Practical examples
@@ -44,7 +49,6 @@ For drafting and analysis, use a tool that searches trusted legal sources, toget
 ## Open questions
 
 - What happens with practising lawyers and real cases?
-- How often do made-up references still reach a court?
 - Who is responsible for a matter that an agent handled?
 
 ## Where to look next
@@ -58,3 +62,6 @@ For drafting and analysis, use a tool that searches trusted legal sources, toget
 - [Harvey: Initial Results on Legal Agent Benchmark](../../sources/articles/harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md), grade C
 - [Parthenon Law: A Self-Evolving Legal-Agent Framework](../../sources/papers/2606.04602.md), grade B
 - [AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services](../../sources/papers/2611.23354.md), grade B
+- [Vals Legal AI Report](../../sources/articles/vals.ai-vlair-1a502b.md), grade B
+- [Who Checks the Citations? Benchmarking Legal Hallucination Detection](../../sources/papers/2606.21155.md), grade B
+- [LexAgentHallu: A Hierarchical Benchmark for Profiling Hallucinations in Legal Agents](../../sources/papers/2609.09754.md), grade A

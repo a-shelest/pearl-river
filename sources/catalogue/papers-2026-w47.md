@@ -5,6 +5,7 @@
 | arxiv:2611.20455 | Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search | 2026-11-16 | https://arxiv.org/abs/2611.20455 | retrieval-and-rag, agentic-software-development | high | noted |
 | arxiv:2611.21298 | Agent-Native by Design: A Programming Language for Agentic Applications | 2026-11-16 | https://arxiv.org/abs/2611.21298 | agentic-software-development | medium | catalogued |
 | arxiv:2611.21501 | Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code | 2026-11-16 | https://arxiv.org/abs/2611.21501 | industry-education, agentic-software-development | high | noted |
+| arxiv:2611.21545 | Right Reason, Wrong Advice: Evaluating Recourse in LLM Explanations of Denied Requests | 2026-11-16 | https://arxiv.org/abs/2611.21545 | industry-public-sector, industry-finance | high | noted |
 | arxiv:2611.21765 | AI Scientist Discovered Robust Quantum Control | 2026-11-16 | https://arxiv.org/abs/2611.21765 | industry-scientific-research | medium | catalogued |
 | arxiv:2611.22030 | What Does an Agent Need? Bundle-Aware Agent Resource Composition | 2026-11-17 | https://arxiv.org/abs/2611.22030 | foundations | low | catalogued |
 | arxiv:2611.22291 | When the World Is the Test Suite: Agentic Intelligence for the Physical World | 2026-11-17 | https://arxiv.org/abs/2611.22291 | industry-scientific-research, evaluation | low | catalogued |

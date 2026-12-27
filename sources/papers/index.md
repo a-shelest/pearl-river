@@ -166,6 +166,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](2605.21027.md) | 2026-05-20 | B | tools-and-protocols, practice |
 | [Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency](2605.30208.md) | 2026-05-28 | C | agentic-software-development, human-oversight |
 | [Specification-Driven Development Benchmark: Security Knowledge Transition](2606.00167.md) | 2026-05-29 | B | agentic-software-development, safety-and-security, practice |
+| [Which Institutional Frameworks Do Chatbots Assume? Auditing Jurisdictional Defaults in Multilingual LLMs](2606.00333.md) | 2026-05-29 | B | industry-legal, industry-public-sector |
 | [Parthenon Law: A Self-Evolving Legal-Agent Framework](2606.04602.md) | 2026-06-03 | B | industry-legal, evaluation, workflows-and-orchestration |
 | [From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents](2606.04967.md) | 2026-06-03 | B | agentic-software-development, frameworks-and-platforms, practice |
 | [A Taxonomy of Runtime Faults in Model Context Protocol Servers](2606.05339.md) | 2026-06-03 | B | tools-and-protocols |
@@ -179,6 +180,7 @@ Built by `scripts/run.py`. Do not edit.
 | [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](2606.15971.md) | 2026-06-14 | B | knowledge-graphs, retrieval-and-rag |
 | [Consensus-based Agentic Large Language Model Framework for Harmonized Tariff Schedule Code Classification](2606.16987.md) | 2026-06-15 | B | industry-logistics, retrieval-and-rag |
 | [Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why](2606.19602.md) | 2026-06-17 | B | industry-health-and-life-sciences, retrieval-and-rag |
+| [Who Checks the Citations? Benchmarking Legal Hallucination Detection](2606.21155.md) | 2026-06-19 | B | industry-legal, evaluation |
 | [Plans Fade Fast: Why Context Management Is Load-Bearing for LLM Agents](2606.22953.md) | 2026-06-22 | B | memory, reasoning-and-planning |
 | [Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](2606.26289.md) | 2026-06-24 | B | agentic-software-development |
 | [Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents](2606.26479.md) | 2026-06-25 | C | safety-and-security, evaluation |
@@ -237,6 +239,7 @@ Built by `scripts/run.py`. Do not edit.
 | [PatchBench: Evaluating AI Agents for Vulnerability Patching](2609.04075.md) | 2026-09-03 | B | industry-cybersecurity, evaluation |
 | [TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents](2609.05079.md) | 2026-09-04 | B | evaluation, industry-scientific-research |
 | [VEX-Bench: Benchmarking LLM Agents for Assessing Exploitability of Software Supply Chain Vulnerabilities](2609.08040.md) | 2026-09-07 | B | industry-cybersecurity, agentic-software-development |
+| [LexAgentHallu: A Hierarchical Benchmark for Profiling Hallucinations in Legal Agents](2609.09754.md) | 2026-09-09 | A | industry-legal, evaluation |
 | [Defining AI Agents: A Compendium of Criteria, Metrics, and Benchmarks](2609.11018.md) | 2026-09-10 | C | foundations, evaluation |
 | [A Two-Dimensional Study of the Model Context Protocol: Publication and Adoption](2609.14721.md) | 2026-09-13 | B | tools-and-protocols |
 | [Using Agentic AI for contextualized and multifaceted code review at Ericsson](2609.15877.md) | 2026-09-14 | C | agentic-software-development, industry-telecoms |
@@ -313,6 +316,7 @@ Built by `scripts/run.py`. Do not edit.
 | [HEAMS: Holistic Evaluation of Agent Memory Systems](2611.20144.md) | 2026-11-15 | B | memory, safety-and-security, evaluation |
 | [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](2611.20455.md) | 2026-11-16 | B | retrieval-and-rag, agentic-software-development |
 | [Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code](2611.21501.md) | 2026-11-16 | B | industry-education, agentic-software-development |
+| [Right Reason, Wrong Advice: Evaluating Recourse in LLM Explanations of Denied Requests](2611.21545.md) | 2026-11-16 | B | industry-public-sector, industry-finance |
 | [When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review](2611.23283.md) | 2026-10-24 | B | multi-agent-systems, agentic-software-development |
 | [AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services](2611.23354.md) | 2026-11-17 | B | industry-legal |
 | [MANGO Arena: Same Seeds, Different Chains Evaluating LLM Agents in a Disrupted Supply Chain](2611.23613.md) | 2026-11-17 | B | industry-logistics, multi-agent-systems, evaluation |

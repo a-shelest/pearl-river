@@ -110,3 +110,5 @@ Built by `scripts/run.py`. Do not edit.
 | [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |
 | [SWE-bench Multilingual](swebench.com-multilingual.html-f7605f.md) | unknown | B | evaluation, agentic-software-development, practice |
 | [Deutsche Telekom: MINDR and the RAN Guardian Agent](telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md) | 2026-02-25 | C | industry-telecoms, human-oversight |
+| [GOV.UK AI chat completes public pilot](ukauthority.com-articles-gov-uk-ai-chat-completes-public-pilot-47ddc5.md) | 2026-03-25 | C | industry-public-sector, retrieval-and-rag |
+| [Vals Legal AI Report](vals.ai-vlair-1a502b.md) | 2025-02-27 | B | industry-legal, evaluation |

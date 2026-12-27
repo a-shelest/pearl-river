@@ -541,6 +541,7 @@
 | arxiv:2612.32710 | An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems | 2026-12-20 | https://arxiv.org/abs/2612.32710 | multi-agent-systems, agentic-software-development | medium | catalogued |
 | arxiv:2612.32712 | AutoRDO: Agentic Rate-Distortion Optimization for ViT Feature Coding | 2026-12-20 | https://arxiv.org/abs/2612.32712 | agentic-software-development | medium | catalogued |
 | arxiv:2612.32716 | AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace? | 2026-12-20 | https://arxiv.org/abs/2612.32716 | evaluation, operations-and-cost | medium | catalogued |
+| arxiv:2612.32720 | Vibe Lawyering: Investigating and Reimagining How Legal Laypersons Use AI Systems for Access to Justice | 2026-12-20 | https://arxiv.org/abs/2612.32720 |  |  | catalogued |
 | arxiv:2612.32722 | When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents | 2026-12-20 | https://arxiv.org/abs/2612.32722 | safety-and-security, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.32725 | WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control | 2026-12-20 | https://arxiv.org/abs/2612.32725 | human-oversight, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.32753 | Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL | 2026-12-20 | https://arxiv.org/abs/2612.32753 | safety-and-security, human-oversight, models-for-agents | medium | catalogued |
