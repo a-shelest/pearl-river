@@ -369,6 +369,15 @@ class Run(unittest.TestCase):
         self.assertIn("Topic b", self.output)
         self.assertEqual(read_page(self.one / f"ledger/runs/{name}.md")[0]["planned"], ["a", "b"])
 
+    def test_no_queued_items_does_not_read_like_a_reason_to_stop(self):
+        self.start(self.one, "--only", "news")
+        self.assertIn("No queued items for this run. Follow the steps in tasks/learning-loop.md.", self.output)
+        self.call(self.one, "next", "--only", "news")
+        self.assertIn("No more queued items of these kinds: news.", self.output)
+        self.call(self.one, "next", "--items", "9")
+        self.call(self.one, "next")
+        self.assertIn("No more queued items.", self.output)
+
     def test_only_some_kinds_of_items(self):
         for name in ("topic:rag", "practice:ci"):
             put(self.alexy, {"id": name, "reason": 4, "what": f"Look at {name}", "added": "2026-12-01"})

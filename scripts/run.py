@@ -69,8 +69,8 @@ class Runner:
             delete_branch(self.root, branch)
         self.remember(**{**state, "merged": [], "saved": self.clock().isoformat()})
 
-    def show_items(self, items):
-        print("Items:" if items else "The queue has nothing more.")
+    def show_items(self, items, otherwise):
+        print("Items:" if items else otherwise)
         for item in items:
             print(f"- {item['id']} (reason {item['reason']}): {item['what']}")
 
@@ -84,7 +84,7 @@ class Runner:
                 state = {}
         if state.get("planned"):
             print(f"Run {state['run']} is already open here.")
-            self.show_items(self.open_items())
+            self.show_items(self.open_items(), "Its queued items are done.")
             return OK
         now = self.clock()
         if state:  # cut off after taking the lock, so whatever is here was written by that start
@@ -108,7 +108,7 @@ class Runner:
                       base=base, merged=merged)
         self.push(f"Plan {run_id}")
         print(f"Run {run_id} has {args.minutes} minutes. Today is {local_date(now)} for dates on pages.")
-        self.show_items(items)
+        self.show_items(items, f"No queued items for this run. Follow the steps in tasks/{args.task}.md.")
         return OK
 
     def bring_in_rescued_work(self):
@@ -137,7 +137,8 @@ class Runner:
         meta = read_page(run_file(self.root, self.state["run"]))[0]
         items = [item for item in take(self.root, 10 ** 6, args.only) if item["id"] not in meta["planned"]][:args.items]
         plan_more(self.root, self.state["run"], [item["id"] for item in items])
-        self.show_items(items)
+        kinds = f" of these kinds: {', '.join(args.only)}" if args.only else ""
+        self.show_items(items, f"No more queued items{kinds}.")
         return OK
 
     def known(self, args):
