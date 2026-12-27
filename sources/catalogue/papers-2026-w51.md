@@ -469,7 +469,7 @@
 | arxiv:2612.30972 | ReFactor: Reflection-Augmented Agentic Video Generation | 2026-12-18 | https://arxiv.org/abs/2612.30972 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.30988 | LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information | 2026-12-18 | https://arxiv.org/abs/2612.30988 | industry-logistics, multi-agent-systems | high | noted |
 | arxiv:2612.31020 | MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents | 2026-12-18 | https://arxiv.org/abs/2612.31020 | evaluation, agentic-software-development | medium | catalogued |
-| arxiv:2612.31028 | Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News | 2026-12-18 | https://arxiv.org/abs/2612.31028 | models-for-agents | medium | catalogued |
+| arxiv:2612.31028 | Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News | 2026-12-18 | https://arxiv.org/abs/2612.31028 | industry-media-and-marketing | high | noted |
 | arxiv:2612.31030 | Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression | 2026-12-18 | https://arxiv.org/abs/2612.31030 | industry-scientific-research, frameworks-and-platforms | low | catalogued |
 | arxiv:2612.31068 | From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation | 2026-12-18 | https://arxiv.org/abs/2612.31068 |  |  | skipped |
 | arxiv:2612.31102 | Pore-scale agent: an agentic framework for autonomous digital-rock simulation | 2026-12-18 | https://arxiv.org/abs/2612.31102 | frameworks-and-platforms | medium | catalogued |

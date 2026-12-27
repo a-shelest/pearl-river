@@ -19,3 +19,4 @@
 | arxiv:2607.09902 | Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code | 2026-07-10 | https://arxiv.org/abs/2607.09902 | agentic-software-development, human-oversight | high | read |
 | web:doi.org/10.5281/zenodo.21300359 | An Empirical Comparison of Agentic AI Frameworks Across Six Language Models | 2026-07-10 | https://doi.org/10.5281/zenodo.21300359 | frameworks-and-platforms, operations-and-cost | high | noted |
 | arxiv:2607.10463 | GRASP: GRanularity-Aware Search Policy for Agentic RAG | 2026-07-11 | https://arxiv.org/abs/2607.10463 | retrieval-and-rag | medium | catalogued |
+| arxiv:2607.10736 | Robo-Reporters: Evaluating Autonomous AI Agents as Algorithmic Gatekeepers in Computational Journalism | 2026-07-12 | https://arxiv.org/abs/2607.10736 | industry-media-and-marketing, multi-agent-systems, frameworks-and-platforms | high | noted |

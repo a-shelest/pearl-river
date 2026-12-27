@@ -5,7 +5,7 @@ applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 14
 disagreement: "none found"
 ---
 # Finance
@@ -21,6 +21,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - The best agent of early 2025 got 46.8% of realistic analyst questions right, at 3.79 dollars each. ([Finance Agent Benchmark](../../sources/papers/2508.00828.md))
 - At the end of 2026 no model reached 40 of 100 on 28 long tasks by senior people once serious mistakes counted as a stop. A detailed description of the work added 12.2 to 23.8 points. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - A bank with over 100 million users tested five support agents on customers divided by chance. Satisfaction rose by 4.5 to 40 points against its older agents, and stayed 1.1 to 23.6 points below expert people, lowest with debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
+- A large British bank uses one agent to gather the facts of a complaint. Experts found it as good as or better than earlier work by people in 90% of 187 cases, and the usual time fell from 30 minutes to 23 seconds, before the check by a person. ([complaints at a British bank](../../sources/papers/doi.org-10.18653-2026.emnlp-industry.227-3c02de.md))
 - Marks from simulated customers moved together with marks from real ones at the same bank, over four versions. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
 - Messages timed by an agent in a tax app led to 21% fewer people unsubscribing. People filed earlier, and not more often. ([messages timed by an agent](../../sources/papers/2512.17462.md))
 - Teams of agents helped most in financial analysis that splits into separate parts: up to 80.8% better than one agent. This was a test and not real work. ([scaling agent systems](../../sources/papers/2512.08296.md))
@@ -44,9 +45,10 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 | Job | Default | Choose something else when |
 |---|---|---|
 | Questions about reports and figures | An agent that collects figures with a link to each source and calculates with a tool, and a person who checks | The same question returns often: a fixed flow |
+| Gathering the facts of a complaint or case | One agent with tools that only read, a source for each fact, and a person who signs | The papers never vary: fixed rules |
 | Moving money | Code that carries out approved requests once, with the agent only preparing them | No test supports more freedom so far |
 
-Both are our judgement from tests with simulated or public data, not from real use.
+The second rests on daily use at one bank. The others are our judgement from tests with simulated or public data.
 
 ## Practical examples
 
@@ -78,3 +80,4 @@ Nothing yet.
 - [Behavioural Effects of Agentic Messaging: A Case Study on a Financial Service Application](../../sources/papers/2512.17462.md), grade C
 - [Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](../../sources/papers/2612.10511.md), grade B
 - [ClaimPilot: An Open Multi-Agent Pipeline for Veterinary Insurance Claims Adjudication](../../sources/papers/doi.org-10.3390-fi18090465-c67706.md), grade A
+- [Deploying LLM Agents for Auditable Complaint Investigation in Banking](../../sources/papers/doi.org-10.18653-2026.emnlp-industry.227-3c02de.md), grade A

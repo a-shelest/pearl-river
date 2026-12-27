@@ -10,7 +10,7 @@
 | arxiv:2607.25975 | Who is scientific code for? Maintaining human-readable landmarks in agent-written code | 2026-07-28 | https://arxiv.org/abs/2607.25975 | practice, agentic-software-development | high | noted |
 | arxiv:2607.26212 | Multi-Agent Debate Strategies: Survey, Taxonomy, and Challenges | 2026-07-28 | https://arxiv.org/abs/2607.26212 | multi-agent-systems, foundations | medium | catalogued |
 | arxiv:2607.26777 | CodeSpec: Dual Executable Specifications for Agentic Long-Horizon Feature Development | 2026-07-29 | https://arxiv.org/abs/2607.26777 | reasoning-and-planning, agentic-software-development | medium | catalogued |
-| arxiv:2607.26977 | TREK: A Travel Reasoning and Evaluation Kit for LLM Agents in Complex Trip Planning | 2026-07-29 | https://arxiv.org/abs/2607.26977 | evaluation, reasoning-and-planning | medium | catalogued |
+| arxiv:2607.26977 | TREK: A Travel Reasoning and Evaluation Kit for LLM Agents in Complex Trip Planning | 2026-07-29 | https://arxiv.org/abs/2607.26977 | industry-travel, evaluation, reasoning-and-planning | high | noted |
 | arxiv:2608.07538 | When LLM Agents Negotiate: Private Information and Dynamic Bargaining in Supply Chains | 2026-07-29 | https://arxiv.org/abs/2608.07538 | industry-logistics, evaluation, industry-finance | high | noted |
 | arxiv:2610.30157 | MCP vs CLI for AI Agents: A Comparative Analysis of Tool Integration Strategies for Autonomous Systems | 2026-07-29 | https://arxiv.org/abs/2610.30157 | tools-and-protocols | high | noted |
 | arxiv:2607.27879 | ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents | 2026-07-30 | https://arxiv.org/abs/2607.27879 | operations-and-cost, reasoning-and-planning | medium | catalogued |

@@ -16,8 +16,10 @@ Built by `scripts/run.py`. Do not edit.
 | [legal](legal/index.md) | 1 |
 | [logistics](logistics/index.md) | 1 |
 | [manufacturing](manufacturing/index.md) | 1 |
+| [media-and-marketing](media-and-marketing/index.md) | 1 |
 | [public-sector](public-sector/index.md) | 1 |
 | [retail](retail/index.md) | 1 |
 | [scientific-research](scientific-research/index.md) | 1 |
 | [software](software/index.md) | 1 |
 | [telecoms](telecoms/index.md) | 1 |
+| [travel](travel/index.md) | 1 |

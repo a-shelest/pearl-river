@@ -5,7 +5,7 @@ applies_to: "Government offices and services for citizens, mostly British, up to
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
+independent_sources: 10
 disagreement: "None found"
 ---
 # Public sector
@@ -20,6 +20,7 @@ Expect small savings of time from assistants in office work, and measure them pr
 
 - In a trial with 3,549 people at a British ministry, users estimated that they saved 19 minutes a day. ([British ministry with Copilot](../../sources/articles/gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md))
 - In two public trials of an assistant for British citizens, fully correct answers rose from 76 to 90% over 18 months. More than 10,000 people took part. ([British government assistant](../../sources/articles/ukauthority.com-articles-gov-uk-ai-chat-completes-public-pilot-47ddc5.md))
+- A chatbot beside a website for tax appeals raised appeals from 51.0 to 60.1% in a trial with 647 households. Better-off owners gained most. ([help with a tax appeal](../../sources/papers/doi.org-10.3386-w35632-65c877.md))
 - British government programmers estimated 56 minutes a day, but only 15.8% of suggested lines were accepted. ([British programmers' trial](../../sources/articles/gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md))
 - In an experiment caseworkers gained 27 points with a chatbot that is nearly always right. Wrong advice cut their right answers by two thirds on questions that are easy without it. ([caseworkers with a chatbot](../../sources/papers/2603.11213.md))
 - Of the tests in more than 1,300 papers, none met all the needs of public services. ([tests and the public sector](../../sources/papers/doi.org-10.1609-iaseai.v2i1.43059-90bae5.md))
@@ -71,3 +72,4 @@ Expect small savings of time from assistants in office work, and measure them pr
 - [GOV.UK AI chat completes public pilot](../../sources/articles/ukauthority.com-articles-gov-uk-ai-chat-completes-public-pilot-47ddc5.md), grade C
 - [Which Institutional Frameworks Do Chatbots Assume? Auditing Jurisdictional Defaults in Multilingual LLMs](../../sources/papers/2606.00333.md), grade B
 - [Right Reason, Wrong Advice: Evaluating Recourse in LLM Explanations of Denied Requests](../../sources/papers/2611.21545.md), grade B
+- [Taxpayer Behavior in the Age of AI: A Field Experiment on Property Tax Appeals](../../sources/papers/doi.org-10.3386-w35632-65c877.md), grade B

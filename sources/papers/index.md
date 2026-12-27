@@ -74,6 +74,7 @@ Built by `scripts/run.py`. Do not edit.
 | [AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights](2509.00462.md) | 2025-08-30 | A | industry-human-resources, evaluation |
 | [Learning When to Plan: Efficiently Allocating Test-Time Compute for LLM Agents](2509.03581.md) | 2025-09-03 | B | reasoning-and-planning |
 | [Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight](2509.10723.md) | 2025-09-12 | B | human-oversight, safety-and-security, tools-and-protocols |
+| [Persuasive or Neutral? A Field Experiment on Generative AI in Online Travel Planning](2509.14259.md) | 2025-09-12 | B | industry-travel |
 | [Enterprise AI Must Enforce Participant-Aware Access Control](2509.14608.md) | 2025-09-18 | D | retrieval-and-rag, safety-and-security |
 | [EHR-MCP: Real-world Evaluation of Clinical Information Retrieval by Large Language Models via Model Context Protocol](2509.15957.md) | 2025-09-19 | B | tools-and-protocols, industry-health-and-life-sciences |
 | [The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections](2510.09023.md) | 2025-10-10 | B | safety-and-security, evaluation |
@@ -198,6 +199,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Experimental Evidence on the Learning Impact of Generative AI](2607.08849.md) | 2026-07-09 | B | industry-education |
 | [The Patchwork Problem in LLM-Generated Code](2607.08981.md) | 2026-07-09 | B | practice, agentic-software-development |
 | [Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code](2607.09902.md) | 2026-07-10 | B | agentic-software-development, human-oversight |
+| [Robo-Reporters: Evaluating Autonomous AI Agents as Algorithmic Gatekeepers in Computational Journalism](2607.10736.md) | 2026-07-12 | B | industry-media-and-marketing, multi-agent-systems, frameworks-and-platforms |
 | [Beyond Test Presence: Assessing the Quality and Robustness of Agent-Generated Tests in Open-Source Projects](2607.12068.md) | 2026-07-13 | B | agentic-software-development, evaluation |
 | [Evidence-Grounded AI for Musculoskeletal Care](2607.12527.md) | 2026-07-14 | C | operations-and-cost, industry-health-and-life-sciences |
 | [Generative Compilation: On-the-Fly Compiler Feedback as AI Generates Code](2607.13921.md) | 2026-07-15 | B | practice |
@@ -209,6 +211,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Agentic AI in medicine: architectures, applications, evaluation, and challenges for clinical translation](2607.25489.md) | 2026-07-28 | B | industry-health-and-life-sciences, evaluation |
 | [An Empirical Study of Model Context Protocol Applications](2607.25635.md) | 2026-07-28 | B | tools-and-protocols, human-oversight |
 | [Who is scientific code for? Maintaining human-readable landmarks in agent-written code](2607.25975.md) | 2026-07-28 | D | practice, agentic-software-development |
+| [TREK: A Travel Reasoning and Evaluation Kit for LLM Agents in Complex Trip Planning](2607.26977.md) | 2026-07-29 | B | industry-travel, evaluation, reasoning-and-planning |
 | [Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews](2607.28222.md) | 2026-07-30 | B | industry-human-resources |
 | [ORCA-bench: How Ready Are Language Model Agents for Oncall?](2607.28545.md) | 2026-07-30 | B | operations-and-cost, evaluation, agentic-software-development |
 | [When Does LLM Orchestration Pay Off? A Controlled Evaluation of Accuracy, Cost, and Task Difficulty](2608.00685.md) | 2026-08-01 | B | workflows-and-orchestration, multi-agent-systems, operations-and-cost |
@@ -467,6 +470,7 @@ Built by `scripts/run.py`. Do not edit.
 | [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](2612.30628.md) | 2026-12-18 | C | workflows-and-orchestration, operations-and-cost |
 | [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](2612.30753.md) | 2026-12-18 | B | industry-customer-service, workflows-and-orchestration |
 | [LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information](2612.30988.md) | 2026-12-18 | B | industry-logistics, multi-agent-systems |
+| [Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News](2612.31028.md) | 2026-12-18 | B | industry-media-and-marketing |
 | [Can Misalignment Spiral out of Control in AI Agent Teams?](2612.31309.md) | 2026-12-18 | B | safety-and-security, multi-agent-systems |
 | [Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents](2612.31619.md) | 2026-12-18 | B | multi-agent-systems, models-for-agents |
 | [Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](2612.31632.md) | 2026-12-18 | B | operations-and-cost |
@@ -501,6 +505,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](2612.38051.md) | 2026-12-22 | B | multi-agent-systems, industry-scientific-research |
 | [Agentic Sandboxes in the Wild: Workloads, Resource Use, and Failures](2612.38219.md) | 2026-12-23 | C | safety-and-security, operations-and-cost |
 | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](2612.38409.md) | 2026-12-23 | B | memory |
+| [Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning](2612.39379.md) | 2026-12-23 | B | industry-travel, multi-agent-systems, reasoning-and-planning |
 | [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](2612.39754.md) | 2026-12-23 | B | safety-and-security, evaluation |
 | [A Good Hunch: Search Agents Write Part of the Answer Before They See a Result](2612.40000.md) | 2026-12-23 | B | retrieval-and-rag, evaluation |
 | [A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes](2612.40338.md) | 2026-12-23 | B | industry-public-sector, industry-legal, multi-agent-systems |
@@ -536,12 +541,15 @@ Built by `scripts/run.py`. Do not edit.
 | [AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice](doi.org-10.1177-2755323x261427048-977060.md) | 2026-04-09 | A | retrieval-and-rag, models-for-agents |
 | [Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring](doi.org-10.1287-mnsc.2024.07027-b21776.md) | 2026-04-27 | A | industry-human-resources |
 | [Agent Benchmarks Fail Public Sector Requirements](doi.org-10.1609-iaseai.v2i1.43059-90bae5.md) | 2026-07-15 | A | evaluation |
+| [Deploying LLM Agents for Auditable Complaint Investigation in Banking](doi.org-10.18653-2026.emnlp-industry.227-3c02de.md) | 2026-01-01 | A | industry-finance, industry-customer-service, tools-and-protocols |
 | [AgentRx: Diagnosing AI Agent Failures from Execution Trajectories](doi.org-10.18653-2026.findings-emnlp.598-0602f1.md) | 2026-01-01 | A | operations-and-cost, evaluation |
 | [Generative AI and Agricultural Productivity: Evidence from Peanut Farmers in China](doi.org-10.21203-rs.3.rs-10522514-v1-26600f.md) | 2026-08-26 | B | industry-agriculture |
 | [From Prompts to Patterns: How Architectural Constraints Improve LLM-Generated Code](doi.org-10.32604-cmc.2026.086004-b40fba.md) | unknown | A | practice |
+| [Taxpayer Behavior in the Age of AI: A Field Experiment on Property Tax Appeals](doi.org-10.3386-w35632-65c877.md) | 2026-08-11 | B | industry-public-sector, industry-legal |
 | [From Microservice to Monolith: A Multivocal Literature Review](doi.org-10.3390-electronics13081452-8a5d63.md) | 2024-04-11 | A | practice |
 | [Large Language Model-Driven Code Compliance Checking in Building Information Modeling](doi.org-10.3390-electronics14112146-1c5e0b.md) | 2025-05-24 | A | industry-construction |
 | [ClaimPilot: An Open Multi-Agent Pipeline for Veterinary Insurance Claims Adjudication](doi.org-10.3390-fi18090465-c67706.md) | 2026-08-29 | A | industry-finance, workflows-and-orchestration |
+| [Engagement Depth and Booking Intent in AI-Mediated Tourism Discovery: Evidence from a Regional Destination Portal](doi.org-10.3390-tourhosp7040107-61e24d.md) | 2026-04-09 | A | industry-travel, industry-media-and-marketing |
 | [An Empirical Comparison of Agentic AI Frameworks Across Six Language Models](doi.org-10.5281-zenodo.21300359-23b27f.md) | 2026-07-10 | B | frameworks-and-platforms, operations-and-cost |
 | [Failure Modes of Autonomous Coding Agents: Architectural Drift, Rule Adherence, and 100B-Token Telemetry](doi.org-10.5281-zenodo.23134431-12cc38.md) | 2026-10-04 | C | practice, agentic-software-development |
 | [The Verification Bottleneck in AI-Assisted Software Delivery](doi.org-10.5281-zenodo.24935905-76a5eb.md) | 2026-12-07 | B | practice, agentic-software-development, human-oversight |

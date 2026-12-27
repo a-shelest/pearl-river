@@ -25,6 +25,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Amazon RDS for PostgreSQL pricing](aws.amazon.com-rds-postgresql-pricing-1cec69.md) | unknown | C | practice |
 | [Azure Container Apps pricing](azure.microsoft.com-en-us-pricing-details-container-apps-8c0b71.md) | unknown | C | practice |
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
+| [Largest study of its kind shows AI assistants misrepresent news content 45% of the time](bbc.co.uk-mediacentre-2025-new-ebu-research-ai-assistants-news-content-6309dd.md) | 2025-10-22 | B | industry-media-and-marketing, evaluation |
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
 | [In-house tech expands at C.H. Robinson, with growing system of AI agents and growing shipper impact](chrobinson.com-en-us-about-us-newsroom-news-2026-lean-ai-growing-shipper-impact-80a5ba.md) | 2026-03-01 | C | industry-logistics |
 | [Google Kubernetes Engine pricing](cloud.google.com-kubernetes-engine-pricing-54cbdf.md) | 2026-12-28 | C | practice, operations-and-cost |
@@ -102,6 +103,7 @@ Built by `scripts/run.py`. Do not edit.
 | [OpenCode: Permissions](opencode.ai-docs-permissions-62e2b4.md) | unknown | C | safety-and-security, agentic-software-development |
 | [Claude Platform release notes](platform.claude.com-docs-en-release-notes-overview-38b691.md) | 2026-12-22 | C | models-for-agents, frameworks-and-platforms, tools-and-protocols |
 | [Procore customer story: Haskell](procore.com-casestudies-haskell-83059d.md) | 2026-12-28 | C | industry-construction, retrieval-and-rag |
+| [Booking Holdings AI Assistants Slash Costs and Boost Bookings](pymnts.com-earnings-2026-booking-holdings-ai-assistants-slash-costs-and-boost-bo-6ede91.md) | 2026-04-28 | C | industry-travel, industry-customer-service |
 | [AWS re:Invent 2026: Top Announcements and Takeaways](ranthebuilder.cloud-blog-aws-re-invent-2026-top-announcements-and-takeaways-8ebb14.md) | 2026-12-04 | D | practice, frameworks-and-platforms |
 | [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md) | 2026-04-09 | D | models-for-agents |
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |

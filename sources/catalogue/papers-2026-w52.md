@@ -316,7 +316,7 @@
 | arxiv:2612.39241 | Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies | 2026-12-23 | https://arxiv.org/abs/2612.39241 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.39325 | Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems | 2026-12-23 | https://arxiv.org/abs/2612.39325 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.39366 | Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools | 2026-12-23 | https://arxiv.org/abs/2612.39366 | tools-and-protocols, evaluation | medium | catalogued |
-| arxiv:2612.39379 | Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning | 2026-12-23 | https://arxiv.org/abs/2612.39379 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.39379 | Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning | 2026-12-23 | https://arxiv.org/abs/2612.39379 | industry-travel, multi-agent-systems, reasoning-and-planning | high | noted |
 | arxiv:2612.39477 | Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking | 2026-12-23 | https://arxiv.org/abs/2612.39477 | foundations | low | catalogued |
 | arxiv:2612.39541 | NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents | 2026-12-23 | https://arxiv.org/abs/2612.39541 | evaluation | medium | catalogued |
 | arxiv:2612.39625 | Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence | 2026-12-23 | https://arxiv.org/abs/2612.39625 | safety-and-security, operations-and-cost | medium | catalogued |
