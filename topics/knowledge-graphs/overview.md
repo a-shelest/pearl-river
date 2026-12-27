@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Graphs built from text to help an agent answer questions. Graph databases as products are not compared"
 tested: no

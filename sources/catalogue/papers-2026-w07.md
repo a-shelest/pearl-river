@@ -5,5 +5,6 @@
 | arxiv:2602.10163 | Beyond SMILES: Evaluating Agentic Systems for Drug Discovery | 2026-02-10 | https://arxiv.org/abs/2602.10163 |  |  | skipped |
 | arxiv:2602.10869 | Agentic Knowledge Distillation: Autonomous Training of Small Language Models for SMS Threat Detection | 2026-02-11 | https://arxiv.org/abs/2602.10869 | safety-and-security, models-for-agents | medium | catalogued |
 | arxiv:2602.11243 | Evaluating Memory Structure in LLM Agents | 2026-02-11 | https://arxiv.org/abs/2602.11243 | memory, evaluation | medium | catalogued |
+| arxiv:2602.11443 | Filtered Approximate Nearest Neighbor Search in Vector Databases: System Design and Performance Analysis | 2026-02-11 | https://arxiv.org/abs/2602.11443 | retrieval-and-rag, practice | high | noted |
 | arxiv:2602.11583 | The Five Ws of Multi-Agent Communication: Who Talks to Whom, When, What, and Why -- A Survey from MARL to Emergent Language and LLMs | 2026-02-12 | https://arxiv.org/abs/2602.11583 | multi-agent-systems, foundations | low | catalogued |
 | arxiv:2602.11988 | Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? | 2026-02-12 | https://arxiv.org/abs/2602.11988 | agentic-software-development, evaluation | high | noted |

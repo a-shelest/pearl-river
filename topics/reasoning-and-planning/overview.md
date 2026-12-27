@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "How agents plan and act over many steps. How models are trained to reason is not covered"
 tested: no

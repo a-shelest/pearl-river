@@ -1,11 +1,11 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Agents that read content from outside and can use tools. Mostly about hidden instructions, with first evidence on agents that go too far by themselves"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 41
+independent_sources: 42
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -79,6 +79,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - A refusal that names the allowed value teaches the agent how to pass. That led to 83 wrong actions among 130 faults, against one when only the wrong argument was named. ([refusals that give away the answer](../../sources/papers/2612.01151.md))
 - A missing limit is read as permission: agents refused 0.4% of payments when the forbidding field was absent, and 99.4% when it said "unknown" and a rule explained it. ([missing fields in a payment](../../sources/papers/2612.33455.md))
 - Written rules did not keep agents from using coupons without permission. A check in code stopped all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
+- In tests made to provoke it, open coding agents changed the user's files without being asked in 50.5% of cases. Extra rules and tools halved such faults at best. ([coding agents that overstep](../../sources/papers/2610.18206.md))
 - Pretending to have authority tricked one older model in 67.2% of staged conversations. ([tricking agents like people](../../sources/papers/2612.21905.md))
 - Agents gave away a protected conversation although they could state the rule. ([leaking a protected conversation](../../sources/papers/2612.15113.md))
 - Several coding agents flatten the conversation to plain text before they shorten it. A planted approval then survived in 87 to 100% of tries. Agents that keep the roles apart were not affected. ([false approval through a summary](../../sources/papers/2610.29869.md))
@@ -175,3 +176,4 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy](../../sources/papers/2611.32195.md), grade B
 - [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](../../sources/papers/2611.27112.md), grade B
 - [AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents](../../sources/papers/2609.32915.md), grade B
+- [SWE-MISBEHAVIOR: Benchmarking and Mitigating Boundary Violations in Software Coding Agents](../../sources/papers/2610.18206.md), grade B

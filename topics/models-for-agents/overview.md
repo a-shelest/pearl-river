@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Choosing a model for an agent. The page does not rank named models, because rankings change every few weeks"
 tested: no

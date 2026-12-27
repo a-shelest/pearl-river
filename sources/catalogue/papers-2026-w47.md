@@ -15,6 +15,7 @@
 | arxiv:2611.24184 | VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions | 2026-11-18 | https://arxiv.org/abs/2611.24184 | evaluation | medium | catalogued |
 | arxiv:2611.24362 | PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents | 2026-11-18 | https://arxiv.org/abs/2611.24362 | safety-and-security | medium | catalogued |
 | arxiv:2611.26427 | MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management | 2026-11-19 | https://arxiv.org/abs/2611.26427 | memory, operations-and-cost | medium | catalogued |
+| arxiv:2611.26480 | Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent Runtimes | 2026-11-19 | https://arxiv.org/abs/2611.26480 | operations-and-cost, frameworks-and-platforms, practice | high | noted |
 | arxiv:2611.26531 | Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models | 2026-11-19 | https://arxiv.org/abs/2611.26531 | operations-and-cost | medium | catalogued |
 | arxiv:2611.27106 | Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations | 2026-11-20 | https://arxiv.org/abs/2611.27106 | frameworks-and-platforms, evaluation | high | noted |
 | arxiv:2611.27112 | Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries | 2026-11-20 | https://arxiv.org/abs/2611.27112 | agentic-software-development, safety-and-security | high | noted |

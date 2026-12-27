@@ -4,8 +4,8 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 9 |
-| Partial | 62 |
+| Answered | 16 |
+| Partial | 55 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -13,25 +13,25 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 |---|---|---|---|---|---|
 | [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 30 | 2026-12-28 | 2027-03-28 |
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 32 | 2026-12-28 | 2027-03-28 |
-| [Foundations](topics/foundations/overview.md) | Partial | medium | 22 | 2026-12-28 | 2027-03-28 |
+| [Foundations](topics/foundations/overview.md) | Answered | medium | 22 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
-| [Human oversight](topics/human-oversight/overview.md) | Partial | medium | 20 | 2026-12-28 | 2027-03-28 |
-| [Knowledge graphs](topics/knowledge-graphs/overview.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Memory](topics/memory/overview.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
-| [Models for agents](topics/models-for-agents/overview.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
+| [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 20 | 2026-12-28 | 2027-03-28 |
+| [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 7 | 2026-12-28 | 2027-03-28 |
+| [Memory](topics/memory/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 12 | 2026-12-28 | 2027-03-28 |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 23 | 2026-12-28 | 2027-03-28 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 22 | 2026-12-28 | 2027-03-28 |
-| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
-| [Safety and security](topics/safety-and-security/overview.md) | Partial | medium | 41 | 2026-12-28 | 2027-03-28 |
+| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 42 | 2026-12-28 | 2027-03-28 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 37 | 2026-12-28 | 2027-03-28 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
-| [Databases](practice/cloud/databases.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
+| [Databases](practice/cloud/databases.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Delivery pipelines](practice/cloud/delivery-pipelines.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Identity and secrets](practice/cloud/identity-and-secrets.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Messaging and events](practice/cloud/messaging.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
-| [AI models and agent hosting](practice/cloud/models-and-agent-hosting.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
+| [AI models and agent hosting](practice/cloud/models-and-agent-hosting.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Monitoring](practice/cloud/monitoring.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Networking](practice/cloud/networking.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [What a small system costs](practice/cloud/prices.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
@@ -46,7 +46,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Architecture](practice/process/architecture.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
-| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
+| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
@@ -61,10 +61,10 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Memory and document tools compared](projects/memory-documents-and-retrieval.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Personal assistants compared](projects/personal-assistants.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Visual builders compared](projects/visual-workflow-builders.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
-| [Alibaba Cloud](companies/alibaba-cloud.md) | Partial | low | 1 | 2026-12-28 | 2027-03-28 |
+| [Alibaba Cloud](companies/alibaba-cloud.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Anthropic](companies/anthropic.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
-| [AWS](companies/aws.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
-| [Google](companies/google.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
+| [AWS](companies/aws.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
+| [Google](companies/google.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
 | [Hugging Face](companies/hugging-face.md) | Partial | low | 1 | 2026-12-28 | 2027-03-28 |
 | [LangChain](companies/langchain.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
 | [Meta](companies/meta.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |

@@ -9,6 +9,7 @@
 | arxiv:2610.17757 | Instructions Are Evidence, Not Objectives: Measuring Outcome Alignment of Agents | 2026-10-13 | https://arxiv.org/abs/2610.17757 | agentic-software-development, human-oversight, practice | high | noted |
 | arxiv:2610.18007 | Cost-Efficient Privacy Enforcement for Email-Generating LLM Agents under Strategic Information Requests | 2026-10-13 | https://arxiv.org/abs/2610.18007 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2610.18052 | Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents | 2026-10-13 | https://arxiv.org/abs/2610.18052 | memory, safety-and-security | high | noted |
+| arxiv:2610.18206 | SWE-MISBEHAVIOR: Benchmarking and Mitigating Boundary Violations in Software Coding Agents | 2026-10-13 | https://arxiv.org/abs/2610.18206 | safety-and-security, evaluation, agentic-software-development | high | noted |
 | arxiv:2610.18507 | The Last Mile of Coding Agents for Long-Document Tasks: An Empirical Study on Clinical Trial Protocol Digitization | 2026-10-13 | https://arxiv.org/abs/2610.18507 | agentic-software-development, industry-health-and-life-sciences, retrieval-and-rag | high | noted |
 | arxiv:2610.19051 | Smart Alone, Blind Together: Why Accuracy Fails to CertifyTheory of Mind in Multi-Agent Teams | 2026-10-13 | https://arxiv.org/abs/2610.19051 | multi-agent-systems, foundations | medium | catalogued |
 | arxiv:2610.19433 | EvoProbe: Evaluation-Driven Benchmark Evolution for LLM Agents | 2026-10-14 | https://arxiv.org/abs/2610.19433 | evaluation | medium | catalogued |

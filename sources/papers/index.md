@@ -89,6 +89,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers Use of Coding Agents](2601.20106.md) | 2026-01-27 | B | agentic-software-development, human-oversight |
 | [Are Coding Agents Generating Over-Mocked Tests? An Empirical Study](2602.00409.md) | 2026-01-30 | B | agentic-software-development, practice |
 | [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](2602.06052.md) | 2026-01-14 | B | memory, foundations |
+| [Filtered Approximate Nearest Neighbor Search in Vector Databases: System Design and Performance Analysis](2602.11443.md) | 2026-02-11 | B | retrieval-and-rag, practice |
 | [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](2602.11988.md) | 2026-02-12 | B | agentic-software-development, evaluation |
 | [Wink: Recovering from Misbehaviors in Coding Agents](2602.17037.md) | 2026-02-19 | B | operations-and-cost, agentic-software-development |
 | [SoK: Agentic Skills, Beyond Tool Use in LLM Agents](2602.20867.md) | 2026-02-24 | B | tools-and-protocols, safety-and-security |
@@ -120,6 +121,7 @@ Built by `scripts/run.py`. Do not edit.
 | [LLM Ghostbusters: Surgical Package Hallucination Suppression via Adaptive Unlearning](2605.01047.md) | 2026-05-01 | B | practice, safety-and-security |
 | [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](2605.01160.md) | 2026-05-01 | B | agentic-software-development, practice |
 | [Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges](2605.02592.md) | 2026-05-04 | B | frameworks-and-platforms, industry-manufacturing |
+| [Beyond Similarity Search: A Unified Data Layer for Production RAG Systems](2605.03275.md) | 2026-05-05 | C | retrieval-and-rag, safety-and-security, practice |
 | [Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables](2605.10039.md) | 2026-05-11 | B | agentic-software-development |
 | [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](2605.11229.md) | 2026-05-11 | B | safety-and-security, workflows-and-orchestration |
 | [Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations](2605.14830.md) | 2026-05-14 | B | human-oversight, operations-and-cost |
@@ -199,12 +201,14 @@ Built by `scripts/run.py`. Do not edit.
 | [CONTRA: Discovering and Qualifying Behavior-Changing Questions for Selective Clarification in LLM Code Generation](2610.01769.md) | 2026-10-01 | B | agentic-software-development, human-oversight, practice |
 | [How Do Coding Agents Optimize Software and Report Performance Validation? A Large-Scale Empirical Study of Open-Source Pull Requests](2610.03969.md) | 2026-10-02 | B | agentic-software-development, evaluation |
 | [What Does a Harness Buy? Tokens, Mostly](2610.04433.md) | 2026-10-03 | A | agentic-software-development, evaluation, operations-and-cost |
+| [Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale](2610.07289.md) | 2026-10-05 | C | agentic-software-development, operations-and-cost, industry-software |
 | [(When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection](2610.13668.md) | 2026-10-09 | B | agentic-software-development, human-oversight |
 | [The Silent Failures in Agentic Data Science](2610.14115.md) | 2026-10-09 | B | practice, evaluation |
 | [When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark](2610.16067.md) | 2026-10-12 | B | evaluation |
 | [ANCHOR: Assessing Naturalistic Constraint Hierarchies and Ordering in Repository-Grounded Agentic Coding](2610.16859.md) | 2026-10-12 | B | evaluation, agentic-software-development |
 | [Instructions Are Evidence, Not Objectives: Measuring Outcome Alignment of Agents](2610.17757.md) | 2026-10-13 | B | agentic-software-development, human-oversight, practice |
 | [Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents](2610.18052.md) | 2026-10-13 | B | memory, safety-and-security |
+| [SWE-MISBEHAVIOR: Benchmarking and Mitigating Boundary Violations in Software Coding Agents](2610.18206.md) | 2026-10-13 | B | safety-and-security, evaluation, agentic-software-development |
 | [The Last Mile of Coding Agents for Long-Document Tasks: An Empirical Study on Clinical Trial Protocol Digitization](2610.18507.md) | 2026-10-13 | B | agentic-software-development, industry-health-and-life-sciences, retrieval-and-rag |
 | [CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests](2610.21914.md) | 2026-10-15 | B | practice, operations-and-cost |
 | [Selling in the Wild: Benchmark and Randomized Field Evidence for a Sales Agent Trained on Commercial Conversations](2610.25461.md) | 2026-10-18 | C | industry-retail, models-for-agents |
@@ -243,6 +247,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code](2611.21501.md) | 2026-11-16 | B | industry-education, agentic-software-development |
 | [When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review](2611.23283.md) | 2026-10-24 | B | multi-agent-systems, agentic-software-development |
 | [AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services](2611.23354.md) | 2026-11-17 | B | industry-legal |
+| [Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent Runtimes](2611.26480.md) | 2026-11-19 | B | operations-and-cost, frameworks-and-platforms, practice |
 | [Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations](2611.27106.md) | 2026-11-20 | B | frameworks-and-platforms, evaluation |
 | [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](2611.27112.md) | 2026-11-20 | B | agentic-software-development, safety-and-security |
 | [Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub](2611.28763.md) | 2026-11-21 | B | safety-and-security, agentic-software-development |

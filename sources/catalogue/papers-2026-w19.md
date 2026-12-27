@@ -6,6 +6,7 @@
 | arxiv:2605.02584 | Beyond State Machines: Executing Network Procedures with Agentic Tool-Calling Sequences | 2026-05-04 | https://arxiv.org/abs/2605.02584 | tools-and-protocols | medium | catalogued |
 | arxiv:2605.02592 | Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges | 2026-05-04 | https://arxiv.org/abs/2605.02592 | frameworks-and-platforms, industry-manufacturing | high | noted |
 | arxiv:2605.03099 | A Multi-Survey Machine-Readable Corpus of Milky Way Globular Cluster Parameters for Retrieval-Augmented Generation Applications | 2026-05-04 | https://arxiv.org/abs/2605.03099 | retrieval-and-rag, foundations | medium | catalogued |
+| arxiv:2605.03275 | Beyond Similarity Search: A Unified Data Layer for Production RAG Systems | 2026-05-05 | https://arxiv.org/abs/2605.03275 | retrieval-and-rag, safety-and-security, practice | high | noted |
 | arxiv:2605.03312 | MemFlow: Intent-Driven Memory Orchestration for Small Language Model Agents | 2026-05-05 | https://arxiv.org/abs/2605.03312 | memory, workflows-and-orchestration, models-for-agents | medium | catalogued |
 | arxiv:2605.03378 | ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection | 2026-05-05 | https://arxiv.org/abs/2605.03378 | safety-and-security | medium | catalogued |
 | arxiv:2605.05583 | Belief Memory: Agent Memory Under Partial Observability | 2026-05-07 | https://arxiv.org/abs/2605.05583 | memory, operations-and-cost | medium | catalogued |

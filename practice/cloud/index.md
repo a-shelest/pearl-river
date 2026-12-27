@@ -5,7 +5,7 @@ Built by `scripts/run.py`. Do not edit.
 | page | status | confidence | reviewed |
 |---|---|---|---|
 | [Containers and Kubernetes](containers-and-kubernetes.md) | Partial | low | 2026-12-28 |
-| [Databases](databases.md) | Partial | low | 2026-12-28 |
+| [Databases](databases.md) | Partial | medium | 2026-12-28 |
 | [Delivery pipelines](delivery-pipelines.md) | Partial | low | 2026-12-28 |
 | [Identity and secrets](identity-and-secrets.md) | Partial | medium | 2026-12-28 |
 | [Messaging and events](messaging.md) | Partial | low | 2026-12-28 |

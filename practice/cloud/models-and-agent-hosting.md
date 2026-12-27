@@ -5,7 +5,7 @@ applies_to: "Running your own agent on AWS, Azure, Google Cloud or Alibaba Cloud
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 7
 disagreement: "None found"
 ---
 # AI models and agent hosting
@@ -16,12 +16,16 @@ Which cloud service to use to run an agent and reach models.
 
 Use the platform of the cloud you already work in, because the three large ones now offer much the same parts. On AWS that is Bedrock AgentCore, on Azure the Foundry Agent Service, on Google Cloud the Gemini platform. Keep the agent itself in a container with an open library, so that you can move it. A simple agent with few users needs no such platform and can run like any other web service.
 
-Confidence is low. Everything here comes from the suppliers, and no outside comparison was found.
+Close each session when the talk ends, because these platforms keep a machine reserved for it. Computing costs only a few per cent of what the model costs, so choose by isolation and not by price.
+
+Confidence is low. Nearly everything here comes from the suppliers, with one independent measurement of AgentCore.
 
 ## What is known
 
 - AgentCore runs any library and models from outside AWS. Each session has its own small virtual machine, and rules are checked before each tool call. ([AgentCore](../../sources/articles/docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md))
 - AgentCore is paid by the second in use, with no minimum. Waiting for a model costs no processor time. ([AgentCore prices](../../sources/articles/aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md))
+- In a test with support agents, computing on AgentCore cost only a few per cent of what the model cost. Each talk kept its own machine for 15 more minutes unless the program closed it. ([cost of waiting on agent platforms](../../sources/papers/2611.26480.md))
+- AgentCore and Azure's hosted agents give every session its own space, and Google's shares one by default when the code allows it. ([cost of waiting on agent platforms](../../sources/papers/2611.26480.md))
 - Foundry runs agents made of instructions, voice agents and your own containers, with sign-in through Entra and sharing in Teams. ([Foundry agents](../../sources/articles/learn.microsoft.com-en-us-azure-foundry-agents-overview-7eebf4.md))
 - In Foundry, agents made only of instructions have no fee beside the model and tools. Containers are charged for computing power. ([Foundry prices](../../sources/articles/azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md))
 - The Gemini platform has a place to run agents, sessions, memory, an identity for each agent and a gateway for tool calls. ([Gemini platform](../../sources/articles/docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md))
@@ -48,7 +52,7 @@ Starting point: **your own container on the agent platform of the cloud you alre
 | Delivery speed | An agent made of instructions in Foundry |
 | Correctness and security | AgentCore, for separate sessions and rules checked in code |
 | Freedom to move | An open library in a container, with records in the OpenTelemetry format |
-| Running cost | A normal container service, if the agent is small |
+| Running cost | Save on the model first. Then close sessions early, or use a normal container service if the agent runs no code |
 
 ## Practical examples
 
@@ -74,3 +78,4 @@ Nothing yet.
 - [Foundry Agent Service pricing](../../sources/articles/azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md), grade C
 - [Gemini platform overview](../../sources/articles/docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md), grade C
 - [Alibaba Cloud Model Studio: agent and workflow applications](../../sources/articles/alibabacloud.com-help-en-model-studio-application-introduction-36ad35.md), grade C
+- [Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent Runtimes](../../sources/papers/2611.26480.md), grade B

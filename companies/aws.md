@@ -5,7 +5,7 @@ applies_to: "What Amazon Web Services offers and publishes about agents, at the 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 5
 disagreement: "None found"
 ---
 # AWS
@@ -14,13 +14,15 @@ Amazon's cloud, with Bedrock AgentCore for running agents and the open Strands l
 
 ## Short answer
 
-AgentCore is the most open of the large platforms: bring any library and any model, and use only the parts you need. Its rule check before each tool call fits what security research advises. All of this comes from AWS itself. No outside measurement was found.
+AgentCore is the most open of the large platforms: bring any library and any model, and use only the parts you need. Its rule check before each tool call fits what security research advises. Nearly all of this comes from AWS itself.
 
 ## What is known
 
 - AgentCore sells separate services for running agents, memory, tools, identity, browser, records, tests and rules. ([AgentCore](../sources/articles/docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md))
 - Each session has its own small virtual machine, and rules are checked in code before every tool call. ([AgentCore](../sources/articles/docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md))
 - You pay by the second for processor and memory in use, with no minimum. Waiting for a model costs no processor time. ([AgentCore prices](../sources/articles/aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md))
+- Outside its official work, an AWS engineer measured that agents on AgentCore wait nearly all the time, and that computing costs a few per cent of the model. ([cost of waiting on agent platforms](../sources/papers/2611.26480.md))
+- Amazon lets agents write rules for its networks, which people approve. ([Amazon network rules](../sources/papers/2612.20439.md))
 - Strands is an open library for Python, TypeScript and Rust. ([Strands](../sources/articles/strandsagents.com-457960.md))
 
 ## Approaches compared
@@ -33,7 +35,7 @@ No default is named on a company page. See [models and agent hosting](../practic
 
 ## Practical examples
 
-Nothing yet.
+- Agents that write rules for Amazon's own networks. ([Amazon network rules](../sources/papers/2612.20439.md))
 
 ## Open questions
 
@@ -50,3 +52,5 @@ Nothing yet.
 - [What is Amazon Bedrock AgentCore?](../sources/articles/docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md), grade C
 - [Amazon Bedrock AgentCore pricing](../sources/articles/aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md), grade C
 - [Strands Agents](../sources/articles/strandsagents.com-457960.md), grade C
+- [Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent Runtimes](../sources/papers/2611.26480.md), grade B
+- [Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System](../sources/papers/2612.20439.md), grade C

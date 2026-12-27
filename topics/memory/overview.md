@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Agents that talk with people over many sessions, or that act and write code step by step. Most tests used simulated tasks and small to middle-sized models"
 tested: no

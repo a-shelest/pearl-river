@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2610.07289 | Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale | 2026-10-05 | https://arxiv.org/abs/2610.07289 | agentic-software-development, operations-and-cost, industry-software | high | noted |
 | arxiv:2610.07534 | The EPIC Framework for Spec-Driven Development | 2026-10-06 | https://arxiv.org/abs/2610.07534 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2610.07557 | CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers? | 2026-10-06 | https://arxiv.org/abs/2610.07557 | foundations | low | catalogued |
 | arxiv:2610.08082 | POLAR: Ontology-Guided Risk Prevention for Tool-Calling LLM Agents | 2026-10-06 | https://arxiv.org/abs/2610.08082 | knowledge-graphs, tools-and-protocols | medium | catalogued |

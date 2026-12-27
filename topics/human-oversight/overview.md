@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Approving, reviewing and steering agents at work. Laws and company rules are not covered"
 tested: no

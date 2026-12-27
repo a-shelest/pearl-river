@@ -92,7 +92,7 @@ Each default comes from its own page. Nobody has tested them together, so confid
 | [Requirements](../../practice/process/requirements-and-planning.md) | The full specification before the agent starts, short, with a check for each point | Medium |
 | [Architecture](../../practice/process/architecture.md) | One program with strict modules, and rules that the build enforces | Medium |
 | [Language for a web service](../../practice/languages/web-apis.md) | Python with a type checker, or TypeScript if you also write the browser part | Low |
-| [Database](../../practice/cloud/databases.md) | One managed PostgreSQL | Low |
+| [Database](../../practice/cloud/databases.md) | One managed PostgreSQL, with vectors in it | Medium |
 | [Tests](../../practice/process/testing.md) | Acceptance tests from the requirements first | Medium for new features |
 | [Quality of code](../../practice/process/coding-and-quality.md) | A code checker on every change that refuses new problems | Medium |
 | Review | See the next section | Low |
