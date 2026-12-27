@@ -286,6 +286,7 @@ Built by `scripts/run.py`. Do not edit.
 | [From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents](2612.01715.md) | 2026-12-01 | B | tools-and-protocols, evaluation |
 | [Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study](2612.02273.md) | 2026-12-01 | B | multi-agent-systems, operations-and-cost, agentic-software-development |
 | [When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents](2612.02313.md) | 2026-12-01 | B | agentic-software-development, reasoning-and-planning |
+| [Freehand: The Bitter Lesson Comes to Agent Harnesses](2612.02442.md) | 2026-12-01 | B | workflows-and-orchestration, frameworks-and-platforms, memory, agentic-software-development |
 | [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing](2612.02506.md) | 2026-11-30 | B | evaluation, agentic-software-development |
 | [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](2612.02513.md) | 2026-11-30 | B | safety-and-security, operations-and-cost |
 | [Horizontal Models, Vertical Systems: A Position on Where Domain Knowledge Belongs in Enterprise Agents](2612.02555.md) | 2026-12-01 | B | workflows-and-orchestration, operations-and-cost, models-for-agents |

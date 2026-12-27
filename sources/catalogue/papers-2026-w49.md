@@ -216,7 +216,7 @@
 | arxiv:2612.02376 | Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent | 2026-12-01 | https://arxiv.org/abs/2612.02376 | safety-and-security, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.02409 | The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice | 2026-12-01 | https://arxiv.org/abs/2612.02409 | evaluation | medium | catalogued |
 | arxiv:2612.02421 | Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug | 2026-12-01 | https://arxiv.org/abs/2612.02421 | agentic-software-development | medium | catalogued |
-| arxiv:2612.02442 | Freehand: The Bitter Lesson Comes to Agent Harnesses | 2026-12-01 | https://arxiv.org/abs/2612.02442 | workflows-and-orchestration | medium | catalogued |
+| arxiv:2612.02442 | Freehand: The Bitter Lesson Comes to Agent Harnesses | 2026-12-01 | https://arxiv.org/abs/2612.02442 | workflows-and-orchestration, frameworks-and-platforms, memory, agentic-software-development | high | noted |
 | arxiv:2612.02446 | WASD: Writing Agents Steer Dreams | 2026-12-01 | https://arxiv.org/abs/2612.02446 | foundations | low | catalogued |
 | arxiv:2612.02447 | SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents | 2026-12-01 | https://arxiv.org/abs/2612.02447 | human-oversight, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.02456 | Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents | 2026-12-01 | https://arxiv.org/abs/2612.02456 | retrieval-and-rag, evaluation | medium | catalogued |

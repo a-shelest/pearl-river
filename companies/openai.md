@@ -5,7 +5,7 @@ applies_to: "What OpenAI offers and publishes about agents, at the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 5
 disagreement: "None found"
 ---
 # OpenAI
@@ -22,6 +22,7 @@ Its main agent product is Codex, whose command-line part is open source. For you
 - The Agents SDK is small, records each run, and supports voice, MCP, A2A and isolated workspaces. ([OpenAI Agents SDK](../sources/articles/openai.github.io-openai-agents-python-ed2670.md))
 - In an outside test on simple tasks, its library reached the same success as others on the same model. ([framework benchmark](../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Turning on subagents in Codex tripled the cost of one test without better results. ([HarnessTax](../sources/papers/2612.05657.md))
+- Since 2026-12-23 Codex lets a model review requests for approval by default when it may write in the project. ([Codex changelog](../sources/articles/learn.chatgpt.com-docs-changelog-701faa.md))
 
 ## Approaches compared
 
@@ -51,3 +52,4 @@ See [coding agents](../projects/coding-agents.md) and [frameworks](../topics/fra
 - [OpenAI Agents SDK](../sources/articles/openai.github.io-openai-agents-python-ed2670.md), grade C
 - [An Empirical Comparison of Agentic AI Frameworks Across Six Language Models](../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md), grade B
 - [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../sources/papers/2612.05657.md), grade B
+- [ChatGPT and Codex changelog](../sources/articles/learn.chatgpt.com-docs-changelog-701faa.md), grade C

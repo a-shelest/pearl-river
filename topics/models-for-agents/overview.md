@@ -5,7 +5,7 @@ applies_to: "Choosing a model for an agent. The page does not rank named models,
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 15
 disagreement: "An independent test finds no gain from switching between models, and GitHub reports one for its own product. See What is known"
 ---
 # Models for agents
@@ -26,6 +26,9 @@ Start with one of the strongest models available and get the job working. The mo
 - GitHub says that this has changed: its mix of models solved 71.2% of tasks at 6.02 dollars each, against 65.8% at 14.30 for the runner-up. This is the seller's own test, with models that check each other, and nobody has repeated it yet. ([Copilot Fusion](../../sources/articles/github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md))
 - [Small models](../../glossary.md#small-language-model) gain from tools, but become less reliable as agents: finished runs fell from 99.7% to 79.9%. ([small models in finance](../../sources/papers/2604.19299.md))
 - A small model trained on 100,000 internal documents raised useful results from 37 to 60% in one company's work on failures. ([trained small model in operations](../../sources/papers/2612.38017.md))
+- A small open model came to agree with a large one on 93% of serious alarms, from 45%, after training on 3,098 past cases. A better prompt alone gave 60%. ([Zuora trains a small model](../../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md))
+- With strong models a minimal harness beat the makers' own in all 11 settings, for 45% less. With weaker models the makers' harness won. ([Freehand](../../sources/papers/2612.02442.md))
+- New versions can break working code, as Anthropic says of its December 2026 models. Fix the version and test before you move. ([Claude release notes](../../sources/articles/platform.claude.com-docs-en-release-notes-overview-38b691.md))
 - Good skills lift small models most. The newest strong models gain little from them. ([skills lost in a library](../../sources/papers/2612.10543.md))
 - Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
 - A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
@@ -82,3 +85,6 @@ Nothing yet.
 - [gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research](../../sources/papers/2612.10543.md), grade B
 - [Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents](../../sources/papers/2612.31619.md), grade B
 - [What Does a Harness Buy? Tokens, Mostly](../../sources/papers/2610.04433.md), grade A
+- [Zuora closes the agent optimization loop](../../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md), grade C
+- [Freehand: The Bitter Lesson Comes to Agent Harnesses](../../sources/papers/2612.02442.md), grade B
+- [Claude Platform release notes](../../sources/articles/platform.claude.com-docs-en-release-notes-overview-38b691.md), grade C

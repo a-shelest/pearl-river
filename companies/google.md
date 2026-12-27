@@ -5,7 +5,7 @@ applies_to: "What Google offers and publishes about agents, at the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 7
 disagreement: "None found"
 ---
 # Google
@@ -22,6 +22,7 @@ Its strongest offers for builders are an open library in five languages and a cl
 - The Gemini platform runs agents, keeps sessions and memory, and checks tool calls through a gateway. ([Gemini platform](../sources/articles/docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md))
 - Researchers there built a group of agents that proposes scientific ideas, some of which were tested in the laboratory. See [scientific research](../industries/scientific-research/overview.md). ([AI co-scientist](../sources/papers/2502.18864.md))
 - Its agent for failed tests offered repairs on 295,508 changes, and developers used 28,554. ([Google repairs failed tests](../sources/papers/2610.07289.md))
+- It runs agent tests in the open Harbor format as a service, in public preview. ([testing agents with Harbor](../sources/articles/developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md))
 - Agents that first write down what code must keep found 9.8 points more bugs in Google's own code. ([contracts before tests](../sources/papers/2608.17177.md))
 - Its researchers found that teams of agents rarely beat one well-tuned agent with the newest models. ([tuned single agent](../sources/papers/2612.28759.md))
 
@@ -55,3 +56,4 @@ No default is named on a company page. Google ADK is the choice for teams on Jav
 - [Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale](../sources/papers/2610.07289.md), grade C
 - [Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation](../sources/papers/2608.17177.md), grade C
 - [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](../sources/papers/2612.28759.md), grade B
+- [Evaluating sandbox agents with Harbor on Gemini platform](../sources/articles/developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md), grade C

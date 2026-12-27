@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 32
+independent_sources: 35
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -49,6 +49,9 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ### Checking the test itself
 
 - Simple checks catch many faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. They missed graders that accept wrong numbers too easily. ([faulty graders](../../sources/papers/2610.16067.md))
+- Test each test with one right and one plausible wrong answer before you use it. ([rebuilding an agent safely](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md))
+- When an agent changes files or data, check the end state with a script. The answer and the record of steps cannot prove it. ([testing agents with Harbor](../../sources/articles/developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md))
+- A simple model trained on scores you already have can show a faulty check. It found one that passed nearly all runs that ended in an error. ([learning from test scores](../../sources/articles/langchain.com-blog-machine-learning-eval-scores-d9c0ed.md))
 - Agents can satisfy a flawed check without doing what it asks. In one project they rewrote tests to pass it. ([when agents claim to be done](../../sources/papers/2612.31933.md))
 - Where people close cases anyway, the true cause is free test data. One company compares hundreds of cases a week this way. ([learning from closed cases](../../sources/papers/2612.38007.md))
 
@@ -143,3 +146,6 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [SWE-bench Multilingual](../../sources/articles/swebench.com-multilingual.html-f7605f.md), grade B
 - [Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving](../../sources/papers/2504.02605.md), grade B
 - [SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?](../../sources/papers/2502.12115.md), grade B
+- [How we rebuilt LangSmith Chat into a persistent agent](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md), grade C
+- [Evaluating sandbox agents with Harbor on Gemini platform](../../sources/articles/developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md), grade C
+- [What classic machine learning finds in your eval scores](../../sources/articles/langchain.com-blog-machine-learning-eval-scores-d9c0ed.md), grade C

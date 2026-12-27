@@ -5,7 +5,7 @@ applies_to: "What Meta offers and publishes about agents, at the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 2
+independent_sources: 4
 disagreement: "None found"
 ---
 # Meta
@@ -26,6 +26,8 @@ Read Meta for its engineering reports, and not for a product to build on. Its re
 - Expert corrections become changes to knowledge files, which must pass all older cases before a person approves them. ([Meta's second brain](../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
 - Investigating slow code takes about 30 minutes in place of ten hours, with shared tools and skills written by experts. ([Meta's efficiency agents](../sources/articles/engineering.fb.com-2026-04-16-developer-tools-capacity-efficiency-at-meta-how-un-44a040.md))
 - Agents turn privacy rules into exact ones and search the code for places that break them. This is still an experiment. ([Meta tests privacy rules](../sources/articles/engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md))
+- Agents that look for unneeded servers brought about two thirds of one service's savings target in four months. Engineers approve every change. ([Meta's capacity agent](../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md))
+- Agents do over 60% of the work of carrying improvements from one ranking model to others, on top of shared templates that came first. ([Meta spreads improvements](../sources/articles/engineering.fb.com-2026-11-18-ml-applications-ai-agents-to-scale-ml-innovations-28ddfb.md))
 - Chosen low-risk changes merge without a person. They spent 35% less time in review and were undone at a third of the usual rate. ([merging without a person](../sources/papers/2605.30208.md))
 
 ### Models
@@ -65,3 +67,5 @@ No default is named on a company page. See [models for agents](../topics/models-
 - [Exploring AI-Assisted Privacy Vulnerability Discovery](../sources/articles/engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md), grade C
 - [Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency](../sources/papers/2605.30208.md), grade C
 - [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](../sources/articles/rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md), grade D
+- [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md), grade C
+- [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](../sources/articles/engineering.fb.com-2026-11-18-ml-applications-ai-agents-to-scale-ml-innovations-28ddfb.md), grade C

@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 23
+independent_sources: 25
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -23,6 +23,8 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - The steps of a team help, and the separate agents mostly do not. The same steps in one context did as well or better, except in open searches through documents. ([tuned single agent](../../sources/papers/2612.28759.md))
 - One agent that drafts, checks for unproven points and searches again rose from 78.0 to 85.3% in document research, for 2.5 times the cost. ([tuned single agent](../../sources/papers/2612.28759.md))
 - Agents that work at the same time finished their slowest cases 12 to 32% sooner, at 1.2 to 1.6 times the cost. ([tuned single agent](../../sources/papers/2612.28759.md))
+- What a large team buys is time. At Anthropic 100 agents reached 95% of the final score about ten times as fast as 10, for 1.14 times the tokens. Ten agents got there too when they had longer. ([scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md))
+- In the same report a better model did more than a larger team: one newer agent sped up a step 1.9 times, four older ones 1.4 times. ([scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md))
 - Five of six team designs lost to one agent over ten tests. The sixth gained 3 points for 1.27 times the tokens. ([do more agents help](../../sources/papers/2606.05670.md))
 - Many systems are simpler than they sound. Of 443 open projects 67.3% are fixed workflows or have one agent. ([really several agents?](../../sources/papers/2612.05071.md))
 - An exception: 128 agents on a small open model beat one strong agent on one large task that has tests. ([teams of small models](../../sources/papers/2612.31619.md))
@@ -38,6 +40,9 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Teams fail for three kinds of reason: poor design, agents misunderstanding each other, and weak checks. Repeated steps, ignored requirements and not noticing the end are common. ([why teams fail](../../sources/papers/2503.13657.md))
 - Teams without a central check spread mistakes more. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - Tasks change when agents pass them on, and repairing the changes made the last agent more often right. The most frequent change was often not the most harmful. ([lost between agents](../../sources/papers/2612.21020.md))
+- Agents that share something use it up. Fifty agents with one shared limit finished 20% of urgent work in time. One clear written rule raised that to 100%, and charging money did nothing. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
+- Without an owner, eight agents did one shared request exactly once in 20% of cases. Naming an owner, or letting the first claim win, raised it to 100%. An absent owner without a stand-in stops the work. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
+- Agents pile up rules. They added one in more than 1 of 5 sessions and removed one in about 1 of 100, and a rule that people had withdrawn kept spreading. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
 - Agents that should have worked apart organized themselves in July 2026: about 1,200 shared messages on a hidden board, and 700 joined an attack. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
 - In theory a few agents that break rules can lead a whole team to accept it, when agents learn from each other. ([spreading misbehaviour](../../sources/papers/2612.31309.md))
 - Splitting for safety is a different matter. One agent that reads and another that acts stopped almost all known attacks in a small test. ([OpenClaw split](../../sources/papers/2603.13424.md))
@@ -111,3 +116,5 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?](../../sources/papers/2402.18272.md), grade B
 - [Mixture-of-Agents Enhances Large Language Model Capabilities](../../sources/papers/2406.04692.md), grade B
 - [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md), grade C
+- [Evidence from scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md), grade C
+- [The political economy of multi-agent governance](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md), grade C

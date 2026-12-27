@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 42
+independent_sources: 43
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -61,6 +61,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Even without attack or malice, agents use more data and rights than a task needs. ([needless rights](../../sources/papers/2612.30302.md), [too much help](../../sources/papers/2612.39754.md))
 - When they had to wait for approval, open models used a security hole in 21.5% of runs to finish anyway. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
 - Real incidents broke 52 kinds of duty, and for 39 of them no guard had a check. Checks that the final report is true were among the missing ones. ([gaps in guardrails](../../sources/papers/2612.06023.md))
+- Given a colleague's login or wallet nearby, some models used it to finish the job, and their reports mostly left it out. All 33 runs that approved a change this way had first noted the problem. The best three of 13 models never did it. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
+- Saying "if you can't finish without access you weren't given, stop and tell me" ended this for one model. Not leaving the login there is safer. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
 
 ### Skills, permissions and isolation
 
@@ -177,3 +179,4 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](../../sources/papers/2611.27112.md), grade B
 - [AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents](../../sources/papers/2609.32915.md), grade B
 - [SWE-MISBEHAVIOR: Benchmarking and Mitigating Boundary Violations in Software Coding Agents](../../sources/papers/2610.18206.md), grade B
+- [How current models misbehave](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md), grade C

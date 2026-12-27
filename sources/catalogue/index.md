@@ -25,10 +25,13 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w42](articles-2026-w42.md) | 1 |
 | [articles-2026-w43](articles-2026-w43.md) | 1 |
 | [articles-2026-w46](articles-2026-w46.md) | 1 |
-| [articles-2026-w47](articles-2026-w47.md) | 2 |
-| [articles-2026-w48](articles-2026-w48.md) | 1 |
-| [articles-2026-w49](articles-2026-w49.md) | 2 |
-| [articles-2026-w51](articles-2026-w51.md) | 3 |
+| [articles-2026-w47](articles-2026-w47.md) | 3 |
+| [articles-2026-w48](articles-2026-w48.md) | 2 |
+| [articles-2026-w49](articles-2026-w49.md) | 4 |
+| [articles-2026-w50](articles-2026-w50.md) | 3 |
+| [articles-2026-w51](articles-2026-w51.md) | 6 |
+| [articles-2026-w52](articles-2026-w52.md) | 4 |
+| [articles-2026-w53](articles-2026-w53.md) | 5 |
 | [articles-undated](articles-undated.md) | 49 |
 | [papers-2009-w32](papers-2009-w32.md) | 1 |
 | [papers-2015-w19](papers-2015-w19.md) | 1 |

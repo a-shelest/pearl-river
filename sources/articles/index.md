@@ -6,6 +6,7 @@ Built by `scripts/run.py`. Do not edit.
 |---|---|---|---|
 | [A2A and MCP: Detailed Comparison](a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md) | unknown | C | tools-and-protocols, multi-agent-systems |
 | [Alibaba Cloud Function Compute pricing](alibabacloud.com-en-product-function-compute-pricing-939f8b.md) | unknown | C | practice |
+| [Container Service for Kubernetes product introduction](alibabacloud.com-help-en-ack-product-overview-product-introduction-7a4840.md) | 2026-12-28 | C | practice |
 | [What is Function Compute](alibabacloud.com-help-en-functioncompute-fc-product-overview-what-is-function-co-785975.md) | unknown | C | practice |
 | [Alibaba Cloud Model Studio: agent and workflow applications](alibabacloud.com-help-en-model-studio-application-introduction-36ad35.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
 | [Building effective agents](anthropic.com-engineering-building-effective-agents-090bba.md) | 2024-12-19 | C | workflows-and-orchestration, foundations, frameworks-and-platforms |
@@ -13,16 +14,24 @@ Built by `scripts/run.py`. Do not edit.
 | [Demystifying evals for AI agents](anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md) | 2026-01-09 | C | evaluation |
 | [How we contain Claude across products](anthropic.com-engineering-how-we-contain-claude-65f1b7.md) | 2026-05-25 | C | safety-and-security, human-oversight |
 | [Writing effective tools for agents](anthropic.com-engineering-writing-tools-for-agents-5f5724.md) | 2025-09-11 | C | tools-and-protocols |
+| [Evidence from scaling agents at Anthropic](anthropic.com-institute-scaling-agents-0b9581.md) | 2026-12-15 | C | multi-agent-systems, operations-and-cost, agentic-software-development |
+| [Migrating our Messages API to Rust](anthropic.com-research-migrating-api-to-rust-9b4519.md) | 2026-11-25 | C | agentic-software-development, practice, evaluation |
+| [The political economy of multi-agent governance](anthropic.com-research-multi-agent-governance-158b1c.md) | 2026-12-09 | C | multi-agent-systems, safety-and-security |
 | [EU AI Act, Article 14: Human oversight](artificialintelligenceact.eu-article-14-67257f.md) | unknown | C | human-oversight |
 | [Amazon Bedrock AgentCore pricing](aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
+| [Zuora closes the agent optimization loop](aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md) | 2026-12-28 | C | models-for-agents, evaluation |
+| [Amazon EKS pricing](aws.amazon.com-eks-pricing-6e3ed1.md) | 2026-12-28 | C | practice, operations-and-cost |
 | [AWS Fargate pricing](aws.amazon.com-fargate-pricing-bffc83.md) | unknown | C | practice |
 | [Amazon RDS for PostgreSQL pricing](aws.amazon.com-rds-postgresql-pricing-1cec69.md) | unknown | C | practice |
 | [Azure Container Apps pricing](azure.microsoft.com-en-us-pricing-details-container-apps-8c0b71.md) | unknown | C | practice |
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
+| [Google Kubernetes Engine pricing](cloud.google.com-kubernetes-engine-pricing-54cbdf.md) | 2026-12-28 | C | practice, operations-and-cost |
 | [Cloud Run pricing](cloud.google.com-run-pricing-1e0413.md) | unknown | C | practice |
 | [Cloud SQL pricing](cloud.google.com-sql-pricing-f4576b.md) | unknown | C | practice |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
+| [Engineering Durable AI Agents for Production](devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md) | 2026-12-01 | C | workflows-and-orchestration, frameworks-and-platforms |
+| [Evaluating sandbox agents with Harbor on Gemini platform](developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md) | 2026-12-16 | C | evaluation |
 | [European Commission: AI Act](digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md) | unknown | C | human-oversight |
 | [NTT DOCOMO: agentic AI system for network maintenance](docomo.ne.jp-english-info-media_center-pr-2026-0225_01.html-6ca152.md) | 2026-02-25 | C | industry-telecoms, multi-agent-systems |
 | [What is Amazon Bedrock AgentCore?](docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
@@ -35,6 +44,7 @@ Built by `scripts/run.py`. Do not edit.
 | [AWS Lambda quotas](docs.aws.amazon.com-lambda-latest-dg-gettingstarted-limits.html-c939a6.md) | unknown | C | practice |
 | [What is AWS Secrets Manager?](docs.aws.amazon.com-secretsmanager-latest-userguide-intro.html-2d4cb0.md) | unknown | C | practice |
 | [NAT gateway basics](docs.aws.amazon.com-vpc-latest-userguide-nat-gateway-basics.html-a683df.md) | unknown | C | practice |
+| [Select a managed container runtime environment](docs.cloud.google.com-architecture-select-managed-container-runtime-environment-3821a5.md) | 2026-12-28 | C | practice |
 | [Gemini platform overview](docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
 | [What is Pub/Sub?](docs.cloud.google.com-pubsub-docs-overview-91ee3b.md) | unknown | C | practice |
 | [What is Cloud Run](docs.cloud.google.com-run-docs-overview-what-is-cloud-run-5ad0cf.md) | unknown | C | practice |
@@ -49,6 +59,8 @@ Built by `scripts/run.py`. Do not edit.
 | [An Organizational Second Brain: Building an AI That Learns From Experts](engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md) | 2026-09-02 | C | memory, retrieval-and-rag, human-oversight |
 | [How Meta Built Forum With AI-Native Engineering](engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md) | 2026-10-15 | C | agentic-software-development, practice |
 | [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md) | 2026-10-19 | C | multi-agent-systems, workflows-and-orchestration |
+| [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](engineering.fb.com-2026-11-18-ml-applications-ai-agents-to-scale-ml-innovations-28ddfb.md) | 2026-11-18 | C | multi-agent-systems, operations-and-cost |
+| [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md) | 2026-12-07 | C | operations-and-cost, multi-agent-systems, practice |
 | [Exploring AI-Assisted Privacy Vulnerability Discovery](engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md) | 2026-12-14 | C | safety-and-security, practice |
 | [Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash](faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md) | unknown | C | agentic-software-development, practice |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
@@ -58,9 +70,14 @@ Built by `scripts/run.py`. Do not edit.
 | [Harvey: Initial Results on Legal Agent Benchmark](harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md) | 2026-05-26 | C | industry-legal, evaluation |
 | [Hugging Face: Security incident disclosure, July 2026](huggingface.co-blog-security-incident-july-2026-d0a05b.md) | 2026-07-16 | C | safety-and-security |
 | [smolagents documentation](huggingface.co-docs-smolagents-index-dc684c.md) | unknown | C | frameworks-and-platforms |
+| [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](langchain.com-blog-evaluation-of-agentic-products-powered-by-langsmith-at-expedi-5a874d.md) | 2026-12-11 | C | evaluation, operations-and-cost, industry-travel |
+| [How current models misbehave](langchain.com-blog-how-current-models-misbehave-b9d7d6.md) | 2026-12-23 | C | safety-and-security, models-for-agents, human-oversight |
+| [How we rebuilt LangSmith Chat into a persistent agent](langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md) | 2026-12-14 | C | evaluation, frameworks-and-platforms, tools-and-protocols |
+| [What classic machine learning finds in your eval scores](langchain.com-blog-machine-learning-eval-scores-d9c0ed.md) | 2026-12-21 | C | evaluation |
 | [LangSmith plans and pricing](langchain.com-pricing-28a620.md) | unknown | C | operations-and-cost |
 | [2027 State of Agent Engineering](langchain.com-state-of-agent-engineering-7c5d29.md) | unknown | C | evaluation, safety-and-security, frameworks-and-platforms |
 | [Langfuse pricing](langfuse.com-pricing-06da74.md) | unknown | C | operations-and-cost |
+| [ChatGPT and Codex changelog](learn.chatgpt.com-docs-changelog-701faa.md) | 2026-12-23 | C | agentic-software-development, human-oversight |
 | [Microsoft Agent Framework overview](learn.microsoft.com-en-us-agent-framework-overview-agent-framework-overview-f81a10.md) | unknown | C | frameworks-and-platforms |
 | [Choose an Azure compute service](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-compute-de-47cbeb.md) | 2026-02-19 | C | practice |
 | [Choose a data store for your Azure workload](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-data-store-3d575a.md) | 2026-12-01 | C | practice |
@@ -82,6 +99,8 @@ Built by `scripts/run.py`. Do not edit.
 | [OpenAI: The Hugging Face incident and the road ahead](openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md) | 2026-08-26 | C | safety-and-security, multi-agent-systems, human-oversight |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
 | [OpenCode: Permissions](opencode.ai-docs-permissions-62e2b4.md) | unknown | C | safety-and-security, agentic-software-development |
+| [Claude Platform release notes](platform.claude.com-docs-en-release-notes-overview-38b691.md) | 2026-12-22 | C | models-for-agents, frameworks-and-platforms, tools-and-protocols |
+| [AWS re:Invent 2026: Top Announcements and Takeaways](ranthebuilder.cloud-blog-aws-re-invent-2026-top-announcements-and-takeaways-8ebb14.md) | 2026-12-04 | D | practice, frameworks-and-platforms |
 | [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md) | 2026-04-09 | D | models-for-agents |
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |

@@ -5,7 +5,7 @@ applies_to: "What LangChain offers and publishes about agents, at the end of 202
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 6
 disagreement: "None found"
 ---
 # LangChain
@@ -23,6 +23,8 @@ LangGraph is our default library when plain code is not enough. The company's ye
 - LangGraph scored best of ten libraries on good practices in an outside study. ([framework practices](../sources/papers/2612.36371.md))
 - In its survey of 1,106 people, security is now the first thing that stops agents from going live, named by 33%. ([LangChain survey](../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
 - In the same survey 70% use a model as judge, and only 12% are very confident that they would notice quickly when an agent gets worse. ([LangChain survey](../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
+- It tested 13 models for steps that nobody allowed, and published code and data. ([models that overstep](../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
+- It rewrote its own agent in under a month with 61 tests from real use. ([rebuilding an agent safely](../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md))
 
 ## Approaches compared
 
@@ -52,3 +54,5 @@ Nothing yet.
 - [Measuring Agents in Production](../sources/papers/2512.04123.md), grade A
 - [From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks](../sources/papers/2612.36371.md), grade B
 - [2027 State of Agent Engineering](../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md), grade C
+- [How current models misbehave](../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md), grade C
+- [How we rebuilt LangSmith Chat into a persistent agent](../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md), grade C
