@@ -1,6 +1,6 @@
 ---
-run: none
-until: none
+run: "2026-12-28-0045-learning-loop-2522"
+until: "2026-12-27T15:15:21Z"
 ---
 # Writer lock
 
