@@ -245,6 +245,7 @@
 | arxiv:2612.40781 | PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation | 2026-12-22 | https://arxiv.org/abs/2612.40781 | models-for-agents | medium | catalogued |
 | arxiv:2612.40789 | Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents | 2026-12-22 | https://arxiv.org/abs/2612.40789 | retrieval-and-rag, safety-and-security | medium | catalogued |
 | arxiv:2612.40969 | A Cost Audit of Model Calls, Consensus and Review in an Open-Source Agent System | 2026-12-22 | https://arxiv.org/abs/2612.40969 |  |  | skipped |
+| web:doi.org/10.1080/10447318.2026.2774635 | Predefined vs. LLM-Based Responses in Conversational AI: A Study of Customer Service Dialogues in the Wild | 2026-12-22 | https://doi.org/10.1080/10447318.2026.2774635 | industry-customer-service | high | noted |
 | arxiv:2612.38115 | SkillSpector: A Pre-Publication Security Control for Agent Skills | 2026-12-23 | https://arxiv.org/abs/2612.38115 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.38128 | Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs | 2026-12-23 | https://arxiv.org/abs/2612.38128 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.38147 | SysConAgent: An LLM-Based Agentic Approach for Automated System-Level Concurrency Bug Reproduction | 2026-12-23 | https://arxiv.org/abs/2612.38147 | operations-and-cost, agentic-software-development | medium | catalogued |

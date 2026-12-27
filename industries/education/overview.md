@@ -1,11 +1,11 @@
 ---
-status: Partial
+status: Answered
 confidence: high
 applies_to: "Tutors built on language models, for school and university students. Mostly chat tutors and not agents that act"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 8
 disagreement: "Careful tutors helped in some trials, and access to a tutor lowered grades in one. The design and the way of use seem to explain the difference"
 ---
 # Education
@@ -14,9 +14,9 @@ Which uses of agents and tutors help people learn, measured in real courses.
 
 ## Short answer
 
-Use a tutor that guides and does not answer, tie it to the lesson, and plan when students use it. Good designs match human tutors on the topic at hand. No trial read here shows better results on a broad standard test, and simply adding a tutor to a course did harm in one large trial. Always test students without the tool.
+Use a tutor that guides and does not answer, tie it to the lesson, and plan when students use it. Good designs match human tutors on the topic at hand. On a broad standard test the gain is small: a two-year trial in 18 schools found about as much as from the same exercises without AI. Simply adding a tutor to a course did harm in one large trial, and most students seldom use it. Always test students without the tool.
 
-*Changed on 2026-12-28: more careful than before, because two large trials from October 2026 found no gain on broad tests and grades.*
+*Changed on 2026-12-28: more careful than before, because two large trials from October 2026 found no gain on broad tests and grades. A two-year trial from August 2026 found a small one.*
 
 ## What is known
 
@@ -26,6 +26,7 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 - College students learned more in less time with a specially designed tutor than in an active class. ([tutor or class](../../sources/papers/doi.org-10.1038-s41598-025-97652-6-7ccf4a.md))
 - In ten British schools a tutor was about as good as human experts on tests close to the lessons, and better than videos and hints. On an outside standard test there was no clear advantage after ten weeks. Google ran the trial. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md))
 - In a trial with 2,379 American students, sections with a tutor got lower grades. Only 14.6% of the students ever used it, so the reason is not clear. ([tutor inside university courses](../../sources/papers/docs.iza.org-dp18989.pdf-de13a5.md))
+- In 18 American schools a tutor inside daily exercises raised results in mathematics a little over two years, about as much as the same exercises without AI. Students seldom wrote to it after a mistake. ([two years with an AI tutor](../../sources/papers/doi.org-10.3386-w35620-7edc2f.md))
 - Gains from AI lasted a week for students who let it explain, and faded for those who let it write. ([essays with and without AI](../../sources/papers/2607.08849.md))
 
 ### Safety of the answers
@@ -35,6 +36,9 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 ### When agents do the students' work
 
 - Students who built programs with agents often could not explain or change the code. The agents had even written 69% of the specifications. ([whose code is it](../../sources/papers/2611.21501.md))
+### Marking
+
+- Two marked examples for each grade help a model more than a team of agents does. All designs were poor on very good essays. ([marking essays](../../sources/papers/2601.22386.md))
 
 ## Approaches compared
 
@@ -57,7 +61,7 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 
 ## Open questions
 
-- Do the gains last for months, and do they reach broad tests?
+- What makes students talk with a tutor after a mistake?
 - Does the tutor work as well without a person who checks?
 - What do agents add that act for the teacher, such as marking or planning?
 
@@ -75,3 +79,5 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 - [Experimental Evidence on the Learning Impact of Generative AI](../../sources/papers/2607.08849.md), grade B
 - [AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms](../../sources/papers/2512.23633.md), grade C
 - [Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code](../../sources/papers/2611.21501.md), grade B
+- [One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment](../../sources/papers/doi.org-10.3386-w35620-7edc2f.md), grade B
+- [Specialists or Generalists? Multi-Agent and Single-Agent LLMs for Essay Grading](../../sources/papers/2601.22386.md), grade B

@@ -19,5 +19,6 @@
 | arxiv:2607.28545 | ORCA-bench: How Ready Are Language Model Agents for Oncall? | 2026-07-30 | https://arxiv.org/abs/2607.28545 | operations-and-cost, evaluation, agentic-software-development | high | noted |
 | arxiv:2608.02650 | HyperAgent: Planning and Acting over Tool-Schema Hypergraphs for Tool-Use LLM Agents | 2026-07-31 | https://arxiv.org/abs/2608.02650 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2608.00685 | When Does LLM Orchestration Pay Off? A Controlled Evaluation of Accuracy, Cost, and Task Difficulty | 2026-08-01 | https://arxiv.org/abs/2608.00685 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | high | noted |
+| web:doi.org/10.3386/w35620 | One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment | 2026-08-01 | https://doi.org/10.3386/w35620 | industry-education | high | noted |
 | arxiv:2608.01033 | CallScreenBench: Benchmarking Small Language Models as Phone Secretaries | 2026-08-02 | https://arxiv.org/abs/2608.01033 | evaluation, models-for-agents | medium | catalogued |
 | arxiv:2608.01269 | ACE-GraphRAG: Agentic Context Engineering for Hierarchical GraphRAG | 2026-08-02 | https://arxiv.org/abs/2608.01269 | memory, retrieval-and-rag, knowledge-graphs | medium | catalogued |

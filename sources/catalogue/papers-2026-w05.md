@@ -7,7 +7,7 @@
 | arxiv:2601.20323 | ECG-Agent: On-Device Tool-Calling Agent for ECG Multi-Turn Dialogue | 2026-01-28 | https://arxiv.org/abs/2601.20323 | tools-and-protocols | medium | catalogued |
 | arxiv:2601.21916 | JADE: Bridging the Strategic-Operational Gap in Dynamic Agentic RAG | 2026-01-29 | https://arxiv.org/abs/2601.21916 | retrieval-and-rag | medium | catalogued |
 | arxiv:2601.22311 | From Myopic to Foresighted: Long-Horizon Planning in LLM Agents | 2026-01-29 | https://arxiv.org/abs/2601.22311 | reasoning-and-planning | medium | catalogued |
-| arxiv:2601.22386 | Specialists or Generalists? Multi-Agent and Single-Agent LLMs for Essay Grading | 2026-01-29 | https://arxiv.org/abs/2601.22386 | multi-agent-systems | medium | catalogued |
+| arxiv:2601.22386 | Specialists or Generalists? Multi-Agent and Single-Agent LLMs for Essay Grading | 2026-01-29 | https://arxiv.org/abs/2601.22386 | industry-education, multi-agent-systems | high | noted |
 | arxiv:2601.23265 | PaperBanana: Automating Academic Illustration for AI Scientists | 2026-01-30 | https://arxiv.org/abs/2601.23265 | industry-scientific-research | medium | catalogued |
 | arxiv:2602.00180 | Spec-Driven Development:From Code to Contract in the Age of AI Coding Assistants | 2026-01-30 | https://arxiv.org/abs/2602.00180 |  |  | catalogued |
 | arxiv:2602.00409 | Are Coding Agents Generating Over-Mocked Tests? An Empirical Study | 2026-01-30 | https://arxiv.org/abs/2602.00409 | agentic-software-development, practice | high | noted |

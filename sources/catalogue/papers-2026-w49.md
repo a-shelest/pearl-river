@@ -78,7 +78,7 @@
 | arxiv:2611.41580 | OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory | 2026-11-30 | https://arxiv.org/abs/2611.41580 | memory, evaluation | medium | catalogued |
 | arxiv:2611.41619 | Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory | 2026-11-30 | https://arxiv.org/abs/2611.41619 | workflows-and-orchestration, agentic-software-development, foundations | medium | catalogued |
 | arxiv:2611.41685 | FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work | 2026-11-30 | https://arxiv.org/abs/2611.41685 | evaluation | high | noted |
-| arxiv:2611.41691 | Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support | 2026-11-30 | https://arxiv.org/abs/2611.41691 | tools-and-protocols, evaluation, operations-and-cost | high | noted |
+| arxiv:2611.41691 | Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support | 2026-11-30 | https://arxiv.org/abs/2611.41691 | industry-manufacturing, tools-and-protocols, evaluation | high | noted |
 | arxiv:2611.41714 | Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation | 2026-11-30 | https://arxiv.org/abs/2611.41714 | evaluation, human-oversight | medium | catalogued |
 | arxiv:2611.41723 | The second half of harness design: from agents to Bots | 2026-11-30 | https://arxiv.org/abs/2611.41723 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2611.41733 | GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play? | 2026-11-30 | https://arxiv.org/abs/2611.41733 | evaluation, agentic-software-development | medium | catalogued |
@@ -240,6 +240,7 @@
 | arxiv:2612.04403 | Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting | 2026-12-01 | https://arxiv.org/abs/2612.04403 | workflows-and-orchestration, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.04415 | InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | 2026-12-01 | https://arxiv.org/abs/2612.04415 | models-for-agents | low | catalogued |
 | arxiv:2612.08154 | Explainable Image and Weather Fusion with a Calibrated Agentic Verifier for Field Plant Disease Diagnosis | 2026-12-01 | https://arxiv.org/abs/2612.08154 | reasoning-and-planning | medium | catalogued |
+| web:doi.org/10.3390/make8120414 | LLM-Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices | 2026-12-01 | https://doi.org/10.3390/make8120414 | industry-manufacturing, evaluation | high | noted |
 | arxiv:2612.02919 | Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories | 2026-12-02 | https://arxiv.org/abs/2612.02919 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.02934 | Agent-resolved certification of quantum teleportation | 2026-12-02 | https://arxiv.org/abs/2612.02934 |  | low | skipped |
 | arxiv:2612.02952 | ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems | 2026-12-02 | https://arxiv.org/abs/2612.02952 |  | low | skipped |

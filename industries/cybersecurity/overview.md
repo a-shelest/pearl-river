@@ -54,7 +54,7 @@ These defaults are also in [best-fit.md](../../best-fit.md).
 | Sorting alarms and reports | The agent orders and explains, fixed rules say what may be closed, and people decide the rest | Many harmless alarms of one known kind: a fixed rule, tested against old attacks |
 | Finding weaknesses in your own code | A chain of agents that ends with a proof by running the code | Small programs: a scanner and one review by a strong model |
 
-Confidence is medium. The trial studies the seller's own product.
+Confidence is medium. Microsoft ran the trial on its own product, but independent tests agree that a model should not close alarms alone.
 
 ## Practical examples
 
@@ -74,7 +74,7 @@ Confidence is medium. The trial studies the seller's own product.
 
 ## Sources
 
-- [Randomized Controlled Trials for Phishing Triage Agent](../../sources/papers/2511.13860.md), grade B
+- [Randomized Controlled Trials for Phishing Triage Agent](../../sources/papers/2511.13860.md), grade C
 - [Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion](../../sources/papers/2611.33470.md), grade B
 - [REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers](../../sources/papers/2609.32516.md), grade B
 - [Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes](../../sources/papers/2612.08243.md), grade B
