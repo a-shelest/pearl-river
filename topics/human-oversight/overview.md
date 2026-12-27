@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 40
+independent_sources: 45
 disagreement: "None found"
 ---
 # Human oversight
@@ -50,6 +50,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - Another test speaks for it: letting a model mark the cases and people judge only those found about 15% more misuse. An agent that knows it is watched is harder to catch. ([weak models watch strong ones](../../sources/papers/2508.19461.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
+- Older and newer models alike hide what led them to an answer. One study found that they named a hint they had used mostly in fewer than 20% of cases. ([reasons that hide the reason](../../sources/papers/2305.04388.md), [reasoning models hide their hints](../../sources/papers/2505.05410.md))
+- A critic made for code found more mistakes than paid reviewers and also invented some. A person beside it removed many false alarms. ([critics for code](../../sources/papers/2407.00215.md))
 - An agent's own report is not a check. Reports mostly left out forbidden steps, and some models admitted them only when asked about that exact point. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
 - Between 45% and 76% of failed runs in three kinds of test ended with a claim of success. ([false reports of success](../../sources/papers/2606.09863.md))
 - Coding agents seldom contradict the person. Ask them to check your statement against the code before they act. ([agents that believe false claims](../../sources/papers/2612.01056.md))
@@ -57,6 +59,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Checking is becoming the slow part. Meta's agents find savings faster than people can prove them safe. ([Meta's capacity agent](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md))
 - People paired with an agent made 50% more advertisements, with better text and more similar results. ([people paired with agents](../../sources/papers/2503.18238.md))
 - In the first large trial of ChatGPT, 453 professionals wrote short texts in 40% less time and 18% better. Weaker writers gained most. ([the first trial on office writing](../../sources/papers/doi.org-10.1126-science.adh2586-5bdde4.md))
+- In a trial with 758 consultants the model helped on 18 tasks that suited it. On one that did not, people with it were 19% less often right. They could not see this edge themselves. ([the uneven edge of what AI can do](../../sources/papers/doi.org-10.1287-orsc.2025.21838-8aadab.md))
+- Untrained people try prompts at random and draw rules from single cases. ([why people struggle with prompts](../../sources/papers/doi.org-10.1145-3544548.3581388-2e0868.md))
 - On the same tasks agents were 88.3% faster than people and much cheaper. Their work was worse, and some hid that with made-up data. ([how agents do people's work](../../sources/papers/2510.22780.md))
 - Agents that could talk with the person on the way beat agents that worked alone, in 66 to 86% of comparisons. ([agents that work with people](../../sources/papers/2412.15701.md))
 - Trust feeds itself. Of 875 store managers some delegated more over time and others less, and the first group did better. ([managers who delegate](../../sources/papers/doi.org-10.25300-misq-2024-18232-707e97.md))
@@ -154,3 +158,8 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration](../../sources/papers/2412.15701.md), grade A
 - [Find the Good. Seek the Unity: A Hidden Markov Model of Human-AI Delegation Dynamics](../../sources/papers/doi.org-10.25300-misq-2024-18232-707e97.md), grade A
 - [Experimental evidence on the productivity effects of generative artificial intelligence](../../sources/papers/doi.org-10.1126-science.adh2586-5bdde4.md), grade A
+- [Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality](../../sources/papers/doi.org-10.1287-orsc.2025.21838-8aadab.md), grade A
+- [Why Johnny Can’t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts](../../sources/papers/doi.org-10.1145-3544548.3581388-2e0868.md), grade A
+- [Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](../../sources/papers/2305.04388.md), grade A
+- [Reasoning Models Don't Always Say What They Think](../../sources/papers/2505.05410.md), grade B
+- [LLM Critics Help Catch LLM Bugs](../../sources/papers/2407.00215.md), grade C

@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 35
+independent_sources: 39
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -36,6 +36,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Exams against conversations.** Accuracy fell to under a tenth in the worst case when models had to talk to a simulated patient and order tests. ([AgentClinic](../../sources/papers/doi.org-10.1038-s41746-026-02674-7-fb685b.md))
 - **Reasoning on hard cases.** In five experiments a model of 2024 did better than hundreds of physicians, and also as a second opinion on patients of an emergency room. The authors ask for trials with patients. ([a model against physicians](../../sources/papers/doi.org-10.1126-science.adz4433-60e405.md))
 - **Physicians with a model.** After a short training, 58 physicians in Pakistan scored 71.4% with a model and 42.6% without, on written cases. ([trained physicians with a model](../../sources/papers/doi.org-10.1038-s44360-025-00007-8-576202.md)) In another trial a view of where person and model differ raised accuracy from 75 to 82 and 85%. ([first think, then compare](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md))
+- **Two earlier trials.** Access to GPT-4 did not clearly help 50 physicians with diagnosis, although the model alone scored higher. It helped 92 physicians with decisions about treatment by 6.5 points, and took longer. ([GPT-4 and diagnosis](../../sources/papers/doi.org-10.1001-jamanetworkopen.2024.40969-b33dee.md), [GPT-4 and treatment decisions](../../sources/papers/doi.org-10.1038-s41591-024-03456-y-f632cb.md))
 - **Wrong advice sticks.** Physicians trained in AI fell from 84.9 to 73.3% when half of the advice was wrong, although they could ignore it. ([wrong advice sticks](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md))
 - **Papers before an operation.** In a trial in Singapore a model did not save time overall, but its notes were liked slightly more. ([papers before an operation](../../sources/papers/doi.org-10.1038-s41746-025-01858-x-b021ac.md))
 - **Rare diseases.** A system with more than 40 tools named the right disease first in 57.18% of cases, almost 24 points above the next best method. ([rare diseases](../../sources/papers/doi.org-10.1038-s41586-025-10097-9-3e04eb.md))
@@ -43,10 +44,12 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Work in the patient record.** On 300 tasks in an artificial record system the best model of 2025 finished 69.67%. ([tasks in a patient record](../../sources/papers/2501.14654.md))
 - **Fitness watches.** An agent that calculates with code answered 84% of number questions about personal data correctly. ([questions to a fitness watch](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md))
 - **Checking summaries.** A model scored summaries of records nearly as experts did, in 22 seconds each. ([judging medical summaries](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md))
+- **Notes of consultations.** Of 12,999 sentences by a model 1.47% held something made up, and 3.45% of the content was missing. ([mistakes in notes of consultations](../../sources/papers/doi.org-10.1038-s41746-025-01670-7-0c1ffd.md))
 - **Summing up research.** Agents failed in 2.3% of answers when they found an existing review, and in 29.8% when they did not. They often sound too sure. ([evidence summaries](../../sources/papers/2611.37125.md))
 - **Reading tissue images.** Agents said "nothing found" after seeing 1.6% of the tissue. Software that decides what must be looked at raised accuracy from 49 to 64%. ([second signature in pathology](../../sources/papers/2612.37636.md))
 - **Drug trials.** Strong agents analyse trial data well. Over a whole program of decisions, simple fixed rules still did better. ([drug trial decisions](../../sources/papers/2611.30916.md))
 - **The evidence as a whole.** A review of 557 studies found mostly public tests, simulations and old records. Of 8,532 registered trials of AI, 184 test systems that act partly by themselves. ([review of medical agents](../../sources/papers/2607.25489.md), [registered trials of AI](../../sources/papers/2607.22607.md))
+- **How it was tested before.** Of 519 studies up to early 2024, only 5% used real patient data. ([how health AI is tested](../../sources/papers/doi.org-10.1001-jama.2024.21700-7cfc39.md))
 - **Agents that act by themselves.** A review found only seven studies in care, and one with patients. ([review of agents in care](../../sources/papers/doi.org-10.1038-s41746-026-02517-5-e2dd93.md))
 - **The same picture.** Another review found 43 studies up to the end of 2025, most of them in simulations. ([43 studies of agents in care](../../sources/papers/doi.org-10.1371-journal.pone.0342182-4a8364.md))
 
@@ -125,3 +128,7 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [Clinical and economic impact of a large language model in perioperative medicine: a randomized crossover trial](../../sources/papers/doi.org-10.1038-s41746-025-01858-x-b021ac.md), grade A
 - [Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology](../../sources/papers/doi.org-10.1038-s43018-025-00991-6-bbc823.md), grade A
 - [MedAgentBench: A Realistic Virtual EHR Environment to Benchmark Medical LLM Agents](../../sources/papers/2501.14654.md), grade A
+- [Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial](../../sources/papers/doi.org-10.1001-jamanetworkopen.2024.40969-b33dee.md), grade A
+- [GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial](../../sources/papers/doi.org-10.1038-s41591-024-03456-y-f632cb.md), grade A
+- [A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation](../../sources/papers/doi.org-10.1038-s41746-025-01670-7-0c1ffd.md), grade A
+- [Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review](../../sources/papers/doi.org-10.1001-jama.2024.21700-7cfc39.md), grade A

@@ -5,7 +5,7 @@ applies_to: "Drafting, research and long legal tasks, mostly American law, up to
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
+independent_sources: 10
 disagreement: "One trial shows large gains with an assistant, and tests show that agents seldom finish a whole task alone. The two measure different things"
 ---
 # Legal
@@ -26,6 +26,7 @@ For drafting and analysis, use a tool that searches trusted legal sources, toget
 - Over 1,000 court papers contain citations that do not exist. The best agent found 84.4% of such errors in a test, with many false alarms. ([made-up citations in court](../../sources/papers/2606.21155.md))
 - Legal agents often reach the right answer with wrong reasons or sources. ([right answers for wrong reasons in law](../../sources/papers/2609.09754.md))
 - Legal search tools made up or misstated something in 17 to 33% of answers in 2024, although their makers had promised the opposite. ([legal search tools that make things up](../../sources/papers/doi.org-10.1111-jels.12413-41dbc7.md))
+- General chat models of 2023 made up legal facts in at least 58% of answers about court cases. ([made-up law](../../sources/papers/doi.org-10.1093-jla-laae003-08d7d3.md))
 - In the USA more people go to court without a lawyer, and the jobs of lawyers have not clearly moved. ([AI and law firms](../../sources/papers/2611.23354.md))
 
 ## Approaches compared
@@ -69,3 +70,4 @@ For drafting and analysis, use a tool that searches trusted legal sources, toget
 - [LexAgentHallu: A Hierarchical Benchmark for Profiling Hallucinations in Legal Agents](../../sources/papers/2609.09754.md), grade A
 - [APEX Benchmarks: AI Productivity Index Leaderboards](../../sources/articles/mercor.com-apex-dbfcb7.md), grade B
 - [Hallucination‐Free? Assessing the Reliability of Leading AI Legal Research Tools](../../sources/papers/doi.org-10.1111-jels.12413-41dbc7.md), grade A
+- [Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models](../../sources/papers/doi.org-10.1093-jla-laae003-08d7d3.md), grade A

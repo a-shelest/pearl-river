@@ -5,7 +5,7 @@ applies_to: "Code by agents in public projects, checked with automatic tools"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 21
 disagreement: "none found"
 ---
 # Coding and code quality
@@ -30,6 +30,7 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - Agents rarely say that nothing needs to change. They changed code in 35 to 65% of cases where the problem had already been fixed. ([agents that act when nothing is needed](../../sources/papers/2605.07769.md))
 - They also believe what they are told. Codex and a DeepSeek harness acted on 96 to 100% of false claims about the code, though the proof was mostly on their screen. One instruction to check the claim first repaired this. ([agents that believe false claims](../../sources/papers/2612.01056.md))
 - About 11% of the code in solved tasks was not needed, and most of that changed what the program does. Changes by people were no better. ([edits nobody needed](../../sources/papers/2611.34875.md))
+- Good results on single functions did not carry over to whole classes. ([code for whole classes](../../sources/papers/doi.org-10.1145-3597503.3639219-f18956.md))
 - Two thirds of wrong patches came from a false belief about the code or the task, and correcting it led to a repair in 89% of cases. Look for the wrong assumption before you ask for another try. ([wrong beliefs behind wrong patches](../../sources/papers/2610.32338.md))
 - Of 30 merged speed improvements by agents, 18 kept their promise when tested again. Only 11% came with a speed test. ([speed fixes tested again](../../sources/papers/2609.37985.md), [speed claims without numbers](../../sources/papers/2610.03969.md))
 - Agents ignored clear requests about log messages in 67% of cases. A rule in the build works better than words. ([agents and log messages](../../sources/papers/2604.09409.md))
@@ -92,3 +93,4 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 - [Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md), grade A
 - [SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks](../../sources/papers/2603.24755.md), grade B
 - [Reducing False Positives in Static Bug Detection with LLMs: An Empirical Study in Industry](../../sources/papers/doi.org-10.1145-3786583.3786910-a4773d.md), grade A
+- [Evaluating Large Language Models in Class-Level Code Generation](../../sources/papers/doi.org-10.1145-3597503.3639219-f18956.md), grade A

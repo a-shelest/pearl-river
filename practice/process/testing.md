@@ -5,7 +5,7 @@ applies_to: "Code written by agents and checked with automated tests"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 15
 disagreement: "none found"
 ---
 # Testing
@@ -23,7 +23,9 @@ Write the acceptance tests from the requirements first, and let the agent work u
 - An agent that first wrote down what the code must keep found 9.8 points more real bugs at Google. A missing condition was a missing test. ([contracts before tests](../../sources/papers/2608.17177.md))
 - Tests from the specification and tests from the code find different bugs: nearly 60% of 169 bugs were found by only one of them. ([tests from the specification](../../sources/papers/2611.15920.md))
 - A failing test helps an agent more than a score or a general comment. On hard problems, separate new attempts beat every kind of feedback. ([when feedback helps](../../sources/papers/2612.02313.md))
+- From a bug report alone, a model of 2022 already wrote a test that shows the bug in 251 of 750 cases. ([tests from bug reports](../../sources/papers/doi.org-10.1109-icse48619.2023.00194-9ae5ce.md))
 - Tests by agents check more special cases than tests by people, with checks about equally strong. More of them can change their result from run to run. ([quality of agent tests](../../sources/papers/2607.12068.md))
+- For JavaScript libraries a model covered 70.2% of the statements, against 51.3% by the best older tool. ([tests for JavaScript libraries](../../sources/papers/doi.org-10.1109-tse.2023.3334955-88640f.md))
 - The advantage shrinks in large projects, where the quality of their tests falls sharply. Moving tests to another language was unreliable. ([tests written by agents](../../sources/papers/2611.21797.md))
 - Agents add tests more often than people and update old ones less often. The new tests cover more of the changed lines in only about a third of changes. ([agent tests in Java](../../sources/papers/2610.35297.md))
 - Existing tests run only 61.5% of the lines that agents change in Java, and 27.0% in Python. Handling of errors is tested least. ([tests in changes by agents](../../sources/papers/2607.18057.md))
@@ -80,3 +82,5 @@ Confidence is medium for new features, where one controlled study fits with work
 - [SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents](../../sources/papers/2605.21384.md), grade B
 - [ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases](../../sources/papers/2510.20270.md), grade A
 - [Can Coding Agents Write and Transpile Unit Tests](../../sources/papers/2611.21797.md), grade B
+- [Large Language Models are Few-shot Testers: Exploring LLM-based General Bug Reproduction](../../sources/papers/doi.org-10.1109-icse48619.2023.00194-9ae5ce.md), grade A
+- [An Empirical Evaluation of Using Large Language Models for Automated Unit Test Generation](../../sources/papers/doi.org-10.1109-tse.2023.3334955-88640f.md), grade A

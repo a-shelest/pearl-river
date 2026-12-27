@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 32
+independent_sources: 34
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -27,12 +27,14 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - An agent that learned from a million simulated samples measured 118 real thin layers as well as experts, in half the time. ([measuring thin layers](../../sources/papers/2612.40791.md))
 - An agent that joins tools from 25 fields of biology worked on genes, drugs and rare diseases without special training. ([Biomni](../../sources/papers/doi.org-10.1126-science.adz4351-756517.md))
 - An early chemistry agent with 18 tools carried out real syntheses. A general model as judge could not tell right from wrong answers, and experts could. ([ChemCrow](../../sources/papers/2304.05376.md))
+- A model that proposes programs, with an exact checker, found new results for open problems in mathematics. ([FunSearch](../../sources/papers/doi.org-10.1038-s41586-023-06924-6-876400.md))
 - Over 100 researchers judged ideas by a model more novel than those of experts, and slightly less practicable. The model judged ideas badly. ([research ideas by models and people](../../sources/papers/2409.04109.md))
 - Feedback by a person at each stage raised the quality of reports by agents clearly. ([Agent Laboratory](../../sources/papers/2501.04227.md))
 - Experts had agents write a complete chemistry program in a few months. It ran faster than other open programs in the authors' own tests. ([chemistry program by agents](../../sources/papers/2612.15591.md))
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
 - An early system wrote whole papers for under 15 dollars each. At first only its makers' own program judged them. In a later version one paper passed the first review of a workshop that accepts 70% of papers. ([the AI Scientist](../../sources/papers/2408.06292.md))
+- The second version sent three papers to a workshop, and one got marks above the average limit. ([AI Scientist, second version](../../sources/papers/2504.08066.md))
 - A coding agent by Google worked on 67 open problems in mathematics. It mostly found the best known answer, and a better one for several. ([AlphaEvolve on 67 problems](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md))
 - The same kind of agent found better ways to plan work in Google's data centres and proven new algorithms. It needs a program that scores each try. ([AlphaEvolve](../../sources/papers/2506.13131.md))
 - A paper can be turned into tools that an agent calls. In case studies such tools repeated the results of three papers. ([papers that answer questions](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md))
@@ -122,3 +124,5 @@ Confidence is low for each single row, which rests on one to three studies.
 - [ChemCrow: Augmenting large-language models with chemistry tools](../../sources/papers/2304.05376.md), grade A
 - [Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](../../sources/papers/2409.04109.md), grade A
 - [Agent Laboratory: Using LLM Agents as Research Assistants](../../sources/papers/2501.04227.md), grade A
+- [The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search](../../sources/papers/2504.08066.md), grade B
+- [Mathematical discoveries from program search with large language models](../../sources/papers/doi.org-10.1038-s41586-023-06924-6-876400.md), grade A

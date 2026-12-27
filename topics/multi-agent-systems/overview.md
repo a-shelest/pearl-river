@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 39
+independent_sources: 41
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -45,6 +45,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Groups of agents often make secret deals or follow the majority. Safety measures for single agents do not stop it. ([groups behave like people](../../sources/papers/2603.27771.md))
 - A group can become biased although no member is, and a small stubborn part can turn it. ([habits that groups invent](../../sources/papers/doi.org-10.1126-sciadv.adu9368-cff762.md))
 - The first studies of debate reported gains on two hard sets of tasks. The judge favoured agents that ran on its own model. ([debate against stuck thinking](../../sources/papers/2305.19118.md))
+- Quality grows with the number of agents only up to a point, and the way they are joined matters little. ([up to a thousand agents](../../sources/papers/2406.07155.md), [MultiAgentBench](../../sources/papers/2503.01935.md))
 - Before agents of different owners meet, go through the seven causes of failure in one large report. ([risks when many agents meet](../../sources/papers/2502.14143.md))
 - Teams showed secrets in the final answer less often than one agent, 27.2% against 43.2%, but passed them on in messages and shared memory. ([secrets between agents](../../sources/papers/doi.org-10.1109-access.2026.3704541-19ee92.md))
 - The protocol between agents changes the waiting time and how well a team survives failures. No single one was best everywhere. ([protocols between agents compared](../../sources/papers/2510.17149.md))
@@ -146,3 +147,5 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Emergent social conventions and collective bias in LLM populations](../../sources/papers/doi.org-10.1126-sciadv.adu9368-cff762.md), grade A
 - [Multi-Agent Risks from Advanced AI](../../sources/papers/2502.14143.md), grade D
 - [Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate](../../sources/papers/2305.19118.md), grade A
+- [Scaling Large Language Model-based Multi-Agent Collaboration](../../sources/papers/2406.07155.md), grade A
+- [MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents](../../sources/papers/2503.01935.md), grade A

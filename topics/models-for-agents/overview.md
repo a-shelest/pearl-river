@@ -5,7 +5,7 @@ applies_to: "Choosing a model for an agent. The page does not rank named models,
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 20
 disagreement: "An independent test finds no gain from switching between models, and GitHub reports one for its own product. See What is known"
 ---
 # Models for agents
@@ -28,6 +28,7 @@ Start with one of the strongest models available and get the job working. The mo
 - An independent router did well when it allowed one handoff only, after three steps by the strong model: 42% cheaper, and 0.5% less success on average. ([strong model first, then one handoff](../../sources/papers/2612.10269.md))
 - [Small models](../../glossary.md#small-language-model) gain from tools, but become less reliable as agents: finished runs fell from 99.7% to 79.9%. ([small models in finance](../../sources/papers/2604.19299.md))
 - A small model trained on 100,000 internal documents raised useful results from 37 to 60% in one company's work on failures. ([trained small model in operations](../../sources/papers/2612.38017.md))
+- Training by reward on the history of public projects made an open model solve 41.0% of SWE-bench Verified in early 2025. ([training on the history of software](../../sources/papers/2502.18449.md))
 - A small open model came to agree with a large one on 93% of serious alarms, from 45%, after training on 3,098 past cases. A better prompt alone gave 60%. ([Zuora trains a small model](../../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md))
 - With strong models a minimal harness beat the makers' own in all 11 settings, for 45% less. With weaker models the makers' harness won. ([Freehand](../../sources/papers/2612.02442.md))
 - New versions can break working code, as Anthropic says of its December 2026 models. Fix the version and test before you move. ([Claude release notes](../../sources/articles/platform.claude.com-docs-en-release-notes-overview-38b691.md))
@@ -111,3 +112,4 @@ Nothing yet.
 - [General Agent Evaluation](../../sources/papers/2602.22953.md), grade B
 - [Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation](../../sources/papers/2607.08938.md), grade B
 - [State of Open Source on Hugging Face: Fall 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md), grade C
+- [SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution](../../sources/papers/2502.18449.md), grade A

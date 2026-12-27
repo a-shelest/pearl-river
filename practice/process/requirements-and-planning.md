@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 25
+independent_sources: 26
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -33,6 +33,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - In 3,553 real sessions late requirements were followed by twice as much replaced code. Warning the agent that more would come did not help. ([wishes that come late](../../sources/papers/2609.03028.md))
 - Checking each step of a guided process against the code raised quality by only 0.15 on a scale of 1 to 5. ([Spec Kit with checks against the code](../../sources/papers/2604.05278.md))
 - A question is worth asking when the answer changes what the program does. An agent with that rule chose better questions. ([asking only useful questions](../../sources/papers/2610.01769.md))
+- Showing a person small example tests before writing code made the first answer right far more often, and people judged the code better. ([tests to make the wish clear](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md))
 - For strong models the form of a design hardly matters. Weaker models do much better with exact interfaces, such as OpenAPI or typed contracts. ([ways to write down a design](../../sources/papers/2608.21747.md))
 
 ### Instruction files for agents
@@ -115,3 +116,4 @@ Confidence is medium for a full text at the start, which several tests support, 
 - [Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions](../../sources/papers/2609.03028.md), grade B
 - [The EPIC Framework for Spec-Driven Development](../../sources/papers/2610.07534.md), grade B
 - [Specification-Driven Development Benchmark: Security Knowledge Transition](../../sources/papers/2606.00167.md), grade B
+- [LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md), grade A

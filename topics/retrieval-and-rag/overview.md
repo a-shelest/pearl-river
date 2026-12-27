@@ -5,7 +5,7 @@ applies_to: "Finding facts in your own documents to answer questions. Memory of 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 24
+independent_sources: 29
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
 # Retrieval and RAG
@@ -26,7 +26,11 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - A small model that judges the found texts first, and searches again when they do not fit, improved several designs. ([checking what the search found](../../sources/papers/2401.15884.md))
 - Texts that look related but lack the answer do the harm, more than unrelated ones. ([the power of noise](../../sources/papers/2401.14887.md))
 - During long answers, search again where the model is unsure. ([searching when unsure](../../sources/papers/2305.06983.md))
+- On questions with several steps, searching after each step raised answers by up to 15 points. ([search after every thought](../../sources/papers/2212.10509.md))
+- A model trained on right and wrong texts together learns to ignore the wrong ones. ([training a model for its own documents](../../sources/papers/2403.10131.md))
 - Score the search and the answer separately, to see which part needs repair. ([Ragas](../../sources/papers/2309.15217.md)) A few hundred marks by people make such an automatic judge trustworthy. ([ARES](../../sources/papers/2311.09476.md)) A small model trained on 18,000 marked answers finds claims without support about as well as large ones. ([RAGTruth](../../sources/papers/2401.00396.md))
+- A source behind a sentence is no proof. The best models of 2023 lacked full support in half of the cases on one set. ([answers with sources](../../sources/papers/2305.14627.md)) A small model can check every claim at one four-hundredth of the cost of GPT-4. ([a small checker of facts](../../sources/papers/2404.10774.md))
+- Three real systems failed in seven ways. They could only be judged in use. ([seven ways a search system fails](../../sources/papers/2401.05856.md))
 - Training a small model to search raised its results by 20 to 41% over the usual ways. ([Search-R1](../../sources/papers/2503.09516.md))
 - Links in reports by research agents mostly work, but only 39 to 77% of claims are supported by the page behind them. More searching made this worse. ([links that do not prove it](../../sources/papers/2605.06635.md))
 - Letting an agent search in several rounds lifts plain vector search a lot and narrows the gap to graphs. ([RAGSearch](../../sources/papers/2604.09666.md))
@@ -108,3 +112,8 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems](../../sources/papers/2311.09476.md), grade A
 - [RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models](../../sources/papers/2401.00396.md), grade A
 - [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](../../sources/papers/2503.09516.md), grade A
+- [Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions](../../sources/papers/2212.10509.md), grade A
+- [RAFT: Adapting Language Model to Domain Specific RAG](../../sources/papers/2403.10131.md), grade A
+- [Enabling Large Language Models to Generate Text with Citations](../../sources/papers/2305.14627.md), grade A
+- [MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents](../../sources/papers/2404.10774.md), grade A
+- [Seven Failure Points When Engineering a Retrieval Augmented Generation System](../../sources/papers/2401.05856.md), grade A

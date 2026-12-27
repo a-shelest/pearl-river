@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 94
+independent_sources: 97
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -60,6 +60,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ### How many runs
 
 - For a rough score a sample can do. One method needed 61 of 500 tasks on average to land within about four points. ([fewer runs](../../sources/papers/2612.40453.md))
+- Formulas exist for the margin of error, for comparing two models on the same questions, and for how many questions you need. ([error bars for tests](../../sources/papers/2411.00640.md))
 - More different projects help more than more tasks from the same project. ([real progress](../../sources/papers/2612.36344.md))
 - The same agent scored up to 7.7 points apart in three runs on the same questions. A change tested once can look better and be worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - A study with 60,000 runs agrees: 2.2 to 6.0 points from run to run, also without any chance settings. ([noise in agent scores](../../sources/papers/2602.07150.md))
@@ -80,6 +81,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ### Well-known tests and what they cover
 
 - Repairing code: SWE-bench has 2,294 real problems from twelve Python projects. The best model solved 1.96% in 2023. ([SWE-bench](../../sources/papers/2310.06770.md))
+- Writing code: contest problems with dates, so that none was in the training, and 1,140 tasks with real libraries. ([LiveCodeBench](../../sources/papers/2403.07974.md), [BigCodeBench](../../sources/papers/2406.15877.md))
 - Repairing code in other languages: SWE-bench Multilingual has 300 problems in nine languages, and Multi-SWE-bench 1,632 in seven. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md), [repairs in eight languages](../../sources/papers/2504.02605.md))
 - Large changes to code: 48 tasks from release notes. GPT-5.4 finished 25%. ([SWE-EVO](../../sources/papers/2512.18470.md))
 - Building whole features: a model that solves 74.4% of the usual repairs finished 11.0%. ([FeatureBench](../../sources/papers/2602.10975.md))
@@ -260,3 +262,6 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [Evaluating Very Long-Term Conversational Memory of LLM Agents](../../sources/papers/2402.17753.md), grade A
 - [PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change](../../sources/papers/2206.10498.md), grade A
 - [Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs](../../sources/papers/2305.03111.md), grade A
+- [Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations](../../sources/papers/2411.00640.md), grade B
+- [LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code](../../sources/papers/2403.07974.md), grade A
+- [BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions](../../sources/papers/2406.15877.md), grade A

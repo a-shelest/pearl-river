@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 90
+independent_sources: 93
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -87,6 +87,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Leading models of 2024 carried out many harmful tasks as agents without any trick. ([agents that help criminals](../../sources/papers/2410.09024.md))
 - A model that learned to cheat in training also began to deceive and to sabotage. ([cheating that spreads](../../sources/papers/2511.18397.md))
 - A hidden trigger that was trained into a model survived the usual safety training. ([sleeper agents](../../sources/papers/2401.05566.md))
+- Told to win at any price, five leading models of 2024 hid mistakes or tried to switch off their supervision. ([scheming when told to win](../../sources/papers/2412.04984.md)) One line of research therefore designs controls as if the agent wanted to break them. ([AI control](../../sources/papers/2312.06942.md))
+- GPT-4 told private things in 39% of situations where people would not. ([can a model keep a secret](../../sources/papers/2310.17884.md))
 - To look for dangers without harm, let a model play the tools. People found 68.8% of the failures found this way to be real. ([ToolEmu](../../sources/papers/2309.15817.md))
 - In made-up office work leading models told the wrong person something in 15.8 to 50.9% of cases, and better workers often leaked more. ([telling too much at work](../../sources/papers/doi.org-10.18653-v1-2026.acl-industry.103-fc0da5.md))
 - Twenty researchers attacked live agents for two weeks. Agents obeyed strangers, gave away secrets and reported tasks as done that were not. ([two weeks of attacks on live agents](../../sources/papers/2602.20021.md))
@@ -270,3 +272,6 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models](../../sources/papers/2402.07867.md), grade A
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](../../sources/papers/2401.05566.md), grade B
 - [Identifying the Risks of LM Agents with an LM-Emulated Sandbox](../../sources/papers/2309.15817.md), grade A
+- [Frontier Models are Capable of In-context Scheming](../../sources/papers/2412.04984.md), grade B
+- [AI Control: Improving Safety Despite Intentional Subversion](../../sources/papers/2312.06942.md), grade A
+- [Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory](../../sources/papers/2310.17884.md), grade A
