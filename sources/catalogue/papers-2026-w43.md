@@ -8,6 +8,7 @@
 | arxiv:2610.28611 | Semantic Observability for Autonomous Systems Diagnostics | 2026-10-20 | https://arxiv.org/abs/2610.28611 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.29869 | Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents | 2026-10-21 | https://arxiv.org/abs/2610.29869 | safety-and-security, memory, agentic-software-development | high | noted |
 | arxiv:2610.30635 | What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks | 2026-10-22 | https://arxiv.org/abs/2610.30635 | evaluation | high | noted |
+| arxiv:2610.31003 | Agri-SCHOLAR: Simulation-Grounded In-Season Rolling Advisories for Agricultural Crops Using LLM-Bounded Optimization | 2026-10-22 | https://arxiv.org/abs/2610.31003 | industry-agriculture, reasoning-and-planning | high | noted |
 | arxiv:2610.31483 | Training Small Language Models for Transferable Tool Selection | 2026-10-22 | https://arxiv.org/abs/2610.31483 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2610.31854 | SWE-Clar: Can Coding Agents Clarify Incomplete Client Requirements and Deliver Greenfield Software? | 2026-10-22 | https://arxiv.org/abs/2610.31854 | agentic-software-development, evaluation | high | noted |
 | arxiv:2610.32338 | From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents | 2026-10-23 | https://arxiv.org/abs/2610.32338 | agentic-software-development, reasoning-and-planning | high | noted |

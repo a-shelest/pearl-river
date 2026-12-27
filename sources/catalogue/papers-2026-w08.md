@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2602.14690 | Harness Engineering for Agentic AI Coding Tools: An Exploratory Study | 2026-02-16 | https://arxiv.org/abs/2602.14690 | agentic-software-development, tools-and-protocols | medium | catalogued |
+| arxiv:2602.15325 | AgriWorld:A World Tools Protocol Framework for Verifiable Agricultural Reasoning with Code-Executing LLM Agents | 2026-02-17 | https://arxiv.org/abs/2602.15325 |  |  | catalogued |
 | arxiv:2602.16313 | MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks | 2026-02-18 | https://arxiv.org/abs/2602.16313 | memory, evaluation | medium | catalogued |
 | arxiv:2602.16493 | MMA: Multimodal Memory Agent | 2026-02-18 | https://arxiv.org/abs/2602.16493 | memory | medium | catalogued |
 | arxiv:2602.16699 | Calibrate-Then-Act: Cost-Aware Exploration in LLM Agents | 2026-02-18 | https://arxiv.org/abs/2602.16699 | operations-and-cost | medium | catalogued |

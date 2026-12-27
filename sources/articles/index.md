@@ -26,6 +26,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Azure Container Apps pricing](azure.microsoft.com-en-us-pricing-details-container-apps-8c0b71.md) | unknown | C | practice |
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
+| [In-house tech expands at C.H. Robinson, with growing system of AI agents and growing shipper impact](chrobinson.com-en-us-about-us-newsroom-news-2026-lean-ai-growing-shipper-impact-80a5ba.md) | 2026-03-01 | C | industry-logistics |
 | [Google Kubernetes Engine pricing](cloud.google.com-kubernetes-engine-pricing-54cbdf.md) | 2026-12-28 | C | practice, operations-and-cost |
 | [Cloud Run pricing](cloud.google.com-run-pricing-1e0413.md) | unknown | C | practice |
 | [Cloud SQL pricing](cloud.google.com-sql-pricing-f4576b.md) | unknown | C | practice |
@@ -100,9 +101,11 @@ Built by `scripts/run.py`. Do not edit.
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
 | [OpenCode: Permissions](opencode.ai-docs-permissions-62e2b4.md) | unknown | C | safety-and-security, agentic-software-development |
 | [Claude Platform release notes](platform.claude.com-docs-en-release-notes-overview-38b691.md) | 2026-12-22 | C | models-for-agents, frameworks-and-platforms, tools-and-protocols |
+| [Procore customer story: Haskell](procore.com-casestudies-haskell-83059d.md) | 2026-12-28 | C | industry-construction, retrieval-and-rag |
 | [AWS re:Invent 2026: Top Announcements and Takeaways](ranthebuilder.cloud-blog-aws-re-invent-2026-top-announcements-and-takeaways-8ebb14.md) | 2026-12-04 | D | practice, frameworks-and-platforms |
 | [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md) | 2026-04-09 | D | models-for-agents |
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
+| [Improving smallholder agriculture with generative AI: The impact of Farmer.Chat in Kenya](socialscienceregistry.org-trials-17035-6483ef.md) | 2026-07-27 | C | industry-agriculture |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
 | [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |
 | [SWE-bench Multilingual](swebench.com-multilingual.html-f7605f.md) | unknown | B | evaluation, agentic-software-development, practice |

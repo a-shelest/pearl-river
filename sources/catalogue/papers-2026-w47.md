@@ -11,6 +11,7 @@
 | arxiv:2611.22973 | VITAL: A Framework for Validating Agentic AI in Pharmaceutical Drug Development and Clinical Trial Operations | 2026-11-17 | https://arxiv.org/abs/2611.22973 | safety-and-security, frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.22991 | RagHarnessDebugger: Jev-Guided Agentic RAG in Contract Inference Repair Auditing | 2026-11-17 | https://arxiv.org/abs/2611.22991 | retrieval-and-rag, workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2611.23354 | AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services | 2026-11-17 | https://arxiv.org/abs/2611.23354 | industry-legal | high | noted |
+| arxiv:2611.23613 | MANGO Arena: Same Seeds, Different Chains Evaluating LLM Agents in a Disrupted Supply Chain | 2026-11-17 | https://arxiv.org/abs/2611.23613 | industry-logistics, multi-agent-systems, evaluation | high | noted |
 | arxiv:2611.23700 | Auditable Clinical Support with Decision Agents | 2026-11-18 | https://arxiv.org/abs/2611.23700 | reasoning-and-planning | medium | catalogued |
 | arxiv:2611.24184 | VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions | 2026-11-18 | https://arxiv.org/abs/2611.24184 | evaluation | medium | catalogued |
 | arxiv:2611.24362 | PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents | 2026-11-18 | https://arxiv.org/abs/2611.24362 | safety-and-security | medium | catalogued |
@@ -21,6 +22,7 @@
 | arxiv:2611.27106 | Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations | 2026-11-20 | https://arxiv.org/abs/2611.27106 | frameworks-and-platforms, evaluation | high | noted |
 | arxiv:2611.27112 | Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries | 2026-11-20 | https://arxiv.org/abs/2611.27112 | agentic-software-development, safety-and-security | high | noted |
 | arxiv:2611.27895 | TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code? | 2026-11-20 | https://arxiv.org/abs/2611.27895 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2611.28197 | From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment | 2026-11-20 | https://arxiv.org/abs/2611.28197 | industry-construction, evaluation | high | noted |
 | arxiv:2611.28763 | Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub | 2026-11-21 | https://arxiv.org/abs/2611.28763 | safety-and-security, agentic-software-development | high | noted |
 | arxiv:2611.29268 | Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection | 2026-11-22 | https://arxiv.org/abs/2611.29268 | safety-and-security, browser-and-tool-access | high | noted |
 | arxiv:2611.29822 | Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills | 2026-11-22 | https://arxiv.org/abs/2611.29822 | agentic-software-development, practice | high | noted |

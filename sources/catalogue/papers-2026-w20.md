@@ -6,7 +6,9 @@
 | arxiv:2605.11225 | PIVOT: Bridging Planning and Execution in LLM Agents via Trajectory Refinement | 2026-05-11 | https://arxiv.org/abs/2605.11225 | reasoning-and-planning | medium | catalogued |
 | arxiv:2605.11229 | Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution | 2026-05-11 | https://arxiv.org/abs/2605.11229 | safety-and-security, workflows-and-orchestration | high | noted |
 | arxiv:2605.11611 | CuSearch: Curriculum Rollout Sampling via Search Depth for Agentic RAG | 2026-05-12 | https://arxiv.org/abs/2605.11611 | retrieval-and-rag | medium | catalogued |
+| arxiv:2605.12375 | Agent-Based Post-Hoc Correction of Agricultural Yield Forecasts | 2026-05-12 | https://arxiv.org/abs/2605.12375 | industry-agriculture, tools-and-protocols | high | noted |
 | arxiv:2605.13139 | SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle | 2026-05-13 | https://arxiv.org/abs/2605.13139 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2605.13236 | IfcLLM: Natural Language Querying of IFC Models through Complementary Relational and Graph Representations | 2026-05-13 | https://arxiv.org/abs/2605.13236 | industry-construction, knowledge-graphs | high | noted |
 | arxiv:2605.14126 | Reinforcement Learning for Tool-Calling Agents in Fast Healthcare Interoperability Resources (FHIR) | 2026-05-13 | https://arxiv.org/abs/2605.14126 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2608.16890 | GxP-Agent: Process-DAG Topology for Reliable Clinical Trial Programming with LLM Agents | 2026-05-13 | https://arxiv.org/abs/2608.16890 | operations-and-cost, agentic-software-development | medium | catalogued |
 | arxiv:2605.14830 | Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations | 2026-05-14 | https://arxiv.org/abs/2605.14830 | human-oversight, operations-and-cost | high | noted |

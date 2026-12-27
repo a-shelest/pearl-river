@@ -5,7 +5,7 @@ applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 13
 disagreement: "none found"
 ---
 # Finance
@@ -29,6 +29,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - A team of finance agents was not safer than one agent. With one model, attacks through hidden instructions rose from 36 to 73%, because agents trusted messages from colleagues. ([teams obey each other](../../sources/papers/2612.35728.md))
 - On financial reports, a tool for calculation raised right answers from 2 to 11 of 32 for a small model. ([second page of evidence](../../sources/papers/2612.33978.md))
 - Payments need a check in code: agents took a missing limit as permission in nearly every case. A field marked "unknown" with a written rule stopped 99.4%. ([missing fields in a payment](../../sources/papers/2612.33455.md))
+- For insurance claims a design where a model reads, fixed rules decide and a person signs was right in 90.0% of 150 invented claims. The order and the checks mattered more than the model. ([insurance claims for animals](../../sources/papers/doi.org-10.3390-fi18090465-c67706.md))
 - In 24 described payment workflows the customer approves first in 13, and automatic checks of the action are rare. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 
 ## Approaches compared
@@ -76,3 +77,4 @@ Nothing yet.
 - [Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale](../../sources/papers/2609.30137.md), grade C
 - [Behavioural Effects of Agentic Messaging: A Case Study on a Financial Service Application](../../sources/papers/2512.17462.md), grade C
 - [Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](../../sources/papers/2612.10511.md), grade B
+- [ClaimPilot: An Open Multi-Agent Pipeline for Veterinary Insurance Claims Adjudication](../../sources/papers/doi.org-10.3390-fi18090465-c67706.md), grade A

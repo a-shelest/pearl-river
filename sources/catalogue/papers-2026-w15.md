@@ -12,6 +12,7 @@
 | arxiv:2607.15280 | GraphDx: A Cost-Aware Knowledge-Enhanced Multi-Agent Framework for Sequential Diagnosis | 2026-04-08 | https://arxiv.org/abs/2607.15280 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2604.07798 | Lightweight LLM Agent Memory with Small Language Models | 2026-04-09 | https://arxiv.org/abs/2604.07798 | memory, models-for-agents | medium | catalogued |
 | arxiv:2604.08304 | A Survey of Secure Retrieval-Augmented Generation | 2026-04-09 | https://arxiv.org/abs/2604.08304 | retrieval-and-rag, safety-and-security, foundations | medium | catalogued |
+| arxiv:2604.08407 | Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain | 2026-04-09 | https://arxiv.org/abs/2604.08407 | safety-and-security, operations-and-cost | high | noted |
 | web:doi.org/10.1177/2755323x261427048 | AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice | 2026-04-09 | https://doi.org/10.1177/2755323x261427048 | retrieval-and-rag, models-for-agents | high | noted |
 | arxiv:2604.09409 | Do AI Coding Agents Log Like Humans? An Empirical Study | 2026-04-10 | https://arxiv.org/abs/2604.09409 | agentic-software-development, practice | high | noted |
 | arxiv:2604.09791 | Pioneer Agent: Continual Improvement of Small Language Models in Production | 2026-04-10 | https://arxiv.org/abs/2604.09791 | operations-and-cost, models-for-agents | medium | catalogued |

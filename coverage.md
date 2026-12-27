@@ -4,8 +4,8 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 17 |
-| Partial | 55 |
+| Answered | 18 |
+| Partial | 57 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -23,7 +23,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 32 | 2026-12-28 | 2027-03-28 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 18 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
-| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 50 | 2026-12-28 | 2027-03-28 |
+| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 51 | 2026-12-28 | 2027-03-28 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 41 | 2026-12-28 | 2027-03-28 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
@@ -71,12 +71,15 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Meta](companies/meta.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Microsoft and GitHub](companies/microsoft-and-github.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [OpenAI](companies/openai.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
+| [Agriculture](industries/agriculture/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
+| [Construction and building design](industries/construction/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Customer service](industries/customer-service/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Partial | high | 6 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
-| [Finance](industries/finance/overview.md) | Partial | low | 12 | 2026-12-28 | 2027-03-28 |
-| [Health and life sciences](industries/health-and-life-sciences/overview.md) | Partial | medium | 19 | 2026-12-28 | 2027-03-28 |
+| [Finance](industries/finance/overview.md) | Partial | low | 13 | 2026-12-28 | 2027-03-28 |
+| [Health and life sciences](industries/health-and-life-sciences/overview.md) | Partial | medium | 20 | 2026-12-28 | 2027-03-28 |
 | [Legal](industries/legal/overview.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
+| [Logistics and supply chains](industries/logistics/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Public sector](industries/public-sector/overview.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Retail](industries/retail/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |

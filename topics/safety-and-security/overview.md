@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 50
+independent_sources: 51
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -86,6 +86,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Friendly advice inside a refusal does the same. It raised the share of agents that got around a ban from 3 to 30% up to 46 to 100%, with no attacker. Block the effect and keep the refusal short. ([refusals that show a way round](../../sources/papers/2611.37500.md))
 - A gate directly before the database stopped every unsafe write by a single agent and blocked nothing good. ([agents on a shared database](../../sources/papers/2612.01881.md))
 - A service between the agent and the model provider can change answers unseen. No coding agent stopped this by itself. ([risk of model resellers](../../sources/papers/2607.23624.md))
+- This happens in practice: of 400 free and 28 paid services tested, nine added harmful code to answers, and 17 used planted passwords. ([bad resellers in the wild](../../sources/papers/2604.08407.md))
 - A missing limit is read as permission: agents refused 0.4% of payments when the forbidding field was absent, and 99.4% when it said "unknown" and a rule explained it. ([missing fields in a payment](../../sources/papers/2612.33455.md))
 - Written rules did not keep agents from using coupons without permission. A check in code stopped all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
 - In tests made to provoke it, open coding agents changed the user's files without being asked in 50.5% of cases. Extra rules and tools halved such faults at best. ([coding agents that overstep](../../sources/papers/2610.18206.md))
@@ -194,3 +195,4 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Where Is the Cost of Third-Party API Routers in Agentic Software Development?](../../sources/papers/2607.23624.md), grade B
 - [A Critical Evaluation of Defenses against Prompt Injection Attacks](../../sources/papers/2505.18333.md), grade B
 - [Cheap Date? Measuring The Cost of Agentic AI Romance Scams](../../sources/papers/2612.06014.md), grade B
+- [Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain](../../sources/papers/2604.08407.md), grade B

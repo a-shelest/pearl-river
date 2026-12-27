@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 20
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -25,6 +25,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Harm from advice.** Blindly following advice from 24 systems could do severe harm in up to 24.6% of written cases, mostly through something left out. Physicians with AI did better than without, but dropped good advice. ([harm from medical advice](../../sources/papers/2512.01241.md))
 - **Taking a history before a visit.** Google's AMIE talked with 100 patients in Boston. No conversation had to be stopped. The right diagnosis was in its list in 90% of cases, but clinicians made more practical plans. There was no comparison group. ([AMIE](../../sources/papers/2603.08448.md))
 - **Preparing for a visit.** In a randomised study of 802 adults by Google, 73.8% felt prepared with a guided agent and 57.0% with a plain chatbot on the same model. ([visit preparation](../../sources/papers/2610.41437.md))
+- **Asking a chatbot first.** Patients who could ask one before their visit got fewer prescriptions and more tests, followed the doctor less and were less satisfied. Chance decided who could ask. ([patients who ask a chatbot first](../../sources/papers/2607.08706.md))
 - **Finding new uses for drugs.** Two systems proposed existing drugs that then worked on cells in the laboratory: Robin for an eye disease, and Google's Co-Scientist for a blood cancer. Neither has been tested on patients for this. The makers wrote both papers. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
 - **Sorting measurements from home.** Against six clinicians an agent found 95.8% of emergencies, more than any single clinician, but raised too much alarm in about 22% of cases. The makers tested it on old records. ([sorting home measurements](../../sources/papers/2603.09052.md))
 - **Getting facts out of records.** At the university hospital in Essen, doctors accepted 96.5% of 7,326 values that an agent took from patient records, each with its source. ([records search in Essen](../../sources/papers/2606.19602.md))
@@ -94,3 +95,4 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [An LLM chatbot to facilitate primary-to-specialist care transitions: a randomized controlled trial](../../sources/papers/doi.org-10.1038-s41591-025-04176-7-4c8f5b.md), grade A
 - [Evidence-Grounded AI for Musculoskeletal Care](../../sources/papers/2607.12527.md), grade C
 - [First, do NOHARM: a medical safety benchmark and randomized study of physician and AI teaming on clinical consultations](../../sources/papers/2512.01241.md), grade B
+- [Directional AI Advice: Experimental Evidence from Healthcare](../../sources/papers/2607.08706.md), grade B

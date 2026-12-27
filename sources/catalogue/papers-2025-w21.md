@@ -8,4 +8,6 @@
 | arxiv:2505.17342 | A Survey of Safe Reinforcement Learning and Constrained MDPs: A Technical Survey on Single-Agent and Multi-Agent Safety | 2025-05-22 | https://arxiv.org/abs/2505.17342 | multi-agent-systems, safety-and-security, models-for-agents | medium | catalogued |
 | arxiv:2505.18286 | Single-agent or Multi-agent Systems? Why Not Both? | 2025-05-23 | https://arxiv.org/abs/2505.18286 | multi-agent-systems, operations-and-cost | high | noted |
 | arxiv:2505.18333 | A Critical Evaluation of Defenses against Prompt Injection Attacks | 2025-05-23 | https://arxiv.org/abs/2505.18333 | safety-and-security, evaluation | high | noted |
+| arxiv:2505.18597 | LLMs for Supply Chain Management | 2025-05-24 | https://arxiv.org/abs/2505.18597 |  |  | catalogued |
 | arxiv:2505.18845 | Multi-Party Conversational Agents: A Survey | 2025-05-24 | https://arxiv.org/abs/2505.18845 | foundations | medium | catalogued |
+| web:doi.org/10.3390/electronics14112146 | Large Language Model-Driven Code Compliance Checking in Building Information Modeling | 2025-05-24 | https://doi.org/10.3390/electronics14112146 | industry-construction | high | noted |

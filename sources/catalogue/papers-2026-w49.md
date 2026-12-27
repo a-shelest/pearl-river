@@ -268,6 +268,7 @@
 | arxiv:2612.03355 | LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems | 2026-12-02 | https://arxiv.org/abs/2612.03355 | multi-agent-systems, evaluation | medium | catalogued |
 | arxiv:2612.03366 | RACE: Rule-evolving Agentic Context Engineering | 2026-12-02 | https://arxiv.org/abs/2612.03366 | memory | medium | catalogued |
 | arxiv:2612.03381 | ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers? | 2026-12-02 | https://arxiv.org/abs/2612.03381 | evaluation, industry-scientific-research | high | noted |
+| arxiv:2612.03395 | Navigate, Don't Generate: Making AI Mediated Access to Public Agricultural Data Citizen-Auditable | 2026-12-02 | https://arxiv.org/abs/2612.03395 | industry-agriculture, knowledge-graphs | high | noted |
 | arxiv:2612.03403 | Agentic Discovery of Mechanical Metamaterials via Symmetry-aware Spline Representations | 2026-12-02 | https://arxiv.org/abs/2612.03403 |  | low | skipped |
 | arxiv:2612.03452 | Robot Control Does Not Make Agents More Robust to Visual Attacks | 2026-12-02 | https://arxiv.org/abs/2612.03452 |  |  | skipped |
 | arxiv:2612.03456 | SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets | 2026-12-02 | https://arxiv.org/abs/2612.03456 | tools-and-protocols, safety-and-security, human-oversight | medium | catalogued |
@@ -318,7 +319,7 @@
 | arxiv:2612.04609 | The Agent Amendments: Repairing exams for trustworthy evaluation | 2026-12-02 | https://arxiv.org/abs/2612.04609 | evaluation, safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2612.04613 | Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It | 2026-12-02 | https://arxiv.org/abs/2612.04613 | agentic-software-development | medium | catalogued |
 | arxiv:2612.04626 | Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation | 2026-12-02 | https://arxiv.org/abs/2612.04626 | human-oversight | medium | catalogued |
-| arxiv:2612.04629 | Agentic System Identification for Buildings: Two Approaches | 2026-12-02 | https://arxiv.org/abs/2612.04629 | frameworks-and-platforms | medium | catalogued |
+| arxiv:2612.04629 | Agentic System Identification for Buildings: Two Approaches | 2026-12-02 | https://arxiv.org/abs/2612.04629 | industry-construction, industry-energy, tools-and-protocols | high | noted |
 | arxiv:2612.04639 | Agentic Aerospace Engineering Design Case Study Using GenAI Workbench | 2026-12-02 | https://arxiv.org/abs/2612.04639 | evaluation | medium | catalogued |
 | arxiv:2612.04641 | GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents | 2026-12-02 | https://arxiv.org/abs/2612.04641 | safety-and-security | medium | catalogued |
 | arxiv:2612.04648 | "Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly | 2026-12-02 | https://arxiv.org/abs/2612.04648 | industry-scientific-research, human-oversight | low | catalogued |
