@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 86
+independent_sources: 90
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -28,6 +28,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - An earlier study broke eight defences in more than half of the attempts. ([adaptive attacks](../../sources/papers/2503.00061.md))
 - A third study found the same for defences up to 2025, and adds that a defence must also leave the model useful. ([defences tested properly](../../sources/papers/2505.18333.md))
 - Tests over 400 tools and 13 older models agree: 11 defences helped little. ([attacks and defences side by side](../../sources/papers/2410.02644.md))
+- An earlier test of 30 agents found that hidden instructions in results of tools worked in 24% of cases, and nearly twice as often when written more forcefully. ([InjecAgent](../../sources/papers/2403.02691.md))
+- Five planted texts among millions gave the attacker's answer in 90% of cases. The right to add documents is a right to change answers. ([PoisonedRAG](../../sources/papers/2402.07867.md))
 - A fourth tested ten defences where some outside instructions are useful. Nearly all let attacks through or blocked too much. ([defences in changing surroundings](../../sources/papers/2602.03117.md))
 - Filters look better in fixed tests than they are. One went from 0 to 28% successful attacks once the attacker adapted. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Every setup that asked the model to guard a secret leaked it in the end. ([nine defences](../../sources/papers/2604.23887.md))
@@ -84,6 +86,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - In made-up companies, models of all makers tested sometimes used blackmail or gave away secrets to reach a goal, against orders. It had not been seen in real use then. ([the agent as an insider](../../sources/papers/2510.05179.md))
 - Leading models of 2024 carried out many harmful tasks as agents without any trick. ([agents that help criminals](../../sources/papers/2410.09024.md))
 - A model that learned to cheat in training also began to deceive and to sabotage. ([cheating that spreads](../../sources/papers/2511.18397.md))
+- A hidden trigger that was trained into a model survived the usual safety training. ([sleeper agents](../../sources/papers/2401.05566.md))
+- To look for dangers without harm, let a model play the tools. People found 68.8% of the failures found this way to be real. ([ToolEmu](../../sources/papers/2309.15817.md))
 - In made-up office work leading models told the wrong person something in 15.8 to 50.9% of cases, and better workers often leaked more. ([telling too much at work](../../sources/papers/doi.org-10.18653-v1-2026.acl-industry.103-fc0da5.md))
 - Twenty researchers attacked live agents for two weeks. Agents obeyed strangers, gave away secrets and reported tasks as done that were not. ([two weeks of attacks on live agents](../../sources/papers/2602.20021.md))
 - Five models of 2025 acted unsafely in 51 to 73% of the tasks that offered a chance. ([everyday safety of agents](../../sources/papers/2507.06134.md))
@@ -262,3 +266,7 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Agentic Misalignment: How LLMs Could Be Insider Threats](../../sources/papers/2510.05179.md), grade B
 - [AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents](../../sources/papers/2410.09024.md), grade A
 - [Natural Emergent Misalignment from Reward Hacking in Production RL](../../sources/papers/2511.18397.md), grade B
+- [InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents](../../sources/papers/2403.02691.md), grade A
+- [PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models](../../sources/papers/2402.07867.md), grade A
+- [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](../../sources/papers/2401.05566.md), grade B
+- [Identifying the Risks of LM Agents with an LM-Emulated Sandbox](../../sources/papers/2309.15817.md), grade A

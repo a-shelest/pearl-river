@@ -5,7 +5,7 @@ applies_to: "Tutors built on language models, for school and university students
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 13
 disagreement: "Careful tutors helped in some trials, and access to a tutor lowered grades in one. The design and the way of use seem to explain the difference"
 ---
 # Education
@@ -28,6 +28,7 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 - In a trial with 2,379 American students, sections with a tutor got lower grades. Only 14.6% of the students ever used it, so the reason is not clear. ([tutor inside university courses](../../sources/papers/docs.iza.org-dp18989.pdf-de13a5.md))
 - In 18 American schools a tutor inside daily exercises raised results in mathematics a little over two years, about as much as the same exercises without AI. Students seldom wrote to it after a mistake. ([two years with an AI tutor](../../sources/papers/doi.org-10.3386-w35620-7edc2f.md))
 - Gains from AI lasted a week for students who let it explain, and faded for those who let it write. ([essays with and without AI](../../sources/papers/2607.08849.md))
+- In another trial the group with ChatGPT improved its essays most and did not learn more. ([lazy thinking with ChatGPT](../../sources/papers/doi.org-10.1111-bjet.13544-974b7b.md))
 - Practice conversations work. In a trial 84 medical students who practised with an artificial patient scored 10.5 points higher at asking about an illness. ([practising with an artificial patient](../../sources/papers/doi.org-10.1038-s41746-025-01841-6-66e2d5.md))
 - Open and tested designs exist, but nobody has shown their effect on learning: a tutor that remembers the learner, and a classroom of agents that more than 500 students at Tsinghua University used. ([tutor that remembers the learner](../../sources/papers/2604.26962.md), [classroom of agents](../../sources/papers/doi.org-10.1007-s11390-025-6000-0-3773f7.md))
 
@@ -88,3 +89,4 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 - [DeepTutor: Towards Agentic Personalized Tutoring](../../sources/papers/2604.26962.md), grade B
 - [From MOOC to MAIC: Reimagine Online Teaching and Learning Through LLM-Driven Agents](../../sources/papers/doi.org-10.1007-s11390-025-6000-0-3773f7.md), grade A
 - [A large language model digital patient system enhances ophthalmology history taking skills](../../sources/papers/doi.org-10.1038-s41746-025-01841-6-66e2d5.md), grade A
+- [Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance](../../sources/papers/doi.org-10.1111-bjet.13544-974b7b.md), grade A

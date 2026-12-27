@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 80
+independent_sources: 94
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -47,6 +47,10 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 
 - Two models that agree with each other are not proof. They agreed with each other much more than with human experts. ([judges and experts](../../sources/papers/2612.27710.md))
 - A judge gets better when it answers several small questions and takes the average, and does not give one mark. ([a finer judge](../../sources/papers/2607.05391.md))
+- Model judges began with one finding: GPT-4 agreed with people in over 80% of cases, as often as people do with each other. ([the first study of model judges](../../sources/papers/2306.05685.md)) This holds for taste. Where one answer is provably right, many strong models did little better than guessing. ([JudgeBench](../../sources/papers/2410.12784.md))
+- Several small judges from different makers beat one large judge at under a seventh of the cost. ([a jury in place of one judge](../../sources/papers/2404.18796.md)) Judges prefer texts that seem familiar to them. ([judges like the familiar](../../sources/papers/2410.21819.md))
+- For long work, a judge that opens files and runs things was as reliable as people. ([an agent as the judge](../../sources/papers/2410.10934.md))
+- Mark long texts by single facts. A program did this with under 2% error. ([FActScore](../../sources/papers/2305.14251.md))
 - Models found less than 55% of the faults placed in the work of research agents. ([research judges](../../sources/papers/2605.19196.md))
 - For voice conversations, models could judge some qualities well and others not. ([voice judges](../../sources/papers/2608.24314.md))
 - People are not a perfect measure either. Maintainers accepted only 68% of human changes that had really been merged, so include human work as a baseline. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
@@ -90,6 +94,13 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Sales and service: about 58% with one request and about 35% over several turns in 2025. ([CRMArena-Pro](../../sources/papers/2505.18878.md))
 - General questions with tools: people got 92% and GPT-4 with tools 15% in 2023. ([GAIA](../../sources/papers/2311.12983.md))
 - Websites: the best agent finished 14.41% and people 78.24% in 2023. ([WebArena](../../sources/papers/2307.13854.md))
+- Websites, in two older and easier tests: 2,000 tasks on 137 saved sites, and tasks on 15 live ones, of which an agent finished 59.1% in 2024. ([Mind2Web](../../sources/papers/2306.06070.md), [WebVoyager](../../sources/papers/2401.13919.md))
+- Phones: the best agent finished 30.6% in 2024, and small changes in a task changed the result much. ([AndroidWorld](../../sources/papers/2405.14573.md))
+- Daily apps: 750 tasks over nine apps, with checks for damage elsewhere. ([AppWorld](../../sources/papers/2407.18901.md))
+- Searching the web: 1,266 questions that are hard to answer and easy to check. ([BrowseComp](../../sources/papers/2504.12516.md))
+- Memory of long conversations: about 300 turns over up to 35 meetings. All of it now fits in one prompt. ([the LoCoMo test](../../sources/papers/2402.17753.md))
+- Planning puzzles from classical planning. ([PlanBench](../../sources/papers/2206.10498.md))
+- Questions to databases: 12,751 questions on 95 untidy databases. ([the BIRD test](../../sources/papers/2305.03111.md))
 - Desktop computers: the best model finished 12.24% and people over 72.36% in 2024. ([OSWorld](../../sources/papers/2404.07972.md))
 - Long work on a computer: the best model of mid 2026 finished 20.6% of tasks that take a person about 1.6 hours. ([OSWorld 2.0](../../sources/papers/2606.29537.md))
 - Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
@@ -235,3 +246,17 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](../../sources/papers/2410.05080.md), grade A
 - [DSBench: How Far Are Data Science Agents from Becoming Data Science Experts?](../../sources/papers/2409.07703.md), grade A
 - [Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models](../../sources/papers/2408.08926.md), grade A
+- [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](../../sources/papers/2306.05685.md), grade A
+- [JudgeBench: A Benchmark for Evaluating LLM-based Judges](../../sources/papers/2410.12784.md), grade A
+- [Replacing Judges with Juries: Evaluating LLM Generations with a Panel of Diverse Models](../../sources/papers/2404.18796.md), grade B
+- [Self-Preference Bias in LLM-as-a-Judge](../../sources/papers/2410.21819.md), grade B
+- [Agent-as-a-Judge: Evaluate Agents with Agents](../../sources/papers/2410.10934.md), grade B
+- [FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](../../sources/papers/2305.14251.md), grade A
+- [Mind2Web: Towards a Generalist Agent for the Web](../../sources/papers/2306.06070.md), grade A
+- [WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models](../../sources/papers/2401.13919.md), grade A
+- [AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents](../../sources/papers/2405.14573.md), grade A
+- [AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents](../../sources/papers/2407.18901.md), grade A
+- [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](../../sources/papers/2504.12516.md), grade C
+- [Evaluating Very Long-Term Conversational Memory of LLM Agents](../../sources/papers/2402.17753.md), grade A
+- [PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change](../../sources/papers/2206.10498.md), grade A
+- [Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs](../../sources/papers/2305.03111.md), grade A

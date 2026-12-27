@@ -5,7 +5,7 @@ applies_to: "Finding facts in your own documents to answer questions. Memory of 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 24
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
 # Retrieval and RAG
@@ -24,6 +24,10 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - For checking claims, the agent was always better with one model, sometimes with two and mostly worse with a fourth. More pages did not help reliably. ([checking claims with search](../../sources/papers/2612.14537.md))
 - Search agents often guess the answer and then find pages that contain their guess. 92% of wrong numbers also came back in the first results. ([guessing before searching](../../sources/papers/2612.40000.md))
 - A small model that judges the found texts first, and searches again when they do not fit, improved several designs. ([checking what the search found](../../sources/papers/2401.15884.md))
+- Texts that look related but lack the answer do the harm, more than unrelated ones. ([the power of noise](../../sources/papers/2401.14887.md))
+- During long answers, search again where the model is unsure. ([searching when unsure](../../sources/papers/2305.06983.md))
+- Score the search and the answer separately, to see which part needs repair. ([Ragas](../../sources/papers/2309.15217.md)) A few hundred marks by people make such an automatic judge trustworthy. ([ARES](../../sources/papers/2311.09476.md)) A small model trained on 18,000 marked answers finds claims without support about as well as large ones. ([RAGTruth](../../sources/papers/2401.00396.md))
+- Training a small model to search raised its results by 20 to 41% over the usual ways. ([Search-R1](../../sources/papers/2503.09516.md))
 - Links in reports by research agents mostly work, but only 39 to 77% of claims are supported by the page behind them. More searching made this worse. ([links that do not prove it](../../sources/papers/2605.06635.md))
 - Letting an agent search in several rounds lifts plain vector search a lot and narrows the gap to graphs. ([RAGSearch](../../sources/papers/2604.09666.md))
 - More searches help only up to a small number. Joining word search with search by meaning and sorting the hits again gained most. ([search with a budget](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md))
@@ -98,3 +102,9 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces](../../sources/papers/2602.03442.md), grade B
 - [Supervising the search process produces reliable and generalizable information-seeking agents](../../sources/papers/doi.org-10.1038-s41467-026-78807-z-8505bb.md), grade A
 - [Corrective Retrieval Augmented Generation](../../sources/papers/2401.15884.md), grade B
+- [The Power of Noise: Redefining Retrieval for RAG Systems](../../sources/papers/2401.14887.md), grade A
+- [Active Retrieval Augmented Generation](../../sources/papers/2305.06983.md), grade A
+- [Ragas: Automated Evaluation of Retrieval Augmented Generation](../../sources/papers/2309.15217.md), grade C
+- [ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems](../../sources/papers/2311.09476.md), grade A
+- [RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models](../../sources/papers/2401.00396.md), grade A
+- [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](../../sources/papers/2503.09516.md), grade A

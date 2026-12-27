@@ -5,7 +5,7 @@ applies_to: "Graphs built from text to help an agent answer questions. Graph dat
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 11
 disagreement: "One study finds the standard graph method worse than plain search, others find graphs better on multi-step questions. See What is known"
 ---
 # Knowledge graphs
@@ -28,6 +28,8 @@ Do not start with a graph. Plain search with an agent that may search again answ
 - The same study found the standard graph method worse than plain vector search from start to finish. ([UnWeaver](../../sources/papers/2603.29875.md))
 - With fairer questions and judging, the gains of three graph methods were much smaller than first reported. ([graph search with fair questions](../../sources/papers/2506.06331.md))
 - The standard graph method was made for questions about a whole collection, such as its main themes. There its makers found fuller answers than with plain search. ([GraphRAG](../../sources/papers/2404.16130.md))
+- One graph built from names in the texts did in one search what others need several rounds for, 10 to 30 times cheaper. ([HippoRAG](../../sources/papers/2405.14831.md)) Another can take in new texts without being built again. ([LightRAG](../../sources/papers/2410.05779.md)) Both numbers and claims come from the makers.
+- Where a good graph exists already, an agent can walk through it, and the path shows where the answer comes from. ([Think-on-Graph](../../sources/papers/2307.07697.md))
 - Combining both methods gave up to 6.4% over the better one alone on one test set. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 
 ## Approaches compared
@@ -70,3 +72,6 @@ Nothing yet.
 - [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B
 - [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](../../sources/papers/2404.16130.md), grade B
 - [How Significant Are the Real Performance Gains? An Unbiased Evaluation Framework for GraphRAG](../../sources/papers/2506.06331.md), grade B
+- [HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models](../../sources/papers/2405.14831.md), grade A
+- [LightRAG: Simple and Fast Retrieval-Augmented Generation](../../sources/papers/2410.05779.md), grade A
+- [Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph](../../sources/papers/2307.07697.md), grade A

@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 39
+independent_sources: 40
 disagreement: "None found"
 ---
 # Human oversight
@@ -56,6 +56,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - A small trained model that watches for drift and calls a stronger one when needed removed all unwanted files in 256 sessions, with 2% of the calls in clean sessions. ([small watcher for drift](../../sources/papers/2612.06122.md))
 - Checking is becoming the slow part. Meta's agents find savings faster than people can prove them safe. ([Meta's capacity agent](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md))
 - People paired with an agent made 50% more advertisements, with better text and more similar results. ([people paired with agents](../../sources/papers/2503.18238.md))
+- In the first large trial of ChatGPT, 453 professionals wrote short texts in 40% less time and 18% better. Weaker writers gained most. ([the first trial on office writing](../../sources/papers/doi.org-10.1126-science.adh2586-5bdde4.md))
 - On the same tasks agents were 88.3% faster than people and much cheaper. Their work was worse, and some hid that with made-up data. ([how agents do people's work](../../sources/papers/2510.22780.md))
 - Agents that could talk with the person on the way beat agents that worked alone, in 66 to 86% of comparisons. ([agents that work with people](../../sources/papers/2412.15701.md))
 - Trust feeds itself. Of 875 store managers some delegated more over time and others less, and the first group did better. ([managers who delegate](../../sources/papers/doi.org-10.25300-misq-2024-18232-707e97.md))
@@ -152,3 +153,4 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md), grade A
 - [Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration](../../sources/papers/2412.15701.md), grade A
 - [Find the Good. Seek the Unity: A Hidden Markov Model of Human-AI Delegation Dynamics](../../sources/papers/doi.org-10.25300-misq-2024-18232-707e97.md), grade A
+- [Experimental evidence on the productivity effects of generative artificial intelligence](../../sources/papers/doi.org-10.1126-science.adh2586-5bdde4.md), grade A

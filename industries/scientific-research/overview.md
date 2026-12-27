@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 29
+independent_sources: 32
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -26,6 +26,9 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - A team of agents ran a commercial hardness tester through its normal software. Fixed rules decided whether to go on, and the model never overruled them in 113 decisions. ([nanoindentation](../../sources/papers/2612.11787.md))
 - An agent that learned from a million simulated samples measured 118 real thin layers as well as experts, in half the time. ([measuring thin layers](../../sources/papers/2612.40791.md))
 - An agent that joins tools from 25 fields of biology worked on genes, drugs and rare diseases without special training. ([Biomni](../../sources/papers/doi.org-10.1126-science.adz4351-756517.md))
+- An early chemistry agent with 18 tools carried out real syntheses. A general model as judge could not tell right from wrong answers, and experts could. ([ChemCrow](../../sources/papers/2304.05376.md))
+- Over 100 researchers judged ideas by a model more novel than those of experts, and slightly less practicable. The model judged ideas badly. ([research ideas by models and people](../../sources/papers/2409.04109.md))
+- Feedback by a person at each stage raised the quality of reports by agents clearly. ([Agent Laboratory](../../sources/papers/2501.04227.md))
 - Experts had agents write a complete chemistry program in a few months. It ran faster than other open programs in the authors' own tests. ([chemistry program by agents](../../sources/papers/2612.15591.md))
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
@@ -116,3 +119,6 @@ Confidence is low for each single row, which rests on one to three studies.
 - [Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts](../../sources/papers/2601.03315.md), grade B
 - [Cumulative agentic skill creation through autonomous development and evolution](../../sources/papers/doi.org-10.1038-s42256-026-01350-5-d6386d.md), grade A
 - [Autonomous biomedical research with an artificial intelligence agent](../../sources/papers/doi.org-10.1126-science.adz4351-756517.md), grade A
+- [ChemCrow: Augmenting large-language models with chemistry tools](../../sources/papers/2304.05376.md), grade A
+- [Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](../../sources/papers/2409.04109.md), grade A
+- [Agent Laboratory: Using LLM Agents as Research Assistants](../../sources/papers/2501.04227.md), grade A

@@ -5,7 +5,7 @@ applies_to: "Choosing between fixed steps and a free agent. Links between severa
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 20
 disagreement: "None found. The studies differ on how much an agent adds, because the tasks differ"
 ---
 # Workflows and orchestration
@@ -32,6 +32,7 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 - A saved conversation does not prove that a step was done. Keep a separate receipt for each request, and let the receiving system refuse a repeat. ([durable agents at Microsoft](../../sources/articles/devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md))
 - Tools that save each step let long work go on after a failure. A new open one comes from the makers of AgentScope. ([agents that outlive their process](../../sources/articles/alibabacloud.com-blog-603928-1131e2.md))
 - A search program can design workflows better than people when there is a reliable score. ([agents that design agents](../../sources/papers/2408.08435.md))
+- The same works for prompts. A program that tunes prompts and examples against a score beat standard prompts by over 25% with older models, and criticism of failed answers raised a first prompt by up to 31%. ([DSPy](../../sources/papers/2310.03714.md), [improving prompts by criticism](../../sources/papers/2305.03495.md))
 - An early study of this gained 5.7% on average, and small models then beat a larger one on some tasks at 4.55% of the cost. ([workflows found by search](../../sources/papers/2410.10762.md))
 - A model can direct other models that it picks by their descriptions. ([HuggingGPT](../../sources/papers/2303.17580.md))
 
@@ -91,3 +92,5 @@ Choose something else when:
 - [Reasoning on Demand for Production Multi-Agent Assistants](../../sources/papers/2612.06883.md), grade C
 - [How Does the Recently Open-Sourced Durable Harness Help with Always-On Agents?](../../sources/articles/alibabacloud.com-blog-603928-1131e2.md), grade C
 - [AFlow: Automating Agentic Workflow Generation](../../sources/papers/2410.10762.md), grade A
+- [DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](../../sources/papers/2310.03714.md), grade A
+- [Automatic Prompt Optimization with "Gradient Descent" and Beam Search](../../sources/papers/2305.03495.md), grade A

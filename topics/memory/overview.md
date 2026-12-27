@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 34
+independent_sources: 37
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -21,6 +21,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 ### Kinds of memory
 
 - Memory is sorted by where it is kept (inside the model or in an outside store), by what it holds, and by whom it is about (the user, or the agent's own experience). What it holds can be working memory (the current task), episodic (what happened), semantic (facts) or procedural (how to do something). ([survey](../../sources/papers/2602.06052.md))
+- Common names for these kinds come from one paper of 2023. ([parts of a language agent](../../sources/papers/2309.02427.md))
 - The agent can manage its own memory, and move text between what it sees and a store outside. ([MemGPT](../../sources/papers/2310.08560.md))
 
 ### What helps
@@ -38,6 +39,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Lessons that were tested several times before the agent kept them raised results by 4.8 to 10 points. Tested once, they could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - Change single entries of a growing list of lessons. Rewriting the whole text loses details. This raised results by 10.6%. ([playbook that grows](../../sources/papers/2510.04618.md))
 - Short lessons from failures as well as successes beat stored raw runs in one study. ([lessons from failures too](../../sources/papers/2509.25140.md))
+- Lessons written down during practice tasks helped as early as 2023. ([lessons from practice tasks](../../sources/papers/2308.10144.md))
 - Meta keeps knowledge in files with tests. A correction becomes a change that must pass all older cases, and a person approves it. ([Meta's second brain](../../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
 - Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
 
@@ -58,6 +60,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - ChatGPT and Claude showed information that they were asked to forget or ignore in 39 to 65% of cases. ([asking a memory to forget](../../sources/papers/2612.16892.md))
 - Good recall can go with poor privacy. One system gave helpful answers on 95% of the privacy tasks and leaked private facts on 72%. ([HEAMS](../../sources/papers/2611.20144.md))
 - A poisoned record steers later answers. Rules about what may be stored cut the share of poisoned answers from 60 to 15% in one system. ([HEAMS](../../sources/papers/2611.20144.md))
+- Planted records with a trigger word worked in over 80% of cases on three agents, while normal use looked unchanged. ([AgentPoison](../../sources/papers/2407.12784.md))
 - Agents that save eagerly are easier to poison, and defences against planted instructions do not cover this. ([ways to poison a memory](../../sources/papers/2606.04329.md))
 - Comparing several related memories before acting cut such attacks by over 95% in its makers' tests. ([memory that checks itself](../../sources/papers/2510.02373.md))
 - Agents that learn from their own work can become less safe. Repeat the safety tests. ([agents that learn bad habits](../../sources/papers/2509.26354.md))
@@ -138,3 +141,6 @@ These were not read, only their titles or abstracts.
 - [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](../../sources/papers/2504.19413.md), grade C
 - [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](../../sources/papers/2501.13956.md), grade C
 - [A-MEM: Agentic Memory for LLM Agents](../../sources/papers/2502.12110.md), grade A
+- [Cognitive Architectures for Language Agents](../../sources/papers/2309.02427.md), grade D
+- [ExpeL: LLM Agents Are Experiential Learners](../../sources/papers/2308.10144.md), grade A
+- [AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases](../../sources/papers/2407.12784.md), grade A

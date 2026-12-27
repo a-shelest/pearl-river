@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 55
+independent_sources: 56
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -78,6 +78,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 ### Operating websites and computers
 
 - Without a program interface, an agent can operate the screen. In copies of six old business applications, closed models finished 78.5% of tasks on average and open ones 43.9%. ([old business software](../../sources/papers/2612.33378.md))
+- Finding the right place to click was the hard part from the start. The picture together with the structure of the page worked best. ([SeeAct](../../sources/papers/2401.01614.md))
 - Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
 - Agents that see old screens click where a button used to be. Send only the current screen for the click. ([clicking on the past](../../sources/papers/2612.33907.md))
 - Typed commands beat the screen where they exist. On phones the best agent reached 55.7% with both. ([commands on the phone](../../sources/papers/2612.37049.md))
@@ -183,3 +184,4 @@ Choose something else when:
 - [Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward](../../sources/papers/2602.12430.md), grade B
 - [MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md), grade A
 - [Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents](../../sources/papers/2608.11888.md), grade B
+- [GPT-4V(ision) is a Generalist Web Agent, if Grounded](../../sources/papers/2401.01614.md), grade A

@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 49
+independent_sources: 54
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -35,6 +35,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - In public projects the extra speed can fade while the loss of quality stays: warnings rose by about 18% and complexity by about 39%. ([impact of coding agents](../../sources/papers/2601.13597.md))
 - A comparison of similar projects agrees. Those that began with Cursor added three to five times as many lines in the first month, and after two months the gain was gone. Warnings rose by about 30% and complexity by about 41% and stayed. ([Cursor and speed over time](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md))
 - Studies disagree on speed. The enterprise paper lists trials with 21 to 56% faster work on separate tasks, and one with experienced open-source developers who were 19% slower. Its authors suggest that short studies and older code explain part of the difference. ([enterprise study](../../sources/papers/2607.01904.md))
+- The often quoted 55.8% comes from one small task from an empty start, measured by the seller in 2023. ([the first Copilot trial](../../sources/papers/2302.06590.md))
 
 ### What limits a team: review
 
@@ -85,6 +86,8 @@ This page covers output, review and merging, and gives [one way of working from 
 ### How the agents themselves work
 
 - A fixed process of finding the place, repairing and checking beat the free open source agents of 2024 on one test, for 0.70 dollars a problem. ([Agentless](../../sources/papers/2407.01489.md))
+- Early agents already repaired bugs for 14 to 43 cents each, by searching code by its structure and by using tests to find the place. ([RepairAgent](../../sources/papers/2403.17134.md), [AutoCodeRover](../../sources/papers/2404.05427.md))
+- A first draft is a good question for searching the project. ([RepoCoder](../../sources/papers/2303.12570.md)) Results of tests bring most of the gain in repairing, and explaining alone brings 2 to 3%. ([models that explain their code to debug it](../../sources/papers/2304.05128.md))
 - An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
 - About 30% of real runs at one company went wrong. A second program that watches and gives a hint repaired most of the simple cases. ([putting agents back on track](../../sources/papers/2602.17037.md))
 - For very rare languages, strong agents write a Python program that produces the code. Without that way out they did much worse. ([unfamiliar languages](../../sources/papers/2606.10933.md))
@@ -203,3 +206,8 @@ Only the abstracts of these papers were read.
 - [The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering](../../sources/papers/2507.15003.md), grade B
 - [Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability](../../sources/papers/doi.org-10.1007-s10664-026-10889-1-be31f5.md), grade A
 - [Context Engineering for AI Agents in Open-Source Software](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md), grade A
+- [RepairAgent: An Autonomous, LLM-Based Agent for Program Repair](../../sources/papers/2403.17134.md), grade A
+- [AutoCodeRover: Autonomous Program Improvement](../../sources/papers/2404.05427.md), grade A
+- [RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation](../../sources/papers/2303.12570.md), grade A
+- [Teaching Large Language Models to Self-Debug](../../sources/papers/2304.05128.md), grade A
+- [The Impact of AI on Developer Productivity: Evidence from GitHub Copilot](../../sources/papers/2302.06590.md), grade C

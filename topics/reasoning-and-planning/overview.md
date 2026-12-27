@@ -5,7 +5,7 @@ applies_to: "How agents plan and act over many steps. How models are trained to 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 22
 disagreement: "Enforcing a plan helped a lot in one study, while giving a plan rarely changed success in another. See What is known"
 ---
 # Reasoning and planning
@@ -26,6 +26,7 @@ Plan once at the start and again when something important changes, not before ev
 - Where the rules are mostly known, a normal planning program with the model only for surprises cost a tenth or less in several tests. ([planner first, model for surprises](../../sources/papers/2612.20708.md))
 - Thinking briefly at every step hurts. Choosing the length for each step saved up to 52.7% of the tokens for thinking. ([thinking only when needed](../../sources/papers/2603.07915.md))
 - More thinking can help more than a larger model, if the amount follows the difficulty. On the hardest questions it helps little. ([thinking longer or a larger model](../../sources/papers/2408.03314.md))
+- Training by reward makes the first try better. With many tries the untrained model finds even more right answers, so it seems to add no new kinds of reasoning. ([does practice teach new reasoning](../../sources/papers/2504.13837.md))
 - Agents are poor at finding the cheapest way. GPT-5 found it in fewer than 75% of the hardest tasks. ([cheapest plan](../../sources/papers/2511.02734.md))
 - Agents drift from their own plans. Only 22% to 45% of runs kept the plan's structure on three tests. When code enforced it, success rose from 0.48 to 0.92 in a game, but only from 0.36 to 0.44 on real bug fixes. ([declared plans](../../sources/papers/2609.38108.md))
 - A given plan steers an agent strongly, but in another study it rarely changed whether the task succeeded, and it raised the tokens used. ([default trap](../../sources/papers/2609.36829.md))
@@ -46,6 +47,7 @@ Plan once at the start and again when something important changes, not before ev
 
 - Trying several next steps and going back raised success on a number puzzle from 4 to 74%, with many more calls. ([Tree of Thoughts](../../sources/papers/2305.10601.md))
 - The same idea with actions and feedback reached 92.7% on a coding test. ([tree search for agents](../../sources/papers/2310.04406.md))
+- A model can also guess what each step would lead to and search through these guesses. ([reasoning with a guessed world](../../sources/papers/2305.14992.md))
 - Asking for a plan first beat asking to think step by step, on ten sets of questions. ([plan first, then solve](../../sources/papers/2305.04091.md))
 
 ## Approaches compared
@@ -108,3 +110,5 @@ The evidence is a handful of preprints from 2025 and 2026, some of them on games
 - [Reasoning on Demand for Production Multi-Agent Assistants](../../sources/papers/2612.06883.md), grade C
 - [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](../../sources/papers/2408.03314.md), grade A
 - [Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks](../../sources/papers/2503.09572.md), grade A
+- [Reasoning with Language Model is Planning with World Model](../../sources/papers/2305.14992.md), grade A
+- [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](../../sources/papers/2504.13837.md), grade A
