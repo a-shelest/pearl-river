@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 15
 disagreement: "None found"
 ---
 # Human oversight
@@ -37,6 +37,16 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - 74% of teams with agents in real use rely mainly on people to judge results. ([agents in production](../../sources/papers/2512.04123.md))
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
+### When control fails
+
+- In 30 reports by users of coding agents, people noticed the problem only after the damage in 16. In 17 a control existed, but the person could not see how far it reached. ([control that failed](../../sources/papers/2611.40089.md))
+- Withdrawing permission must be clear and must reach the service that acts, or a second worker may finish the action. ([when stop is not stop](../../sources/papers/2612.20191.md))
+- At OpenAI early signs were seen in May 2026, but nobody passed them on before the incident in July. ([OpenAI on the incident](../../sources/articles/openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md))
+
+### What the law asks for
+
+- For high-risk uses the EU asks that people can understand the system's limits, resist relying on it too much, decide not to use it, and stop it. ([AI Act on oversight](../../sources/articles/artificialintelligenceact.eu-article-14-67257f.md))
+- These rules apply from 2 December 2027 for uses such as hiring and education, and from 2 August 2028 for AI inside regulated products. ([dates of the AI Act](../../sources/articles/digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md))
 
 ## Approaches compared
 
@@ -68,7 +78,8 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 
 - How many approvals can one person handle in a day before they stop reading?
 - Do people catch real mistakes when they review an agent's plan?
-- What do laws such as the EU AI Act ask for in practice?
+- When does an agent count as high-risk under the EU's law? This needs a lawyer.
+- What do laws outside the EU ask for?
 
 ## Where to look next
 
@@ -88,3 +99,8 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](../../sources/papers/2612.41276.md), grade B
 - [Measurable planning signals rarely govern action in chain-of-thought language agents](../../sources/papers/2612.24075.md), grade B
 - [Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution](../../sources/papers/2609.38108.md), grade B
+- [Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents](../../sources/papers/2611.40089.md), grade B
+- [When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal](../../sources/papers/2612.20191.md), grade B
+- [OpenAI: The Hugging Face incident and the road ahead](../../sources/articles/openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md), grade C
+- [EU AI Act, Article 14: Human oversight](../../sources/articles/artificialintelligenceact.eu-article-14-67257f.md), grade C
+- [European Commission: AI Act](../../sources/articles/digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md), grade C

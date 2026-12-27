@@ -164,7 +164,7 @@
 | arxiv:2612.13381 | One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents | 2026-12-08 | https://arxiv.org/abs/2612.13381 | memory, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2612.13437 | AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents | 2026-12-08 | https://arxiv.org/abs/2612.13437 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.13448 | OfficeRL: Training Office-Editing Agents via Verified Task Synthesis | 2026-12-08 | https://arxiv.org/abs/2612.13448 | reasoning-and-planning, models-for-agents | medium | catalogued |
-| arxiv:2612.13458 | Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC | 2026-12-08 | https://arxiv.org/abs/2612.13458 | safety-and-security, operations-and-cost | medium | catalogued |
+| arxiv:2612.13458 | Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC | 2026-12-08 | https://arxiv.org/abs/2612.13458 | safety-and-security, operations-and-cost | high | noted |
 | arxiv:2612.13474 | CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation | 2026-12-08 | https://arxiv.org/abs/2612.13474 | reasoning-and-planning, frameworks-and-platforms | low | catalogued |
 | arxiv:2612.13502 | AI4Sci-Bench: End-To-End Science Tasks for AI Agents | 2026-12-08 | https://arxiv.org/abs/2612.13502 | evaluation | medium | catalogued |
 | arxiv:2612.13505 | Open-ended and auditable chemical discovery with AI agents | 2026-12-08 | https://arxiv.org/abs/2612.13505 | industry-scientific-research, human-oversight | low | catalogued |
@@ -520,7 +520,7 @@
 | arxiv:2612.20951 | AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control | 2026-12-13 | https://arxiv.org/abs/2612.20951 |  |  | skipped |
 | arxiv:2612.21012 | Agentic Real-to-Sim Mapping for Robot Localisation | 2026-12-13 | https://arxiv.org/abs/2612.21012 |  | low | skipped |
 | arxiv:2612.21016 | El Agente Creativo: The Many Ways an Idea Begins | 2026-12-13 | https://arxiv.org/abs/2612.21016 | foundations | low | catalogued |
-| arxiv:2612.21020 | Lost Between Agents: How Do Task Instructions Drift Across LLM Agents? | 2026-12-13 | https://arxiv.org/abs/2612.21020 | foundations | low | catalogued |
+| arxiv:2612.21020 | Lost Between Agents: How Do Task Instructions Drift Across LLM Agents? | 2026-12-13 | https://arxiv.org/abs/2612.21020 | multi-agent-systems, evaluation | high | noted |
 | arxiv:2612.21024 | ReGen: Agentic Video World Modeling with Synergized Reasoning and Generation | 2026-12-13 | https://arxiv.org/abs/2612.21024 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.21036 | Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation | 2026-12-13 | https://arxiv.org/abs/2612.21036 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2612.21080 | Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers | 2026-12-13 | https://arxiv.org/abs/2612.21080 | tools-and-protocols, reasoning-and-planning | medium | catalogued |

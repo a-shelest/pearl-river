@@ -15,13 +15,15 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w13](articles-2026-w13.md) | 1 |
 | [articles-2026-w22](articles-2026-w22.md) | 1 |
 | [articles-2026-w24](articles-2026-w24.md) | 1 |
+| [articles-2026-w29](articles-2026-w29.md) | 1 |
 | [articles-2026-w31](articles-2026-w31.md) | 1 |
+| [articles-2026-w35](articles-2026-w35.md) | 2 |
 | [articles-2026-w46](articles-2026-w46.md) | 1 |
 | [articles-2026-w47](articles-2026-w47.md) | 2 |
 | [articles-2026-w48](articles-2026-w48.md) | 1 |
 | [articles-2026-w49](articles-2026-w49.md) | 2 |
 | [articles-2026-w51](articles-2026-w51.md) | 2 |
-| [articles-undated](articles-undated.md) | 30 |
+| [articles-undated](articles-undated.md) | 32 |
 | [papers-2009-w32](papers-2009-w32.md) | 1 |
 | [papers-2015-w19](papers-2015-w19.md) | 1 |
 | [papers-2016-w20](papers-2016-w20.md) | 1 |

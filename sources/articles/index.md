@@ -12,9 +12,12 @@ Built by `scripts/run.py`. Do not edit.
 | [Demystifying evals for AI agents](anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md) | 2026-01-09 | C | evaluation |
 | [How we contain Claude across products](anthropic.com-engineering-how-we-contain-claude-65f1b7.md) | 2026-05-25 | C | safety-and-security, human-oversight |
 | [Writing effective tools for agents](anthropic.com-engineering-writing-tools-for-agents-5f5724.md) | 2025-09-11 | C | tools-and-protocols |
+| [EU AI Act, Article 14: Human oversight](artificialintelligenceact.eu-article-14-67257f.md) | unknown | C | human-oversight |
 | [Amazon Bedrock AgentCore pricing](aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
+| [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
+| [European Commission: AI Act](digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md) | unknown | C | human-oversight |
 | [What is Amazon Bedrock AgentCore?](docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
 | [Choosing an AWS database service](docs.aws.amazon.com-decision-guides-latest-databases-on-aws-how-to-choose-databa-07bd6b.md) | 2026-12-17 | C | practice |
 | [Choosing an AWS container service](docs.aws.amazon.com-decision-guides-latest-decision-guides-choosing-aws-containe-2d42db.md) | 2026-11-11 | C | practice |
@@ -35,6 +38,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Continuous delivery](dora.dev-capabilities-continuous-delivery-6a600d.md) | unknown | C | practice |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
+| [Hugging Face: Security incident disclosure, July 2026](huggingface.co-blog-security-incident-july-2026-d0a05b.md) | 2026-07-16 | C | safety-and-security |
 | [smolagents documentation](huggingface.co-docs-smolagents-index-dc684c.md) | unknown | C | frameworks-and-platforms |
 | [2027 State of Agent Engineering](langchain.com-state-of-agent-engineering-7c5d29.md) | unknown | C | evaluation, safety-and-security, frameworks-and-platforms |
 | [Microsoft Agent Framework overview](learn.microsoft.com-en-us-agent-framework-overview-agent-framework-overview-f81a10.md) | unknown | C | frameworks-and-platforms |
@@ -52,6 +56,7 @@ Built by `scripts/run.py`. Do not edit.
 | [We are Changing our Developer Productivity Experiment Design](metr.org-blog-2026-02-24-uplift-update-73ea08.md) | 2026-02-24 | B | agentic-software-development, evaluation |
 | [Many SWE-bench-Passing PRs Would Not Be Merged into Main](metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) | 2026-03-10 | B | evaluation, agentic-software-development |
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |
+| [OpenAI: The Hugging Face incident and the road ahead](openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md) | 2026-08-26 | C | safety-and-security, multi-agent-systems, human-oversight |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
 | [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |

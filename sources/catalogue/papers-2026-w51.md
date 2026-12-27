@@ -482,7 +482,7 @@
 | arxiv:2612.31206 | LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions | 2026-12-18 | https://arxiv.org/abs/2612.31206 | safety-and-security, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.31262 | PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards? | 2026-12-18 | https://arxiv.org/abs/2612.31262 |  | low | skipped |
 | arxiv:2612.31265 | Decentralized Agent Swarms: How Do Agents Communicate and Coordinate? | 2026-12-18 | https://arxiv.org/abs/2612.31265 | multi-agent-systems | medium | catalogued |
-| arxiv:2612.31309 | Can Misalignment Spiral out of Control in AI Agent Teams? | 2026-12-18 | https://arxiv.org/abs/2612.31309 | multi-agent-systems, safety-and-security | medium | catalogued |
+| arxiv:2612.31309 | Can Misalignment Spiral out of Control in AI Agent Teams? | 2026-12-18 | https://arxiv.org/abs/2612.31309 | safety-and-security, multi-agent-systems | high | noted |
 | arxiv:2612.31328 | SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions | 2026-12-18 | https://arxiv.org/abs/2612.31328 | models-for-agents | medium | catalogued |
 | arxiv:2612.31345 | AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning | 2026-12-18 | https://arxiv.org/abs/2612.31345 |  |  | skipped |
 | arxiv:2612.31359 | Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis | 2026-12-18 | https://arxiv.org/abs/2612.31359 | human-oversight | low | catalogued |

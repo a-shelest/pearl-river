@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 16
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -38,6 +38,12 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - A [skill](../../glossary.md#agent-skill) written by people helped in one benchmark (+16.2 points), and skills written by the model did not (-1.3 points). ([skills survey](../../sources/papers/2602.20867.md))
 - Three popular skill libraries improved results in only 9 of 54 settings. They helped when the right skill was found, followed, and checked the right things. ([skill libraries](../../sources/papers/2612.26833.md))
 - Attackers placed nearly 1,200 malicious skills in one marketplace. ([skills survey](../../sources/papers/2602.20867.md))
+### Operating websites and computers
+
+- Without a program interface, an agent can operate the screen. In copies of six old business applications, closed models finished 78.5% of tasks on average and open ones 43.9%. ([old business software](../../sources/papers/2612.33378.md))
+- Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
+- Agents that act on websites do more than people need, and even the best model broke the operator's rules in about one of three difficult requests. ([too much help](../../sources/papers/2612.39754.md))
+- A safer design lets the model propose, while a program outside it decides and keeps the passwords. ([safe computer use](../../sources/papers/2612.29645.md))
 
 ## Approaches compared
 
@@ -90,3 +96,6 @@ Choose something else when:
 - [When Skill Libraries Help Coding Agents: Lessons for Practice](../../sources/papers/2612.26833.md), grade B
 - [Building effective agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md), grade C
 - [A2A and MCP: Detailed Comparison](../../sources/articles/a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md), grade C
+- [W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents](../../sources/papers/2612.33378.md), grade B
+- [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](../../sources/papers/2612.39754.md), grade B
+- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](../../sources/papers/2612.29645.md), grade C

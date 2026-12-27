@@ -405,7 +405,7 @@
 | arxiv:2612.06014 | Cheap Date? Measuring The Cost of Agentic AI Romance Scams | 2026-12-03 | https://arxiv.org/abs/2612.06014 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2612.06015 | CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows | 2026-12-03 | https://arxiv.org/abs/2612.06015 | workflows-and-orchestration, evaluation | medium | catalogued |
 | arxiv:2612.06021 | Fast-RUA: Post-Training a Real-Time Robot-Use Agent | 2026-12-03 | https://arxiv.org/abs/2612.06021 |  |  | skipped |
-| arxiv:2612.06023 | SoK: Mapping LLM Agent Guardrails Against Real-World Incidents | 2026-12-03 | https://arxiv.org/abs/2612.06023 | safety-and-security | medium | catalogued |
+| arxiv:2612.06023 | SoK: Mapping LLM Agent Guardrails Against Real-World Incidents | 2026-12-03 | https://arxiv.org/abs/2612.06023 | safety-and-security | high | noted |
 | arxiv:2612.06105 | DuetCrafter: Agentic Hybrid 3D Modeling with Geometric Tools for High-Fidelity Mesh Generation | 2026-12-03 | https://arxiv.org/abs/2612.06105 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.06106 | PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations? | 2026-12-03 | https://arxiv.org/abs/2612.06106 | evaluation | medium | catalogued |
 | arxiv:2612.06122 | Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts | 2026-12-03 | https://arxiv.org/abs/2612.06122 | operations-and-cost | medium | catalogued |
@@ -544,7 +544,7 @@
 | arxiv:2612.08779 | ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts | 2026-12-05 | https://arxiv.org/abs/2612.08779 | tools-and-protocols, safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2612.08826 | PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent | 2026-12-05 | https://arxiv.org/abs/2612.08826 | foundations | low | catalogued |
 | arxiv:2612.08834 | QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance | 2026-12-05 | https://arxiv.org/abs/2612.08834 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.08852 | Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents | 2026-12-05 | https://arxiv.org/abs/2612.08852 | operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2612.08852 | Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents | 2026-12-05 | https://arxiv.org/abs/2612.08852 | operations-and-cost, tools-and-protocols, agentic-software-development | high | noted |
 | arxiv:2612.08860 | Vigil: Automating Symbolic Verification for Mobile GUI Agents | 2026-12-05 | https://arxiv.org/abs/2612.08860 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.08883 | From Refined Skills to Better Agents: Rewarding Skill Adherence | 2026-12-05 | https://arxiv.org/abs/2612.08883 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2612.08888 | Constrained Trajectory Optimization for Inference-Time Logic Recovery in Small Language Models | 2026-12-05 | https://arxiv.org/abs/2612.08888 | operations-and-cost, models-for-agents | medium | catalogued |

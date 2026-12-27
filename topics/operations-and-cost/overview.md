@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 14
+independent_sources: 17
 disagreement: "None found"
 ---
 # Operations and cost
@@ -25,6 +25,8 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
 - A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
+- Removing tools that a job does not need lowered the cost of two coding agents by 23 to 24% on two test sets, with the same success. ([fewer tools](../../sources/papers/2612.08852.md))
+- A bare user story in place of a full description cost 29.7% more tokens in one test. ([cost of short requests](../../sources/papers/2608.25399.md))
 
 ### Keeping the cache
 
@@ -37,6 +39,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 
 - Checking simple rules on every recorded step found the step that caused a failure 75% more often than earlier methods. ([AgentRx](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.598-0602f1.md))
 - A framework's own record of a run can be wrong or incomplete, so keep your own log of tool calls. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
+- An agent that searches for the cause of a failure does better with a map of which service depends on which. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
 - Reliability is the problem that teams with agents in real use name first. ([agents in production](../../sources/papers/2512.04123.md))
 
 ## Approaches compared
@@ -91,3 +94,6 @@ Choose something else when:
 - [Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks](../../sources/papers/2611.36322.md), grade B
 - [RouteMatrix: Do Routers Adapt to Different Model Pools in Agentic Coding?](../../sources/papers/2612.09311.md), grade B
 - [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](../../sources/papers/2612.30628.md), grade C
+- [Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents](../../sources/papers/2612.08852.md), grade B
+- [Can your AI agent be cheaper? Investigating the effects of task specifications on token spend in agentic coding tasks](../../sources/papers/2608.25399.md), grade B
+- [GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md), grade A

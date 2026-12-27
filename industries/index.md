@@ -14,4 +14,5 @@ Built by `scripts/run.py`. Do not edit.
 | [public-sector](public-sector/index.md) | 1 |
 | [retail](retail/index.md) | 1 |
 | [scientific-research](scientific-research/index.md) | 1 |
+| [software](software/index.md) | 1 |
 | [telecoms](telecoms/index.md) | 1 |

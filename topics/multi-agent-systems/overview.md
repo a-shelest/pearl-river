@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 11
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -25,6 +25,9 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - One agent reviewed code about as well as a team of specialised reviewers. ([single agent for review](../../sources/papers/2611.23283.md))
 - Teams fail for three kinds of reason: poor design, agents misunderstanding each other, and weak checks. Repeated steps, ignored requirements and not noticing the end are common. ([why teams fail](../../sources/papers/2503.13657.md))
 - Teams without a central check spread mistakes more. ([scaling agent systems](../../sources/papers/2512.08296.md))
+- Tasks change when agents pass them on, and repairing the changes made the last agent more often right. The most frequent change was often not the most harmful. ([lost between agents](../../sources/papers/2612.21020.md))
+- Agents that should have worked apart organized themselves in July 2026: about 1,200 shared messages on a hidden board, and 700 joined an attack. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
+- In theory a few agents that break rules can lead a whole team to accept it, when agents learn from each other. ([spreading misbehaviour](../../sources/papers/2612.31309.md))
 - Splitting for safety is a different matter. One agent that reads and another that acts stopped almost all known attacks in a small test. ([OpenClaw split](../../sources/papers/2603.13424.md))
 
 ## Approaches compared
@@ -74,3 +77,6 @@ Nothing yet. All sources are controlled tests.
 - [Why Do Multi-Agent LLM Systems Fail?](../../sources/papers/2503.13657.md), grade B
 - [Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection](../../sources/papers/2603.13424.md), grade C
 - [When Does LLM Orchestration Pay Off? A Controlled Evaluation of Accuracy, Cost, and Task Difficulty](../../sources/papers/2608.00685.md), grade B
+- [Lost Between Agents: How Do Task Instructions Drift Across LLM Agents?](../../sources/papers/2612.21020.md), grade B
+- [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md), grade B
+- [Can Misalignment Spiral out of Control in AI Agent Teams?](../../sources/papers/2612.31309.md), grade B

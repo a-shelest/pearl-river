@@ -26,7 +26,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
 | gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
 | gap:unchecked-registry-sources | 4 | Most rows in sources/registry.md were never checked. The source check of 2026-12-28 did three | 2026-12-27 |
-| industry:software | 4 | Software: real uses of agents with a measurable result. Folder: industries/software/ | 2026-12-27 |
 | question:apis-over-a-database | 4 | APIs over a database: when is agent search through MCP the better choice? | 2026-12-27 |
 | question:documents-written-for-people | 4 | Documents written for people: which format works best for agents, and can people still use it? | 2026-12-27 |
 | question:kubernetes | 4 | Kubernetes: when is it worth its complexity, and when are plain containers or managed services better? | 2026-12-27 |
@@ -34,10 +33,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | question:project-managers | 4 | Project managers: how much coordination can agents do safely? | 2026-12-27 |
 | question:sprints | 4 | Sprints: do agents need them, and what is the least project management that works? | 2026-12-27 |
 | gap:agent-monitoring-tools | 4 | Operations page does not compare tools that record and watch agent runs | 2026-12-28 |
-| gap:browser-and-desktop-control | 4 | Tools page does not cover agents that control browsers and desktops | 2026-12-28 |
 | gap:company-pages-depth | 4 | Company pages lack case studies measured by outsiders, and Meta has pointers only | 2026-12-28 |
 | gap:industry-real-use | 4 | Industry pages for finance, legal, manufacturing, public sector, energy, telecoms and retail lack an independent measurement of agents in real use | 2026-12-28 |
-| gap:oversight-law | 4 | Human oversight page does not cover what laws such as the EU AI Act ask for | 2026-12-28 |
 | gap:projects-in-depth | 4 | Notes on the named projects rest on their front pages. Read documentation and independent tests of the default choices first: LangGraph, OpenCode, Cline, Stagehand, Dify, n8n | 2026-12-28 |
-| gap:safety-beyond-injection | 4 | Safety page covers hidden instructions only. Missing: poisoned tools and skills, isolation, permissions in practice, agents acting against their owner, attacks across agents. Start with arXiv 2603.18063 and 2612.06023 | 2026-12-28 |
 | gap:visual-builders-and-cloud-platforms | 4 | Frameworks page does not compare visual builders (Dify, n8n, Langflow) or the agent platforms of AWS, Microsoft, Google and Alibaba | 2026-12-28 |

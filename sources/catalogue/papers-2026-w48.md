@@ -256,7 +256,7 @@
 | arxiv:2611.40007 | PhysDesignBench: Can AI Agents Perform Real-World Physics Engineering Design? | 2026-11-29 | https://arxiv.org/abs/2611.40007 | evaluation | medium | catalogued |
 | arxiv:2611.40028 | Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries | 2026-11-29 | https://arxiv.org/abs/2611.40028 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.40063 | Abliterated, but Better? Paired Evaluations of Cybersecurity Agents | 2026-11-29 | https://arxiv.org/abs/2611.40063 | evaluation, safety-and-security | medium | catalogued |
-| arxiv:2611.40089 | Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents | 2026-11-29 | https://arxiv.org/abs/2611.40089 | agentic-software-development | medium | catalogued |
+| arxiv:2611.40089 | Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents | 2026-11-29 | https://arxiv.org/abs/2611.40089 | human-oversight, agentic-software-development | high | noted |
 | arxiv:2611.40109 | HGC: Preserving Organizational Control When Switching AI Agent Providers | 2026-11-29 | https://arxiv.org/abs/2611.40109 | operations-and-cost | medium | catalogued |
 | arxiv:2611.40115 | ViRA: Agentic Recovery for Robust Video Understanding under Corruption | 2026-11-29 | https://arxiv.org/abs/2611.40115 |  | low | skipped |
 | arxiv:2612.32107 | Evolutionary scientific discovery with Decentralized Belief Agentic Network | 2026-11-29 | https://arxiv.org/abs/2612.32107 | industry-scientific-research, models-for-agents | low | catalogued |
