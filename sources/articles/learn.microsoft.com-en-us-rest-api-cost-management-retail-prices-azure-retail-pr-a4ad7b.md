@@ -14,6 +14,8 @@ A free public service answers any question on Azure list prices, without signing
 
 More prices in US East: Blob Storage 0.0208 dollars for each gigabyte a month, data sent to the internet free up to 100 gigabytes a month and then 0.087 for each gigabyte, a NAT gateway 0.045 an hour plus 0.045 for each gigabyte. In Service Bus, one million operations cost 0.05 dollars in the basic plan.
 
+For monitoring in US East, the first 5 gigabytes of full logs a month are free, then 2.30 dollars for each gigabyte. Basic logs cost 0.50 and auxiliary logs 0.05. Ten measures in alarms are free, then 0.10 for each a month.
+
 ## What we conclude
 
 Let an agent ask this service for Azure prices, so that it does not guess.

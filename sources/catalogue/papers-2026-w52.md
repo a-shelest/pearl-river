@@ -412,7 +412,7 @@
 | arxiv:2612.41096 | The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding | 2026-12-24 | https://arxiv.org/abs/2612.41096 | human-oversight, agentic-software-development | high | noted |
 | arxiv:2612.41181 | When Should Robot-Use Agents Forget? | 2026-12-24 | https://arxiv.org/abs/2612.41181 | memory | low | catalogued |
 | arxiv:2612.41207 | Evolving Agent Expertise from Conversational Feedback | 2026-12-24 | https://arxiv.org/abs/2612.41207 | memory, human-oversight | low | catalogued |
-| arxiv:2612.41217 | What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41217 | safety-and-security |  | catalogued |
+| arxiv:2612.41217 | What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41217 | safety-and-security, practice | high | noted |
 | arxiv:2612.41273 | Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections | 2026-12-24 | https://arxiv.org/abs/2612.41273 |  |  | skipped |
 | arxiv:2612.41276 | Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | 2026-12-24 | https://arxiv.org/abs/2612.41276 | human-oversight, safety-and-security | high | noted |
 | arxiv:2612.41280 | Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era | 2026-12-24 | https://arxiv.org/abs/2612.41280 | safety-and-security | medium | catalogued |

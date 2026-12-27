@@ -311,6 +311,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code](2607.09902.md) | 2026-07-10 | B | agentic-software-development, human-oversight |
 | [Robo-Reporters: Evaluating Autonomous AI Agents as Algorithmic Gatekeepers in Computational Journalism](2607.10736.md) | 2026-07-12 | B | industry-media-and-marketing, multi-agent-systems, frameworks-and-platforms |
 | [Beyond Test Presence: Assessing the Quality and Robustness of Agent-Generated Tests in Open-Source Projects](2607.12068.md) | 2026-07-13 | B | agentic-software-development, evaluation |
+| [Trust but Verify? Uncovering the Security Debt of Autonomous Coding Agents](2607.12428.md) | 2026-07-14 | B | safety-and-security, practice |
 | [Evidence-Grounded AI for Musculoskeletal Care](2607.12527.md) | 2026-07-14 | C | operations-and-cost, industry-health-and-life-sciences |
 | [Self-Improving AI Coding Agents Through Accumulated Behavioral Rules: A Closed-Loop Framework](2607.13091.md) | 2026-07-13 | B | practice, agentic-software-development, memory |
 | [Generative Compilation: On-the-Fly Compiler Feedback as AI Generates Code](2607.13921.md) | 2026-07-15 | B | practice |
@@ -657,6 +658,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](2612.40629.md) | 2026-12-24 | B | memory, safety-and-security |
 | [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](2612.40791.md) | 2026-12-24 | B | industry-scientific-research |
 | [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](2612.41096.md) | 2026-12-24 | B | human-oversight, agentic-software-development |
+| [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](2612.41217.md) | 2026-12-24 | B | safety-and-security, practice |
 | [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](2612.41276.md) | 2026-12-24 | B | human-oversight, safety-and-security |
 | [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](2612.41406.md) | 2026-12-24 | C | memory, agentic-software-development |
 | [Evidence-Driven Reasoning for Industrial Maintenance Using Heterogeneous Data](aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md) | unknown | C | retrieval-and-rag, industry-manufacturing |

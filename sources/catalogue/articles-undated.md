@@ -9,7 +9,9 @@
 | web:alibabacloud.com/help/en/oss/user-guide/overview-53 | Alibaba Cloud OSS storage classes |  | https://www.alibabacloud.com/help/en/oss/user-guide/overview-53 | practice | high | noted |
 | web:artificialintelligenceact.eu/article/14 | EU AI Act, Article 14: Human oversight |  | https://artificialintelligenceact.eu/article/14/ | human-oversight | high | noted |
 | web:aws.amazon.com/bedrock/agentcore/pricing | Amazon Bedrock AgentCore pricing |  | https://aws.amazon.com/bedrock/agentcore/pricing/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
+| web:aws.amazon.com/cloudwatch/pricing | Amazon CloudWatch Pricing |  | https://aws.amazon.com/cloudwatch/pricing/ | practice, cloud | high | noted |
 | web:aws.amazon.com/fargate/pricing | AWS Fargate pricing |  | https://aws.amazon.com/fargate/pricing/ | practice | high | noted |
+| web:aws.amazon.com/lambda/pricing | AWS Lambda Pricing |  | https://aws.amazon.com/lambda/pricing/ | practice, cloud | high | noted |
 | web:aws.amazon.com/rds/postgresql/pricing | Amazon RDS for PostgreSQL pricing |  | https://aws.amazon.com/rds/postgresql/pricing/ | practice | high | noted |
 | web:aws.amazon.com/s3/pricing | Amazon S3 pricing |  | https://aws.amazon.com/s3/pricing/ | practice, operations-and-cost | high | noted |
 | web:aws.amazon.com/sqs/pricing | Amazon SQS pricing |  | https://aws.amazon.com/sqs/pricing/ | practice, operations-and-cost | high | noted |
@@ -17,10 +19,12 @@
 | web:azure.microsoft.com/en-us/pricing/details/container-apps | Azure Container Apps pricing |  | https://azure.microsoft.com/en-us/pricing/details/container-apps/ | practice | high | noted |
 | web:azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services | Azure DevOps Services pricing |  | https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/ | practice, operations-and-cost | high | noted |
 | web:azure.microsoft.com/en-us/pricing/details/foundry-agent-service | Foundry Agent Service pricing |  | https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
+| web:cloud.google.com/products/observability/pricing | Google Cloud Observability pricing |  | https://cloud.google.com/products/observability/pricing | practice, cloud | high | noted |
 | web:cloud.google.com/pubsub/pricing | Google Pub/Sub pricing |  | https://cloud.google.com/pubsub/pricing | practice, operations-and-cost | high | noted |
 | web:cloud.google.com/run/pricing | Cloud Run pricing |  | https://cloud.google.com/run/pricing | practice | high | noted |
 | web:cloud.google.com/sql/pricing | Cloud SQL pricing |  | https://cloud.google.com/sql/pricing | practice | high | noted |
 | web:cloud.google.com/storage/pricing | Google Cloud Storage pricing |  | https://cloud.google.com/storage/pricing | practice, operations-and-cost | high | noted |
+| web:dev.to/gitguardian/the-state-of-secrets-sprawl-2026-ai-service-leaks-surge-81-and-29m-secrets-hit-public-github-2bgj | The State of Secrets Sprawl 2026: AI-Service Leaks Surge 81% and 29M Secrets Hit Public GitHub |  | https://dev.to/gitguardian/the-state-of-secrets-sprawl-2026-ai-service-leaks-surge-81-and-29m-secrets-hit-public-github-2bgj | safety-and-security, practice | high | noted |
 | web:digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | European Commission: AI Act |  | https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | human-oversight | high | noted |
 | web:docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | What is Amazon Bedrock AgentCore? |  | https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
 | web:docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | AWS Fargate or AWS Lambda? |  | https://docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | practice | high | noted |

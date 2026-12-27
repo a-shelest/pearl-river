@@ -38,7 +38,7 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w51](articles-2026-w51.md) | 6 |
 | [articles-2026-w52](articles-2026-w52.md) | 7 |
 | [articles-2026-w53](articles-2026-w53.md) | 6 |
-| [articles-undated](articles-undated.md) | 60 |
+| [articles-undated](articles-undated.md) | 64 |
 | [papers-2009-w32](papers-2009-w32.md) | 1 |
 | [papers-2015-w19](papers-2015-w19.md) | 1 |
 | [papers-2016-w20](papers-2016-w20.md) | 1 |
@@ -202,7 +202,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w26](papers-2026-w26.md) | 14 |
 | [papers-2026-w27](papers-2026-w27.md) | 15 |
 | [papers-2026-w28](papers-2026-w28.md) | 20 |
-| [papers-2026-w29](papers-2026-w29.md) | 9 |
+| [papers-2026-w29](papers-2026-w29.md) | 10 |
 | [papers-2026-w30](papers-2026-w30.md) | 11 |
 | [papers-2026-w31](papers-2026-w31.md) | 22 |
 | [papers-2026-w32](papers-2026-w32.md) | 16 |

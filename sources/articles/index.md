@@ -25,8 +25,10 @@ Built by `scripts/run.py`. Do not edit.
 | [EU AI Act, Article 14: Human oversight](artificialintelligenceact.eu-article-14-67257f.md) | unknown | C | human-oversight |
 | [Amazon Bedrock AgentCore pricing](aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Zuora closes the agent optimization loop](aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md) | 2026-12-28 | C | models-for-agents, evaluation |
+| [Amazon CloudWatch Pricing](aws.amazon.com-cloudwatch-pricing-6be871.md) | unknown | C | practice, cloud |
 | [Amazon EKS pricing](aws.amazon.com-eks-pricing-6e3ed1.md) | 2026-12-28 | C | practice, operations-and-cost |
 | [AWS Fargate pricing](aws.amazon.com-fargate-pricing-bffc83.md) | unknown | C | practice |
+| [AWS Lambda Pricing](aws.amazon.com-lambda-pricing-975893.md) | unknown | C | practice, cloud |
 | [Amazon RDS for PostgreSQL pricing](aws.amazon.com-rds-postgresql-pricing-1cec69.md) | unknown | C | practice |
 | [Amazon S3 pricing](aws.amazon.com-s3-pricing-4b25ec.md) | unknown | C | practice, operations-and-cost |
 | [Amazon SQS pricing](aws.amazon.com-sqs-pricing-bff041.md) | unknown | C | practice, operations-and-cost |
@@ -38,12 +40,14 @@ Built by `scripts/run.py`. Do not edit.
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
 | [In-house tech expands at C.H. Robinson, with growing system of AI agents and growing shipper impact](chrobinson.com-en-us-about-us-newsroom-news-2026-lean-ai-growing-shipper-impact-80a5ba.md) | 2026-03-01 | C | industry-logistics |
 | [Google Kubernetes Engine pricing](cloud.google.com-kubernetes-engine-pricing-54cbdf.md) | 2026-12-28 | C | practice, operations-and-cost |
+| [Google Cloud Observability pricing](cloud.google.com-products-observability-pricing-290200.md) | unknown | C | practice, cloud |
 | [Google Pub/Sub pricing](cloud.google.com-pubsub-pricing-a023cb.md) | unknown | C | practice, operations-and-cost |
 | [Cloud Run pricing](cloud.google.com-run-pricing-1e0413.md) | unknown | C | practice |
 | [Cloud SQL pricing](cloud.google.com-sql-pricing-f4576b.md) | unknown | C | practice |
 | [Google Cloud Storage pricing](cloud.google.com-storage-pricing-e48160.md) | unknown | C | practice, operations-and-cost |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
 | [DeepSWE leaderboard](deepswe.datacurve.ai-38e36a.md) | 2026-09-22 | B | models-for-agents, operations-and-cost, evaluation |
+| [The State of Secrets Sprawl 2026: AI-Service Leaks Surge 81% and 29M Secrets Hit Public GitHub](dev.to-gitguardian-the-state-of-secrets-sprawl-2026-ai-service-leaks-surge-81-an-eb7d66.md) | unknown | C | safety-and-security, practice |
 | [Engineering Durable AI Agents for Production](devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md) | 2026-12-01 | C | workflows-and-orchestration, frameworks-and-platforms |
 | [Evaluating sandbox agents with Harbor on Gemini platform](developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md) | 2026-12-16 | C | evaluation |
 | [European Commission: AI Act](digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md) | unknown | C | human-oversight |

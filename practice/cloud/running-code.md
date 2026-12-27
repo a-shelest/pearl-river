@@ -5,7 +5,7 @@ applies_to: "New services on AWS, Azure, Google Cloud or Alibaba Cloud. Based on
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 7
 disagreement: "Two AWS pages give different limits for how long a function may run. See What is known"
 ---
 # Running code
@@ -21,6 +21,7 @@ Confidence is low, because the comparison rests on the suppliers' own guides. Pr
 ## What is known
 
 - Functions suit events, uneven load and work that mostly waits. Containers suit steady services and long tasks. ([Fargate or Lambda](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-fargate-or-lambda-fargate-or-lambda.h-646ed9.md))
+- By our sums from list prices, a small container on Fargate is cheaper than a Lambda function of about the same size once the function is busy for more than about 41% of the time. ([Lambda prices](../../sources/articles/aws.amazon.com-lambda-pricing-975893.md))
 - A Lambda function can now run for 30 minutes. Older advice says 15, and one AWS guide still does. ([Lambda limits](../../sources/articles/docs.aws.amazon.com-lambda-latest-dg-gettingstarted-limits.html-c939a6.md), [Fargate or Lambda](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-fargate-or-lambda-fargate-or-lambda.h-646ed9.md))
 - Lambda can also run a workflow for up to a year by saving its progress between steps. ([Fargate or Lambda](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-fargate-or-lambda-fargate-or-lambda.h-646ed9.md))
 - New Azure Functions belong on the Flex Consumption plan. The old Consumption plan is a legacy. ([Azure Functions](../../sources/articles/learn.microsoft.com-en-us-azure-azure-functions-functions-scale-e7a3dd.md))
@@ -56,7 +57,6 @@ Nothing yet.
 
 ## Open questions
 
-- At what steady load does a container become cheaper than functions? The [price page](prices.md) covers only containers.
 - Which of the services for untrusted code suits code written by agents?
 
 ## Where to look next
@@ -73,3 +73,4 @@ Nothing yet.
 - [Choose an Azure compute service](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-compute-de-47cbeb.md), grade C
 - [What is Cloud Run](../../sources/articles/docs.cloud.google.com-run-docs-overview-what-is-cloud-run-5ad0cf.md), grade C
 - [What is Function Compute](../../sources/articles/alibabacloud.com-help-en-functioncompute-fc-product-overview-what-is-function-co-785975.md), grade C
+- [AWS Lambda Pricing](../../sources/articles/aws.amazon.com-lambda-pricing-975893.md), grade C
