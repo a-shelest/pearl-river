@@ -233,6 +233,17 @@ class Run(unittest.TestCase):
         self.assertIn("## Pages changed\n\n- topics/new.md\n", text)
         self.assertIn("All checks passed.", text)
 
+    def test_run_file_leaves_out_what_others_changed_meanwhile(self):
+        name = self.start(self.one)
+        git(self.alexy, "pull", "-q")
+        commit(self.alexy, "tasks/news.md", "Alexy's change\n")
+        git(self.alexy, "push", "-q")
+        self.page(self.one, "topics/first.md", PAGE.format("First"))
+        self.call(self.one, "save", "-m", "Add a page")
+        self.page(self.one, "topics/last.md", PAGE.format("Last"))
+        self.assertEqual(self.call(self.one, "finish"), 0, self.output)
+        self.assertIn("## Pages changed\n\n- topics/first.md\n- topics/last.md\n\n", self.on_main(f"ledger/runs/{name}.md"))
+
     def test_unexpected_error_has_its_own_code(self):
         self.start(self.one)
         with mock.patch.object(run, "load_catalogue", side_effect=KeyError("x")), \

@@ -224,8 +224,12 @@ class Runner:
         """Rebuild the indexes. Returns the pages this run changed, and every problem in the knowledge base."""
         build_indexes(self.root)
         run_git(self.root, "add", "-A")
-        listed = run_git(self.root, "diff", "--cached", "--name-only", "-z", self.state["base"]).split("\0")
-        changed = [name for name in listed if name]
+        # Only this run's own commits count, because other people may change main meanwhile.
+        state = self.state
+        saved = run_git(self.root, "log", "--format=", "--name-only", "-z", "--no-renames", "--fixed-strings",
+                        f"--grep=Run: {state['run']}", f"{state['base']}..HEAD")
+        unsaved = run_git(self.root, "diff", "--cached", "--name-only", "--no-renames", "-z", "HEAD")
+        changed = sorted({name.strip() for name in f"{saved}\0{unsaved}".split("\0") if name.strip()})
         problems = final_checks(self.root, {*map(Path, changed), *pages(self.root)})
         built = ("index.md", "coverage.md")
         return [name for name in changed if Path(name).name not in built and not name.startswith("ledger/")], problems
