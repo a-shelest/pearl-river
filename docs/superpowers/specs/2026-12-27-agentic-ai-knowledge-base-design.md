@@ -219,6 +219,9 @@ This is its own scheduled task. It runs every day from the first snapshot day, a
 2. Otherwise it checks each candidate sample against the test below and records a verdict for each point, with links.
 3. If a candidate fails, the missing pieces go to the queue, so the next gap research works on them.
 4. If a candidate passes, the run writes its design in `factory/samples/`: what it sets up, the choices and their evidence, and how success is measured.
+5. It then asks Alexy to validate the design. Nothing is built until a human has validated it, and this applies to every sample. The request says what will be built, why, and what to look at.
+
+A design is marked waiting, validated or rejected, with the date and who decided. A run never marks its own design as validated. While a design waits, the check carries on with other candidates and does not ask again daily. The weekly run lists designs still waiting **(call)**. A rejected design goes back to the queue with the reason.
 
 There is enough data when all five are true **(call)**:
 
