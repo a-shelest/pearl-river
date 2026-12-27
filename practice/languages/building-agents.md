@@ -5,7 +5,7 @@ applies_to: "Software that is itself an agent, or that calls one"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 5
+independent_sources: 6
 disagreement: "None found"
 ---
 # Language for building agents
@@ -16,7 +16,7 @@ Which language to write an agent in.
 
 Python, unless your product already lives in another language. It has the most libraries for agents, and models write it with the fewest tokens. TypeScript is just as sound a choice for agents inside a web product. For C#, Java, Kotlin and Go there are now official libraries, so there is no need to change language for the sake of an agent.
 
-Confidence is low. It rests on which libraries exist, not on a comparison of finished agents.
+Confidence is low. It rests on which libraries exist and on one agent that was moved from Rust to Python without losing results.
 
 ## What is known
 
@@ -24,6 +24,7 @@ Confidence is low. It rests on which libraries exist, not on a comparison of fin
 - Microsoft's supports C# and Python, with Go in preview. ([agent-framework](../../sources/repos/microsoft--agent-framework.md))
 - AWS's library Strands exists for Python, TypeScript and Rust. ([Strands](../../sources/articles/strandsagents.com-457960.md))
 - On simple tasks, ten libraries gave about the same success with the same model. So the library matters less than the model, and neither is a reason to change language. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- A copy of the agent Codex in Python did about as well as the original in Rust on two public tests, with far less code. An agent mostly waits for the model, so a fast language brings little. ([an agent moved from Rust to Python](../../sources/papers/2604.11518.md))
 - Models pick Python mostly from habit. In one test they used it in 35.3% of projects where it fits badly, and recommended it in 10.7%. So name the language yourself. ([language habits](../../sources/papers/2608.06041.md))
 
 ## Approaches compared
@@ -50,7 +51,7 @@ Starting point: **Python**.
 
 ## Practical examples
 
-Nothing yet.
+- The coding agent Codex, written in Rust, was moved to Python by a model. The copy did about as well. ([an agent moved from Rust to Python](../../sources/papers/2604.11518.md))
 
 ## Open questions
 
@@ -69,3 +70,4 @@ Nothing yet.
 - [Strands Agents](../../sources/articles/strandsagents.com-457960.md), grade C
 - [An Empirical Comparison of Agentic AI Frameworks Across Six Language Models](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md), grade B
 - [LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs](../../sources/papers/2608.06041.md), grade B
+- [From Translation to Superset: Benchmark-Driven Evolution of a Production AI Agent from Rust to Python](../../sources/papers/2604.11518.md), grade B

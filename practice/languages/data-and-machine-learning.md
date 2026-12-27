@@ -5,7 +5,7 @@ applies_to: "Analysis, data pipelines and training of models"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 9
 disagreement: "None found"
 ---
 # Language for data and machine learning
@@ -21,6 +21,7 @@ The advice on libraries is general knowledge. No study was read that compares la
 ## What is known
 
 - Python costs the fewest tokens for small problems with most models. ([languages and tokens](../../sources/papers/2607.22807.md))
+- Programs by models reached at best about 62% of the speed of those by experts. They came closer in Python than in Java, C++ and Go. ([speed of written code by language](../../sources/papers/2505.13004.md))
 - SQL is used by 58.4% and Python by 58.0% of people in a large survey. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
 - Agents that wrote whole pieces of analysis made at least one silent mistake in method in 49.9% of them. The code ran, and the score looked good. ([silent failures](../../sources/papers/2610.14115.md))
 - Once the request is clear, the best models write pandas, Polars, Ibis and PySpark equally well. Vague answers to their questions can make the result worse. ([agents that work with tables](../../sources/papers/2612.04701.md))
@@ -73,3 +74,4 @@ Starting point: **Python and SQL**.
 - [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](../../sources/papers/2611.36888.md), grade B
 - [Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate](../../sources/papers/2612.33732.md), grade B
 - [Cost Trade-offs of Reasoning and Non-Reasoning Large Language Models in Text-to-SQL](../../sources/papers/2512.22364.md), grade B
+- [EffiBench-X: A Multi-Language Benchmark for Measuring Efficiency of LLM-Generated Code](../../sources/papers/2505.13004.md), grade B

@@ -5,7 +5,7 @@ applies_to: "Web services that agents mostly write. The evidence comes from smal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 11
+independent_sources: 13
 disagreement: "none found"
 ---
 # Language for a web API written by agents
@@ -19,6 +19,8 @@ Changed on 2026-12-28: before, TypeScript came first by judgement alone. Then te
 ## What is known
 
 - The same small problems cost GPT-5.5 about 1.3 times the tokens in Java, and 1.36 times in Rust, compared with Python. ([languages and tokens](../../sources/papers/2607.22807.md))
+- One agent wrote the same small program 20 times in each language. Python cost 0.38 dollars, JavaScript 0.39, Go and Java 0.50, Rust 0.54 and TypeScript 0.62, and nearly all runs passed. A strict type checker for Python raised the cost to 0.57. ([one program in 15 set-ups](../../sources/repos/mame--ai-coding-lang-bench.md))
+- In five languages the best methods got 31.0% of whole projects right, against more than 70% of single functions. ([functions, files and projects](../../sources/papers/2610.11618.md))
 - Small new projects by three agents of 2025 started on a clean machine in 89.2% of cases in Python, 61.9% in JavaScript and 44.0% in Java. The projects differed between the languages. ([does the project start?](../../sources/papers/2512.22387.md))
 - Agents built a working chess engine in each of 17 languages. The language still shaped the result, but the authors say that no ranking is possible. ([chess engines](../../sources/papers/2606.13763.md))
 - In a language that a model has seen little of, most failed attempts did not even compile. ([languages and tokens](../../sources/papers/2607.22807.md))
@@ -37,7 +39,7 @@ Changed on 2026-12-28: before, TypeScript came first by judgement alone. Then te
 | Python | Fewest tokens, best results in tests of repair | Types are optional, so more mistakes show up only when it runs, unless a type checker is part of the build |
 | TypeScript | Types catch mismatched data before it runs, and one language for server and browser. Close to Python with newer agents | Few projects in the tests |
 | Java | Types, mature tools for services, results close to the others | About a third more tokens in small exercises |
-| Go | Simple and quick to compile | Lowest results in two tests, perhaps because of harder projects |
+| Go | Simple and quick to compile. Every run of one small new program passed | Lowest results in two tests, perhaps because of harder projects |
 | C# | Types, mature tools for services | Not measured in the studies read |
 | Rust | Strictest checks, fast | About 7 to 57% more tokens, and fewer people who can review it |
 
@@ -82,3 +84,5 @@ Nothing yet.
 - [Type-Constrained Code Generation with Language Models](../../sources/papers/2504.09246.md), grade B
 - [SWE-Sharp-Bench: A Reproducible Benchmark for C# Software Engineering Tasks](../../sources/papers/2511.02352.md), grade B
 - [AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents](../../sources/papers/2512.22387.md), grade B
+- [Which Programming Language Is Best for AI Coding Agents?](../../sources/repos/mame--ai-coding-lang-bench.md), grade B
+- [PolyCodeEval: Benchmarking Multilingual Code Generation from Functions to Repositories](../../sources/papers/2610.11618.md), grade B

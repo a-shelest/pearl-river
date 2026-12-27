@@ -67,6 +67,7 @@ Built by `scripts/run.py`. Do not edit.
 | [SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents](2504.08703.md) | 2025-04-11 | B | evaluation, practice |
 | [Type-Constrained Code Generation with Language Models](2504.09246.md) | 2025-04-12 | B | agentic-software-development |
 | [A Survey of AI Agent Protocols](2504.16736.md) | 2025-04-23 | B | tools-and-protocols |
+| [EffiBench-X: A Multi-Language Benchmark for Measuring Efficiency of LLM-Generated Code](2505.13004.md) | 2025-05-19 | B | languages |
 | [Robin: A multi-agent system for automating scientific discovery](2505.13400.md) | 2025-05-19 | C | multi-agent-systems, reasoning-and-planning |
 | [Single-agent or Multi-agent Systems? Why Not Both?](2505.18286.md) | 2025-05-23 | B | multi-agent-systems, operations-and-cost |
 | [A Critical Evaluation of Defenses against Prompt Injection Attacks](2505.18333.md) | 2025-05-23 | B | safety-and-security, evaluation |
@@ -219,9 +220,11 @@ Built by `scripts/run.py`. Do not edit.
 | [From Industry Claims to Empirical Reality: An Empirical Study of Code Review Agents in Pull Requests](2604.03196.md) | 2026-04-03 | B | agentic-software-development, human-oversight |
 | [Spec Kit Agents: Context-Grounded Agentic Workflows](2604.05278.md) | 2026-04-07 | B | agentic-software-development, workflows-and-orchestration, practice |
 | [TelcoAgent-Bench: A Multilingual Benchmark for Telecom AI Agents](2604.06209.md) | 2026-03-16 | B | evaluation, industry-telecoms |
+| [Evaluating LLM-Based 0-to-1 Software Generation in End-to-End CLI Tool Scenarios](2604.06742.md) | 2026-04-08 | B | languages, evaluation |
 | [Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain](2604.08407.md) | 2026-04-09 | B | safety-and-security, operations-and-cost |
 | [Do AI Coding Agents Log Like Humans? An Empirical Study](2604.09409.md) | 2026-04-10 | B | agentic-software-development, practice |
 | [Do We Still Need GraphRAG? Benchmarking RAG and GraphRAG for Agentic Search Systems](2604.09666.md) | 2026-04-01 | B | retrieval-and-rag, knowledge-graphs |
+| [From Translation to Superset: Benchmark-Driven Evolution of a Production AI Agent from Rust to Python](2604.11518.md) | 2026-04-13 | B | languages, agentic-software-development |
 | [ORBIT: Guided Agentic Orchestration for Autonomous C-to-Rust Transpilation](2604.12048.md) | 2026-04-13 | B | practice, agentic-software-development |
 | [Cognitive Offloading in Agile Teams: How Artificial Intelligence Reshapes Risk Assessment and Planning Quality](2604.13814.md) | 2026-04-15 | B | practice, human-oversight |
 | [Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](2604.14228.md) | 2026-04-14 | B | frameworks-and-platforms, agentic-software-development, safety-and-security |
@@ -375,6 +378,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale](2610.07289.md) | 2026-10-05 | C | agentic-software-development, operations-and-cost, industry-software |
 | [The EPIC Framework for Spec-Driven Development](2610.07534.md) | 2026-10-06 | B | agentic-software-development, practice |
 | [Who Pays the Review Cost? Triage, Fairness, and Accountability in AI-authored Pull Requests](2610.11179.md) | 2026-10-08 | B | human-oversight, agentic-software-development, practice |
+| [PolyCodeEval: Benchmarking Multilingual Code Generation from Functions to Repositories](2610.11618.md) | 2026-10-08 | B | languages, evaluation |
 | [(When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection](2610.13668.md) | 2026-10-09 | B | agentic-software-development, human-oversight |
 | [The Silent Failures in Agentic Data Science](2610.14115.md) | 2026-10-09 | B | practice, evaluation |
 | [When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark](2610.16067.md) | 2026-10-12 | B | evaluation |
@@ -434,6 +438,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](2611.20455.md) | 2026-11-16 | B | retrieval-and-rag, agentic-software-development |
 | [Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code](2611.21501.md) | 2026-11-16 | B | industry-education, agentic-software-development |
 | [Right Reason, Wrong Advice: Evaluating Recourse in LLM Explanations of Denied Requests](2611.21545.md) | 2026-11-16 | B | industry-public-sector, industry-finance |
+| [Can Coding Agents Write and Transpile Unit Tests](2611.21797.md) | 2026-11-16 | B | practice, languages |
 | [Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines](2611.23251.md) | 2026-09-24 | B | practice, safety-and-security, human-oversight |
 | [When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review](2611.23283.md) | 2026-10-24 | B | multi-agent-systems, agentic-software-development |
 | [AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services](2611.23354.md) | 2026-11-17 | B | industry-legal |

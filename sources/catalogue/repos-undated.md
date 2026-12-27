@@ -25,6 +25,7 @@
 | github:langchain-ai/langchain | langchain-ai/langchain |  | https://github.com/langchain-ai/langchain | agent-frameworks | high | noted |
 | github:langchain-ai/langgraph | langchain-ai/langgraph |  | https://github.com/langchain-ai/langgraph | agent-frameworks, workflows-and-orchestration | high | noted |
 | github:langgenius/dify | langgenius/dify |  | https://github.com/langgenius/dify | visual-workflow-builders, retrieval-and-rag | high | noted |
+| github:mame/ai-coding-lang-bench | Which Programming Language Is Best for AI Coding Agents? |  | https://github.com/mame/ai-coding-lang-bench | languages, agentic-software-development | high | noted |
 | github:mem0ai/mem0 | mem0ai/mem0 |  | https://github.com/mem0ai/mem0 | memory-documents-and-retrieval, memory | high | noted |
 | github:microsoft/agent-framework | microsoft/agent-framework |  | https://github.com/microsoft/agent-framework | agent-frameworks | high | noted |
 | github:mintplex-labs/anything-llm | Mintplex-Labs/anything-llm |  | https://github.com/Mintplex-Labs/anything-llm | memory-documents-and-retrieval | high | noted |

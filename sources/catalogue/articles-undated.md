@@ -41,6 +41,7 @@
 | web:docs.stagehand.dev | Introducing Stagehand |  | https://docs.stagehand.dev/ | tools-and-protocols | high | noted |
 | web:dora.dev/capabilities/continuous-delivery | Continuous delivery |  | https://dora.dev/capabilities/continuous-delivery/ | practice | high | noted |
 | web:faros.ai/blog/ai-acceleration-whiplash-takeaways | Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash |  | https://faros.ai/blog/ai-acceleration-whiplash-takeaways | agentic-software-development, practice | high | noted |
+| web:huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 | State of Open Source on Hugging Face: Fall 2026 |  | https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 | companies, models-for-agents, operations-and-cost | high | noted |
 | web:huggingface.co/docs/smolagents/index | smolagents documentation |  | https://huggingface.co/docs/smolagents/index | frameworks-and-platforms | high | noted |
 | web:langchain.com/pricing | LangSmith plans and pricing |  | https://www.langchain.com/pricing | operations-and-cost | high | noted |
 | web:langchain.com/state-of-agent-engineering | 2027 State of Agent Engineering |  | https://www.langchain.com/state-of-agent-engineering | evaluation, safety-and-security, frameworks-and-platforms | high | noted |

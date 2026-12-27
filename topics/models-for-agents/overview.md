@@ -5,7 +5,7 @@ applies_to: "Choosing a model for an agent. The page does not rank named models,
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 19
 disagreement: "An independent test finds no gain from switching between models, and GitHub reports one for its own product. See What is known"
 ---
 # Models for agents
@@ -33,6 +33,7 @@ Start with one of the strongest models available and get the job working. The mo
 - New versions can break working code, as Anthropic says of its December 2026 models. Fix the version and test before you move. ([Claude release notes](../../sources/articles/platform.claude.com-docs-en-release-notes-overview-38b691.md))
 - Good skills lift small models most. The newest strong models gain little from them. ([skills lost in a library](../../sources/papers/2612.10543.md))
 - Fitting the instructions and tools to a small model closed the gap to a large one in 7 of 21 business cases. The best reached 89.7% of the result for 4% of the cost. ([small models with a fitted harness](../../sources/papers/2607.08938.md))
+- Open models came close in coding by autumn 2026. On one test with the same harness GLM-5.3 solved 69% for 3.99 dollars a task, Claude Fable 5 70% for 13.41, and the best model 74%. In scientific work the distance stayed large, 13 against 63%. The numbers were collected by a company that lives from open models. ([open models in autumn 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md))
 - Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
 - A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
 - Storing a local model in fewer bits saves energy per token, but can use up to 3.5 times as much per finished task. ([energy per task](../../sources/papers/2610.32417.md))
@@ -94,3 +95,4 @@ Nothing yet.
 - [Relay-Router: A Model Routing System for Real-World Agents](../../sources/papers/2612.10269.md), grade B
 - [General Agent Evaluation](../../sources/papers/2602.22953.md), grade B
 - [Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation](../../sources/papers/2607.08938.md), grade B
+- [State of Open Source on Hugging Face: Fall 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md), grade C

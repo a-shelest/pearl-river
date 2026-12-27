@@ -9,6 +9,7 @@
 | arxiv:2604.05278 | Spec Kit Agents: Context-Grounded Agentic Workflows | 2026-04-07 | https://arxiv.org/abs/2604.05278 | agentic-software-development, workflows-and-orchestration, practice | high | noted |
 | arxiv:2604.06279 | Plasma GraphRAG: Physics-Grounded Parameter Selection for Gyrokinetic Simulations | 2026-04-07 | https://arxiv.org/abs/2604.06279 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2604.06436 | The Defense Trilemma: Why Prompt Injection Defense Wrappers Fail? | 2026-04-07 | https://arxiv.org/abs/2604.06436 | safety-and-security | medium | catalogued |
+| arxiv:2604.06742 | Evaluating LLM-Based 0-to-1 Software Generation in End-to-End CLI Tool Scenarios | 2026-04-08 | https://arxiv.org/abs/2604.06742 | languages, evaluation | high | noted |
 | arxiv:2607.15280 | GraphDx: A Cost-Aware Knowledge-Enhanced Multi-Agent Framework for Sequential Diagnosis | 2026-04-08 | https://arxiv.org/abs/2607.15280 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2604.07798 | Lightweight LLM Agent Memory with Small Language Models | 2026-04-09 | https://arxiv.org/abs/2604.07798 | memory, models-for-agents | medium | catalogued |
 | arxiv:2604.08304 | A Survey of Secure Retrieval-Augmented Generation | 2026-04-09 | https://arxiv.org/abs/2604.08304 | retrieval-and-rag, safety-and-security, foundations | medium | catalogued |

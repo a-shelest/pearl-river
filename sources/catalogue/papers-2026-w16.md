@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2604.11465 | Scaffolding a Single Frozen Small Language Model in Three Roles at Inference Time | 2026-04-13 | https://arxiv.org/abs/2604.11465 | workflows-and-orchestration, operations-and-cost, models-for-agents | medium | catalogued |
+| arxiv:2604.11518 | From Translation to Superset: Benchmark-Driven Evolution of a Production AI Agent from Rust to Python | 2026-04-13 | https://arxiv.org/abs/2604.11518 | languages, agentic-software-development | high | noted |
 | arxiv:2604.12048 | ORBIT: Guided Agentic Orchestration for Autonomous C-to-Rust Transpilation | 2026-04-13 | https://arxiv.org/abs/2604.12048 | practice, agentic-software-development | high | noted |
 | web:doi.org/10.1145/3772318.3790850 | Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows | 2026-04-13 | https://doi.org/10.1145/3772318.3790850 | agentic-software-development, human-oversight | high | noted |
 | web:doi.org/10.1145/3793302.3793349 | Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects | 2026-04-13 | https://doi.org/10.1145/3793302.3793349 | agentic-software-development, practice | high | noted |

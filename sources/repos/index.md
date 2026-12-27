@@ -34,6 +34,7 @@ Built by `scripts/run.py`. Do not edit.
 | [langchain-ai/langgraph](langchain-ai--langgraph.md) | unknown | C | agent-frameworks, workflows-and-orchestration |
 | [langfuse/langfuse](langfuse--langfuse.md) | 2023-05-18 | C | operations-and-cost, evaluation |
 | [langgenius/dify](langgenius--dify.md) | unknown | C | visual-workflow-builders, retrieval-and-rag |
+| [Which Programming Language Is Best for AI Coding Agents?](mame--ai-coding-lang-bench.md) | unknown | B | languages, agentic-software-development |
 | [mem0ai/mem0](mem0ai--mem0.md) | unknown | C | memory-documents-and-retrieval, memory |
 | [microsoft/agent-framework](microsoft--agent-framework.md) | unknown | C | agent-frameworks |
 | [Mintplex-Labs/anything-llm](mintplex-labs--anything-llm.md) | unknown | C | memory-documents-and-retrieval |

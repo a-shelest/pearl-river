@@ -5,6 +5,9 @@ Built by `scripts/run.py`. Do not edit.
 | page | published | grade | topics |
 |---|---|---|---|
 | [A2A and MCP: Detailed Comparison](a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md) | unknown | C | tools-and-protocols, multi-agent-systems |
+| [Alibaba Cloud Brings Full-Stack AI Ecosystem to Global Customers for the Agentic Era](alibabacloud.com-blog-603186-3f597c.md) | 2026-05-27 | C | companies, cloud |
+| [How Does the Recently Open-Sourced Durable Harness Help with Always-On Agents?](alibabacloud.com-blog-603928-1131e2.md) | 2026-12-23 | C | companies, workflows-and-orchestration |
+| [Let an Agent Build Your Agent: It's That Simple with AgentCore](alibabacloud.com-blog-603932-a9f6cd.md) | 2026-12-24 | C | companies, cloud |
 | [Alibaba Cloud Function Compute pricing](alibabacloud.com-en-product-function-compute-pricing-939f8b.md) | unknown | C | practice |
 | [Container Service for Kubernetes product introduction](alibabacloud.com-help-en-ack-product-overview-product-introduction-7a4840.md) | 2026-12-28 | C | practice |
 | [What is Function Compute](alibabacloud.com-help-en-functioncompute-fc-product-overview-what-is-function-co-785975.md) | unknown | C | practice |
@@ -80,7 +83,9 @@ Built by `scripts/run.py`. Do not edit.
 | [UK Government Digital Service: AI coding assistant trial](gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md) | 2025-09-12 | B | industry-public-sector, agentic-software-development |
 | [UK Department for Work and Pensions: evaluation of its Microsoft 365 Copilot trial](gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md) | 2026-01-29 | B | industry-public-sector |
 | [Harvey: Initial Results on Legal Agent Benchmark](harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md) | 2026-05-26 | C | industry-legal, evaluation |
+| [State of Open Source on Hugging Face: Fall 2026](huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md) | unknown | C | companies, models-for-agents, operations-and-cost |
 | [Hugging Face: Security incident disclosure, July 2026](huggingface.co-blog-security-incident-july-2026-d0a05b.md) | 2026-07-16 | C | safety-and-security |
+| [State of Open Models: Summer 2026 Observations](huggingface.co-blog-state-of-open-models-summer-2026-92a6f3.md) | 2026-08-14 | C | companies, models-for-agents |
 | [smolagents documentation](huggingface.co-docs-smolagents-index-dc684c.md) | unknown | C | frameworks-and-platforms |
 | [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](langchain.com-blog-evaluation-of-agentic-products-powered-by-langsmith-at-expedi-5a874d.md) | 2026-12-11 | C | evaluation, operations-and-cost, industry-travel |
 | [How current models misbehave](langchain.com-blog-how-current-models-misbehave-b9d7d6.md) | 2026-12-23 | C | safety-and-security, models-for-agents, human-oversight |
