@@ -185,7 +185,9 @@ A failed check is fixed in the run, or recorded in the ledger and put at the top
 
 ## Factory readiness
 
-Each week the factory check lists combinations of software type, cloud and methodology. A combination is covered when its topics are "Answered" and there is at least one practical example with results. Until then `readiness.md` says there is not enough information yet, and the missing pieces go to the queue. Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. How samples are built belongs to the factory design.
+Each week the factory check lists combinations of software type, cloud and methodology. A combination is covered when its topics are "Answered" and there is at least one practical example with results. Until then `readiness.md` says there is not enough information yet, and the missing pieces go to the queue.
+
+Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. How samples are built belongs to the factory design.
 
 The first covered combination is the signal to publish a first factory snapshot under the separate factory design.
 
