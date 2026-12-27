@@ -14,7 +14,7 @@ Date: 2026-12-27. Alexy asked for the samples to be defined now. The list itself
 
 **Recorded for every build:** exact model and agent versions, prompts, tools, dependency versions, permissions, and limits on time and usage. Without these, nobody can repeat a result or explain why it changed.
 
-Results apply to the agent and model used. Three builds are enough to spot a clear difference, but not to prove a general rule. Repeating a sample with another vendor's agent is a separate test.
+Results apply to the agent and model used. Three builds are enough to spot a clear difference, but not to prove a general rule. Conclusions apply only to this kind of application. A language that suits a task tracker may not suit a data pipeline. When a conclusion matters for another kind of software, the system proposes a different reference application. Repeating a sample with another vendor's agent is a separate test.
 
 ## The list, in order
 

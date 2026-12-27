@@ -120,7 +120,11 @@ Alexy's framing: this is a self-learning system. It learns about agentic AI, and
 
 Each approved change records what it should improve. A later review checks whether it did, and proposes undoing it if not.
 
-The test questions are partly replaced each month. Otherwise the system would learn to answer the test instead of learning the field.
+The weekly test uses three sets of questions **(review)**:
+
+- **Fixed:** the same every week, to show that knowledge is not lost.
+- **New:** replaced each month, to find gaps. Otherwise the system would learn the test instead of the field.
+- **Independent:** questions and expected answers written by Alexy, or by an agent that did not write the pages. These catch pages that agree with each other but are wrong.
 
 ### First hypotheses
 
@@ -289,7 +293,7 @@ It is done when the items found up to the cutoff are catalogued, every topic has
 
 ## Schedule (Brisbane time)
 
-**During the snapshot:** four bursts a day, six hours apart, starting around midnight, 6am, noon and 6pm. The gap lets each burst start with a fresh five-hour allowance. Each burst works through the queue until it reaches the limit or its own stop time of four and a half hours. Bursts stop when the snapshot is done. If the weekly limit is reached first, they resume after it resets. During the snapshot, the bursts replace the daily news and evening research. The daily sample check and the weekly question test run in the gaps between bursts.
+**During the snapshot:** four bursts a day, six hours apart, starting around midnight, 6am, noon and 6pm. The gap lets each burst start with a fresh five-hour allowance. Each burst works through the queue until it reaches the limit or its own stop time of four and a half hours. This is a plan, not a promise. The first burst runs alone and measures how much one allowance produces: items catalogued, notes, full reads and page updates. The rest of the snapshot schedule is set from that **(review)**. Bursts stop when the snapshot is done. If the weekly limit is reached first, they resume after it resets. During the snapshot, the bursts replace the daily news and evening research. The daily sample check and the weekly question test run in the gaps between bursts.
 
 **After the snapshot** (starting point, adjusted to measured usage) **(call)**:
 
@@ -346,6 +350,7 @@ Alexy agreed the principle. The details below are Claude's proposal.
 - **Busy.** A run that finds a valid lock waits up to ten minutes, then stops without writing. Its work is still in the queue for the next run.
 - **Interrupted runs.** Each push renews the lock. If a run dies, its lock expires after 30 minutes and the next run takes over.
 - **Safe retries.** Every item has a fixed id and file name, so doing it twice updates the same note and never makes a second one.
+- **Lost lock.** Before every push and every retry, the run checks that it still holds the lock. If another run has taken over, it stops writing to main and saves its work to its own branch **(review)**.
 - **Failed pushes.** The run pulls, reapplies its work and tries again, four times with growing waits. If that fails, it saves its work to a separate branch named after the run, and the next run brings it in.
 
 If a source cannot be reached, the run records it, moves on and tries again next time. After three failed runs the source is flagged for the monthly check **(review)**.
@@ -358,7 +363,7 @@ A ledger file records: start and end, items processed with links, pages changed,
 
 **Before every push, including the small ones (agreed):**
 
-- No secrets or personal details.
+- No secrets or personal details in any commit being pushed, including ones a later commit removed **(review)**.
 - Every new attachment has a recorded licence that allows it.
 - No protected file has changed (see Safety).
 
@@ -380,7 +385,7 @@ A failed final check is fixed in the run, or recorded in the ledger and put at t
 - Runs do not execute code from the repositories they study.
 - Runs do not change `AGENTS.md`, `tasks/`, `config.md`, `scripts/` or `.github/`. They record suggested improvements in the ledger for Alexy to approve.
 
-**How the protected files are enforced (agreed).** The push script refuses a push that changes them. A check on GitHub also looks at every push to main and reports any change to them. This detects a breach but cannot fully prevent one: GitHub can block pushes by file path only in private or internal repositories, and scheduled runs push under Alexy's own account. The weekly run lists every change to a protected file, so nothing changes quietly.
+**How the protected files are enforced (agreed).** The push script refuses a push that changes them. A check on GitHub also looks at every push to main and reports any change to them. This detects a breach but cannot fully prevent one: GitHub can block pushes by file path only in private or internal repositories, and scheduled runs push under Alexy's own account. The weekly run lists every change to a protected file, so nothing changes quietly. After the dry run and before large unattended runs, Alexy decides whether to add a stronger barrier. The options are in the implementation plan.
 
 ## Is it actually useful? **(call)**
 
@@ -421,17 +426,27 @@ This is its own scheduled task. It runs every day from the first snapshot day, a
 
 A design is marked waiting, validated or rejected, with the date and who decided. A run never marks its own design as validated. While a design waits, the check carries on with other candidates and does not ask again daily. The weekly run lists designs still waiting **(call)**. A rejected design goes back to the queue with the reason.
 
-There is enough data when all five are true **(call)**:
+There are two separate tests **(review)**. A sample is often built to settle a disagreement, so an open disagreement must not stop it.
 
-- Every choice the sample needs (process, language, tests, CI/CD, release, runtime, logging, monitoring) has a best choice backed by at least two independent sources, one of them strong.
-- No open disagreement between sources would change one of those choices.
+**Ready to experiment** decides whether a sample design is written:
+
+- At least two credible options are known, each backed by at least one source that is not its vendor.
+- The question is stated, with what each result would mean. Open disagreements are welcome.
+- Everything that is not being compared is fixed to a sensible default.
 - Every tool has trusted documentation or a template, with a licence that allows its use.
-- It can run on free GitHub Actions.
-- Building it would answer a stated question, with a clear pass or fail.
+- It is safe, measurable and can run on free GitHub Actions.
+
+**Ready to recommend** decides whether the factory may use a result as advice:
+
+- The options have been compared, in samples or by strong independent evidence.
+- At least two independent sources support the choice, one of them strong. A sample counts as one source.
+- Remaining disagreements are explained.
+- The result can be repeated from what was recorded.
+- The advice says which kind of application it applies to.
 
 ### How it fits with the weekly factory check
 
-The daily check asks "can we build a sample to test this?" and updates `readiness.md`. The weekly check reads those verdicts and the results of finished samples, and asks "can the factory recommend this to people?" The daily check never publishes a factory snapshot, and the weekly check does not repeat the daily work.
+The daily check applies "ready to experiment" and updates `readiness.md`. The weekly check reads those verdicts and the results of finished samples, and applies "ready to recommend". The daily check never publishes a factory snapshot, and the weekly check does not repeat the daily work.
 
 The first covered combination is the signal to publish a first factory snapshot under the separate factory design.
 
@@ -477,7 +492,7 @@ The first milestone is not a number of papers. It is a system that learns someth
 
 ## Dry run
 
-Before any burst starts, each scheduled task runs once in the cloud on two or three items. It passes when:
+Before any burst starts, the smallest complete learning loop runs in the cloud, and then each scheduled task runs once on two or three items. The loop registers five trusted sources, catalogues ten papers, reads three, writes two topic pages and one hypothesis, finds a gap, and answers five questions from what it stored **(review)**. The dry run passes when:
 
 - the run starts by itself in the cloud and reaches its sources;
 - its commits appear on main and Alexy can pull them to `D:\git\pearl-river`;
