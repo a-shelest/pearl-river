@@ -2,8 +2,18 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2611.21298 | Agent-Native by Design: A Programming Language for Agentic Applications | 2026-11-16 | https://arxiv.org/abs/2611.21298 |  |  | catalogued |
-| arxiv:2611.21501 | Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code | 2026-11-16 | https://arxiv.org/abs/2611.21501 |  |  | catalogued |
+| arxiv:2611.21298 | Agent-Native by Design: A Programming Language for Agentic Applications | 2026-11-16 | https://arxiv.org/abs/2611.21298 | agentic-software-development | medium | catalogued |
+| arxiv:2611.21501 | Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code | 2026-11-16 | https://arxiv.org/abs/2611.21501 | agentic-software-development | medium | catalogued |
+| arxiv:2611.21765 | AI Scientist Discovered Robust Quantum Control | 2026-11-16 | https://arxiv.org/abs/2611.21765 |  |  | catalogued |
 | arxiv:2611.22030 | What Does an Agent Need? Bundle-Aware Agent Resource Composition | 2026-11-17 | https://arxiv.org/abs/2611.22030 |  |  | catalogued |
-| arxiv:2611.24184 | VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions | 2026-11-18 | https://arxiv.org/abs/2611.24184 |  |  | catalogued |
-| arxiv:2611.28763 | Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub | 2026-11-21 | https://arxiv.org/abs/2611.28763 |  |  | catalogued |
+| arxiv:2611.22973 | VITAL: A Framework for Validating Agentic AI in Pharmaceutical Drug Development and Clinical Trial Operations | 2026-11-17 | https://arxiv.org/abs/2611.22973 | safety-and-security, frameworks-and-platforms | medium | catalogued |
+| arxiv:2611.22991 | RagHarnessDebugger: Jev-Guided Agentic RAG in Contract Inference Repair Auditing | 2026-11-17 | https://arxiv.org/abs/2611.22991 | retrieval-and-rag, workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2611.23700 | Auditable Clinical Support with Decision Agents | 2026-11-18 | https://arxiv.org/abs/2611.23700 | reasoning-and-planning | medium | catalogued |
+| arxiv:2611.24184 | VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions | 2026-11-18 | https://arxiv.org/abs/2611.24184 | evaluation | medium | catalogued |
+| arxiv:2611.24362 | PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents | 2026-11-18 | https://arxiv.org/abs/2611.24362 | safety-and-security | medium | catalogued |
+| arxiv:2611.26427 | MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management | 2026-11-19 | https://arxiv.org/abs/2611.26427 | memory, operations-and-cost | medium | catalogued |
+| arxiv:2611.26531 | Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models | 2026-11-19 | https://arxiv.org/abs/2611.26531 | operations-and-cost | medium | catalogued |
+| arxiv:2611.27895 | TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code? | 2026-11-20 | https://arxiv.org/abs/2611.27895 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2611.28763 | Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub | 2026-11-21 | https://arxiv.org/abs/2611.28763 | safety-and-security, agentic-software-development | medium | catalogued |
+| arxiv:2611.29268 | Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection | 2026-11-22 | https://arxiv.org/abs/2611.29268 | tools-and-protocols, evaluation, safety-and-security | medium | catalogued |
+| arxiv:2611.29822 | Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills | 2026-11-22 | https://arxiv.org/abs/2611.29822 | tools-and-protocols, agentic-software-development | medium | catalogued |

@@ -2,6 +2,18 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2606.04967 | From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents | 2026-06-03 | https://arxiv.org/abs/2606.04967 |  |  | catalogued |
+| arxiv:2606.01613 | TechRAG: Evidence-Gated Multimodal Agentic RAG for Technical Literature Reasoning | 2026-06-01 | https://arxiv.org/abs/2606.01613 | retrieval-and-rag, reasoning-and-planning, foundations | medium | catalogued |
+| arxiv:2606.03152 | Cost-Aware Optimization for Agentic Query Execution | 2026-06-02 | https://arxiv.org/abs/2606.03152 | operations-and-cost | medium | catalogued |
+| arxiv:2606.04220 | Dead Science Walking: Publication Bias and the AI Scientist Pipeline | 2026-06-02 | https://arxiv.org/abs/2606.04220 | workflows-and-orchestration | medium | catalogued |
+| arxiv:2606.04425 | What If Prompt Injection Never Left? Rethinking Agent Security through Cross-Session Stored Prompt Injection | 2026-06-03 | https://arxiv.org/abs/2606.04425 | safety-and-security | medium | catalogued |
+| arxiv:2606.04874 | Agent Planning Benchmark: A Diagnostic Framework for Planning Capabilities in LLM Agents | 2026-06-03 | https://arxiv.org/abs/2606.04874 | evaluation, reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
+| arxiv:2606.04967 | From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents | 2026-06-03 | https://arxiv.org/abs/2606.04967 | evaluation, agentic-software-development, foundations | medium | catalogued |
+| arxiv:2606.05339 | A Taxonomy of Runtime Faults in Model Context Protocol Servers | 2026-06-03 | https://arxiv.org/abs/2606.05339 | tools-and-protocols, operations-and-cost, foundations | medium | catalogued |
+| arxiv:2606.05391 | Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents | 2026-06-03 | https://arxiv.org/abs/2606.05391 | human-oversight, agentic-software-development | medium | catalogued |
 | arxiv:2606.05670 | Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows | 2026-06-04 | https://arxiv.org/abs/2606.05670 | foundations, multi-agent-systems | medium | catalogued |
-| arxiv:2609.04208 | AI Writes Code, Humans Pay the Debt. An Empirical Study on the Sustainability and Evolution of Agent-Generated Code | 2026-06-06 | https://arxiv.org/abs/2609.04208 |  |  | catalogued |
+| arxiv:2606.05872 | Entropy-Based Observability for AI Agent Behavior | 2026-06-04 | https://arxiv.org/abs/2606.05872 | operations-and-cost | medium | catalogued |
+| arxiv:2606.06036 | Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents | 2026-06-04 | https://arxiv.org/abs/2606.06036 | memory, retrieval-and-rag | medium | catalogued |
+| arxiv:2606.06976 | Exploring Agentic Tool-Calling Decisions via Uncertainty-Aligned Reinforcement Learning | 2026-06-05 | https://arxiv.org/abs/2606.06976 | tools-and-protocols, reasoning-and-planning, models-for-agents | medium | catalogued |
+| arxiv:2606.07697 | TianJi-Environ: An Autonomous AI Scientist for Atmospheric Environmental Research | 2026-06-05 | https://arxiv.org/abs/2606.07697 |  |  | catalogued |
+| arxiv:2606.07999 | Efficient Skill Grounding via Code Refactoring with Small Language Models | 2026-06-06 | https://arxiv.org/abs/2606.07999 | tools-and-protocols, operations-and-cost, models-for-agents | medium | catalogued |
+| arxiv:2609.04208 | AI Writes Code, Humans Pay the Debt. An Empirical Study on the Sustainability and Evolution of Agent-Generated Code | 2026-06-06 | https://arxiv.org/abs/2609.04208 | human-oversight, agentic-software-development | medium | catalogued |

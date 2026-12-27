@@ -1,0 +1,6 @@
+# Catalogue: papers-2024-w09
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2402.17270 | Multi-Agent, Human-Agent and Beyond: A Survey on Cooperation in Social Dilemmas | 2024-02-27 | https://arxiv.org/abs/2402.17270 | multi-agent-systems, human-oversight, foundations | medium | catalogued |
+| arxiv:2402.19473 | Retrieval-Augmented Generation for AI-Generated Content: A Survey | 2024-02-29 | https://arxiv.org/abs/2402.19473 | retrieval-and-rag, foundations | medium | catalogued |

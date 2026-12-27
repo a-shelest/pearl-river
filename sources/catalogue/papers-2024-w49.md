@@ -1,0 +1,5 @@
+# Catalogue: papers-2024-w49
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2412.06078 | Mixture-of-PageRanks: Replacing Long-Context with Real-Time, Sparse GraphRAG | 2024-12-08 | https://arxiv.org/abs/2412.06078 | retrieval-and-rag, knowledge-graphs | medium | catalogued |

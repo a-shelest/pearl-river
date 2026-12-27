@@ -1,0 +1,8 @@
+# Catalogue: papers-2025-w20
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2505.09970 | Pre-Act: Multi-Step Planning and Reasoning Improves Acting in LLM Agents | 2025-05-15 | https://arxiv.org/abs/2505.09970 | reasoning-and-planning | medium | catalogued |
+| arxiv:2505.10936 | Cochain: Balancing Insufficient and Excessive Collaboration in LLM Agent Workflows | 2025-05-16 | https://arxiv.org/abs/2505.10936 | workflows-and-orchestration | medium | catalogued |
+| arxiv:2505.11154 | MPMA: Preference Manipulation Attack Against Model Context Protocol | 2025-05-16 | https://arxiv.org/abs/2505.11154 |  |  | skipped |
+| arxiv:2505.11717 | WebInject: Prompt Injection Attack to Web Agents | 2025-05-16 | https://arxiv.org/abs/2505.11717 | tools-and-protocols, safety-and-security | medium | catalogued |

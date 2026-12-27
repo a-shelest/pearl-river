@@ -1,0 +1,9 @@
+# Catalogue: papers-2025-w12
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2503.13415 | A Comprehensive Survey on Multi-Agent Cooperative Decision-Making: Scenarios, Approaches, Challenges and Perspectives | 2025-03-17 | https://arxiv.org/abs/2503.13415 | multi-agent-systems, reasoning-and-planning, foundations | medium | catalogued |
+| arxiv:2503.13657 | Why Do Multi-Agent LLM Systems Fail? | 2025-03-17 | https://arxiv.org/abs/2503.13657 | multi-agent-systems | medium | catalogued |
+| arxiv:2503.13804 | Empowering GraphRAG with Knowledge Filtering and Integration | 2025-03-18 | https://arxiv.org/abs/2503.13804 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2503.16416 | Survey on Evaluation of LLM-based Agents | 2025-03-20 | https://arxiv.org/abs/2503.16416 | evaluation, foundations | medium | catalogued |
+| arxiv:2503.18016 | Retrieval Augmented Generation and Understanding in Vision: A Survey and New Outlook | 2025-03-23 | https://arxiv.org/abs/2503.18016 | retrieval-and-rag, foundations | medium | catalogued |

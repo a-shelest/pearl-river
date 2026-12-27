@@ -3,5 +3,15 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2611.02383 | Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance | 2026-11-02 | https://arxiv.org/abs/2611.02383 |  |  | catalogued |
-| arxiv:2611.02566 | CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents | 2026-11-02 | https://arxiv.org/abs/2611.02566 |  |  | catalogued |
-| arxiv:2611.05094 | A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work | 2026-11-03 | https://arxiv.org/abs/2611.05094 |  |  | catalogued |
+| arxiv:2611.02566 | CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents | 2026-11-02 | https://arxiv.org/abs/2611.02566 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2611.02833 | Reimagining computational quantum research with AI scientists | 2026-11-02 | https://arxiv.org/abs/2611.02833 |  |  | catalogued |
+| arxiv:2611.03231 | Specification-Driven Governance for Fairness-by-Design in Agentic Software Engineering: How Far Can We Go? | 2026-11-02 | https://arxiv.org/abs/2611.03231 | safety-and-security, agentic-software-development | medium | catalogued |
+| arxiv:2611.03832 | El Agente Fármaco: A Scalable AI Scientist for Drug Discovery | 2026-11-02 | https://arxiv.org/abs/2611.03832 |  |  | catalogued |
+| arxiv:2611.05094 | A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work | 2026-11-03 | https://arxiv.org/abs/2611.05094 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
+| arxiv:2611.05551 | VirtualTrialHarness: Coordinating Agentic Operationalization of Virtual Trial Protocols Across Complex Clinical Schemas | 2026-11-03 | https://arxiv.org/abs/2611.05551 | tools-and-protocols, workflows-and-orchestration, multi-agent-systems | medium | catalogued |
+| arxiv:2611.08478 | Scientist World: Grow a Research World for AI-Scientists | 2026-11-05 | https://arxiv.org/abs/2611.08478 |  |  | catalogued |
+| arxiv:2611.08744 | Random encoders and expurgation improve 1,873 entries of the Grassl qubit code tables | 2026-11-05 | https://arxiv.org/abs/2611.08744 | agentic-software-development | medium | catalogued |
+| arxiv:2611.10026 | MetaPI: Constructing Prompt Injection Benchmarks from LLM Agent Benchmark | 2026-11-05 | https://arxiv.org/abs/2611.10026 | evaluation, safety-and-security | medium | catalogued |
+| arxiv:2611.09550 | Deliberate Pacing for Human Oversight in Agentic Software Development | 2026-11-06 | https://arxiv.org/abs/2611.09550 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2611.09658 | Differentially Private GraphRAG: Protecting Relation Connectivity and Semantics | 2026-11-06 | https://arxiv.org/abs/2611.09658 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2611.10477 | PatternBloom: Empowering Agentic RAG with Externalized RL-Distilled Graph Patterns | 2026-11-07 | https://arxiv.org/abs/2611.10477 | retrieval-and-rag, models-for-agents | medium | catalogued |

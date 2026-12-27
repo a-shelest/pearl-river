@@ -1,0 +1,9 @@
+# Catalogue: papers-2025-w21
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2505.15738 | Auditing Prompt Injection Defenses Before They Reach Users: What Strong Adversaries Reveal | 2025-05-21 | https://arxiv.org/abs/2505.15738 | safety-and-security, human-oversight | medium | catalogued |
+| arxiv:2505.17342 | A Survey of Safe Reinforcement Learning and Constrained MDPs: A Technical Survey on Single-Agent and Multi-Agent Safety | 2025-05-22 | https://arxiv.org/abs/2505.17342 | multi-agent-systems, safety-and-security, models-for-agents | medium | catalogued |
+| arxiv:2505.18286 | Single-agent or Multi-agent Systems? Why Not Both? | 2025-05-23 | https://arxiv.org/abs/2505.18286 | multi-agent-systems | medium | catalogued |
+| arxiv:2505.18333 | A Critical Evaluation of Defenses against Prompt Injection Attacks | 2025-05-23 | https://arxiv.org/abs/2505.18333 | evaluation, safety-and-security | medium | catalogued |
+| arxiv:2505.18845 | Multi-Party Conversational Agents: A Survey | 2025-05-24 | https://arxiv.org/abs/2505.18845 | foundations | medium | catalogued |

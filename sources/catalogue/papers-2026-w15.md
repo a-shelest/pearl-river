@@ -1,0 +1,14 @@
+# Catalogue: papers-2026-w15
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2604.04503 | Memory Intelligence Agent | 2026-04-06 | https://arxiv.org/abs/2604.04503 | memory | medium | catalogued |
+| arxiv:2604.04651 | Search, Do not Guess: Teaching Small Language Models to Be Effective Search Agents | 2026-04-06 | https://arxiv.org/abs/2604.04651 | retrieval-and-rag, models-for-agents | medium | catalogued |
+| arxiv:2604.04918 | Comparing Human Oversight Strategies for Computer-Use Agents | 2026-04-06 | https://arxiv.org/abs/2604.04918 | tools-and-protocols, human-oversight | medium | catalogued |
+| arxiv:2604.06279 | Plasma GraphRAG: Physics-Grounded Parameter Selection for Gyrokinetic Simulations | 2026-04-07 | https://arxiv.org/abs/2604.06279 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2604.06436 | The Defense Trilemma: Why Prompt Injection Defense Wrappers Fail? | 2026-04-07 | https://arxiv.org/abs/2604.06436 | safety-and-security | medium | catalogued |
+| arxiv:2607.15280 | GraphDx: A Cost-Aware Knowledge-Enhanced Multi-Agent Framework for Sequential Diagnosis | 2026-04-08 | https://arxiv.org/abs/2607.15280 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
+| arxiv:2604.07798 | Lightweight LLM Agent Memory with Small Language Models | 2026-04-09 | https://arxiv.org/abs/2604.07798 | memory, models-for-agents | medium | catalogued |
+| arxiv:2604.08304 | A Survey of Secure Retrieval-Augmented Generation | 2026-04-09 | https://arxiv.org/abs/2604.08304 | retrieval-and-rag, safety-and-security, foundations | medium | catalogued |
+| arxiv:2604.09409 | Do AI Coding Agents Log Like Humans? An Empirical Study | 2026-04-10 | https://arxiv.org/abs/2604.09409 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2604.09791 | Pioneer Agent: Continual Improvement of Small Language Models in Production | 2026-04-10 | https://arxiv.org/abs/2604.09791 | operations-and-cost, models-for-agents | medium | catalogued |

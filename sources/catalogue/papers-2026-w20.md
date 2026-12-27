@@ -2,5 +2,15 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2605.13139 | SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle | 2026-05-13 | https://arxiv.org/abs/2605.13139 |  |  | catalogued |
-| arxiv:2605.17548 | Rethinking Code Review in the Age of AI: A Vision for Agentic Code Review | 2026-05-17 | https://arxiv.org/abs/2605.17548 |  |  | catalogued |
+| arxiv:2605.11225 | PIVOT: Bridging Planning and Execution in LLM Agents via Trajectory Refinement | 2026-05-11 | https://arxiv.org/abs/2605.11225 | reasoning-and-planning | medium | catalogued |
+| arxiv:2605.11611 | CuSearch: Curriculum Rollout Sampling via Search Depth for Agentic RAG | 2026-05-12 | https://arxiv.org/abs/2605.11611 | retrieval-and-rag | medium | catalogued |
+| arxiv:2605.13139 | SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle | 2026-05-13 | https://arxiv.org/abs/2605.13139 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2605.14126 | Reinforcement Learning for Tool-Calling Agents in Fast Healthcare Interoperability Resources (FHIR) | 2026-05-13 | https://arxiv.org/abs/2605.14126 | tools-and-protocols, models-for-agents | medium | catalogued |
+| arxiv:2608.16890 | GxP-Agent: Process-DAG Topology for Reliable Clinical Trial Programming with LLM Agents | 2026-05-13 | https://arxiv.org/abs/2608.16890 | operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2605.14892 | Beyond Individual Intelligence: Surveying Collaboration, Failure Attribution, and Self-Evolution in LLM-based Multi-Agent Systems | 2026-05-14 | https://arxiv.org/abs/2605.14892 | multi-agent-systems, operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2605.15030 | WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections | 2026-05-14 | https://arxiv.org/abs/2605.15030 | tools-and-protocols, safety-and-security | medium | catalogued |
+| arxiv:2605.15109 | Why Neighborhoods Matter: Traversal Context and Provenance in Agentic GraphRAG | 2026-05-14 | https://arxiv.org/abs/2605.15109 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2605.15710 | SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory | 2026-05-15 | https://arxiv.org/abs/2605.15710 | memory, evaluation | medium | catalogued |
+| arxiv:2605.16637 | HexAGenT: Efficient Agentic LLM Serving via Workflow- and Heterogeneity-Aware Scheduling | 2026-05-15 | https://arxiv.org/abs/2605.16637 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2605.17548 | Rethinking Code Review in the Age of AI: A Vision for Agentic Code Review | 2026-05-17 | https://arxiv.org/abs/2605.17548 | agentic-software-development | medium | catalogued |
+| arxiv:2605.17634 | AI Agents May Always Fall for Prompt Injections | 2026-05-17 | https://arxiv.org/abs/2605.17634 | safety-and-security | medium | catalogued |

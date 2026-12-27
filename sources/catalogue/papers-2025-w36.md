@@ -1,0 +1,8 @@
+# Catalogue: papers-2025-w36
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2509.04508 | ProST: Progressive Sub-task Training for Pareto-Optimal Multi-agent Systems Using Small Language Models | 2025-09-02 | https://arxiv.org/abs/2509.04508 | multi-agent-systems, models-for-agents | medium | catalogued |
+| arxiv:2509.03581 | Learning When to Plan: Efficiently Allocating Test-Time Compute for LLM Agents | 2025-09-03 | https://arxiv.org/abs/2509.03581 | operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2509.03828 | An Agentic Model Context Protocol Framework for Medical Concept Standardization | 2025-09-04 | https://arxiv.org/abs/2509.03828 | tools-and-protocols, frameworks-and-platforms | medium | catalogued |
+| arxiv:2509.05883 | Multimodal Prompt Injection Attacks: Risks and Defenses for Modern LLMs | 2025-09-07 | https://arxiv.org/abs/2509.05883 | safety-and-security | medium | catalogued |

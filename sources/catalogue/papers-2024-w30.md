@@ -1,0 +1,5 @@
+# Catalogue: papers-2024-w30
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2407.15820 | On shallow planning under partial observability | 2024-07-22 | https://arxiv.org/abs/2407.15820 | operations-and-cost, reasoning-and-planning | medium | catalogued |

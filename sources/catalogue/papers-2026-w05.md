@@ -2,4 +2,13 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2601.20245 | How AI Impacts Skill Formation | 2026-01-28 | https://arxiv.org/abs/2601.20245 |  |  | catalogued |
+| arxiv:2601.20106 | Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers Use of Coding Agents | 2026-01-27 | https://arxiv.org/abs/2601.20106 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2601.20245 | How AI Impacts Skill Formation | 2026-01-28 | https://arxiv.org/abs/2601.20245 | tools-and-protocols | medium | catalogued |
+| arxiv:2601.20323 | ECG-Agent: On-Device Tool-Calling Agent for ECG Multi-Turn Dialogue | 2026-01-28 | https://arxiv.org/abs/2601.20323 | tools-and-protocols | medium | catalogued |
+| arxiv:2601.21916 | JADE: Bridging the Strategic-Operational Gap in Dynamic Agentic RAG | 2026-01-29 | https://arxiv.org/abs/2601.21916 | retrieval-and-rag | medium | catalogued |
+| arxiv:2601.22311 | From Myopic to Foresighted: Long-Horizon Planning in LLM Agents | 2026-01-29 | https://arxiv.org/abs/2601.22311 | reasoning-and-planning | medium | catalogued |
+| arxiv:2601.22386 | Specialists or Generalists? Multi-Agent and Single-Agent LLMs for Essay Grading | 2026-01-29 | https://arxiv.org/abs/2601.22386 | multi-agent-systems | medium | catalogued |
+| arxiv:2601.23265 | PaperBanana: Automating Academic Illustration for AI Scientists | 2026-01-30 | https://arxiv.org/abs/2601.23265 |  |  | catalogued |
+| arxiv:2602.00409 | Are Coding Agents Generating Over-Mocked Tests? An Empirical Study | 2026-01-30 | https://arxiv.org/abs/2602.00409 | agentic-software-development | medium | catalogued |
+| arxiv:2602.00887 | EffGen: Enabling Small Language Models as Capable Autonomous Agents | 2026-01-31 | https://arxiv.org/abs/2602.00887 | models-for-agents | medium | catalogued |
+| arxiv:2602.01129 | SMCP: Secure Model Context Protocol | 2026-02-01 | https://arxiv.org/abs/2602.01129 | tools-and-protocols, safety-and-security | medium | catalogued |

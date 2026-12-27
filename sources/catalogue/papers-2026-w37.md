@@ -2,6 +2,12 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2609.10105 | Beyond Training: A Feasibility Taxonomy for Inference-Time AI Governance | 2026-09-09 | https://arxiv.org/abs/2609.10105 |  |  | catalogued |
+| arxiv:2609.08887 | Q2D-Web: A Large-Scale Benchmark for Retrieval in Agentic RAG Systems | 2026-09-08 | https://arxiv.org/abs/2609.08887 | retrieval-and-rag, evaluation | medium | catalogued |
+| arxiv:2610.00093 | Safety in Self-Evolving Agents: A Survey | 2026-09-08 | https://arxiv.org/abs/2610.00093 | safety-and-security, reasoning-and-planning, foundations | medium | catalogued |
+| arxiv:2609.10105 | Beyond Training: A Feasibility Taxonomy for Inference-Time AI Governance | 2026-09-09 | https://arxiv.org/abs/2609.10105 | safety-and-security, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2609.10368 | Stencil Computation at the Intersection of AI and HPC | 2026-09-09 | https://arxiv.org/abs/2609.10368 |  |  | skipped |
 | arxiv:2609.11018 | Defining AI Agents: A Compendium of Criteria, Metrics, and Benchmarks | 2026-09-10 | https://arxiv.org/abs/2609.11018 | foundations, evaluation | high | read |
+| arxiv:2609.11065 | MOSAIC: Query-Aware Exploration Policy Adaptation for GraphRAG | 2026-09-10 | https://arxiv.org/abs/2609.11065 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2609.13470 | OrchSLM: Probing the Dynamics of Small Language Model Orchestration | 2026-09-11 | https://arxiv.org/abs/2609.13470 | workflows-and-orchestration, models-for-agents | medium | catalogued |
+| arxiv:2609.13860 | ClinAgent: A ReAct-Based Agent for Conversational Access to Clinical Trial Information | 2026-09-12 | https://arxiv.org/abs/2609.13860 |  |  | catalogued |
+| arxiv:2609.14721 | A Two-Dimensional Study of the Model Context Protocol: Publication and Adoption | 2026-09-13 | https://arxiv.org/abs/2609.14721 | tools-and-protocols | medium | catalogued |

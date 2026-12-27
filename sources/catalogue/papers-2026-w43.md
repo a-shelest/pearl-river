@@ -2,7 +2,15 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2610.27032 | M-Plan: Comprehensive Planning For LLM Agents with Memory Arrangement | 2026-10-19 | https://arxiv.org/abs/2610.27032 | memory, reasoning-and-planning | medium | catalogued |
+| arxiv:2610.27722 | HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots | 2026-10-20 | https://arxiv.org/abs/2610.27722 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
+| arxiv:2610.28611 | Semantic Observability for Autonomous Systems Diagnostics | 2026-10-20 | https://arxiv.org/abs/2610.28611 | evaluation, operations-and-cost | medium | catalogued |
+| arxiv:2610.30635 | What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks | 2026-10-22 | https://arxiv.org/abs/2610.30635 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2610.31483 | Training Small Language Models for Transferable Tool Selection | 2026-10-22 | https://arxiv.org/abs/2610.31483 | tools-and-protocols, models-for-agents | medium | catalogued |
+| arxiv:2610.32338 | From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents | 2026-10-23 | https://arxiv.org/abs/2610.32338 | reasoning-and-planning, agentic-software-development | medium | catalogued |
+| arxiv:2610.32417 | Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents | 2026-10-23 | https://arxiv.org/abs/2610.32417 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.33191 | Whale You Go Green? Immediate and Longitudinal Effects of Embodied Conversational AI Avatars on Sustainable Behavioral Tendencies and Pro-Environmental Attitudes | 2026-10-23 | https://arxiv.org/abs/2610.33191 |  |  | skipped |
-| arxiv:2610.33509 | Can Agentic Code Review Catch Vulnerabilities Before They Are Merged? | 2026-10-24 | https://arxiv.org/abs/2610.33509 |  |  | catalogued |
+| arxiv:2610.33509 | Can Agentic Code Review Catch Vulnerabilities Before They Are Merged? | 2026-10-24 | https://arxiv.org/abs/2610.33509 | safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2611.23283 | When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review | 2026-10-24 | https://arxiv.org/abs/2611.23283 | agentic-software-development, multi-agent-systems | medium | catalogued |
-| arxiv:2610.34613 | Do AI Coding Agents Write Infrastructure as Code Like Humans? An Empirical Study of GitHub Pull Requests | 2026-10-25 | https://arxiv.org/abs/2610.34613 |  |  | catalogued |
+| arxiv:2610.34073 | Memory Tax: Dissecting the Net Value of Agent Memory | 2026-10-25 | https://arxiv.org/abs/2610.34073 | memory | medium | catalogued |
+| arxiv:2610.34613 | Do AI Coding Agents Write Infrastructure as Code Like Humans? An Empirical Study of GitHub Pull Requests | 2026-10-25 | https://arxiv.org/abs/2610.34613 | operations-and-cost, human-oversight, agentic-software-development | medium | catalogued |

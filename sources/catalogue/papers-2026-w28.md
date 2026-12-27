@@ -2,6 +2,14 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2607.05677 | From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software | 2026-07-06 | https://arxiv.org/abs/2607.05677 |  |  | catalogued |
-| arxiv:2607.07980 | 3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse | 2026-07-08 | https://arxiv.org/abs/2607.07980 |  |  | catalogued |
+| arxiv:2607.05677 | From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software | 2026-07-06 | https://arxiv.org/abs/2607.05677 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
+| arxiv:2607.05785 | Can Large Language Models Generate Observability-Aware Code? | 2026-07-07 | https://arxiv.org/abs/2607.05785 | operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2607.06411 | RuBench: A Repository-Level Agentic Coding Benchmark with Natively Authored Russian Task Specifications | 2026-07-07 | https://arxiv.org/abs/2607.06411 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2607.06873 | Mining Workflow Graphs for Black-Box Boundary Testing of Conversational LLM Agents | 2026-07-08 | https://arxiv.org/abs/2607.06873 | workflows-and-orchestration | medium | catalogued |
+| arxiv:2607.07774 | ScopeJudge: Cost-Aware Pre-Execution Gating for Offensive Security Agents | 2026-07-08 | https://arxiv.org/abs/2607.07774 | evaluation, safety-and-security, operations-and-cost | medium | catalogued |
+| arxiv:2607.07980 | 3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse | 2026-07-08 | https://arxiv.org/abs/2607.07980 | agentic-software-development, foundations | medium | catalogued |
+| arxiv:2608.28606 | Cognitive Cells: A Compositional Framework for Populations of Small Language Models | 2026-07-08 | https://arxiv.org/abs/2608.28606 | models-for-agents, frameworks-and-platforms | medium | catalogued |
+| arxiv:2607.08147 | Prismata: Confining Cross-Site Prompt Injection in Web Agents | 2026-07-09 | https://arxiv.org/abs/2607.08147 | tools-and-protocols, safety-and-security | medium | catalogued |
+| arxiv:2607.09822 | Memory-Conditioned Tool Calling for Camera-First Visual Agents | 2026-07-10 | https://arxiv.org/abs/2607.09822 | memory, tools-and-protocols | medium | catalogued |
 | arxiv:2607.09902 | Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code | 2026-07-10 | https://arxiv.org/abs/2607.09902 | agentic-software-development, human-oversight | high | read |
+| arxiv:2607.10463 | GRASP: GRanularity-Aware Search Policy for Agentic RAG | 2026-07-11 | https://arxiv.org/abs/2607.10463 | retrieval-and-rag | medium | catalogued |

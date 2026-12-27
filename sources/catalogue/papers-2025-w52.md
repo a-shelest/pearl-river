@@ -1,0 +1,6 @@
+# Catalogue: papers-2025-w52
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2512.20986 | AegisAgent: An Autonomous Defense Agent Against Prompt Injection Attacks in LLM-HARs | 2025-12-24 | https://arxiv.org/abs/2512.20986 | safety-and-security | medium | catalogued |
+| arxiv:2512.22387 | AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents | 2025-12-26 | https://arxiv.org/abs/2512.22387 | agentic-software-development | medium | catalogued |

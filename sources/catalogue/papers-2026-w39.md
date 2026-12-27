@@ -1,0 +1,13 @@
+# Catalogue: papers-2026-w39
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2609.24115 | EDGEGEN: Improving Tool-Calling Agents Beyond Happy Paths with Synthetic Edge Case Generation | 2026-09-21 | https://arxiv.org/abs/2609.24115 | tools-and-protocols | medium | catalogued |
+| arxiv:2609.24242 | Anticipatory Human Oversight of Agentic AI: A Philosophical Account | 2026-09-21 | https://arxiv.org/abs/2609.24242 | human-oversight | medium | catalogued |
+| arxiv:2609.24971 | DolphinBench: Mapping the Pareto Frontier of Agent Memory | 2026-09-21 | https://arxiv.org/abs/2609.24971 | memory, evaluation | medium | catalogued |
+| arxiv:2609.31713 | Agentic Video Understanding: A Survey | 2026-09-21 | https://arxiv.org/abs/2609.31713 | foundations | medium | catalogued |
+| arxiv:2609.25766 | Neurosymbolic Action Model Learning under Partial Observability | 2026-09-22 | https://arxiv.org/abs/2609.25766 | operations-and-cost | medium | catalogued |
+| arxiv:2609.30120 | Evaluating Agent Skills for Version-Specific Plugin Migration: A Retrospective Study | 2026-09-24 | https://arxiv.org/abs/2609.30120 | tools-and-protocols, evaluation | medium | catalogued |
+| arxiv:2609.30578 | Reinforcement Learning of Communication in a Mesh of Small Language Models | 2026-09-24 | https://arxiv.org/abs/2609.30578 | models-for-agents | medium | catalogued |
+| arxiv:2609.30657 | Prompt Injection Detection for Email Agents Through Attack Chain Modeling | 2026-09-25 | https://arxiv.org/abs/2609.30657 | safety-and-security | medium | catalogued |
+| arxiv:2609.35875 | Beyond Symmetric Agents: Cognitive Diversity and Multi-Agent Debate in Small Language Models | 2026-09-26 | https://arxiv.org/abs/2609.35875 | multi-agent-systems, models-for-agents | medium | catalogued |
