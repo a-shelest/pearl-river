@@ -5,7 +5,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 0 |
-| Partial | 2 |
+| Partial | 3 |
 | Pointers only | 2 |
 | Not started | 11 |
 
@@ -26,3 +26,4 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Safety and security](topics/safety-and-security/overview.md) | Not started |  |  |  |  |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Not started |  |  |  |  |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Not started |  |  |  |  |
+| [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |

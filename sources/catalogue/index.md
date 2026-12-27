@@ -5,8 +5,11 @@ Built by `scripts/run.py`. Do not edit.
 | list | items |
 |---|---|
 | [articles-2024-w51](articles-2024-w51.md) | 1 |
+| [articles-2026-w04](articles-2026-w04.md) | 1 |
+| [articles-2026-w08](articles-2026-w08.md) | 1 |
 | [articles-2026-w09](articles-2026-w09.md) | 1 |
 | [articles-2026-w11](articles-2026-w11.md) | 1 |
+| [articles-2026-w46](articles-2026-w46.md) | 1 |
 | [papers-2025-w24](papers-2025-w24.md) | 1 |
 | [papers-2025-w28](papers-2025-w28.md) | 1 |
 | [papers-2025-w29](papers-2025-w29.md) | 1 |

@@ -2,4 +2,6 @@
 
 Built by `scripts/run.py`. Do not edit.
 
-Nothing here yet.
+| folder | pages |
+|---|---|
+| [cloud](cloud/index.md) | 1 |
