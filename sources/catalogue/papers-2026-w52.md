@@ -32,8 +32,33 @@
 | arxiv:2612.40453 | Titrate: Evaluating LLM agents with fewer executions | 2026-12-24 | https://arxiv.org/abs/2612.40453 | evaluation | medium | catalogued |
 | arxiv:2612.40537 | Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions | 2026-12-24 | https://arxiv.org/abs/2612.40537 |  |  | catalogued |
 | arxiv:2612.40708 | Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked | 2026-12-24 | https://arxiv.org/abs/2612.40708 |  |  | catalogued |
+| arxiv:2612.40937 | Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design | 2026-12-24 | https://arxiv.org/abs/2612.40937 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2612.40976 | $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models | 2026-12-24 | https://arxiv.org/abs/2612.40976 | models-for-agents | low | catalogued |
 | arxiv:2612.41014 | Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41014 |  |  | catalogued |
+| arxiv:2612.41016 | EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements? | 2026-12-24 | https://arxiv.org/abs/2612.41016 | evaluation | medium | catalogued |
+| arxiv:2612.41017 | GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate | 2026-12-24 | https://arxiv.org/abs/2612.41017 | multi-agent-systems, workflows-and-orchestration | medium | catalogued |
+| arxiv:2612.41029 | Personal AI Agents in Ride-Hailing Markets: Alignment, Autonomy, and the Price of Anarchy | 2026-12-24 | https://arxiv.org/abs/2612.41029 | multi-agent-systems | low | catalogued |
+| arxiv:2612.41040 | Manicraft: Agentic Manipulation of Articulated Objects | 2026-12-24 | https://arxiv.org/abs/2612.41040 |  |  | skipped |
+| arxiv:2612.41074 | ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents | 2026-12-24 | https://arxiv.org/abs/2612.41074 |  |  | skipped |
+| arxiv:2612.41075 | Decomposing the Residue of Deletion Requests in Agent Memory | 2026-12-24 | https://arxiv.org/abs/2612.41075 | memory | medium | catalogued |
+| arxiv:2612.41096 | The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding | 2026-12-24 | https://arxiv.org/abs/2612.41096 | agentic-software-development, human-oversight | high | catalogued |
+| arxiv:2612.41181 | When Should Robot-Use Agents Forget? | 2026-12-24 | https://arxiv.org/abs/2612.41181 | memory | low | catalogued |
+| arxiv:2612.41207 | Evolving Agent Expertise from Conversational Feedback | 2026-12-24 | https://arxiv.org/abs/2612.41207 | memory, human-oversight | low | catalogued |
 | arxiv:2612.41217 | What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41217 |  |  | catalogued |
+| arxiv:2612.41273 | Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections | 2026-12-24 | https://arxiv.org/abs/2612.41273 |  |  | skipped |
+| arxiv:2612.41276 | Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It | 2026-12-24 | https://arxiv.org/abs/2612.41276 | human-oversight, safety-and-security | medium | catalogued |
+| arxiv:2612.41280 | Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era | 2026-12-24 | https://arxiv.org/abs/2612.41280 | safety-and-security | medium | catalogued |
 | arxiv:2612.41291 | 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements | 2026-12-24 | https://arxiv.org/abs/2612.41291 |  |  | catalogued |
+| arxiv:2612.41292 | Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents | 2026-12-24 | https://arxiv.org/abs/2612.41292 | safety-and-security, evaluation | low | catalogued |
+| arxiv:2612.41316 | Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers | 2026-12-24 | https://arxiv.org/abs/2612.41316 | workflows-and-orchestration | low | catalogued |
+| arxiv:2612.41317 | When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State | 2026-12-24 | https://arxiv.org/abs/2612.41317 | human-oversight, safety-and-security | medium | catalogued |
 | arxiv:2612.41320 | Patch-Conditioned Regression Recovery from Partial Success in Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41320 |  |  | catalogued |
+| arxiv:2612.41331 | GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents | 2026-12-24 | https://arxiv.org/abs/2612.41331 | models-for-agents | low | catalogued |
 | arxiv:2612.41332 | CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows | 2026-12-24 | https://arxiv.org/abs/2612.41332 |  |  | catalogued |
+| arxiv:2612.41368 | RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents | 2026-12-24 | https://arxiv.org/abs/2612.41368 | foundations, models-for-agents | medium | catalogued |
+| arxiv:2612.41397 | Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | 2026-12-24 | https://arxiv.org/abs/2612.41397 | safety-and-security | medium | catalogued |
+| arxiv:2612.41406 | Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss | 2026-12-24 | https://arxiv.org/abs/2612.41406 | memory, agentic-software-development | medium | noted |
+| arxiv:2612.41434 | ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies | 2026-12-24 | https://arxiv.org/abs/2612.41434 |  |  | skipped |
+| arxiv:2612.41435 | Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure | 2026-12-24 | https://arxiv.org/abs/2612.41435 | multi-agent-systems, workflows-and-orchestration | medium | catalogued |
+| arxiv:2612.41437 | RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents | 2026-12-24 | https://arxiv.org/abs/2612.41437 | models-for-agents | low | catalogued |
+| arxiv:2612.41450 | RSIBench: Can AI Agents Improve Their Own Harnesses? | 2026-12-24 | https://arxiv.org/abs/2612.41450 | evaluation, foundations | medium | catalogued |
