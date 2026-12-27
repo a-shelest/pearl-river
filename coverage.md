@@ -11,7 +11,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Evaluation](topics/evaluation/overview.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Pointers only | low | 1 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Not started |  |  |  |  |
