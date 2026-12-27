@@ -6,5 +6,5 @@
 | arxiv:2603.09052 | From Days to Minutes: An Autonomous AI Agent Achieves Reliable Clinical Triage in Remote Patient Monitoring | 2026-03-10 | https://arxiv.org/abs/2603.09052 | operations-and-cost | medium | catalogued |
 | arxiv:2603.12396 | Test-Time Strategies for More Efficient and Accurate Agentic RAG | 2026-03-12 | https://arxiv.org/abs/2603.12396 | retrieval-and-rag, operations-and-cost | medium | catalogued |
 | arxiv:2603.13026 | PISmith: Reinforcement Learning-based Red Teaming for Prompt Injection Defenses | 2026-03-13 | https://arxiv.org/abs/2603.13026 | safety-and-security, models-for-agents | medium | catalogued |
-| arxiv:2603.13424 | Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection | 2026-03-13 | https://arxiv.org/abs/2603.13424 | safety-and-security | medium | catalogued |
+| arxiv:2603.13424 | Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection | 2026-03-13 | https://arxiv.org/abs/2603.13424 | safety-and-security, multi-agent-systems | high | noted |
 | arxiv:2605.00827 | Separating Intelligence from Execution: A Workflow Engine for the Model Context Protocol | 2026-03-13 | https://arxiv.org/abs/2605.00827 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |

@@ -12,4 +12,4 @@
 | arxiv:2606.13763 | Do programming languages still matter to your AI coding agent teammate? Evidence at scale from chess engines | 2026-06-11 | https://arxiv.org/abs/2606.13763 | agentic-software-development | medium | catalogued |
 | arxiv:2606.14061 | LLM Agents Can See Code Repositories | 2026-06-12 | https://arxiv.org/abs/2606.14061 | agentic-software-development | medium | catalogued |
 | arxiv:2606.14179 | CacheRL:Multi-Turn Tool-Calling Agents via Cached Rollouts and Hybrid Reward | 2026-06-12 | https://arxiv.org/abs/2606.14179 | tools-and-protocols, operations-and-cost, models-for-agents | medium | catalogued |
-| arxiv:2606.15057 | AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents | 2026-06-13 | https://arxiv.org/abs/2606.15057 | evaluation, safety-and-security | medium | catalogued |
+| arxiv:2606.15057 | AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents | 2026-06-13 | https://arxiv.org/abs/2606.15057 | safety-and-security, evaluation | high | noted |

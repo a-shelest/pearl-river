@@ -11,4 +11,4 @@
 | arxiv:2604.22879 | Beyond Single-Agent Alignment: Preventing Context-Fragmented Violations in Multi-Agent Systems | 2026-04-24 | https://arxiv.org/abs/2604.22879 | multi-agent-systems | medium | catalogued |
 | arxiv:2604.23140 | Green Manufacturing Capacity Planning by Integrating Distributionally Robust Optimization and Generative AI | 2026-04-25 | https://arxiv.org/abs/2604.23140 |  |  | skipped |
 | arxiv:2604.23194 | From Coarse to Fine: Self-Adaptive Hierarchical Planning for LLM Agents | 2026-04-25 | https://arxiv.org/abs/2604.23194 | reasoning-and-planning | medium | catalogued |
-| arxiv:2604.23887 | Evaluation of Prompt Injection Defenses in Large Language Models | 2026-04-26 | https://arxiv.org/abs/2604.23887 | evaluation, safety-and-security | medium | catalogued |
+| arxiv:2604.23887 | Evaluation of Prompt Injection Defenses in Large Language Models | 2026-04-26 | https://arxiv.org/abs/2604.23887 | safety-and-security | high | noted |

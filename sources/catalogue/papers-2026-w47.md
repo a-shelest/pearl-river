@@ -14,6 +14,6 @@
 | arxiv:2611.26427 | MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management | 2026-11-19 | https://arxiv.org/abs/2611.26427 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2611.26531 | Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models | 2026-11-19 | https://arxiv.org/abs/2611.26531 | operations-and-cost | medium | catalogued |
 | arxiv:2611.27895 | TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code? | 2026-11-20 | https://arxiv.org/abs/2611.27895 | evaluation, agentic-software-development | medium | catalogued |
-| arxiv:2611.28763 | Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub | 2026-11-21 | https://arxiv.org/abs/2611.28763 | safety-and-security, agentic-software-development | medium | catalogued |
+| arxiv:2611.28763 | Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub | 2026-11-21 | https://arxiv.org/abs/2611.28763 | safety-and-security, agentic-software-development | high | noted |
 | arxiv:2611.29268 | Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection | 2026-11-22 | https://arxiv.org/abs/2611.29268 | tools-and-protocols, evaluation, safety-and-security | medium | catalogued |
 | arxiv:2611.29822 | Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills | 2026-11-22 | https://arxiv.org/abs/2611.29822 | tools-and-protocols, agentic-software-development | medium | catalogued |

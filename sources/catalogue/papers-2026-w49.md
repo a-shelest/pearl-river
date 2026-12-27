@@ -101,7 +101,7 @@
 | arxiv:2612.00105 | Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks | 2026-11-30 | https://arxiv.org/abs/2612.00105 |  |  | catalogued |
 | arxiv:2612.00173 | TerminalWorld Multimodal: Agentic Terminal Use Is Visual | 2026-11-30 | https://arxiv.org/abs/2612.00173 |  |  | catalogued |
 | arxiv:2612.00191 | Scaling Proactive Compute: When Agents Anticipate the Task | 2026-11-30 | https://arxiv.org/abs/2612.00191 |  |  | catalogued |
-| arxiv:2612.00254 | What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses | 2026-11-30 | https://arxiv.org/abs/2612.00254 | evaluation, safety-and-security | medium | catalogued |
+| arxiv:2612.00254 | What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses | 2026-11-30 | https://arxiv.org/abs/2612.00254 | safety-and-security, evaluation | high | noted |
 | arxiv:2612.00260 | AuditMap: Self-Auditing Spatial Video Agents with Persistent Map | 2026-11-30 | https://arxiv.org/abs/2612.00260 |  |  | catalogued |
 | arxiv:2612.00262 | INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation | 2026-11-30 | https://arxiv.org/abs/2612.00262 | evaluation | medium | catalogued |
 | arxiv:2612.00323 | GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution | 2026-11-30 | https://arxiv.org/abs/2612.00323 |  |  | catalogued |
@@ -174,7 +174,7 @@
 | arxiv:2612.01376 | CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling | 2026-12-01 | https://arxiv.org/abs/2612.01376 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.01380 | OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding | 2026-12-01 | https://arxiv.org/abs/2612.01380 | memory | medium | catalogued |
 | arxiv:2612.01400 | Time-Consistent Evidence Assembly for AI Agents | 2026-12-01 | https://arxiv.org/abs/2612.01400 |  |  | catalogued |
-| arxiv:2612.01503 | DC-Bench: Does Agent Memory Keep What Decisions Depend On? | 2026-12-01 | https://arxiv.org/abs/2612.01503 | memory, evaluation, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.01503 | DC-Bench: Does Agent Memory Keep What Decisions Depend On? | 2026-12-01 | https://arxiv.org/abs/2612.01503 | memory, evaluation | high | noted |
 | arxiv:2612.01515 | qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits | 2026-12-01 | https://arxiv.org/abs/2612.01515 | tools-and-protocols, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.01540 | MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents | 2026-12-01 | https://arxiv.org/abs/2612.01540 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2612.01547 | Silent Blending in Cross-Paradigm Health Agents: Paradigm-Aware Retrieval for Disclosing Disagreement Across Allopathic, Ayurvedic and Fitness Knowledge | 2026-12-01 | https://arxiv.org/abs/2612.01547 | retrieval-and-rag | medium | catalogued |
@@ -312,7 +312,7 @@
 | arxiv:2612.04531 | ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning | 2026-12-02 | https://arxiv.org/abs/2612.04531 |  |  | skipped |
 | arxiv:2612.04538 | BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents | 2026-12-02 | https://arxiv.org/abs/2612.04538 | evaluation, human-oversight | medium | catalogued |
 | arxiv:2612.04546 | Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents | 2026-12-02 | https://arxiv.org/abs/2612.04546 | multi-agent-systems, safety-and-security, agentic-software-development | medium | catalogued |
-| arxiv:2612.04570 | Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error | 2026-12-02 | https://arxiv.org/abs/2612.04570 | multi-agent-systems, evaluation | medium | catalogued |
+| arxiv:2612.04570 | Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error | 2026-12-02 | https://arxiv.org/abs/2612.04570 | multi-agent-systems, reasoning-and-planning, evaluation | high | noted |
 | arxiv:2612.04571 | TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents | 2026-12-02 | https://arxiv.org/abs/2612.04571 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.04598 | AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks | 2026-12-02 | https://arxiv.org/abs/2612.04598 | evaluation | medium | catalogued |
 | arxiv:2612.04609 | The Agent Amendments: Repairing exams for trustworthy evaluation | 2026-12-02 | https://arxiv.org/abs/2612.04609 | evaluation, safety-and-security, human-oversight | medium | catalogued |

@@ -3,7 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2605.17965 | BLAgent: Agentic RAG for File-Level Bug Localization | 2026-05-18 | https://arxiv.org/abs/2605.17965 | retrieval-and-rag, agentic-software-development | medium | catalogued |
-| arxiv:2605.17986 | LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection | 2026-05-18 | https://arxiv.org/abs/2605.17986 | evaluation, safety-and-security | medium | catalogued |
+| arxiv:2605.17986 | LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection | 2026-05-18 | https://arxiv.org/abs/2605.17986 | safety-and-security, evaluation | high | noted |
 | arxiv:2605.18461 | One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise | 2026-05-18 | https://arxiv.org/abs/2605.18461 | human-oversight, agentic-software-development | medium | catalogued |
 | arxiv:2605.18684 | Reversa: A Reverse Documentation Engineering Framework for Converting Legacy Software into Operational Specifications for AI Agents | 2026-05-18 | https://arxiv.org/abs/2605.18684 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2605.18918 | ESLD (External Surrogate Latent Defense): A Latent-Space Architecture for Faster, Stronger Prompt-Injection Defense | 2026-05-18 | https://arxiv.org/abs/2605.18918 | safety-and-security | medium | catalogued |

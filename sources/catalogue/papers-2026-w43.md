@@ -11,6 +11,6 @@
 | arxiv:2610.32417 | Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents | 2026-10-23 | https://arxiv.org/abs/2610.32417 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.33191 | Whale You Go Green? Immediate and Longitudinal Effects of Embodied Conversational AI Avatars on Sustainable Behavioral Tendencies and Pro-Environmental Attitudes | 2026-10-23 | https://arxiv.org/abs/2610.33191 |  |  | skipped |
 | arxiv:2610.33509 | Can Agentic Code Review Catch Vulnerabilities Before They Are Merged? | 2026-10-24 | https://arxiv.org/abs/2610.33509 | safety-and-security, agentic-software-development | medium | catalogued |
-| arxiv:2611.23283 | When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review | 2026-10-24 | https://arxiv.org/abs/2611.23283 | agentic-software-development, multi-agent-systems | medium | catalogued |
-| arxiv:2610.34073 | Memory Tax: Dissecting the Net Value of Agent Memory | 2026-10-25 | https://arxiv.org/abs/2610.34073 | memory | medium | catalogued |
+| arxiv:2611.23283 | When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review | 2026-10-24 | https://arxiv.org/abs/2611.23283 | multi-agent-systems, agentic-software-development | high | noted |
+| arxiv:2610.34073 | Memory Tax: Dissecting the Net Value of Agent Memory | 2026-10-25 | https://arxiv.org/abs/2610.34073 | memory, retrieval-and-rag, evaluation | high | noted |
 | arxiv:2610.34613 | Do AI Coding Agents Write Infrastructure as Code Like Humans? An Empirical Study of GitHub Pull Requests | 2026-10-25 | https://arxiv.org/abs/2610.34613 | operations-and-cost, human-oversight, agentic-software-development | medium | catalogued |

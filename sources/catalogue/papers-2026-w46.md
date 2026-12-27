@@ -20,4 +20,4 @@
 | arxiv:2611.19029 | SurveyWeave: An Agentic Framework for Automated Survey Generation | 2026-11-14 | https://arxiv.org/abs/2611.19029 | foundations, frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.19275 | Beyond Clumsy Agentic Tool Calling: How Cueing and Spotting Make the Difference | 2026-11-14 | https://arxiv.org/abs/2611.19275 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.19982 | Autonomous Multi-modal Agents for ITOps Observability | 2026-11-15 | https://arxiv.org/abs/2611.19982 | operations-and-cost | medium | catalogued |
-| arxiv:2611.20144 | HEAMS: Holistic Evaluation of Agent Memory Systems | 2026-11-15 | https://arxiv.org/abs/2611.20144 | memory, evaluation | medium | catalogued |
+| arxiv:2611.20144 | HEAMS: Holistic Evaluation of Agent Memory Systems | 2026-11-15 | https://arxiv.org/abs/2611.20144 | memory, safety-and-security, evaluation | high | noted |
