@@ -249,7 +249,7 @@
 | arxiv:2612.15065 | Passing the Pact: Comparing Common Ground Building and Audience Design In Multiparty Human and Human-Agent Collaborative Communication | 2026-12-09 | https://arxiv.org/abs/2612.15065 | multi-agent-systems, human-oversight | medium | catalogued |
 | arxiv:2612.15094 | A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning | 2026-12-09 | https://arxiv.org/abs/2612.15094 |  |  | skipped |
 | arxiv:2612.15112 | What You Type Is What Leaks: Privacy in Federated Training of GUI Agents | 2026-12-09 | https://arxiv.org/abs/2612.15112 | tools-and-protocols, safety-and-security, models-for-agents | medium | catalogued |
-| arxiv:2612.15113 | Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents | 2026-12-09 | https://arxiv.org/abs/2612.15113 | safety-and-security, human-oversight | medium | catalogued |
+| arxiv:2612.15113 | Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents | 2026-12-09 | https://arxiv.org/abs/2612.15113 | safety-and-security, memory | high | noted |
 | arxiv:2612.15137 | Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice | 2026-12-09 | https://arxiv.org/abs/2612.15137 | retrieval-and-rag | medium | catalogued |
 | arxiv:2612.15167 | Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents | 2026-12-09 | https://arxiv.org/abs/2612.15167 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.15179 | AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction | 2026-12-09 | https://arxiv.org/abs/2612.15179 | evaluation | medium | catalogued |

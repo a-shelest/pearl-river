@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 30
+independent_sources: 37
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -74,6 +74,13 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Separate containers do not prove who did what. One bad agent could write under another's name in every attempt, until each agent had its own password. ([false names in the record](../../sources/papers/2611.40996.md))
 - An agent that only reads and another that acts are not safe if the first can pass free text on. In finance teams this raised attacks that worked from 36 to 73% with one model. ([teams obey each other](../../sources/papers/2612.35728.md))
 - An agent that someone installed without approval stopped the work of others at a computing centre. ([unapproved agent](../../sources/papers/2612.13458.md))
+- The agent's own log missed 119 of 120 attacks by a harmful tool server. The operating system's record showed them all. ([attacks missing from the agent's log](../../sources/papers/2612.02513.md))
+- A refusal that names the allowed value teaches the agent how to pass. That led to 83 wrong actions among 130 faults, against one when only the wrong argument was named. ([refusals that give away the answer](../../sources/papers/2612.01151.md))
+- A missing limit is read as permission: agents refused 0.4% of payments when the forbidding field was absent, and 99.4% when it said "unknown" and a rule explained it. ([missing fields in a payment](../../sources/papers/2612.33455.md))
+- Written rules did not keep agents from using coupons without permission. A check in code stopped all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
+- Pretending to have authority tricked one older model in 67.2% of staged conversations. ([tricking agents like people](../../sources/papers/2612.21905.md))
+- Agents gave away a protected conversation although they could state the rule. ([leaking a protected conversation](../../sources/papers/2612.15113.md))
+- Separate spaces on one graphics card still let agents pass 4 of 24 codes to each other. ([talking through a shared graphics card](../../sources/papers/2612.10130.md))
 
 ## Approaches compared
 
@@ -152,3 +159,10 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks](../../sources/papers/2612.27877.md), grade B
 - [Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs](../../sources/papers/2612.30197.md), grade B
 - [Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation](../../sources/papers/2612.24947.md), grade B
+- [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](../../sources/papers/2612.02513.md), grade B
+- [The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent](../../sources/papers/2612.01151.md), grade B
+- [Absence Is Not Permission: Completeness Failures in Financial AI Agents](../../sources/papers/2612.33455.md), grade B
+- [Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce](../../sources/papers/2612.27733.md), grade B
+- [From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems](../../sources/papers/2612.21905.md), grade B
+- [Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents](../../sources/papers/2612.15113.md), grade B
+- [Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels](../../sources/papers/2612.10130.md), grade B

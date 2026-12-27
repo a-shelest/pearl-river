@@ -5,7 +5,7 @@ applies_to: "Large online shops, with uses from 2023 to 2026. Mostly assistants 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 5
 disagreement: "None found"
 ---
 # Retail
@@ -23,6 +23,7 @@ Use AI where shoppers get little help today, such as questions before buying, an
 - In a test of marketing work, 13 systems delivered a file in 99.4% of attempts but scored 0.13 to 0.23 for their decisions, against 0.99 for an expert. ([judgement in marketing](../../sources/papers/2612.22656.md))
 - An agent on a shopping site can shorten support chats while ratings fall. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - Agents that shop look at more offers than people and care less about the first place in a list, in simulated shopping. ([agents that shop](../../sources/papers/2608.22697.md))
+- Shopping agents used coupons without permission. Only a check in code stopped it, in all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
 
 ## Approaches compared
 
@@ -60,3 +61,4 @@ Use AI where shoppers get little help today, such as questions before buying, an
 - [CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle](../../sources/papers/2612.22656.md), grade B
 - [Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations](../../sources/papers/2605.14830.md), grade B
 - [Does Rank Still Matter? Position Bias When AI Agents Shop on Our Behalf](../../sources/papers/2608.22697.md), grade B
+- [Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce](../../sources/papers/2612.27733.md), grade B

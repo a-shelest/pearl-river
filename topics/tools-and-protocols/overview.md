@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 30
+independent_sources: 34
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -51,6 +51,10 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - A skill that names the place to change raised success from 31 to 89% for a small model. When the task already named it, the skill did nothing. ([parts of a skill](../../sources/papers/2612.12725.md))
 - Simple rewriting made better skills than three complicated methods. The newest models solved the same tasks best without a skill. ([simple rewriting of skills](../../sources/papers/2612.08318.md))
 - In a library of 112 skills an agent seldom opened the right ones. Choose them for the agent before it starts. ([skills lost in a library](../../sources/papers/2612.10543.md))
+- On 87 tasks agents opened the file of an available skill in only 43.4% of cases. Telling them to read it added 18.4 points. ([is the skill read at all?](../../sources/papers/2612.01715.md))
+- A published skill for auditing spreadsheets brought no gain in 36 runs. ([a vendor skill without gain](../../sources/papers/2612.27668.md))
+- Short lessons kept from repairs that were proven to work raised success by 10.6 and 12.0 points, in the makers' test. ([repairs kept as lessons](../../sources/papers/2612.07455.md))
+- Of 1.18 million public skills, 85.7% state no licence, so you may have no right to use them. ([licences of skills](../../sources/papers/2612.36540.md))
 - Attackers placed nearly 1,200 malicious skills in one marketplace. ([skills survey](../../sources/papers/2602.20867.md))
 ### Operating websites and computers
 
@@ -131,3 +135,7 @@ Choose something else when:
 - [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](../../sources/papers/2611.35948.md), grade B
 - [MCP vs CLI for AI Agents: A Comparative Analysis of Tool Integration Strategies for Autonomous Systems](../../sources/papers/2610.30157.md), grade D
 - [gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research](../../sources/papers/2612.10543.md), grade B
+- [From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents](../../sources/papers/2612.01715.md), grade B
+- [Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](../../sources/papers/2612.27668.md), grade B
+- [Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents](../../sources/papers/2612.07455.md), grade B
+- [How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts](../../sources/papers/2612.36540.md), grade B

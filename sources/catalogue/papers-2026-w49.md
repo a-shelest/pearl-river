@@ -119,7 +119,7 @@
 | arxiv:2612.02506 | MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing | 2026-11-30 | https://arxiv.org/abs/2612.02506 | evaluation, agentic-software-development | high | noted |
 | arxiv:2612.02507 | The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents | 2026-11-30 | https://arxiv.org/abs/2612.02507 | retrieval-and-rag | medium | catalogued |
 | arxiv:2612.02512 | Cultural sorting of mobile agents into bound domains | 2026-11-30 | https://arxiv.org/abs/2612.02512 | tools-and-protocols | medium | catalogued |
-| arxiv:2612.02513 | Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries | 2026-11-30 | https://arxiv.org/abs/2612.02513 | tools-and-protocols, safety-and-security, human-oversight | medium | catalogued |
+| arxiv:2612.02513 | Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries | 2026-11-30 | https://arxiv.org/abs/2612.02513 | safety-and-security, operations-and-cost | high | noted |
 | arxiv:2612.11807 | Governance Without Authorship: Answering for Agent-Built Systems | 2026-11-30 | https://arxiv.org/abs/2612.11807 | safety-and-security | medium | catalogued |
 | arxiv:2612.00604 | Benchmarking Continual Learning in Orchestration Agents | 2026-12-01 | https://arxiv.org/abs/2612.00604 | workflows-and-orchestration, evaluation | medium | catalogued |
 | arxiv:2612.00613 | A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences | 2026-12-01 | https://arxiv.org/abs/2612.00613 | multi-agent-systems, frameworks-and-platforms | medium | catalogued |
@@ -161,7 +161,7 @@
 | arxiv:2612.01134 | Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation | 2026-12-01 | https://arxiv.org/abs/2612.01134 | industry-scientific-research | low | catalogued |
 | arxiv:2612.01143 | From Traces to Work Representations: Supporting Sensemaking of Long-Horizon AI Agent Work | 2026-12-01 | https://arxiv.org/abs/2612.01143 | operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.01145 | Refusal Steering Creates Capable and Dangerous Agents | 2026-12-01 | https://arxiv.org/abs/2612.01145 | safety-and-security | medium | catalogued |
-| arxiv:2612.01151 | The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent | 2026-12-01 | https://arxiv.org/abs/2612.01151 | safety-and-security | medium | catalogued |
+| arxiv:2612.01151 | The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent | 2026-12-01 | https://arxiv.org/abs/2612.01151 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2612.01191 | ForkTide: Lineage-Aware Placement for Branching Code-Agent Sandboxes | 2026-12-01 | https://arxiv.org/abs/2612.01191 | safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2612.01196 | VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks | 2026-12-01 | https://arxiv.org/abs/2612.01196 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.01212 | MedResearch: A Screening-Guided Agent for Medical Deep Research | 2026-12-01 | https://arxiv.org/abs/2612.01212 | retrieval-and-rag | medium | catalogued |
@@ -179,7 +179,7 @@
 | arxiv:2612.01540 | MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents | 2026-12-01 | https://arxiv.org/abs/2612.01540 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2612.01547 | Silent Blending in Cross-Paradigm Health Agents: Paradigm-Aware Retrieval for Disclosing Disagreement Across Allopathic, Ayurvedic and Fitness Knowledge | 2026-12-01 | https://arxiv.org/abs/2612.01547 | retrieval-and-rag | medium | catalogued |
 | arxiv:2612.01681 | Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents | 2026-12-01 | https://arxiv.org/abs/2612.01681 | reasoning-and-planning | medium | catalogued |
-| arxiv:2612.01715 | From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents | 2026-12-01 | https://arxiv.org/abs/2612.01715 | tools-and-protocols | medium | catalogued |
+| arxiv:2612.01715 | From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents | 2026-12-01 | https://arxiv.org/abs/2612.01715 | tools-and-protocols, evaluation | high | noted |
 | arxiv:2612.01725 | Emotion-Disentangled Memory Management Framework for LLM Agents | 2026-12-01 | https://arxiv.org/abs/2612.01725 | memory, frameworks-and-platforms | low | catalogued |
 | arxiv:2612.01727 | YiGraph: Enabling Autonomous Graph Data Analysis with Algorithm-centric Agentic Workflow Construction | 2026-12-01 | https://arxiv.org/abs/2612.01727 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.01742 | Collaborative AI agents uncover compact symbolic patterns in human behaviour | 2026-12-01 | https://arxiv.org/abs/2612.01742 | human-oversight | medium | catalogued |
@@ -483,7 +483,7 @@
 | arxiv:2612.07418 | PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents | 2026-12-04 | https://arxiv.org/abs/2612.07418 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2612.07435 | AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction | 2026-12-04 | https://arxiv.org/abs/2612.07435 | human-oversight, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.07445 | Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm | 2026-12-04 | https://arxiv.org/abs/2612.07445 | tools-and-protocols | medium | catalogued |
-| arxiv:2612.07455 | Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents | 2026-12-04 | https://arxiv.org/abs/2612.07455 | tools-and-protocols, safety-and-security, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.07455 | Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents | 2026-12-04 | https://arxiv.org/abs/2612.07455 | memory, agentic-software-development, tools-and-protocols | high | noted |
 | arxiv:2612.07467 | Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4 | 2026-12-04 | https://arxiv.org/abs/2612.07467 | agentic-software-development | medium | catalogued |
 | arxiv:2612.07503 | CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents | 2026-12-04 | https://arxiv.org/abs/2612.07503 | memory, multi-agent-systems | medium | catalogued |
 | arxiv:2612.07506 | Building an OWL 2 DL reasoner with coding agents: development method and system description | 2026-12-04 | https://arxiv.org/abs/2612.07506 | reasoning-and-planning, agentic-software-development | medium | catalogued |
@@ -618,7 +618,7 @@
 | arxiv:2612.10055 | Debt Overhang versus Liquidity: Equilibrium Transitions in Heterogeneous-Agent Economies | 2026-12-06 | https://arxiv.org/abs/2612.10055 |  | low | skipped |
 | arxiv:2612.10097 | SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence | 2026-12-06 | https://arxiv.org/abs/2612.10097 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.10099 | Effort Reallocation in Self-Verifying LLM Agent Teams | 2026-12-06 | https://arxiv.org/abs/2612.10099 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.10130 | Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels | 2026-12-06 | https://arxiv.org/abs/2612.10130 | safety-and-security | medium | catalogued |
+| arxiv:2612.10130 | Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels | 2026-12-06 | https://arxiv.org/abs/2612.10130 | safety-and-security, multi-agent-systems | high | noted |
 | arxiv:2612.11838 | Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act | 2026-12-06 | https://arxiv.org/abs/2612.11838 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.15591 | When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry | 2026-12-06 | https://arxiv.org/abs/2612.15591 | industry-scientific-research, agentic-software-development | high | noted |
 | arxiv:2612.18697 | HAIG: Human--AI Interpretation Gap in Agent Security | 2026-12-06 | https://arxiv.org/abs/2612.18697 | safety-and-security, human-oversight | medium | catalogued |

@@ -5,7 +5,7 @@ applies_to: "Research questions about companies, answered from filings and the w
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 8
 disagreement: "none found"
 ---
 # Finance
@@ -24,6 +24,8 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - Correct decisions often became wrong payments: fees charged twice, totals split wrongly, or money sent before approval. ([bank work to the end](../../sources/papers/2610.39733.md))
 - A team of finance agents was not safer than one agent. With one model, attacks through hidden instructions rose from 36 to 73%, because agents trusted messages from colleagues. ([teams obey each other](../../sources/papers/2612.35728.md))
 - On financial reports, a tool for calculation raised right answers from 2 to 11 of 32 for a small model. ([second page of evidence](../../sources/papers/2612.33978.md))
+- Payments need a check in code: agents took a missing limit as permission in nearly every case. ([missing fields in a payment](../../sources/papers/2612.33455.md))
+- In 24 described payment workflows the customer approves first in 13, and automatic checks of the action are rare. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 
 ## Approaches compared
 
@@ -64,3 +66,5 @@ Nothing yet.
 - [Bank-World: A Benchmark for Evaluating Agents on Banking Workflows](../../sources/papers/2610.39733.md), grade B
 - [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](../../sources/papers/2612.35728.md), grade B
 - [Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports](../../sources/papers/2612.33978.md), grade B
+- [Absence Is Not Permission: Completeness Failures in Financial AI Agents](../../sources/papers/2612.33455.md), grade B
+- [Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents](../../sources/papers/2612.30153.md), grade B

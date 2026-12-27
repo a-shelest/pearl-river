@@ -170,7 +170,7 @@
 | arxiv:2612.36504 | OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information | 2026-12-22 | https://arxiv.org/abs/2612.36504 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.36511 | The Price of Autonomy: Defining and Detecting Defects in the x402 Agent Payment Ecosystem | 2026-12-22 | https://arxiv.org/abs/2612.36511 | human-oversight | medium | catalogued |
 | arxiv:2612.36512 | Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents | 2026-12-22 | https://arxiv.org/abs/2612.36512 | tools-and-protocols, safety-and-security | medium | catalogued |
-| arxiv:2612.36540 | How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts | 2026-12-22 | https://arxiv.org/abs/2612.36540 | tools-and-protocols | medium | catalogued |
+| arxiv:2612.36540 | How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts | 2026-12-22 | https://arxiv.org/abs/2612.36540 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2612.36579 | FINALE: Reconstructing Local Supervision with Terminal-Anchored Replay for End-to-End Web Agents | 2026-12-22 | https://arxiv.org/abs/2612.36579 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.36607 | Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent | 2026-12-22 | https://arxiv.org/abs/2612.36607 | tools-and-protocols, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.36633 | Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces | 2026-12-22 | https://arxiv.org/abs/2612.36633 | operations-and-cost | medium | catalogued |

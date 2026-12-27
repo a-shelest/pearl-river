@@ -44,7 +44,9 @@ Built by `scripts/run.py`. Do not edit.
 | [Harvey: Initial Results on Legal Agent Benchmark](harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md) | 2026-05-26 | C | industry-legal, evaluation |
 | [Hugging Face: Security incident disclosure, July 2026](huggingface.co-blog-security-incident-july-2026-d0a05b.md) | 2026-07-16 | C | safety-and-security |
 | [smolagents documentation](huggingface.co-docs-smolagents-index-dc684c.md) | unknown | C | frameworks-and-platforms |
+| [LangSmith plans and pricing](langchain.com-pricing-28a620.md) | unknown | C | operations-and-cost |
 | [2027 State of Agent Engineering](langchain.com-state-of-agent-engineering-7c5d29.md) | unknown | C | evaluation, safety-and-security, frameworks-and-platforms |
+| [Langfuse pricing](langfuse.com-pricing-06da74.md) | unknown | C | operations-and-cost |
 | [Microsoft Agent Framework overview](learn.microsoft.com-en-us-agent-framework-overview-agent-framework-overview-f81a10.md) | unknown | C | frameworks-and-platforms |
 | [Choose an Azure compute service](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-compute-de-47cbeb.md) | 2026-02-19 | C | practice |
 | [Choose a data store for your Azure workload](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-data-store-3d575a.md) | 2026-12-01 | C | practice |

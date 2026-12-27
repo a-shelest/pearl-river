@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 21
 disagreement: "None found"
 ---
 # Operations and cost
@@ -42,6 +42,8 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Checking simple rules on every recorded step found the step that caused a failure 75% more often than earlier methods. ([AgentRx](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.598-0602f1.md))
 - A framework's own record of a run can be wrong or incomplete, so keep your own log of tool calls. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
 - An agent that searches for the cause of a failure does better with a map of which service depends on which. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
+- With all measures, logs and code, the best agent named the right cause in 25.3% of realistic incidents. Let a person confirm it. ([finding causes on call](../../sources/papers/2607.28545.md))
+- The agent's own record misses attacks that the operating system's record shows. The tools are in [tools to monitor agents](../../projects/agent-monitoring.md). ([attacks missing from the agent's log](../../sources/papers/2612.02513.md))
 - Reliability is the problem that teams with agents in real use name first. ([agents in production](../../sources/papers/2512.04123.md))
 
 ## Approaches compared
@@ -71,7 +73,7 @@ Choose something else when:
 ## Open questions
 
 - What does a finished task cost in real services, including the time people spend?
-- Which recording tool fits which team? None has been compared here.
+- How much does each recording tool slow an agent down? The page on [tools to monitor agents](../../projects/agent-monitoring.md) compares licences and hosting only.
 - How should alarms work for an agent that fails without an error?
 
 ## Where to look next
@@ -101,3 +103,5 @@ Choose something else when:
 - [GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md), grade A
 - [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](../../sources/papers/2612.15434.md), grade B
 - [Measuring Session State Recovery for Crashed LLM Agents](../../sources/papers/2612.00477.md), grade B
+- [ORCA-bench: How Ready Are Language Model Agents for Oncall?](../../sources/papers/2607.28545.md), grade B
+- [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](../../sources/papers/2612.02513.md), grade B

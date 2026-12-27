@@ -24,7 +24,9 @@
 | web:docs.langchain.com/oss/python/langgraph/overview | LangGraph overview |  | https://docs.langchain.com/oss/python/langgraph/overview | frameworks-and-platforms, workflows-and-orchestration | high | noted |
 | web:dora.dev/capabilities/continuous-delivery | Continuous delivery |  | https://dora.dev/capabilities/continuous-delivery/ | practice | high | noted |
 | web:huggingface.co/docs/smolagents/index | smolagents documentation |  | https://huggingface.co/docs/smolagents/index | frameworks-and-platforms | high | noted |
+| web:langchain.com/pricing | LangSmith plans and pricing |  | https://www.langchain.com/pricing | operations-and-cost | high | noted |
 | web:langchain.com/state-of-agent-engineering | 2027 State of Agent Engineering |  | https://www.langchain.com/state-of-agent-engineering | evaluation, safety-and-security, frameworks-and-platforms | high | noted |
+| web:langfuse.com/pricing | Langfuse pricing |  | https://langfuse.com/pricing | operations-and-cost | high | noted |
 | web:learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview | Microsoft Agent Framework overview |  | https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview | frameworks-and-platforms | high | noted |
 | web:learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/storage-options | Review your storage options on Azure |  | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/storage-options | practice | high | noted |
 | web:learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview | Azure Monitor overview |  | https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview | practice | high | noted |
