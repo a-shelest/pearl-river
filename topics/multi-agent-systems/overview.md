@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 22
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -25,6 +25,8 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - An exception: 128 agents on a small open model beat one strong agent on one large task that has tests. ([teams of small models](../../sources/papers/2612.31619.md))
 - When all agents use the same model, one agent playing all the roles did as well at a lower cost. ([strong single agent](../../sources/papers/2601.12307.md))
 - Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
+- The first study of debate found gains in mathematics and facts. Another found that one model with a strong prompt does almost as well. ([debate between models](../../sources/papers/2305.14325.md), [discussion against one good prompt](../../sources/papers/2402.18272.md))
+- Combining the answers of several open models beat one stronger model in a test of preferred answers, 65.1 against 57.5%. It multiplies the calls. ([mixture of agents](../../sources/papers/2406.04692.md))
 - One agent reviewed code about as well as a team of specialised reviewers. ([single agent for review](../../sources/papers/2611.23283.md))
 - Cheaper helpers that only read cut the typical cost of code review by 45 to 83% and of repairs by about 13%, with no clear loss. ([cheap helpers](../../sources/papers/2612.02273.md))
 - How work is handed over made no lasting difference in 8,000 planned runs. One agent with the whole request was cheapest. ([handoffs that make no difference](../../sources/papers/2612.04274.md))
@@ -100,3 +102,6 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](../../sources/papers/2612.24280.md), grade B
 - [Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](../../sources/papers/2612.05071.md), grade B
 - [Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents](../../sources/papers/2612.31619.md), grade B
+- [Improving Factuality and Reasoning in Language Models through Multiagent Debate](../../sources/papers/2305.14325.md), grade B
+- [Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?](../../sources/papers/2402.18272.md), grade B
+- [Mixture-of-Agents Enhances Large Language Model Capabilities](../../sources/papers/2406.04692.md), grade B

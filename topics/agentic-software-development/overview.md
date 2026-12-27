@@ -5,7 +5,7 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 20
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -38,6 +38,8 @@ This page covers output, review and merging. Other parts have their own pages: [
 - Showing the reviewing agent a short summary of how the change was made raises what it finds by 4 to 7 points. ([reviewing with the agent's steps](../../sources/papers/2611.31316.md))
 - A review agent that knows the project was right in 96% of its reports at Ericsson, as judged by its own developers. ([review at Ericsson](../../sources/papers/2609.15877.md))
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- A fixed process of finding the place, repairing and checking beat the free open source agents of 2024 on one test, for 0.70 dollars a problem. ([Agentless](../../sources/papers/2407.01489.md))
+- An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
 - Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. ([when agents claim to be done](../../sources/papers/2612.31933.md))
 - In one large change without human review, checking the plan and the code 31 times against each other corrected 201 mistakes. It is a single case. ([specification first, no review](../../sources/papers/2608.12440.md))
 - Engineers now direct agents and answer for code they did not write, often without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
@@ -112,3 +114,5 @@ Only the abstracts of these papers were read.
 - [From Industry Claims to Empirical Reality: An Empirical Study of Code Review Agents in Pull Requests](../../sources/papers/2604.03196.md), grade B
 - [Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review](../../sources/papers/2611.31316.md), grade B
 - [Using Agentic AI for contextualized and multifaceted code review at Ericsson](../../sources/papers/2609.15877.md), grade C
+- [Agentless: Demystifying LLM-based Software Engineering Agents](../../sources/papers/2407.01489.md), grade B
+- [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](../../sources/papers/2505.22954.md), grade B

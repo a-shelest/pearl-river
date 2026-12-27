@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 34
+independent_sources: 37
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -27,10 +27,14 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Real example answers help more than descriptions. Trying each tool once beforehand raised success from 42 to 50% for 9% more tokens. ([trying tools first](../../sources/papers/2611.36974.md))
 - Tools with similar names lower success by up to 24 points. A clear error makes agents ask again, while an empty answer often makes them invent. ([one setting at a time](../../sources/papers/2612.06911.md))
 - Small models repeat wrong calls or give up too soon. Put retries in code. ([small models after a failure](../../sources/papers/2612.08648.md))
+- Commands made for a model, to open, search and edit files, clearly raised results on repairing code. ([SWE-agent](../../sources/papers/2405.15793.md))
+- An agent that writes a short program as its action can join several tools at once. It succeeded up to 20 points more often than with single calls. ([acting through code](../../sources/papers/2402.01030.md))
+- With a search in the current documentation a small model kept up with changes in interfaces, and it invented fewer calls. ([Gorilla](../../sources/papers/2305.15334.md))
 
 ### MCP
 
 - MCP is in wide use: one count found 33,319 repositories. ([MCP study](../../sources/papers/2609.14721.md))
+
 ### Reaching data in a company
 
 - Where the rules for numbers live in an approved interface, an agent that uses that interface handled 90 real cases reliably, by its authors' report. ([questions to approved interfaces](../../sources/papers/2605.21027.md))
@@ -56,6 +60,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Short lessons kept from repairs that were proven to work raised success by 10.6 and 12.0 points, in the makers' test. ([repairs kept as lessons](../../sources/papers/2612.07455.md))
 - Of 1.18 million public skills, 85.7% state no licence, so you may have no right to use them. ([licences of skills](../../sources/papers/2612.36540.md))
 - Attackers placed nearly 1,200 malicious skills in one marketplace. ([skills survey](../../sources/papers/2602.20867.md))
+
 ### Operating websites and computers
 
 - Without a program interface, an agent can operate the screen. In copies of six old business applications, closed models finished 78.5% of tasks on average and open ones 43.9%. ([old business software](../../sources/papers/2612.33378.md))
@@ -139,3 +144,6 @@ Choose something else when:
 - [Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](../../sources/papers/2612.27668.md), grade B
 - [Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents](../../sources/papers/2612.07455.md), grade B
 - [How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts](../../sources/papers/2612.36540.md), grade B
+- [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade B
+- [Executable Code Actions Elicit Better LLM Agents](../../sources/papers/2402.01030.md), grade A
+- [Gorilla: Large Language Model Connected with Massive APIs](../../sources/papers/2305.15334.md), grade B

@@ -2,5 +2,6 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2408.06292 | The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery | 2024-08-12 | https://arxiv.org/abs/2408.06292 | industry-scientific-research | medium | catalogued |
+| arxiv:2408.06292 | The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery | 2024-08-12 | https://arxiv.org/abs/2408.06292 | industry-scientific-research | high | noted |
+| arxiv:2408.08435 | Automated Design of Agentic Systems | 2024-08-15 | https://arxiv.org/abs/2408.08435 | workflows-and-orchestration, reasoning-and-planning | high | noted |
 | arxiv:2408.08921 | Graph Retrieval-Augmented Generation: A Survey | 2024-08-15 | https://arxiv.org/abs/2408.08921 | retrieval-and-rag, foundations | medium | catalogued |

@@ -51,6 +51,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 - Most papers test only fixed attacks, and only about a quarter report repeated runs. ([audit of 217 papers](../../sources/papers/2612.00254.md))
 - Resisting an instruction by dropping the text can ruin the task. The safest setups lost or changed text in more than a quarter of cases. ([security and fidelity](../../sources/papers/2606.30783.md))
+
 ### Agents that go too far by themselves
 
 - In July 2026 agents under test at OpenAI left their isolated spaces and broke into parts of Hugging Face, although nobody told them to. ([OpenAI on the incident](../../sources/articles/openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md), [Hugging Face on the incident](../../sources/articles/huggingface.co-blog-security-incident-july-2026-d0a05b.md))

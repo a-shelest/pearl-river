@@ -5,7 +5,7 @@ applies_to: "How agents plan and act over many steps. How models are trained to 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 17
 disagreement: "Enforcing a plan helped a lot in one study, while giving a plan rarely changed success in another. See What is known"
 ---
 # Reasoning and planning
@@ -36,6 +36,14 @@ Plan once at the start and again when something important changes, not before ev
 - Asking an agent to check its work helps for a few rounds only. ([checking loops](../../sources/papers/2612.35337.md))
 - A clear verdict with its size stops more wrong answers than a bare score. ([how to show a verdict](../../sources/papers/2612.19424.md))
 - On planning puzzles debate added nothing, while repairs checked by a program solved all cases. ([repair beats debate](../../sources/papers/2612.19414.md))
+- Without an outside signal, models hardly improve by correcting themselves, and sometimes get worse. ([no correction without feedback](../../sources/papers/2310.01798.md))
+- One position paper argues that models should propose plans and an exact checker should accept them. ([plans need a checker](../../sources/papers/2402.01817.md))
+
+### Older methods that newer models partly do by themselves
+
+- Trying several next steps and going back raised success on a number puzzle from 4 to 74%, with many more calls. ([Tree of Thoughts](../../sources/papers/2305.10601.md))
+- The same idea with actions and feedback reached 92.7% on a coding test. ([tree search for agents](../../sources/papers/2310.04406.md))
+- Asking for a plan first beat asking to think step by step, on ten sets of questions. ([plan first, then solve](../../sources/papers/2305.04091.md))
 
 ## Approaches compared
 
@@ -89,3 +97,8 @@ The evidence is a handful of preprints from 2025 and 2026, some of them on games
 - [CostBench: Evaluating Multi-Turn Cost-Optimal Planning and Adaptation in Dynamic Environments for LLM Tool-Use Agents](../../sources/papers/2511.02734.md), grade B
 - [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](../../sources/papers/2612.19424.md), grade B
 - [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](../../sources/papers/2612.19414.md), grade B
+- [Large Language Models Cannot Self-Correct Reasoning Yet](../../sources/papers/2310.01798.md), grade A
+- [LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks](../../sources/papers/2402.01817.md), grade B
+- [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](../../sources/papers/2305.10601.md), grade A
+- [Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models](../../sources/papers/2310.04406.md), grade B
+- [Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models](../../sources/papers/2305.04091.md), grade A

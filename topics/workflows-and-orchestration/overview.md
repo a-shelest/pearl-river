@@ -5,7 +5,7 @@ applies_to: "Choosing between fixed steps and a free agent. Links between severa
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 14
 disagreement: "None found. The studies differ on how much an agent adds, because the tasks differ"
 ---
 # Workflows and orchestration
@@ -28,6 +28,8 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 - Code is the better place for rules. In one travel service, 80% of fixes to the agent's behaviour changed only code, and 2% only the instructions. ([travel agent](../../sources/papers/2612.40356.md))
 - Loops that check and redo work help for a few rounds and then hurt. With a weak checker they make good answers worse. ([checking loops](../../sources/papers/2612.35337.md))
 - Writing a plan does not make an agent follow it. Only 22% to 45% of runs kept the structure of their plan unless code enforced it. ([declared plans](../../sources/papers/2609.38108.md))
+- A search program can design workflows better than people when there is a reliable score. ([agents that design agents](../../sources/papers/2408.08435.md))
+- A model can direct other models that it picks by their descriptions. ([HuggingGPT](../../sources/papers/2303.17580.md))
 
 ## Approaches compared
 
@@ -79,3 +81,5 @@ Choose something else when:
 - [Horizontal Models, Vertical Systems: A Position on Where Domain Knowledge Belongs in Enterprise Agents](../../sources/papers/2612.02555.md), grade B
 - [Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift](../../sources/papers/2612.23805.md), grade B
 - [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](../../sources/papers/2612.30753.md), grade B
+- [Automated Design of Agentic Systems](../../sources/papers/2408.08435.md), grade B
+- [HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face](../../sources/papers/2303.17580.md), grade B

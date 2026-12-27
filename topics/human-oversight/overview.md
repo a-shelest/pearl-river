@@ -41,6 +41,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - 74% of teams with agents in real use rely mainly on people to judge results. ([agents in production](../../sources/papers/2512.04123.md))
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
+
 ### When control fails
 
 - In 30 reports by users of coding agents, people noticed the problem only after the damage in 16. In 17 a control existed, but the person could not see how far it reached. ([control that failed](../../sources/papers/2611.40089.md))

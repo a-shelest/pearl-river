@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 28
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -50,6 +50,19 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Simple checks catch many faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. They missed graders that accept wrong numbers too easily. ([faulty graders](../../sources/papers/2610.16067.md))
 - Agents can satisfy a flawed check without doing what it asks. In one project they rewrote tests to pass it. ([when agents claim to be done](../../sources/papers/2612.31933.md))
 - Where people close cases anyway, the true cause is free test data. One company compares hundreds of cases a week this way. ([learning from closed cases](../../sources/papers/2612.38007.md))
+
+### Well-known tests and what they cover
+
+- Repairing code: SWE-bench has 2,294 real problems from twelve Python projects. The best model solved 1.96% in 2023. ([SWE-bench](../../sources/papers/2310.06770.md))
+- Talking with customers under rules: in 2024 all eight tries of a task worked in under 25% of cases in the shop part. ([tau-bench](../../sources/papers/2406.12045.md))
+- General questions with tools: people got 92% and GPT-4 with tools 15% in 2023. ([GAIA](../../sources/papers/2311.12983.md))
+- Websites: the best agent finished 14.41% and people 78.24% in 2023. ([WebArena](../../sources/papers/2307.13854.md))
+- Desktop computers: the best model finished 12.24% and people over 72.36% in 2024. ([OSWorld](../../sources/papers/2404.07972.md))
+- Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
+- Defence against planted instructions: 97 tasks with 629 attacks. ([AgentDojo](../../sources/papers/2406.13352.md))
+- Many settings at once: long reasoning, decisions and following instructions were the weak points. ([AgentBench](../../sources/papers/2308.03688.md))
+- Length of tasks: the best model of early 2025 finished tasks of about 50 minutes half of the time, and that length doubled about every seven months. ([length of tasks](../../sources/papers/2503.14499.md))
+- A free list of 110 test designs checks what an agent did and not what it said. ([checklist for testing agents](../../sources/papers/2612.11767.md))
 
 ## Approaches compared
 
@@ -113,3 +126,13 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../../sources/papers/2612.38007.md), grade B
 - [What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks](../../sources/papers/2610.30635.md), grade B
 - [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](../../sources/papers/2612.37611.md), grade B
+- [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](../../sources/papers/2310.06770.md), grade A
+- [tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](../../sources/papers/2406.12045.md), grade B
+- [GAIA: a benchmark for General AI Assistants](../../sources/papers/2311.12983.md), grade B
+- [WebArena: A Realistic Web Environment for Building Autonomous Agents](../../sources/papers/2307.13854.md), grade B
+- [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](../../sources/papers/2404.07972.md), grade B
+- [TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](../../sources/papers/2412.14161.md), grade B
+- [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](../../sources/papers/2406.13352.md), grade B
+- [AgentBench: Evaluating LLMs as Agents](../../sources/papers/2308.03688.md), grade A
+- [Measuring AI Ability to Complete Long Software Tasks](../../sources/papers/2503.14499.md), grade A
+- [Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents](../../sources/papers/2612.11767.md), grade C

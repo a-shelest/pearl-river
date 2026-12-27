@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 16
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -21,6 +21,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 ### Kinds of memory
 
 - Memory is sorted by where it is kept (inside the model or in an outside store), by what it holds, and by whom it is about (the user, or the agent's own experience). What it holds can be working memory (the current task), episodic (what happened), semantic (facts) or procedural (how to do something). ([survey](../../sources/papers/2602.06052.md))
+- The agent can manage its own memory, and move text between what it sees and a store outside. ([MemGPT](../../sources/papers/2310.08560.md))
 
 ### What helps
 
@@ -101,3 +102,4 @@ These were not read, only their titles or abstracts.
 - [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](../../sources/papers/2612.22551.md), grade B
 - [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](../../sources/papers/2612.10884.md), grade B
 - [MemCtrl: Do users have control over their agent's memory?](../../sources/papers/2612.16892.md), grade B
+- [MemGPT: Towards LLMs as Operating Systems](../../sources/papers/2310.08560.md), grade B

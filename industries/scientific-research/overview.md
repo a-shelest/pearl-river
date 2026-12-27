@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 9
 disagreement: "none found"
 ---
 # Scientific research
@@ -25,6 +25,7 @@ Let the agent propose and let the experiment decide. Agents have found useful id
 - Experts had agents write a complete chemistry program in a few months. It ran faster than other open programs in the authors' own tests. ([chemistry program by agents](../../sources/papers/2612.15591.md))
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
+- An early system wrote whole papers for under 15 dollars each. Only its makers' own program judged them. ([the AI Scientist](../../sources/papers/2408.06292.md))
 
 ## Approaches compared
 
@@ -65,3 +66,4 @@ Confidence is low. Each row rests on one or two systems described by their maker
 - [When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry](../../sources/papers/2612.15591.md), grade C
 - [AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload](../../sources/papers/2612.22614.md), grade B
 - [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](../../sources/papers/2612.38051.md), grade B
+- [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](../../sources/papers/2408.06292.md), grade C
