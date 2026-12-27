@@ -197,6 +197,8 @@ ledger/
   lock.md            which run is writing now
   lessons.md         what the system learned about its own research
   runs/              one file per run
+evaluation/          the three sets of test questions, and past scores
+templates/           page layouts for topics, notes, hypotheses and runs
 tasks/               the instructions each scheduled run follows
 config.md            run times, lengths and thresholds
 factory/
