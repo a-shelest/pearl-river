@@ -145,7 +145,7 @@
 | arxiv:2612.00952 | AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education | 2026-12-01 | https://arxiv.org/abs/2612.00952 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.00957 | RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction? | 2026-12-01 | https://arxiv.org/abs/2612.00957 | agentic-software-development | low | catalogued |
 | arxiv:2612.00960 | HPC Navigator: A Researcher's App for Using Shared GPU Clusters with AI Agents | 2026-12-01 | https://arxiv.org/abs/2612.00960 | retrieval-and-rag | medium | catalogued |
-| arxiv:2612.00963 | SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | 2026-12-01 | https://arxiv.org/abs/2612.00963 | tools-and-protocols, evaluation | medium | catalogued |
+| arxiv:2612.00963 | SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations | 2026-12-01 | https://arxiv.org/abs/2612.00963 | industry-energy, tools-and-protocols, workflows-and-orchestration | high | noted |
 | arxiv:2612.00978 | Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents | 2026-12-01 | https://arxiv.org/abs/2612.00978 |  |  | skipped |
 | arxiv:2612.01018 | CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology | 2026-12-01 | https://arxiv.org/abs/2612.01018 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2612.01056 | Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code | 2026-12-01 | https://arxiv.org/abs/2612.01056 | human-oversight, agentic-software-development | medium | catalogued |
@@ -620,5 +620,5 @@
 | arxiv:2612.10099 | Effort Reallocation in Self-Verifying LLM Agent Teams | 2026-12-06 | https://arxiv.org/abs/2612.10099 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.10130 | Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels | 2026-12-06 | https://arxiv.org/abs/2612.10130 | safety-and-security | medium | catalogued |
 | arxiv:2612.11838 | Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act | 2026-12-06 | https://arxiv.org/abs/2612.11838 | tools-and-protocols, safety-and-security | medium | catalogued |
-| arxiv:2612.15591 | When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry | 2026-12-06 | https://arxiv.org/abs/2612.15591 | agentic-software-development | medium | catalogued |
+| arxiv:2612.15591 | When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry | 2026-12-06 | https://arxiv.org/abs/2612.15591 | industry-scientific-research, agentic-software-development | high | noted |
 | arxiv:2612.18697 | HAIG: Human--AI Interpretation Gap in Agent Security | 2026-12-06 | https://arxiv.org/abs/2612.18697 | safety-and-security, human-oversight | medium | catalogued |

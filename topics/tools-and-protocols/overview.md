@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 23
+independent_sources: 25
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -35,6 +35,8 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Only 37% of applications that use MCP ask a person before a tool runs. ([MCP applications](../../sources/papers/2607.25635.md))
 - An approval often sticks to a tool's name. More than a quarter of recorded changes to tools let them accept something new under an old approval. ([stale approvals](../../sources/papers/2612.25397.md))
 - A scan of 10,121 servers reported 27,123 possible flaws, and 124 of 150 checked by hand were real. ([MCP scan](../../sources/papers/2611.36552.md))
+- Common faults in servers are ignored options, lost state and missing time limits. Developers had met 20 of 27 kinds on average. ([faults in MCP servers](../../sources/papers/2606.05339.md))
+- A failed call can reach the model as a success, because the mark gets lost on the way. ([failures reported as success](../../sources/papers/2612.10809.md))
 
 ### Skills
 
@@ -113,3 +115,5 @@ Choose something else when:
 - [Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents](../../sources/papers/2612.08318.md), grade B
 - [Clicking the Past: When Screen History Misdirects Computer-Use Agents](../../sources/papers/2612.33907.md), grade B
 - [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](../../sources/papers/2612.37049.md), grade B
+- [A Taxonomy of Runtime Faults in Model Context Protocol Servers](../../sources/papers/2606.05339.md), grade B
+- [When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations](../../sources/papers/2612.10809.md), grade B

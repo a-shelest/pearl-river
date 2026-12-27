@@ -3,12 +3,13 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2611.21298 | Agent-Native by Design: A Programming Language for Agentic Applications | 2026-11-16 | https://arxiv.org/abs/2611.21298 | agentic-software-development | medium | catalogued |
-| arxiv:2611.21501 | Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code | 2026-11-16 | https://arxiv.org/abs/2611.21501 | agentic-software-development | medium | catalogued |
+| arxiv:2611.21501 | Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code | 2026-11-16 | https://arxiv.org/abs/2611.21501 | industry-education, agentic-software-development | high | noted |
 | arxiv:2611.21765 | AI Scientist Discovered Robust Quantum Control | 2026-11-16 | https://arxiv.org/abs/2611.21765 | industry-scientific-research | medium | catalogued |
 | arxiv:2611.22030 | What Does an Agent Need? Bundle-Aware Agent Resource Composition | 2026-11-17 | https://arxiv.org/abs/2611.22030 | foundations | low | catalogued |
 | arxiv:2611.22291 | When the World Is the Test Suite: Agentic Intelligence for the Physical World | 2026-11-17 | https://arxiv.org/abs/2611.22291 | industry-scientific-research, evaluation | low | catalogued |
 | arxiv:2611.22973 | VITAL: A Framework for Validating Agentic AI in Pharmaceutical Drug Development and Clinical Trial Operations | 2026-11-17 | https://arxiv.org/abs/2611.22973 | safety-and-security, frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.22991 | RagHarnessDebugger: Jev-Guided Agentic RAG in Contract Inference Repair Auditing | 2026-11-17 | https://arxiv.org/abs/2611.22991 | retrieval-and-rag, workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2611.23354 | AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services | 2026-11-17 | https://arxiv.org/abs/2611.23354 | industry-legal | high | noted |
 | arxiv:2611.23700 | Auditable Clinical Support with Decision Agents | 2026-11-18 | https://arxiv.org/abs/2611.23700 | reasoning-and-planning | medium | catalogued |
 | arxiv:2611.24184 | VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions | 2026-11-18 | https://arxiv.org/abs/2611.24184 | evaluation | medium | catalogued |
 | arxiv:2611.24362 | PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents | 2026-11-18 | https://arxiv.org/abs/2611.24362 | safety-and-security | medium | catalogued |

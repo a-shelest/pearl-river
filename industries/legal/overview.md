@@ -1,47 +1,60 @@
 ---
 status: Partial
-confidence: low
-applies_to: "Legal writing and analysis by people who use an AI tool"
+confidence: medium
+applies_to: "Drafting, research and long legal tasks, mostly American law, up to the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 1
-disagreement: "none found"
+independent_sources: 4
+disagreement: "One trial shows large gains with an assistant, and tests show that agents seldom finish a whole task alone. The two measure different things"
 ---
 # Legal
 
-Where AI tools and agents have a measured result in legal work.
+What agents and assistants can do in legal work, and what has been measured.
 
 ## Short answer
 
-For drafting and analysis, use a tool that searches trusted legal sources, together with a reasoning model, and have a lawyer check it. In one randomised trial such tools raised productivity by 50 to 130% in most tasks. It tested assistants, not agents that act alone.
+For drafting and analysis, use a tool that searches trusted legal sources, together with a reasoning model, and have a lawyer check all of it. In one trial such tools raised productivity by 50 to 130% in most tasks. Do not expect a finished product from an agent alone: the best model of May 2026 completed 7.1% of long legal tasks without a single miss.
 
 ## What is known
 
 - Law students with AI produced better work in five of six tasks, 50 to 130% more productively. The tool that searched sources did not add made-up facts. ([AI-powered lawyering](../../sources/papers/doi.org-10.1177-2755323x261427048-977060.md))
+- In a strict test of long tasks, the best model finished 7.1%, at about 50 dollars a task. A seller of legal software made the test. ([Harvey's legal test](../../sources/articles/harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md))
+- Other researchers ran 12,510 attempts on it. Stronger models get more single points right, but hardly finish more whole matters. Checks for dates, numbers and sources helped. ([second look at the legal test](../../sources/papers/2606.04602.md))
+- In the USA more people go to court without a lawyer, and the jobs of lawyers have not clearly moved. ([AI and law firms](../../sources/papers/2611.23354.md))
 
 ## Approaches compared
 
-Nothing yet.
+| Approach | Result | Limit |
+|---|---|---|
+| A person with an assistant that searches sources | Better and faster in five of six tasks | Students, not practising lawyers |
+| An agent alone on a whole matter | Most points right, few matters complete | Every miss needs a lawyer to find it |
 
 ## Best choice for each type of job
 
-The evidence is too thin to name a default: one trial, with students and tools from 2024. See the short answer for a careful starting point.
+| Job | Default | Choose something else when |
+|---|---|---|
+| Drafting and research | An assistant that searches trusted sources, with a lawyer who checks | The matter is confidential and the tool stores data: use one on your own systems |
+| Long files | An agent that prepares, with checks for dates, numbers and sources in code | There is no time to check: do not use an agent |
 
 ## Practical examples
 
-Nothing yet.
+- The authors of the second study turned failures into better checklists and tools, as a law firm does after each matter. ([second look at the legal test](../../sources/papers/2606.04602.md))
 
 ## Open questions
 
 - What happens with practising lawyers and real cases?
 - How often do made-up references still reach a court?
-- Are there agents that handle a whole matter, and who is responsible?
+- Who is responsible for a matter that an agent handled?
 
 ## Where to look next
 
+- [Legal Agent Benchmark at Mercor](https://www.mercor.com/apex/partner-benchmarks/harvey-lab-leaderboard/) shows newer results on the same test.
 - [Law-Following AI](https://doi.org/10.2139/ssrn.5242643) argues that agents themselves should be built to obey the law. Title read only.
 
 ## Sources
 
 - [AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice](../../sources/papers/doi.org-10.1177-2755323x261427048-977060.md), grade A
+- [Harvey: Initial Results on Legal Agent Benchmark](../../sources/articles/harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md), grade C
+- [Parthenon Law: A Self-Evolving Legal-Agent Framework](../../sources/papers/2606.04602.md), grade B
+- [AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services](../../sources/papers/2611.23354.md), grade B

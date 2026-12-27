@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2512.23633 | AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms | 2025-12-29 | https://arxiv.org/abs/2512.23633 | industry-education | high | noted |
 | arxiv:2512.23982 | Coding With AI: From a Reflection on Industrial Practices to Future Computer Science and Software Engineering Education | 2025-12-30 | https://arxiv.org/abs/2512.23982 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2512.24415 | Language Model Agents Under Attack: A Cross Model-Benchmark of Profit-Seeking Behaviors in Customer Service | 2025-12-30 | https://arxiv.org/abs/2512.24415 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2512.24735 | When classical predictors fail: an exact network outflowpredictor for heterogeneous multi-agent systems with communication delays | 2025-12-31 | https://arxiv.org/abs/2512.24735 | multi-agent-systems | medium | catalogued |

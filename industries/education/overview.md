@@ -1,51 +1,77 @@
 ---
 status: Partial
-confidence: medium
+confidence: high
 applies_to: "Tutors built on language models, for school and university students. Mostly chat tutors and not agents that act"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 2
-disagreement: "One trial shows harm without guidance and two show gains with a careful design. The design explains the difference"
+independent_sources: 6
+disagreement: "Careful tutors helped in some trials, and access to a tutor lowered grades in one. The design and the way of use seem to explain the difference"
 ---
 # Education
 
-Where AI tutors and agents have a measured result in education.
+Which uses of agents and tutors help people learn, measured in real courses.
 
 ## Short answer
 
-Design the tutor to guide, not to answer. A tutor built on good teaching principles beat an active class in one trial. A plain chat made practice easier and the exam worse in another. Always test students without the tool.
+Use a tutor that guides and does not answer, tie it to the lesson, and plan when students use it. Good designs match human tutors on the topic at hand. No trial read here shows better results on a broad standard test, and simply adding a tutor to a course did harm in one large trial. Always test students without the tool.
+
+*Changed on 2026-12-28: more careful than before, because two large trials from October 2026 found no gain on broad tests and grades.*
 
 ## What is known
 
+### Learning with a tutor
+
 - With a plain GPT-4 chat, high school students did 48% better in practice and 17% worse in the exam without it. A tutor that gave hints mostly removed the harm. ([high school mathematics](../../sources/papers/doi.org-10.1073-pnas.2422633122-c17165.md))
 - College students learned more in less time with a specially designed tutor than in an active class. ([tutor or class](../../sources/papers/doi.org-10.1038-s41598-025-97652-6-7ccf4a.md))
+- In ten British schools a tutor was about as good as human experts on tests close to the lessons, and better than videos and hints. On an outside standard test there was no clear advantage after ten weeks. Google ran the trial. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md))
+- In a trial with 2,379 American students, sections with a tutor got lower grades. Only 14.6% of the students ever used it, so the reason is not clear. ([tutor inside university courses](../../sources/papers/docs.iza.org-dp18989.pdf-de13a5.md))
+- Gains from AI lasted a week for students who let it explain, and faded for those who let it write. ([essays with and without AI](../../sources/papers/2607.08849.md))
+
+### Safety of the answers
+
+- Human tutors passed 94.7% of 94,385 messages by the model unchanged. Fewer than 3 in 1,000 had a mistake in mathematics. A year before it was 76.4%. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md), [first British tutoring trial](../../sources/papers/2512.23633.md))
+
+### When agents do the students' work
+
+- Students who built programs with agents often could not explain or change the code. The agents had even written 69% of the specifications. ([whose code is it](../../sources/papers/2611.21501.md))
 
 ## Approaches compared
 
-Nothing yet.
+| Approach | Tests close to the lesson | Exams and broad tests |
+|---|---|---|
+| Plain chat | Better while the tool is there | Worse in one trial |
+| Tutor that gives hints, part of the lesson | About as good as a human tutor | No clear gain so far |
+| Tutor added to a course, use is optional | Not measured | Lower grades in one trial, few users |
 
 ## Best choice for each type of job
 
 | Job | Default | Choose something else when |
 |---|---|---|
-| Learning a skill | A tutor that gives hints and asks for the next step | The skill does not matter and only the result does: a plain assistant is faster |
+| Learning a skill | A tutor that gives hints and asks for the next step, at a fixed time in the lesson | The skill does not matter and only the result does: a plain assistant is faster |
+| Work that is graded | Grade what students can explain and change without the tool | The course teaches work with agents: grade the plan and the review as well |
 
 ## Practical examples
 
-The two trials above are the examples. Both took place in real courses.
+- The British trials ran in normal mathematics lessons, with a human tutor who checked each message. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md))
 
 ## Open questions
 
-- Do the gains last for months?
+- Do the gains last for months, and do they reach broad tests?
+- Does the tutor work as well without a person who checks?
 - What do agents add that act for the teacher, such as marking or planning?
 
 ## Where to look next
 
-- [Experimental Evidence on the Learning Impact of Generative AI](https://arxiv.org/abs/2607.08849) finds gains that partly last a week, mostly for students who used AI as a tutor. Abstract read only.
+- [Scaled trial in British classrooms](https://www.socialscienceregistry.org/trials/18079) is the registered plan behind the second British trial.
 - [Randomised trial on self-regulated learning](https://doi.org/10.1007/s10648-026-10133-8) tests support for school students who plan their own learning. Abstract read only.
 
 ## Sources
 
 - [Generative AI without guardrails can harm learning: Evidence from high school mathematics](../../sources/papers/doi.org-10.1073-pnas.2422633122-c17165.md), grade A
 - [AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting](../../sources/papers/doi.org-10.1038-s41598-025-97652-6-7ccf4a.md), grade A
+- [Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md), grade C
+- [The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial](../../sources/papers/docs.iza.org-dp18989.pdf-de13a5.md), grade B
+- [Experimental Evidence on the Learning Impact of Generative AI](../../sources/papers/2607.08849.md), grade B
+- [AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms](../../sources/papers/2512.23633.md), grade C
+- [Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code](../../sources/papers/2611.21501.md), grade B

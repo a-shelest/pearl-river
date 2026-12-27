@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 8
 disagreement: "none found"
 ---
 # Scientific research
@@ -21,6 +21,10 @@ Let the agent propose and let the experiment decide. Agents have found useful id
 - Teams of agents proposed existing drugs for new diseases, and laboratory tests on cells confirmed some. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
 - Running a microscope, leading models of 2025 struggled with basic tasks. Good answers about materials did not mean good laboratory work. ([agents on a microscope](../../sources/papers/doi.org-10.1038-s41467-025-64105-7-16e5b2.md))
 - A team of agents ran a commercial hardness tester through its normal software. Fixed rules decided whether to go on, and the model never overruled them in 113 decisions. ([nanoindentation](../../sources/papers/2612.11787.md))
+- An agent that learned from a million simulated samples measured 118 real thin layers as well as experts, in half the time. ([measuring thin layers](../../sources/papers/2612.40791.md))
+- Experts had agents write a complete chemistry program in a few months. It ran faster than other open programs in the authors' own tests. ([chemistry program by agents](../../sources/papers/2612.15591.md))
+- On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
+- In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
 
 ## Approaches compared
 
@@ -57,3 +61,7 @@ Confidence is low. Each row rests on one or two systems described by their maker
 - [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade C
 - [Evaluating large language model agents for automation of atomic force microscopy](../../sources/papers/doi.org-10.1038-s41467-025-64105-7-16e5b2.md), grade A
 - [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](../../sources/papers/2612.11787.md), grade B
+- [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](../../sources/papers/2612.40791.md), grade B
+- [When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry](../../sources/papers/2612.15591.md), grade C
+- [AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload](../../sources/papers/2612.22614.md), grade B
+- [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](../../sources/papers/2612.38051.md), grade B

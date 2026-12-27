@@ -5,7 +5,7 @@ applies_to: "Agents that read monitoring data to support maintenance and quality
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 2
+independent_sources: 5
 disagreement: "none found"
 ---
 # Manufacturing
@@ -20,6 +20,9 @@ An agent can answer maintenance questions from an existing monitoring system, if
 
 - Models with a reasoning mode answered 99% of the questions about a welding line correctly, and two older ones without it 53%. ([manufacturing decision support](../../sources/papers/2611.41691.md))
 - All failures came from how the agent used its tools, such as leaving out some of the data. ([manufacturing decision support](../../sources/papers/2611.41691.md))
+- Agents that name the exact machine, sensor and period for each question reached 93.6% right answers in a public test. One agent with such a map beat teams without it. ([names for machines and times](../../sources/papers/2612.18004.md))
+- On made-up faults in chip production, an agent plus a check with fixed statistics named the right machine in 95.6%. ([faults in chip making](../../sources/papers/2612.19555.md))
+- In a simulated aerospace plant, exact planning software that acts on facts stated by the agent did better than an agent that only asks it for advice. ([solver in control](../../sources/papers/2612.23805.md))
 - At Amazon's warehouses, agents write fixed rules for network changes and people approve them. New rules per week more than tripled. Amazon measured this itself. ([Amazon network rules](../../sources/papers/2612.20439.md))
 
 ## Approaches compared
@@ -48,3 +51,6 @@ The evidence is too thin to name a default.
 
 - [Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support](../../sources/papers/2611.41691.md), grade B
 - [Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System](../../sources/papers/2612.20439.md), grade C
+- [Ontology-Driven Agents for Industrial Asset Operations](../../sources/papers/2612.18004.md), grade B
+- [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](../../sources/papers/2612.19555.md), grade B
+- [Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift](../../sources/papers/2612.23805.md), grade B

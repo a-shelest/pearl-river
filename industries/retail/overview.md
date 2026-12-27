@@ -1,34 +1,60 @@
 ---
-status: Pointers only
-confidence: low
-applies_to: "Agents that sell, or that buy for a customer"
+status: Partial
+confidence: medium
+applies_to: "Large online shops, with uses from 2023 to 2026. Mostly assistants and not agents that buy"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 0
-disagreement: "none found"
+independent_sources: 3
+disagreement: "None found"
 ---
 # Retail
 
-Where agents have a measured result in retail.
+Where agents and generative AI help to sell, and what has been measured.
 
 ## Short answer
 
-Nothing answered yet about selling. For support of shoppers, see [customer service](../customer-service/overview.md), which has a large experiment on a shopping site.
+Use AI where shoppers get little help today, such as questions before buying, and test each use against the old practice. In the largest experiments read, sales rose by nothing up to 16.3%, and the weakest old practice gained most. Do not hand over marketing decisions: agents deliver the files but judge poorly.
 
 ## What is known
 
-Nothing yet.
+- Seven uses were tested on millions of people at one large shopping site. Effects on sales went from none to 16.3%, through more buyers and not larger baskets. Returns and ratings did not suffer. ([AI in online retail](../../sources/papers/2510.12049.md))
+- New customers gained most. ([AI in online retail](../../sources/papers/2510.12049.md))
+- In a test of marketing work, 13 systems delivered a file in 99.4% of attempts but scored 0.13 to 0.23 for their decisions, against 0.99 for an expert. ([judgement in marketing](../../sources/papers/2612.22656.md))
+- An agent on a shopping site can shorten support chats while ratings fall. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+
+## Approaches compared
+
+| Use | Evidence | Effect |
+|---|---|---|
+| Help for shoppers where none existed | Experiments on one site | Clear gain in sales |
+| Better version of good existing help | The same experiments | Little or none |
+| Marketing decisions by agents | A test with experts' scores | Poor |
+
+## Best choice for each type of job
+
+| Job | Default | Choose something else when |
+|---|---|---|
+| Raising sales online | Answers and descriptions by a model at the weakest step of your shop, tested against the old version | Your help is good already: spend the effort elsewhere |
+| Planning campaigns | An agent prepares drafts and numbers, a person decides | No evidence supports more so far |
+
+## Practical examples
+
+- The shopping site above estimates about 5 dollars of extra value for each consumer in a year. ([AI in online retail](../../sources/papers/2510.12049.md))
 
 ## Open questions
 
-- Do shopping agents raise sales or satisfaction, measured by someone other than the seller?
+- Do shopping agents that buy for people raise sales or satisfaction?
+- How do prices and offers change when agents do the shopping?
 
 ## Where to look next
 
 - [Systematic review of agentic commerce](https://doi.org/10.66556/2787-9364.3-6.halat-o) covers agents that shop for people and the payment protocols behind them. Abstract read only.
 - [Trust boundaries between commerce protocols and wallets](https://arxiv.org/abs/2612.03456) covers the security of agents that pay. Title read only.
+- [Customer service](../customer-service/overview.md) covers support after the sale.
 
 ## Sources
 
-Nothing yet.
+- [Generative AI and Sales Productivity: Field Experiments in Online Retail](../../sources/papers/2510.12049.md), grade B
+- [CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle](../../sources/papers/2612.22656.md), grade B
+- [Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations](../../sources/papers/2605.14830.md), grade B

@@ -79,13 +79,13 @@
 | arxiv:2612.22478 | RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation | 2026-12-14 | https://arxiv.org/abs/2612.22478 | multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2612.22483 | Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents | 2026-12-14 | https://arxiv.org/abs/2612.22483 |  |  | skipped |
 | arxiv:2612.22550 | Agentic Controller Design from Quantitative and Natural-Language Feedback | 2026-12-14 | https://arxiv.org/abs/2612.22550 | foundations | low | catalogued |
-| arxiv:2612.22551 | Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark | 2026-12-14 | https://arxiv.org/abs/2612.22551 | memory, evaluation | medium | catalogued |
+| arxiv:2612.22551 | Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark | 2026-12-14 | https://arxiv.org/abs/2612.22551 | memory, operations-and-cost | high | noted |
 | arxiv:2612.22564 | 4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling | 2026-12-14 | https://arxiv.org/abs/2612.22564 | evaluation, reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.22586 | RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents | 2026-12-14 | https://arxiv.org/abs/2612.22586 | evaluation, operations-and-cost, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.22614 | AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload | 2026-12-14 | https://arxiv.org/abs/2612.22614 | agentic-software-development | medium | catalogued |
+| arxiv:2612.22614 | AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload | 2026-12-14 | https://arxiv.org/abs/2612.22614 | operations-and-cost, industry-scientific-research | high | noted |
 | arxiv:2612.22634 | AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle | 2026-12-14 | https://arxiv.org/abs/2612.22634 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.22655 | FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices | 2026-12-14 | https://arxiv.org/abs/2612.22655 |  |  | skipped |
-| arxiv:2612.22656 | CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle | 2026-12-14 | https://arxiv.org/abs/2612.22656 | evaluation | medium | catalogued |
+| arxiv:2612.22656 | CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle | 2026-12-14 | https://arxiv.org/abs/2612.22656 | industry-retail, evaluation | high | noted |
 | arxiv:2612.22657 | Multi-Agent Differentiable Simulators | 2026-12-14 | https://arxiv.org/abs/2612.22657 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.22663 | Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists | 2026-12-14 | https://arxiv.org/abs/2612.22663 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2612.22670 | RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement | 2026-12-14 | https://arxiv.org/abs/2612.22670 | evaluation, reasoning-and-planning, models-for-agents | medium | catalogued |

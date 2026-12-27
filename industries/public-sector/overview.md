@@ -1,46 +1,61 @@
 ---
 status: Partial
-confidence: low
-applies_to: "Choosing and testing agents for public services"
+confidence: medium
+applies_to: "Government offices, mostly British, with assistants from 2024 and 2025. No measured agent that acts was found"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 1
-disagreement: "none found"
+independent_sources: 4
+disagreement: "None found"
 ---
 # Public sector
 
-Where agents have a measured result in public services.
+What governments have measured when they tried AI at work.
 
 ## Short answer
 
-Test an agent on your own process, because no published test fits public services. We have not found a measured result of an agent in a public service yet.
+Expect small savings of time from assistants in office work, and measure them properly, because the numbers so far are the users' own estimates. We found no measured result of an agent that acts in a public service. Test on your own process, since no published test fits public services.
 
 ## What is known
 
+- In a trial with 3,549 people at a British ministry, users estimated that they saved 19 minutes a day. ([British ministry with Copilot](../../sources/articles/gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md))
+- British government programmers estimated 56 minutes a day, but only 15.8% of suggested lines were accepted. ([British programmers' trial](../../sources/articles/gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md))
 - Of the tests in more than 1,300 papers, none met all the needs of public services. ([tests and the public sector](../../sources/papers/doi.org-10.1609-iaseai.v2i1.43059-90bae5.md))
+- Agents can find mistakes in public rules. In seven building codes, engineers judged 82% of 292 reported contradictions as real. ([mistakes in building codes](../../sources/papers/2612.40338.md))
 
 ## Approaches compared
 
-Nothing yet.
+| Use | Evidence | State |
+|---|---|---|
+| Assistant for office work | Two large trials with reported savings | In use |
+| Search for contradictions in rules | One study with engineers as judges | Ready to try |
+| Agents that decide or act for citizens | None found | Not shown |
 
 ## Best choice for each type of job
 
-Nothing yet.
+| Job | Default | Choose something else when |
+|---|---|---|
+| Office work | An assistant with training for each role | Savings must be proven: measure finished work, not opinions |
+| Checking long rules | Agents that search and refute, and experts who judge | The text is short: experts alone |
 
 ## Practical examples
 
-Nothing yet.
+- The British ministry published its method and limits in full, which makes it a good model for a trial. ([British ministry with Copilot](../../sources/articles/gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md))
 
 ## Open questions
 
 - Which public services use agents that act, and what changed for citizens?
+- Do the reported savings show up in finished work?
 
 ## Where to look next
 
 - [OECD: measuring the impact of AI in government](https://doi.org/10.1787/6d9fd0b9-en) shows what governments measure today and where evidence is missing. November 2026, abstract read only.
+- [French assistant for all ministries](https://oecd.ai/en/dashboards/policy-initiatives/the-interministerial-ai-assistant) was tried by up to 10,000 people. We found no published result.
 - [Copilot trial in Australian government agencies](https://doi.org/10.71265/esg7cf11) looks at how risks were handled in a real trial. Abstract read only.
 
 ## Sources
 
+- [UK Department for Work and Pensions: evaluation of its Microsoft 365 Copilot trial](../../sources/articles/gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md), grade B
+- [UK Government Digital Service: AI coding assistant trial](../../sources/articles/gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md), grade B
 - [Agent Benchmarks Fail Public Sector Requirements](../../sources/papers/doi.org-10.1609-iaseai.v2i1.43059-90bae5.md), grade A
+- [A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes](../../sources/papers/2612.40338.md), grade B

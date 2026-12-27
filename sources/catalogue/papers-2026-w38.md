@@ -10,4 +10,5 @@
 | arxiv:2609.19419 | Agentic AI for Density-Functional Development: Revisiting r2SCAN | 2026-09-16 | https://arxiv.org/abs/2609.19419 |  |  | skipped |
 | arxiv:2609.20804 | An Empirical Study of Harness Design for Coding Agents | 2026-09-17 | https://arxiv.org/abs/2609.20804 | agentic-software-development, workflows-and-orchestration, operations-and-cost | high | noted |
 | arxiv:2609.21859 | TrialAtlas: Multi-Agent Research Organization for Clinical Trial Design and Optimization | 2026-09-18 | https://arxiv.org/abs/2609.21859 | multi-agent-systems | medium | catalogued |
+| arxiv:2609.22476 | A Governance-Aware Large Language Model Orchestrated Agentic Digital Twin for Transmission System Operator Control Room Decision Support | 2026-09-18 | https://arxiv.org/abs/2609.22476 | industry-energy, safety-and-security, human-oversight | high | noted |
 | arxiv:2609.23056 | Bridging Static and Agentic RAG for Taiwanese Historical Question Answering | 2026-09-19 | https://arxiv.org/abs/2609.23056 | retrieval-and-rag | medium | catalogued |

@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2510.10943 | The Social Cost of Intelligence: Emergence, Propagation, and Amplification of Stereotypical Bias in Multi-Agent Systems | 2025-10-13 | https://arxiv.org/abs/2510.10943 | multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2510.10991 | A Survey on Agentic Multimodal Large Language Models | 2025-10-13 | https://arxiv.org/abs/2510.10991 | foundations | medium | catalogued |
+| arxiv:2510.12049 | Generative AI and Sales Productivity: Field Experiments in Online Retail | 2025-10-14 | https://arxiv.org/abs/2510.12049 | industry-retail, industry-customer-service | high | noted |
 | arxiv:2510.12080 | Evaluating the Quality of Randomness and Entropy in Tasks Supported by Large Language Models | 2025-10-14 | https://arxiv.org/abs/2510.12080 | evaluation | medium | catalogued |
 | web:doi.org/10.1038/s41467-025-64105-7 | Evaluating large language model agents for automation of atomic force microscopy | 2025-10-14 | https://doi.org/10.1038/s41467-025-64105-7 | tools-and-protocols, evaluation, multi-agent-systems | high | noted |
 | arxiv:2510.13467 | NetMCP: Network-Aware Model Context Protocol Platform for LLM Capability Extension | 2025-10-15 | https://arxiv.org/abs/2510.13467 | tools-and-protocols, frameworks-and-platforms | medium | catalogued |

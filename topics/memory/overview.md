@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 13
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -35,6 +35,9 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Dropping old messages is costly. Success fell from 56.7 to 22.0% in one simulated task, and saving only the plan did not repair it. ([plans fade fast](../../sources/papers/2606.22953.md))
 - A summary can lose the direction of the work. After one, a coding agent switched from its solution to a workaround. Write decisions into a file first. ([direction lost in summaries](../../sources/papers/2611.38421.md))
 - A wrong record can cost more than no memory. Read first and with no test afterwards, it cut the number of solved functions by 44% and 78% for two small models. ([memory in the last place](../../sources/papers/2612.41406.md))
+- When one rule had changed, agents that reused an old note got all changed cases wrong and checked less than before. Tie each stored rule to its source and date. ([rules that change](../../sources/papers/2612.38409.md))
+- Stored notes can turn into permission by mistake. Keep permissions outside memory. ([memory is not permission](../../sources/papers/2612.40629.md))
+- No method of shortening keeps everything. None kept more than about two thirds of facts spread through prose, so keep the original too. ([what summaries keep](../../sources/papers/2612.22551.md))
 - Forgetting on request mostly fails. No tested system carried out more than 1.5% of the requests completely in one test. In another, the best erased 47% of the facts. ([Bemula](../../sources/papers/2610.18052.md), [HEAMS](../../sources/papers/2611.20144.md))
 - Good recall can go with poor privacy. One system gave helpful answers on 95% of the privacy tasks and leaked private facts on 72%. ([HEAMS](../../sources/papers/2611.20144.md))
 - A poisoned record steers later answers. Rules about what may be stored cut the share of poisoned answers from 60 to 15% in one system. ([HEAMS](../../sources/papers/2611.20144.md))
@@ -91,3 +94,6 @@ These were not read, only their titles or abstracts.
 - [HEAMS: Holistic Evaluation of Agent Memory Systems](../../sources/papers/2611.20144.md), grade B
 - [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](../../sources/papers/2612.32088.md), grade B
 - [Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity](../../sources/papers/2611.38421.md), grade B
+- [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](../../sources/papers/2612.38409.md), grade B
+- [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](../../sources/papers/2612.40629.md), grade B
+- [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](../../sources/papers/2612.22551.md), grade B

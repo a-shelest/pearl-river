@@ -6,7 +6,7 @@
 | arxiv:2612.10154 | Turning Agent Experience into Programs for Long-Term Vending Operations | 2026-12-07 | https://arxiv.org/abs/2612.10154 | agentic-software-development | medium | catalogued |
 | arxiv:2612.10165 | Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild | 2026-12-07 | https://arxiv.org/abs/2612.10165 | reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.10221 | Full Visibility Makes Agent Swarms Converge Prematurely | 2026-12-07 | https://arxiv.org/abs/2612.10221 | multi-agent-systems | medium | catalogued |
-| arxiv:2612.10222 | Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes | 2026-12-07 | https://arxiv.org/abs/2612.10222 | reasoning-and-planning | medium | catalogued |
+| arxiv:2612.10222 | Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes | 2026-12-07 | https://arxiv.org/abs/2612.10222 | industry-software, operations-and-cost, evaluation | high | noted |
 | arxiv:2612.10223 | EvoSight: Learning from Self-Verification for Evolving Visual Agents | 2026-12-07 | https://arxiv.org/abs/2612.10223 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.10226 | OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data | 2026-12-07 | https://arxiv.org/abs/2612.10226 | knowledge-graphs, evaluation | medium | catalogued |
 | arxiv:2612.10228 | Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation | 2026-12-07 | https://arxiv.org/abs/2612.10228 |  |  | skipped |
@@ -42,7 +42,7 @@
 | arxiv:2612.10717 | Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance | 2026-12-07 | https://arxiv.org/abs/2612.10717 | safety-and-security | medium | catalogued |
 | arxiv:2612.10746 | Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems | 2026-12-07 | https://arxiv.org/abs/2612.10746 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.10794 | When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems | 2026-12-07 | https://arxiv.org/abs/2612.10794 | evaluation, operations-and-cost | medium | catalogued |
-| arxiv:2612.10809 | When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations | 2026-12-07 | https://arxiv.org/abs/2612.10809 | operations-and-cost | medium | catalogued |
+| arxiv:2612.10809 | When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations | 2026-12-07 | https://arxiv.org/abs/2612.10809 | tools-and-protocols, frameworks-and-platforms | high | noted |
 | arxiv:2612.10884 | DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons? | 2026-12-07 | https://arxiv.org/abs/2612.10884 | evaluation | medium | catalogued |
 | arxiv:2612.10899 | Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction | 2026-12-07 | https://arxiv.org/abs/2612.10899 | tools-and-protocols, workflows-and-orchestration, multi-agent-systems | medium | catalogued |
 | arxiv:2612.10922 | PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation | 2026-12-07 | https://arxiv.org/abs/2612.10922 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
@@ -63,7 +63,7 @@
 | arxiv:2612.11205 | SAIL-RL: Supervising Diffusion Reinforcement Learning with Agents in the Loop | 2026-12-07 | https://arxiv.org/abs/2612.11205 | models-for-agents | medium | catalogued |
 | arxiv:2612.11230 | SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents | 2026-12-07 | https://arxiv.org/abs/2612.11230 | safety-and-security, models-for-agents, agentic-software-development | medium | catalogued |
 | arxiv:2612.11277 | AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence | 2026-12-07 | https://arxiv.org/abs/2612.11277 | reasoning-and-planning | medium | catalogued |
-| arxiv:2612.11301 | Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G | 2026-12-07 | https://arxiv.org/abs/2612.11301 | safety-and-security | medium | catalogued |
+| arxiv:2612.11301 | Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G | 2026-12-07 | https://arxiv.org/abs/2612.11301 | industry-telecoms, safety-and-security | high | noted |
 | arxiv:2612.11310 | Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories | 2026-12-07 | https://arxiv.org/abs/2612.11310 | tools-and-protocols, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.11333 | StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation | 2026-12-07 | https://arxiv.org/abs/2612.11333 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.11350 | SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers | 2026-12-07 | https://arxiv.org/abs/2612.11350 | agentic-software-development | medium | catalogued |
@@ -219,7 +219,7 @@
 | arxiv:2612.14445 | Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting | 2026-12-09 | https://arxiv.org/abs/2612.14445 |  | low | skipped |
 | arxiv:2612.14475 | FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs | 2026-12-09 | https://arxiv.org/abs/2612.14475 | agentic-software-development | medium | catalogued |
 | arxiv:2612.14480 | Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation | 2026-12-09 | https://arxiv.org/abs/2612.14480 | evaluation, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.14537 | Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification | 2026-12-09 | https://arxiv.org/abs/2612.14537 | retrieval-and-rag, evaluation, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.14537 | Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification | 2026-12-09 | https://arxiv.org/abs/2612.14537 | retrieval-and-rag | high | noted |
 | arxiv:2612.14598 | VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents | 2026-12-09 | https://arxiv.org/abs/2612.14598 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.14604 | Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System | 2026-12-09 | https://arxiv.org/abs/2612.14604 | agentic-software-development, operations-and-cost | high | noted |
 | arxiv:2612.14626 | Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents | 2026-12-09 | https://arxiv.org/abs/2612.14626 | memory, operations-and-cost | medium | catalogued |
@@ -391,7 +391,7 @@
 | arxiv:2612.17924 | FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems | 2026-12-11 | https://arxiv.org/abs/2612.17924 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.17945 | Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction | 2026-12-11 | https://arxiv.org/abs/2612.17945 |  | low | skipped |
 | arxiv:2612.17996 | Policy Placement and Evidence Access in Multi-Agent EHR Workflows | 2026-12-11 | https://arxiv.org/abs/2612.17996 | workflows-and-orchestration, multi-agent-systems | medium | catalogued |
-| arxiv:2612.18004 | Ontology-Driven Agents for Industrial Asset Operations | 2026-12-11 | https://arxiv.org/abs/2612.18004 | knowledge-graphs | medium | catalogued |
+| arxiv:2612.18004 | Ontology-Driven Agents for Industrial Asset Operations | 2026-12-11 | https://arxiv.org/abs/2612.18004 | industry-manufacturing, knowledge-graphs | high | noted |
 | arxiv:2612.18011 | Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents | 2026-12-11 | https://arxiv.org/abs/2612.18011 | reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.18048 | Benchmarking Agentic Protein Design across Model Development and Candidate Screening | 2026-12-11 | https://arxiv.org/abs/2612.18048 | evaluation | medium | catalogued |
 | arxiv:2612.18054 | RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents | 2026-12-11 | https://arxiv.org/abs/2612.18054 | tools-and-protocols, agentic-software-development | medium | catalogued |
@@ -447,7 +447,7 @@
 | arxiv:2612.19497 | A Workforce Agent for Labor Market Question and Answering | 2026-12-11 | https://arxiv.org/abs/2612.19497 | industry-finance | low | catalogued |
 | arxiv:2612.19499 | Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness | 2026-12-11 | https://arxiv.org/abs/2612.19499 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2612.19550 | DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills | 2026-12-12 | https://arxiv.org/abs/2612.19550 | tools-and-protocols, operations-and-cost, human-oversight | low | catalogued |
-| arxiv:2612.19555 | A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing | 2026-12-12 | https://arxiv.org/abs/2612.19555 | multi-agent-systems, reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
+| arxiv:2612.19555 | A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing | 2026-12-12 | https://arxiv.org/abs/2612.19555 | industry-manufacturing, multi-agent-systems | high | noted |
 | arxiv:2612.19557 | AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science | 2026-12-12 | https://arxiv.org/abs/2612.19557 | industry-scientific-research | low | catalogued |
 | arxiv:2612.19599 | Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery | 2026-12-12 | https://arxiv.org/abs/2612.19599 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.19621 | MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale | 2026-12-12 | https://arxiv.org/abs/2612.19621 | tools-and-protocols | medium | catalogued |

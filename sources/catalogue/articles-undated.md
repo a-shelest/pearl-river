@@ -31,6 +31,7 @@
 | web:learn.microsoft.com/en-us/azure/foundry/agents/overview | Agents in Microsoft Foundry |  | https://learn.microsoft.com/en-us/azure/foundry/agents/overview | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
 | web:learn.microsoft.com/en-us/azure/key-vault/general/overview | About Azure Key Vault |  | https://learn.microsoft.com/en-us/azure/key-vault/general/overview | practice | high | noted |
 | web:learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | Workload identity federation concepts |  | https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | practice | high | noted |
+| web:oati.com?p=2793 | OATI and California ISO: from AI pilot to production in the control room |  | https://www.oati.com/?p=2793 | industry-energy | high | noted |
 | web:openai.github.io/openai-agents-python | OpenAI Agents SDK |  | https://openai.github.io/openai-agents-python/ | frameworks-and-platforms | high | noted |
 | web:strandsagents.com | Strands Agents |  | https://strandsagents.com/ | frameworks-and-platforms | high | noted |
 | web:survey.stackoverflow.co/2026/technology | Stack Overflow Developer Survey 2026: technology |  | https://survey.stackoverflow.co/2026/technology | practice | high | noted |

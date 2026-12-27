@@ -5,7 +5,7 @@ applies_to: "Finding facts in your own documents to answer questions. Memory of 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 8
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
 # Retrieval and RAG
@@ -21,6 +21,8 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 ## What is known
 
 - An agent that controls the search is not always better than a fixed pipeline, and it costs more: 3.3 times the input tokens and 1.5 times the time on average. It was better at judging whether to search when questions could be of any kind, and much worse on a fact-checking test. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
+- For checking claims, the agent was always better with one model, sometimes with two and mostly worse with a fourth. More pages did not help reliably. ([checking claims with search](../../sources/papers/2612.14537.md))
+- Search agents often guess the answer and then find pages that contain their guess. 92% of wrong numbers also came back in the first results. ([guessing before searching](../../sources/papers/2612.40000.md))
 - Letting an agent search in several rounds lifts plain vector search a lot and narrows the gap to graphs. ([RAGSearch](../../sources/papers/2604.09666.md))
 - Plain search does better on questions about one fact. Graphs do better on questions that need several steps. On one test set, each solved about one question in eight that the other missed. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - One study finds plain vector search better than the standard graph method and close to the best ones, at a fraction of the cost. ([UnWeaver](../../sources/papers/2603.29875.md))
@@ -73,3 +75,5 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [UnWeaving the knots of GraphRAG -- turns out VectorRAG is almost enough](../../sources/papers/2603.29875.md), grade B
 - [Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts](../../sources/papers/2607.01852.md), grade A
 - [Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents](../../sources/papers/2608.15008.md), grade B
+- [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](../../sources/papers/2612.14537.md), grade B
+- [A Good Hunch: Search Agents Write Part of the Answer Before They See a Result](../../sources/papers/2612.40000.md), grade B

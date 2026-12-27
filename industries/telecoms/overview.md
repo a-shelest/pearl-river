@@ -1,34 +1,60 @@
 ---
-status: Pointers only
+status: Partial
 confidence: low
-applies_to: "Agents that run or plan communication networks"
+applies_to: "Mobile and fixed networks, up to the end of 2026. The results in real use are the companies' own"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 0
-disagreement: "none found"
+independent_sources: 3
+disagreement: "None found"
 ---
 # Telecoms
 
-Where agents have a measured result in telecoms.
+Which operators use agents on a live network, and with what result.
 
 ## Short answer
 
-Nothing answered yet. The first field trial is linked below.
+Start with agents that find the cause of a fault and suggest a repair. Large operators already use this and report much shorter times, but nobody independent has checked the numbers. Let agents act alone only with a short list of known, limited actions that can be undone, and let the network confirm the result.
 
 ## What is known
 
-Nothing yet.
+- Deutsche Telekom's agents have prepared its German mobile network for large events since November 2025. They started more than 100 repairs by themselves in the first month. ([Deutsche Telekom's agents](../../sources/articles/telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md))
+- NTT DOCOMO has used agents since February 2026 to find faults among alarms from more than a million devices. It reports less than half the time to respond to complex faults. People act on the advice. ([DOCOMO's agents](../../sources/articles/docomo.ne.jp-english-info-media_center-pr-2026-0225_01.html-6ca152.md))
+- On a test network, saving a point to return to and undoing bad changes made unsafe runs fewer. Still, 25 to 29% of the agents' reports of success were wrong. ([undo in mobile networks](../../sources/papers/2612.11301.md))
+
+## Approaches compared
+
+| Who acts | Example | What is reported |
+|---|---|---|
+| The agent advises, engineers act | NTT DOCOMO | More than 50% less time to respond |
+| The agent acts within limits | Deutsche Telekom | Preparing for an event in a minute and not in hours |
+
+Both numbers come from the companies and measure different things, so they can't be compared.
+
+## Best choice for each type of job
+
+| Job | Default | Choose something else when |
+|---|---|---|
+| Finding the cause of faults | Agents with a map of the network that suggest a repair to engineers | The fault has a known procedure: normal automation |
+| Changing settings | A short list of allowed actions, each with a way back and an independent check | The change is critical: a person approves |
+
+## Practical examples
+
+- Deutsche Telekom uses one agent that finds events, one that judges the effect on the network and one that acts. ([Deutsche Telekom's agents](../../sources/articles/telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md))
 
 ## Open questions
 
-- Which operators use agents on a live network, and with what result?
+- How often do the live systems make a wrong change?
+- Has anybody independent measured shorter failures for customers?
 
 ## Where to look next
 
+- [Deutsche Telekom's plans in October 2026](https://rcrwireless.com/20261021/carriers/deutsche-telekom-ai-ran) describes the next, wider system and which changes still need a person.
 - [First field trial of an agent for optical networks](https://arxiv.org/abs/2409.14605) shows an agent adding connections and handling faults on a real fibre network. Abstract read only.
 - [Survey of language models in network operations](https://doi.org/10.1002/nem.70029) maps the uses and the open problems. Abstract read only.
 
 ## Sources
 
-Nothing yet.
+- [Deutsche Telekom: MINDR and the RAN Guardian Agent](../../sources/articles/telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md), grade C
+- [NTT DOCOMO: agentic AI system for network maintenance](../../sources/articles/docomo.ne.jp-english-info-media_center-pr-2026-0225_01.html-6ca152.md), grade C
+- [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](../../sources/papers/2612.11301.md), grade B
