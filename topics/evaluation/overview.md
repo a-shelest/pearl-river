@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 16
+independent_sources: 17
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -24,6 +24,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Of 900 attempts at recent pull requests, 400 passed the tests and only 172 were ready to merge. The price of the setup did not predict this. ([ready to merge](../../sources/papers/2612.02506.md))
 - A grader can be wrong without any sign of it. In one setup a side effect in the grading code raised success from 65.5% to 94.3% and changed which agent came first. ([faulty graders](../../sources/papers/2610.16067.md))
 - In a test for business agents some checks contradicted each other or could not be met. Keeping only tasks that a person could pass raised every score by 1.4 to 12 points. ([business benchmark](../../sources/papers/2612.35219.md))
+- Some tests need a name that the task never mentions. Affected parts failed in 81% of runs, against 48% for others. ([hidden names in tests](../../sources/papers/2610.30635.md))
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
 - Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
 
@@ -109,3 +110,4 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](../../sources/papers/2612.32088.md), grade B
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../../sources/papers/2612.31933.md), grade B
 - [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../../sources/papers/2612.38007.md), grade B
+- [What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks](../../sources/papers/2610.30635.md), grade B

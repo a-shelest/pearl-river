@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 24
+independent_sources: 27
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -63,6 +63,9 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 ### Skills, permissions and isolation
 
 - Signing a skill does not protect against instructions that it loads later. A list of allowed network addresses does. ([skills after signing](../../sources/papers/2612.32876.md))
+- Permissions that a model may update grow beyond what the person allowed, with all eleven models tested. ([permissions that grow](../../sources/papers/2612.29904.md))
+- 16% of 2,639 public guard scripts let an action pass when the script itself fails. ([guards that fail open](../../sources/papers/2612.22175.md))
+- Ordinary work without any attack opened a way to full control of a research computer in 68 to 77% of sessions. ([harmless agents, open doors](../../sources/papers/2612.21307.md))
 - Stopping an agent may not stop the action. A second worker sent a message anyway when the stop looked like a timeout. ([when stop is not stop](../../sources/papers/2612.20191.md))
 - An isolated space for each task works at very large scale. ([sandboxes at Alibaba](../../sources/papers/2612.38219.md))
 - Separate containers do not prove who did what. One bad agent could write under another's name in every attempt, until each agent had its own password. ([false names in the record](../../sources/papers/2611.40996.md))
@@ -140,3 +143,6 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC](../../sources/papers/2612.13458.md), grade B
 - [Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline](../../sources/papers/2611.40996.md), grade B
 - [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](../../sources/papers/2612.35728.md), grade B
+- [AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents](../../sources/papers/2612.29904.md), grade B
+- [Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](../../sources/papers/2612.22175.md), grade B
+- [Be Careful What LLM Agents Automate in HPC Scientific Workflows](../../sources/papers/2612.21307.md), grade B

@@ -5,7 +5,7 @@ applies_to: "Teams that release web software and use coding agents"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 10
 disagreement: "None found"
 ---
 # Build, test and release
@@ -23,6 +23,9 @@ Keep changes small and always be ready to release. Every change goes through the
 - Agents caused 79% of failed automatic checks in a sample where they wrote about two thirds of the changes. They made 61% of the repairs, and were about four times faster at it than people. ([agents in CI](../../sources/papers/doi.org-10.1145-3793302.3793585-e75463.md))
 - Once review is the tight spot, writing faster adds nothing. In a simulation, limits on size, checks before review and a limit on open work kept a team stable. ([review bottleneck](../../sources/papers/doi.org-10.5281-zenodo.24935905-76a5eb.md))
 - A large company uses agents to repair failing tests in its pipeline. ([repair of failing tests](../../sources/papers/2612.14604.md))
+- Microsoft changed 350 repositories with agents. 285 passed at the first try, and people reviewed 11 groups in place of 4,036 single edits. ([changes across 350 repositories](../../sources/papers/2612.06202.md))
+- Occasional contributors more often merge agent changes without running the checks. So let the system require them. ([who checks agent changes](../../sources/papers/2601.20106.md))
+- Few projects have replaced pull requests. Most add tools or limit who may send them. ([what replaces pull requests](../../sources/papers/2610.34933.md))
 - A pipeline is also a target. Give it the least access, fix outside actions to an exact version, and sign in to the cloud without stored keys. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md), [GitHub sign-in to clouds](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md))
 
 ## Approaches compared
@@ -71,3 +74,6 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](../../sources/papers/2612.14604.md), grade C
 - [Secure use reference for GitHub Actions](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md), grade C
 - [OpenID Connect in GitHub Actions](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md), grade C
+- [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](../../sources/papers/2612.06202.md), grade C
+- [Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers Use of Coding Agents](../../sources/papers/2601.20106.md), grade B
+- [What Will Replace Pull Requests? Rethinking Software Collaboration for AI Agents](../../sources/papers/2610.34933.md), grade B

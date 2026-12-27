@@ -9,7 +9,7 @@
 | arxiv:2611.32649 | ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds | 2026-11-24 | https://arxiv.org/abs/2611.32649 | evaluation | medium | catalogued |
 | arxiv:2611.32973 | SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers | 2026-11-24 | https://arxiv.org/abs/2611.32973 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2611.33318 | What Must LLM Agents Communicate? From Information Loss to Communication Failures | 2026-11-24 | https://arxiv.org/abs/2611.33318 | operations-and-cost | medium | catalogued |
-| arxiv:2611.34875 | How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches | 2026-11-25 | https://arxiv.org/abs/2611.34875 | agentic-software-development | medium | catalogued |
+| arxiv:2611.34875 | How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches | 2026-11-25 | https://arxiv.org/abs/2611.34875 | agentic-software-development | high | noted |
 | arxiv:2611.35585 | Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development | 2026-11-26 | https://arxiv.org/abs/2611.35585 | agentic-software-development | medium | catalogued |
 | arxiv:2611.35619 | MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports and Its Protocol-Sensitive Evaluation | 2026-11-26 | https://arxiv.org/abs/2611.35619 | retrieval-and-rag, tools-and-protocols, multi-agent-systems | medium | catalogued |
 | arxiv:2611.35621 | EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents | 2026-11-26 | https://arxiv.org/abs/2611.35621 | tools-and-protocols | medium | catalogued |
@@ -94,7 +94,7 @@
 | arxiv:2611.36896 | PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents | 2026-11-27 | https://arxiv.org/abs/2611.36896 | industry-scientific-research, reasoning-and-planning | low | catalogued |
 | arxiv:2611.36935 | G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning | 2026-11-27 | https://arxiv.org/abs/2611.36935 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2611.36945 | Evolving Pixel-Based Game Agent: Generalizable Strategy Learning from Open-World Exploration | 2026-11-27 | https://arxiv.org/abs/2611.36945 |  | low | skipped |
-| arxiv:2611.36974 | Lightweight Tool Probing: Showing LLM Agents What Their Tools Return | 2026-11-27 | https://arxiv.org/abs/2611.36974 | tools-and-protocols | medium | catalogued |
+| arxiv:2611.36974 | Lightweight Tool Probing: Showing LLM Agents What Their Tools Return | 2026-11-27 | https://arxiv.org/abs/2611.36974 | tools-and-protocols | high | noted |
 | arxiv:2611.36982 | Which World-Model Errors Matter for Training Language Agents? | 2026-11-27 | https://arxiv.org/abs/2611.36982 | models-for-agents | medium | catalogued |
 | arxiv:2611.36985 | Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback | 2026-11-27 | https://arxiv.org/abs/2611.36985 | agentic-software-development | medium | catalogued |
 | arxiv:2611.36988 | Towards Hyper Agents for Long-Horizon Computer Use: Harness Mechanisms in openJiuwen | 2026-11-27 | https://arxiv.org/abs/2611.36988 | tools-and-protocols, workflows-and-orchestration, reasoning-and-planning | medium | catalogued |
@@ -164,7 +164,7 @@
 | arxiv:2612.32102 | Communication-Mode Selection in Multi-Agent LLMs under Distributed Information | 2026-11-27 | https://arxiv.org/abs/2612.32102 | multi-agent-systems | medium | catalogued |
 | arxiv:2611.38400 | Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios | 2026-11-28 | https://arxiv.org/abs/2611.38400 |  | low | skipped |
 | arxiv:2611.38407 | The Conscience Fallacy: How AI Safety Builds the Agent It Fears | 2026-11-28 | https://arxiv.org/abs/2611.38407 | safety-and-security | medium | catalogued |
-| arxiv:2611.38421 | Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity | 2026-11-28 | https://arxiv.org/abs/2611.38421 | agentic-software-development | medium | catalogued |
+| arxiv:2611.38421 | Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity | 2026-11-28 | https://arxiv.org/abs/2611.38421 | memory, agentic-software-development | high | noted |
 | arxiv:2611.38425 | United We Stand: An Emergent Wage Phillips Curve from Collective Bargaining in an Agent-Based Goodwin Model | 2026-11-28 | https://arxiv.org/abs/2611.38425 |  | low | skipped |
 | arxiv:2611.38435 | ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies | 2026-11-28 | https://arxiv.org/abs/2611.38435 | memory, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.38443 | A Match Made in Hell: Perpetual Exploration with a Gray Hole and Byzantine Agents | 2026-11-28 | https://arxiv.org/abs/2611.38443 |  | low | skipped |

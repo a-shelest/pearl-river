@@ -5,7 +5,7 @@ applies_to: "Code written by agents and checked with automated tests"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 7
 disagreement: "none found"
 ---
 # Testing
@@ -23,6 +23,7 @@ Write the acceptance tests from the requirements first, and let the agent work u
 - A failing test helps an agent more than a score or a general comment. On hard problems, separate new attempts beat every kind of feedback. ([when feedback helps](../../sources/papers/2612.02313.md))
 - Tests by agents check more special cases than tests by people, with checks about equally strong. More of them can change their result from run to run. ([quality of agent tests](../../sources/papers/2607.12068.md))
 - Agents add tests more often than people and update old ones less often. The new tests cover more of the changed lines in only about a third of changes. ([agent tests in Java](../../sources/papers/2610.35297.md))
+- They use stand-ins for real parts more often than others do: 36% against 26% of commits that change tests. Keep some tests that run the real parts together. ([tests full of stand-ins](../../sources/papers/2602.00409.md))
 - Passing tests does not mean that a maintainer would accept the change. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - Agents can repair unreliable tests. In one company's pipeline 154 of 172 repairs held. ([repairing tests](../../sources/papers/2612.14604.md))
 
@@ -66,3 +67,4 @@ Confidence is medium for new features, where one controlled study fits with work
 - [Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and Human-Authored Pull Requests](../../sources/papers/2610.35297.md), grade B
 - [Many SWE-bench-Passing PRs Would Not Be Merged into Main](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md), grade B
 - [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](../../sources/papers/2612.14604.md), grade C
+- [Are Coding Agents Generating Over-Mocked Tests? An Empirical Study](../../sources/papers/2602.00409.md), grade B

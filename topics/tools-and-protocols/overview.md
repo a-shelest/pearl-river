@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 16
+independent_sources: 23
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -24,6 +24,9 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - More tools do not always help. A supplier advises a few tools around whole tasks, clear names and short results. ([Anthropic on tools](../../sources/articles/anthropic.com-engineering-writing-tools-for-agents-5f5724.md))
 - Unused tools cost money, because their descriptions are sent with every call. ([HarnessTax](../../sources/papers/2612.05657.md))
 - Having a tool is not the same as using it well. In 2025 the best model finished 44% of tasks with real MCP servers. ([MCP-Universe](../../sources/papers/2508.14704.md))
+- Real example answers help more than descriptions. Trying each tool once beforehand raised success from 42 to 50% for 9% more tokens. ([trying tools first](../../sources/papers/2611.36974.md))
+- Tools with similar names lower success by up to 24 points. A clear error makes agents ask again, while an empty answer often makes them invent. ([one setting at a time](../../sources/papers/2612.06911.md))
+- Small models repeat wrong calls or give up too soon. Put retries in code. ([small models after a failure](../../sources/papers/2612.08648.md))
 
 ### MCP
 
@@ -37,11 +40,15 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 
 - A [skill](../../glossary.md#agent-skill) written by people helped in one benchmark (+16.2 points), and skills written by the model did not (-1.3 points). ([skills survey](../../sources/papers/2602.20867.md))
 - Three popular skill libraries improved results in only 9 of 54 settings. They helped when the right skill was found, followed, and checked the right things. ([skill libraries](../../sources/papers/2612.26833.md))
+- A skill that names the place to change raised success from 31 to 89% for a small model. When the task already named it, the skill did nothing. ([parts of a skill](../../sources/papers/2612.12725.md))
+- Simple rewriting made better skills than three complicated methods. The newest models solved the same tasks best without a skill. ([simple rewriting of skills](../../sources/papers/2612.08318.md))
 - Attackers placed nearly 1,200 malicious skills in one marketplace. ([skills survey](../../sources/papers/2602.20867.md))
 ### Operating websites and computers
 
 - Without a program interface, an agent can operate the screen. In copies of six old business applications, closed models finished 78.5% of tasks on average and open ones 43.9%. ([old business software](../../sources/papers/2612.33378.md))
 - Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
+- Agents that see old screens click where a button used to be. Send only the current screen for the click. ([clicking on the past](../../sources/papers/2612.33907.md))
+- Typed commands beat the screen where they exist. On phones the best agent reached 55.7% with both. ([commands on the phone](../../sources/papers/2612.37049.md))
 - Agents that act on websites do more than people need, and even the best model broke the operator's rules in about one of three difficult requests. ([too much help](../../sources/papers/2612.39754.md))
 - A safer design lets the model propose, while a program outside it decides and keeps the passwords. ([safe computer use](../../sources/papers/2612.29645.md))
 
@@ -99,3 +106,10 @@ Choose something else when:
 - [W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents](../../sources/papers/2612.33378.md), grade B
 - [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](../../sources/papers/2612.39754.md), grade B
 - [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](../../sources/papers/2612.29645.md), grade C
+- [Lightweight Tool Probing: Showing LLM Agents What Their Tools Return](../../sources/papers/2611.36974.md), grade B
+- [What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](../../sources/papers/2612.06911.md), grade B
+- [Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails](../../sources/papers/2612.08648.md), grade B
+- [What Makes an Agent Skill Effective?](../../sources/papers/2612.12725.md), grade B
+- [Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents](../../sources/papers/2612.08318.md), grade B
+- [Clicking the Past: When Screen History Misdirects Computer-Use Agents](../../sources/papers/2612.33907.md), grade B
+- [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](../../sources/papers/2612.37049.md), grade B

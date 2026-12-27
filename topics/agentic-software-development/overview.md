@@ -5,7 +5,7 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 14
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -21,6 +21,7 @@ This page covers output, review and merging. Other parts have their own pages: [
 ## What is known
 
 - Agents can raise output, slowly. [Pull requests](../../glossary.md#pull-request) for each developer rose 2.09 times in ten months at one company. The part linked to each developer's own AI use was about 1.46 times, and stricter methods give less. ([enterprise study](../../sources/papers/2607.01904.md))
+- In public projects the number of people for each pull request fell by about 4 to 10% after agents arrived. The evidence is suggestive. ([fewer people for each change](../../sources/papers/2606.26289.md))
 - The gain followed use, not the announcement. Heavy users gained about 3 times and light users nothing, though productive people may also simply use AI more. ([enterprise study](../../sources/papers/2607.01904.md))
 - Newer code gained more: 44% in projects started since 2022, against a statistically unclear 12% in older ones. ([enterprise study](../../sources/papers/2607.01904.md))
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
@@ -102,3 +103,4 @@ Only the abstracts of these papers were read.
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../../sources/papers/2612.31933.md), grade B
 - [Specification-first convergence with an AI coding agent: a case study of dismantling a core architectural invariant across 189 files in a 717k-line codebase with no test oracle and no human code review](../../sources/papers/2608.12440.md), grade B
 - [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](../../sources/papers/2612.41096.md), grade B
+- [Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](../../sources/papers/2606.26289.md), grade B

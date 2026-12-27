@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 18
 disagreement: "None found"
 ---
 # Operations and cost
@@ -32,6 +32,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 
 - Text behind an unchanged start costs 10 to 50 times less. Every edit to old text loses that discount for what follows. ([clearing context](../../sources/papers/2612.28038.md))
 - Clearing old results after every step cost 2.35 times the best possible in one recorded session. One rare, large sweep came within 1%. ([clearing context](../../sources/papers/2612.28038.md))
+- Counting tokens misleads. Without the discount for stored text the comparison had the wrong sign for three of six models, and one setting made the same work 3.4 times cheaper. ([six cost mistakes](../../sources/papers/2612.15434.md))
 - Trimming old steps one by one left 30% of the text to compute again, against 4.8% without trimming. ([lost cache](../../sources/papers/2612.11419.md))
 - Failed steps left in the history lower success later on. ([cost of failure](../../sources/papers/2611.35727.md))
 
@@ -97,3 +98,4 @@ Choose something else when:
 - [Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents](../../sources/papers/2612.08852.md), grade B
 - [Can your AI agent be cheaper? Investigating the effects of task specifications on token spend in agentic coding tasks](../../sources/papers/2608.25399.md), grade B
 - [GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md), grade A
+- [Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode](../../sources/papers/2612.15434.md), grade B

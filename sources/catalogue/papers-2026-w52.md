@@ -11,7 +11,7 @@
 | arxiv:2612.33833 | Smart-PhSoC: An Open-Source Agentic Framework for Photonic Integrated Circuit Automation | 2026-12-21 | https://arxiv.org/abs/2612.33833 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.33864 | S1Skills: Selecting Agent Skills with LLM-Judge Accuracy at Retrieval Speed | 2026-12-21 | https://arxiv.org/abs/2612.33864 | retrieval-and-rag, tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2612.33868 | Multi-agent co-design of numerical algorithms and scientific software | 2026-12-21 | https://arxiv.org/abs/2612.33868 | multi-agent-systems, agentic-software-development | medium | catalogued |
-| arxiv:2612.33907 | Clicking the Past: When Screen History Misdirects Computer-Use Agents | 2026-12-21 | https://arxiv.org/abs/2612.33907 | tools-and-protocols | medium | catalogued |
+| arxiv:2612.33907 | Clicking the Past: When Screen History Misdirects Computer-Use Agents | 2026-12-21 | https://arxiv.org/abs/2612.33907 | tools-and-protocols, models-for-agents | high | noted |
 | arxiv:2612.33911 | KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses | 2026-12-21 | https://arxiv.org/abs/2612.33911 | memory, tools-and-protocols, workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.33917 | Route Teams, Not Agents: Team-Value Learning for Multi-Agent Reasoning | 2026-12-21 | https://arxiv.org/abs/2612.33917 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33934 | Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves | 2026-12-21 | https://arxiv.org/abs/2612.33934 | safety-and-security, operations-and-cost | medium | catalogued |
@@ -27,7 +27,7 @@
 | arxiv:2612.34018 | From Observing to Directing: Exploring Human Participation in Human-Agent Deliberation for Opinion Evolution | 2026-12-21 | https://arxiv.org/abs/2612.34018 | operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2612.34037 | T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory | 2026-12-21 | https://arxiv.org/abs/2612.34037 | memory, retrieval-and-rag | medium | catalogued |
 | arxiv:2612.34042 | Policy Speaks Volumes: Persona-Profile-to-Policy Optimization for Role-Playing Agents | 2026-12-21 | https://arxiv.org/abs/2612.34042 | models-for-agents | medium | catalogued |
-| arxiv:2612.34047 | Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information | 2026-12-21 | https://arxiv.org/abs/2612.34047 | agentic-software-development | medium | catalogued |
+| arxiv:2612.34047 | Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information | 2026-12-21 | https://arxiv.org/abs/2612.34047 | agentic-software-development | high | noted |
 | arxiv:2612.34054 | When Tool-Using Agents Write After Verification | 2026-12-21 | https://arxiv.org/abs/2612.34054 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.34056 | Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents | 2026-12-21 | https://arxiv.org/abs/2612.34056 | memory, operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.34082 | RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories | 2026-12-21 | https://arxiv.org/abs/2612.34082 | evaluation | medium | catalogued |
@@ -188,7 +188,7 @@
 | arxiv:2612.36912 | Learning to Surpass: Training Tool-Using Agents with Anchored Feedback | 2026-12-22 | https://arxiv.org/abs/2612.36912 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2612.36946 | VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation | 2026-12-22 | https://arxiv.org/abs/2612.36946 |  | low | skipped |
 | arxiv:2612.36963 | Who Thinks What About Whom? Recursive Mental Models of Other Agents in Human-Agent Interaction | 2026-12-22 | https://arxiv.org/abs/2612.36963 | human-oversight | medium | catalogued |
-| arxiv:2612.37049 | MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents | 2026-12-22 | https://arxiv.org/abs/2612.37049 | tools-and-protocols, evaluation | medium | catalogued |
+| arxiv:2612.37049 | MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents | 2026-12-22 | https://arxiv.org/abs/2612.37049 | tools-and-protocols, models-for-agents | high | noted |
 | arxiv:2612.37106 | CatPaw: an agentic system for computational catalysis through graph engineering | 2026-12-22 | https://arxiv.org/abs/2612.37106 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.37185 | Guardrails against herding and oscillation of large language model home energy agents in IoT demand response | 2026-12-22 | https://arxiv.org/abs/2612.37185 | safety-and-security | medium | catalogued |
 | arxiv:2612.37194 | HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent | 2026-12-22 | https://arxiv.org/abs/2612.37194 | reasoning-and-planning, models-for-agents | medium | catalogued |
@@ -376,7 +376,7 @@
 | arxiv:2612.40487 | Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools | 2026-12-24 | https://arxiv.org/abs/2612.40487 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2612.40515 | From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents? | 2026-12-24 | https://arxiv.org/abs/2612.40515 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.40527 | RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes | 2026-12-24 | https://arxiv.org/abs/2612.40527 | models-for-agents, frameworks-and-platforms | medium | catalogued |
-| arxiv:2612.40537 | Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions | 2026-12-24 | https://arxiv.org/abs/2612.40537 | agentic-software-development | medium | catalogued |
+| arxiv:2612.40537 | Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions | 2026-12-24 | https://arxiv.org/abs/2612.40537 | agentic-software-development, practice | high | noted |
 | arxiv:2612.40549 | LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1 | 2026-12-24 | https://arxiv.org/abs/2612.40549 |  |  | skipped |
 | arxiv:2612.40565 | MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing | 2026-12-24 | https://arxiv.org/abs/2612.40565 |  |  | skipped |
 | arxiv:2612.40577 | Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists | 2026-12-24 | https://arxiv.org/abs/2612.40577 | agentic-software-development | medium | catalogued |

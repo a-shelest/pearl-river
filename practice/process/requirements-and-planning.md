@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
+independent_sources: 12
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -22,6 +22,7 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 
 - Practitioners use specifications mostly for new features. They report more reliable agents, and more time for planning and review. ([specifications in practice](../../sources/papers/2608.25202.md))
 - Most specification files are saved once and never updated, so they describe a change and not the system. ([specifications in practice](../../sources/papers/2608.25202.md))
+- Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
 - No study read here measured whether projects with specifications turn out better than projects without. ([specifications in practice](../../sources/papers/2608.25202.md))
 
 ### Instruction files for agents
@@ -29,6 +30,8 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 - On average, files such as AGENTS.md did not help agents solve more tasks, and raised cost by 20 to 23%. Files by people did better than files by a model. Descriptions of the project did not help. ([test of AGENTS.md](../../sources/papers/2602.11988.md))
 - Projects with such files lost less code quality after agents arrived: complexity grew by 27% and not 53%. Careful teams may simply write more rules. ([a few pages of Markdown](../../sources/papers/2608.25241.md))
 - When a project keeps several such files, one in six compared sections gives different guidance. ([instruction files](../../sources/papers/2611.02383.md))
+- Agents mostly read files written for them. Manuals were 10.6% of all uses of documents, and descriptions of interfaces 1.3%. ([what agents read](../../sources/papers/2608.20195.md))
+- Outdated files mislead. Agents opened old test files in up to 33% of runs, and a written warning helped only some. Remove such files. ([old files mislead agents](../../sources/papers/2612.34047.md))
 
 ### Planning and dividing work
 
@@ -84,3 +87,6 @@ Confidence is low. The advice joins studies of parts and has not been tested as 
 - [Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub](../../sources/papers/2601.15195.md), grade B
 - [An Empirical Study of Harness Design for Coding Agents](../../sources/papers/2609.20804.md), grade B
 - [Can your AI agent be cheaper? Investigating the effects of task specifications on token spend in agentic coding tasks](../../sources/papers/2608.25399.md), grade B
+- [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../../sources/papers/2612.40537.md), grade B
+- [From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study of How Coding Agents Discover, Read, and Write Technical Documentation](../../sources/papers/2608.20195.md), grade B
+- [Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](../../sources/papers/2612.34047.md), grade B

@@ -12,6 +12,6 @@
 | arxiv:2604.07798 | Lightweight LLM Agent Memory with Small Language Models | 2026-04-09 | https://arxiv.org/abs/2604.07798 | memory, models-for-agents | medium | catalogued |
 | arxiv:2604.08304 | A Survey of Secure Retrieval-Augmented Generation | 2026-04-09 | https://arxiv.org/abs/2604.08304 | retrieval-and-rag, safety-and-security, foundations | medium | catalogued |
 | web:doi.org/10.1177/2755323x261427048 | AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice | 2026-04-09 | https://doi.org/10.1177/2755323x261427048 | retrieval-and-rag, models-for-agents | high | noted |
-| arxiv:2604.09409 | Do AI Coding Agents Log Like Humans? An Empirical Study | 2026-04-10 | https://arxiv.org/abs/2604.09409 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2604.09409 | Do AI Coding Agents Log Like Humans? An Empirical Study | 2026-04-10 | https://arxiv.org/abs/2604.09409 | agentic-software-development, practice | high | noted |
 | arxiv:2604.09791 | Pioneer Agent: Continual Improvement of Small Language Models in Production | 2026-04-10 | https://arxiv.org/abs/2604.09791 | operations-and-cost, models-for-agents | medium | catalogued |
 | web:doi.org/10.1145/3744916.3773108 | Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents | 2026-04-12 | https://doi.org/10.1145/3744916.3773108 | practice, evaluation | high | noted |

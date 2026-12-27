@@ -5,7 +5,7 @@ applies_to: "Software in use that agents help to look after"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 9
 disagreement: "None found"
 ---
 # Monitoring and gardening
@@ -30,6 +30,8 @@ Give the upkeep to agents as many small, named tasks, and never as an open reque
 
 - An agent that knows which service depends on which finds the cause more often than one with logs alone, on test systems. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
 - Only 12% of people in a supplier's survey were very confident that they would quickly notice an agent getting worse. ([LangChain survey](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
+- Removing personal data from records can hide faults. With one word for every address, no mix-up of two customers was found, against 35 of 79 with full records. Use a different token for each person. ([hidden names, hidden faults](../../sources/papers/2612.23685.md))
+- A company compares what its agents said with the cause that people found when they close a case. Most errors were evidence that was there but not used. ([learning from closed cases](../../sources/papers/2612.38007.md))
 
 ## Approaches compared
 
@@ -77,3 +79,5 @@ Nothing yet.
 - [CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests](../../sources/papers/2610.21914.md), grade B
 - [GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md), grade A
 - [2027 State of Agent Engineering](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md), grade C
+- [When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces](../../sources/papers/2612.23685.md), grade B
+- [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../../sources/papers/2612.38007.md), grade B

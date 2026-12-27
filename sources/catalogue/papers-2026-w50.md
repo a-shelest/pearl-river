@@ -132,7 +132,7 @@
 | arxiv:2612.12621 | MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory | 2026-12-08 | https://arxiv.org/abs/2612.12621 | memory | medium | catalogued |
 | arxiv:2612.12681 | LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring | 2026-12-08 | https://arxiv.org/abs/2612.12681 | multi-agent-systems, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.12718 | BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization | 2026-12-08 | https://arxiv.org/abs/2612.12718 | models-for-agents | medium | catalogued |
-| arxiv:2612.12725 | What Makes an Agent Skill Effective? | 2026-12-08 | https://arxiv.org/abs/2612.12725 | tools-and-protocols | medium | catalogued |
+| arxiv:2612.12725 | What Makes an Agent Skill Effective? | 2026-12-08 | https://arxiv.org/abs/2612.12725 | tools-and-protocols, agentic-software-development | high | noted |
 | arxiv:2612.12732 | ASGM: Agent System Gödel Machine | 2026-12-08 | https://arxiv.org/abs/2612.12732 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.12808 | vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions | 2026-12-08 | https://arxiv.org/abs/2612.12808 | evaluation | medium | catalogued |
 | arxiv:2612.12814 | AssertLLM-Agent: From LLM-based Assertion Generation to Agentic Verification Improvement | 2026-12-08 | https://arxiv.org/abs/2612.12814 | reasoning-and-planning | medium | catalogued |
@@ -271,7 +271,7 @@
 | arxiv:2612.15411 | From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail | 2026-12-09 | https://arxiv.org/abs/2612.15411 | human-oversight, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.15424 | OmniSyntax: Code as a Unified Multimodal Representation for Agents | 2026-12-09 | https://arxiv.org/abs/2612.15424 | agentic-software-development | medium | catalogued |
 | arxiv:2612.15425 | An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection | 2026-12-09 | https://arxiv.org/abs/2612.15425 | multi-agent-systems, frameworks-and-platforms | medium | catalogued |
-| arxiv:2612.15434 | Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode | 2026-12-09 | https://arxiv.org/abs/2612.15434 | evaluation, operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2612.15434 | Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode | 2026-12-09 | https://arxiv.org/abs/2612.15434 | operations-and-cost, evaluation | high | noted |
 | arxiv:2612.15479 | RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring | 2026-12-09 | https://arxiv.org/abs/2612.15479 | evaluation | low | catalogued |
 | arxiv:2612.15487 | AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim | 2026-12-09 | https://arxiv.org/abs/2612.15487 |  | low | skipped |
 | arxiv:2612.15489 | Learning to Write Contextualized Visual Memories for Personal AI Agents | 2026-12-09 | https://arxiv.org/abs/2612.15489 | memory | medium | catalogued |

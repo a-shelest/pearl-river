@@ -6,7 +6,7 @@
 | arxiv:2610.27032 | M-Plan: Comprehensive Planning For LLM Agents with Memory Arrangement | 2026-10-19 | https://arxiv.org/abs/2610.27032 | memory, reasoning-and-planning | medium | catalogued |
 | arxiv:2610.27722 | HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots | 2026-10-20 | https://arxiv.org/abs/2610.27722 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2610.28611 | Semantic Observability for Autonomous Systems Diagnostics | 2026-10-20 | https://arxiv.org/abs/2610.28611 | evaluation, operations-and-cost | medium | catalogued |
-| arxiv:2610.30635 | What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks | 2026-10-22 | https://arxiv.org/abs/2610.30635 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2610.30635 | What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks | 2026-10-22 | https://arxiv.org/abs/2610.30635 | evaluation | high | noted |
 | arxiv:2610.31483 | Training Small Language Models for Transferable Tool Selection | 2026-10-22 | https://arxiv.org/abs/2610.31483 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2610.32338 | From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents | 2026-10-23 | https://arxiv.org/abs/2610.32338 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2610.32417 | Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents | 2026-10-23 | https://arxiv.org/abs/2610.32417 | operations-and-cost, models-for-agents | high | noted |

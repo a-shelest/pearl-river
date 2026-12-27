@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 14
+independent_sources: 17
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -24,6 +24,9 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - When all agents use the same model, one agent playing all the roles did as well at a lower cost. ([strong single agent](../../sources/papers/2601.12307.md))
 - Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
 - One agent reviewed code about as well as a team of specialised reviewers. ([single agent for review](../../sources/papers/2611.23283.md))
+- Cheaper helpers that only read cut the typical cost of code review by 45 to 83% and of repairs by about 13%, with no clear loss. ([cheap helpers](../../sources/papers/2612.02273.md))
+- How work is handed over made no lasting difference in 8,000 planned runs. One agent with the whole request was cheapest. ([handoffs that make no difference](../../sources/papers/2612.04274.md))
+- Larger teams repeat what all know and miss what only one knows. A common list of facts raised right answers from 30 to 94% with one model. ([more agents, more echo](../../sources/papers/2612.24280.md))
 - Teams fail for three kinds of reason: poor design, agents misunderstanding each other, and weak checks. Repeated steps, ignored requirements and not noticing the end are common. ([why teams fail](../../sources/papers/2503.13657.md))
 - Teams without a central check spread mistakes more. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - Tasks change when agents pass them on, and repairing the changes made the last agent more often right. The most frequent change was often not the most harmful. ([lost between agents](../../sources/papers/2612.21020.md))
@@ -86,3 +89,6 @@ Nothing yet. All sources are controlled tests.
 - [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](../../sources/papers/2612.28759.md), grade B
 - [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](../../sources/papers/2612.35728.md), grade B
 - [Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents](../../sources/papers/2611.18098.md), grade B
+- [Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study](../../sources/papers/2612.02273.md), grade B
+- [What Survives Preregistered Testing in Multi-Agent Handoffs?](../../sources/papers/2612.04274.md), grade B
+- [More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](../../sources/papers/2612.24280.md), grade B

@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2606.22953 | Plans Fade Fast: Why Context Management Is Load-Bearing for LLM Agents | 2026-06-22 | https://arxiv.org/abs/2606.22953 | memory, reasoning-and-planning | high | noted |
 | arxiv:2606.24775 | Are We Ready For An Agent-Native Memory System? | 2026-06-23 | https://arxiv.org/abs/2606.24775 | memory | medium | catalogued |
-| arxiv:2606.26289 | Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption | 2026-06-24 | https://arxiv.org/abs/2606.26289 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2606.26289 | Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption | 2026-06-24 | https://arxiv.org/abs/2606.26289 | agentic-software-development | high | noted |
 | arxiv:2607.09713 | Closed-Loop Control with Rule-Aligned Small Language Models and Multi-Agent Self-Correction | 2026-06-24 | https://arxiv.org/abs/2607.09713 | multi-agent-systems, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2606.26479 | Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents | 2026-06-25 | https://arxiv.org/abs/2606.26479 | safety-and-security, evaluation | high | noted |
 | arxiv:2606.26793 | MIRROR: Novelty-Constrained Memory-Guided MCTS Red-Teaming for Agentic RAG | 2026-06-25 | https://arxiv.org/abs/2606.26793 | memory, retrieval-and-rag, safety-and-security | medium | catalogued |
