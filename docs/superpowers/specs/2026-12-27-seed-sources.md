@@ -99,3 +99,17 @@ All pages answered on 2026-12-27 except the Microsoft Research blog, which answe
 | Hugging Face | [Blog](https://huggingface.co/blog) | [Papers](https://huggingface.co/papers) | | |
 
 Empty cells are gaps for the first source run to fill.
+
+## Research, standards and independent tests
+
+Proposed by Claude on 2026-12-27, after an outside review showed these were missing. Standards and independent tests matter because they do not depend on a vendor's own claims.
+
+| Kind | Sources | Access from the cloud |
+|---|---|---|
+| Papers | [arXiv](https://arxiv.org), [OpenAlex](https://openalex.org), [OpenReview](https://openreview.net/), [ACL Anthology](https://aclanthology.org/) | Works |
+| Papers | [ACM](https://dl.acm.org/), [IEEE](https://ieeexplore.ieee.org/) | Refuses automated reading. Found through OpenAlex, read from the author's free copy, otherwise pointer only |
+| Standards and security | [MCP](https://modelcontextprotocol.io/specification), [A2A](https://a2a-protocol.org/latest/), [OWASP GenAI](https://genai.owasp.org/) | Works |
+| Independent tests | [SWE-bench](https://www.swebench.com/), [Terminal-Bench](https://www.tbench.ai/), [METR](https://metr.org/) | Works |
+| Industry surveys | [Stanford AI Index](https://hai.stanford.edu/ai-index), [DORA](https://dora.dev/) | Works |
+| Agent development methods | [Superpowers](https://github.com/obra/superpowers), [Spec Kit](https://github.com/github/spec-kit) | Works |
+| Leads only | [agentic.ai](https://agentic.ai) | Works. It is a directory of tools, so it helps find things but does not count as evidence |

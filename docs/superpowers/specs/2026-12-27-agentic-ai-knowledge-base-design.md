@@ -2,7 +2,7 @@
 
 Date: 2026-12-27. Status: waiting for Alexy's approval.
 
-Items marked **(call)** are Claude's proposals. Everything else comes from Alexy or from a check made on the date above.
+Items marked **(call)** are Claude's proposals. Items marked **(review)** are also proposals. They come from an outside review that Alexy shared, checked against this design first. Everything else comes from Alexy or from a check made on the date above.
 
 ## Intent
 
@@ -27,6 +27,14 @@ The software factory is one application of the knowledge base. Separate schedule
 - The factory's guided process and templates.
 - A website, a search service or a vector database.
 - Accepting contributions from the public.
+
+## What it must not become **(review)**
+
+- A news feed. News only matters when it changes what we know.
+- Tied to one AI vendor. Any capable agent must be able to read `AGENTS.md` and carry on.
+- A follower of fashion. Nothing is recommended because it is popular.
+- A pile that only grows. Pages are merged and shortened, and outdated conclusions are replaced.
+- A system that can loosen its own rules or permissions.
 
 ## What would make this a failure
 
@@ -104,13 +112,33 @@ The test questions are partly replaced each month. Otherwise the system would le
 
 The first hypotheses come from Alexy's original questions. For example: "When agents write the code, build and test speed matter more than ease of writing when choosing a language."
 
+### Starting questions that challenge old habits **(review)**
+
+Many software practices were built around human limits. These questions ask whether each one still helps when agents write most of the code. "Yes, it still helps" is an acceptable answer. They start in the queue, and the weekly review picks which become hypotheses, within the limit of ten.
+
+| Practice | Question |
+|---|---|
+| Effort goes into writing code | What changes when checking the code costs more than writing it? |
+| Sprints | Do agents need them, and what is the least project management that works? |
+| Story points | How should agent work be sized and forecast? |
+| Microservices and micro frontends | Do they help agents work independently, or get in the way? |
+| Reusing code | When is it cheaper to write it again? |
+| Concise languages | Do agents do better with languages that catch more mistakes? |
+| Manual code review | Which reviews can automated checks replace, and which still need a person? |
+| APIs over a database | When is agent search through MCP the better choice? |
+| Documents written for people | Which format works best for agents, and can people still use it? |
+| Project managers | How much coordination can agents do safely? |
+| Tests after the code | Should tests that define the result come first? |
+| Release batches | Can small continuous releases replace them safely? |
+| ACID and SOLID | Which parts can be checked automatically, and which need judgement? |
+
 ## Software practice research
 
 Alexy asked for research on the software development process, cloud services and languages: their best uses, with example applications. Alexy agreed to organise cloud services by job, with the full catalogues as pointers. The rest of the table is Claude's proposal.
 
 | Track | Organised by | Covers |
 |---|---|---|
-| Development process | Stage | Requirements, architecture, security, planning, dividing work, coding, review, testing, CI/CD, release, monitoring, gardening |
+| Development process | Stage | Requirements, architecture (including modular applications, microservices and micro frontends), ACID and SOLID, security, planning, dividing work, coding, review, testing, CI/CD, release, monitoring, and gardening (dependency updates, technical debt, outdated documents) |
 | Cloud services | The job they do | Running code, containers and Kubernetes, databases, storage, messaging, identity, secrets, monitoring, AI models and agent hosting, networking, delivery pipelines. AWS and Azure are compared first, then Alibaba Cloud and Google Cloud, with open source options alongside |
 | Languages | The job they do | Web APIs, web front ends, data and machine learning, command-line tools, systems, mobile, infrastructure, agents. Covers TypeScript, JavaScript, Python, Go, Rust, Java, Kotlin, C#, Swift, C++, PHP, Ruby and SQL |
 
@@ -173,7 +201,17 @@ Each studied project gets one note in `sources/repos/`: how it is built, how it 
 
 ### Topic page
 
-Each page has: a short answer, what is known, approaches compared, the best choice for each type of job, practical examples, open questions, where to look next, and sources. The top of the page records status, confidence, last review date and next review date.
+Each page has: a short answer, what is known, approaches compared, the best choice for each type of job, practical examples, open questions, where to look next, and sources. The top of the page records status, confidence, where the advice applies and its limits, whether it has been tested in practice, last review date and next review date **(review)**.
+
+### Source notes **(review)**
+
+Each note keeps two things apart: what the source says, and what we conclude from it. It records the publication date, the date we read it, the link, the evidence grade and the limits the source admits.
+
+### From evidence to advice **(review)**
+
+Every piece of advice can be followed back: factory practice, to best choice, to topic page, to source note, to source. When a source is withdrawn or contradicted, the same links show which pages to recheck.
+
+When a conclusion is replaced, the page keeps one dated line saying what changed and why. The full old text stays in Git history, so pages stay short.
 
 ### Jargon dictionary
 
@@ -256,6 +294,18 @@ Each scheduled task has a short prompt that says to follow its file in `tasks/`.
 
 **Models (call).** Bursts that tag the catalogue run on Sonnet to stretch the allowance. Bursts and tasks that read in depth and write topic pages run on Opus.
 
+## How a run chooses its work **(review)**
+
+The queue is ordered by the first rule that applies:
+
+1. Something new contradicts a conclusion people may already rely on.
+2. A test question failed.
+3. Evidence is missing for a sample or an open hypothesis.
+4. A popular or important topic is weak or "Not started".
+5. A page is past its review date.
+
+One evening a week starts outside the queue. The run looks for something important that is on none of our lists, such as a new language or way of working. It can add topics and questions, so the agenda changes as the field does.
+
 ## How a run works
 
 1. Pull main. If the previous run never finished, mark it interrupted and return its open items to the queue, and run the checks it missed.
@@ -263,8 +313,10 @@ Each scheduled task has a short prompt that says to follow its file in `tasks/`.
 3. Take items from the queue. Check the catalogue first and skip anything already recorded.
 4. Compare each finding with the topic page. Add what is new or conflicting. If it only repeats what is known, add the source as support.
 5. Commit and push to main after each small batch, at least every ten minutes, so a cut-off loses little.
-6. Check the clock between items and stop at the time limit.
+6. Check the clock between items. Stop research with at least five minutes left, or a tenth of the run if that is longer. That time is kept for step 7 **(review)**.
 7. Add new gaps to the queue, rebuild the indexes, run the checks, complete the ledger file and push.
+
+If a source cannot be reached, the run records it, moves on and tries again next time. After three failed runs the source is flagged for the monthly check **(review)**.
 
 If a push is rejected because main moved, the run pulls and tries again. It never force-pushes.
 
@@ -330,6 +382,22 @@ The daily check asks "can we build a sample to test this?" and updates `readines
 
 The first covered combination is the signal to publish a first factory snapshot under the separate factory design.
 
+### Saved for the factory design **(review)**
+
+These are requirements to start from, not a design:
+
+- **From Alexy's original request:** requirements can be worked out from an existing website, document or presentation. Architecture, security, DevOps and MLOps specialists are consulted, with a human checkpoint at each stage.
+- The process fits the project. A small command-line tool and a regulated financial system should not go through the same steps.
+- A rule that can be checked automatically is enforced by a check, not only by an instruction to an agent.
+- Project state is kept in the project's own repository, so another agent or vendor can continue the work.
+- Tools are looked up when they are needed, compared, then fixed to a version.
+- Each project uses one fixed factory version.
+- Feedback has a set format: factory version, type of project, tools, results, problems and likely causes. One project's experience is kept apart from a general conclusion, and failures are recorded too.
+
+## First case study: this repository **(review)**
+
+Building pearl-river is itself agent-led development, so it is recorded as the first practical case: how it was designed, planned, built and checked, what went wrong, and what it cost. It counts as one project's experience, graded C, because the system is reporting on itself.
+
 ## Dry run
 
 Before any burst starts, each scheduled task runs once in the cloud on two or three items. It passes when:
@@ -341,4 +409,4 @@ Before any burst starts, each scheduled task runs once in the cloud on two or th
 
 ## Left to the builder
 
-Script language, exact file naming, catalogue columns, how the queue is scored, and the wording of the task files.
+Script language, exact file naming, catalogue columns, and the wording of the task files.
