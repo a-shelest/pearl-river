@@ -9,10 +9,12 @@
 | arxiv:2608.18171 | Looped Language Models Improve Compositional Tool Calling | 2026-08-17 | https://arxiv.org/abs/2608.18171 | tools-and-protocols | medium | catalogued |
 | arxiv:2608.17433 | Task-Aware Harness Provisioning for LLM Agents in Mission-Critical Infrastructure Operations | 2026-08-18 | https://arxiv.org/abs/2608.17433 | industry-energy, operations-and-cost | high | noted |
 | arxiv:2608.18312 | Artifact-centered Claim-aware Observability for Autonomous Scientific Agents | 2026-08-18 | https://arxiv.org/abs/2608.18312 | operations-and-cost | medium | catalogued |
+| arxiv:2608.18588 | AppEval: A Unified Benchmark for LLM-Based Mobile Application Repair in ArkTS, Swift, and Kotlin | 2026-08-19 | https://arxiv.org/abs/2608.18588 | practice-languages, evaluation | high | noted |
 | arxiv:2608.19511 | Symposium: Trust via Auditable Records for Communities of AI Scientist Agents | 2026-08-20 | https://arxiv.org/abs/2608.19511 | safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2608.19838 | Specification-delta-driven data governance: an empirical study of the «spec-delta» as the unit of change in lakehouse data platforms | 2026-08-20 | https://arxiv.org/abs/2608.19838 |  |  | skipped |
 | arxiv:2608.19982 | COPA: Continual Preference Optimization for Adaptive Prompt Injection Defense | 2026-08-20 | https://arxiv.org/abs/2608.19982 | safety-and-security, models-for-agents | medium | catalogued |
 | arxiv:2608.20195 | From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study of How Coding Agents Discover, Read, and Write Technical Documentation | 2026-08-20 | https://arxiv.org/abs/2608.20195 | agentic-software-development, practice | high | noted |
 | arxiv:2608.20485 | Terminal Agents: A Survey of AI Agents in Command-Line Environments | 2026-08-20 | https://arxiv.org/abs/2608.20485 | foundations | medium | catalogued |
 | arxiv:2608.21747 | Architecture as Capability Equalizer for Coding Agents | 2026-08-22 | https://arxiv.org/abs/2608.21747 | agentic-software-development, practice | high | noted |
+| arxiv:2608.22529 | Benchmarking the Titans: A Multi-Dimensional Empirical Evaluation of LLM Code Generation Quality in the .NET Ecosystem | 2026-08-23 | https://arxiv.org/abs/2608.22529 | practice-languages, practice-coding | high | noted |
 | arxiv:2608.23635 | ToolRobustBench: Stage-Wise Perturbation Evaluation and Failure Diagnosis for Tool-Calling Agents | 2026-08-23 | https://arxiv.org/abs/2608.23635 | tools-and-protocols, evaluation, operations-and-cost | medium | catalogued |

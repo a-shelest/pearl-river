@@ -22,6 +22,7 @@
 | arxiv:2605.07135 | Demystifying and Detecting Agentic Workflow Injection Vulnerabilities in GitHub Actions | 2026-05-08 | https://arxiv.org/abs/2605.07135 | practice, safety-and-security | medium | noted |
 | arxiv:2605.07251 | Can Agents Price a Reaction? Evaluating LLMs on Chemical Cost Reasoning | 2026-05-08 | https://arxiv.org/abs/2605.07251 | evaluation, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.07414 | OrchJail: Jailbreaking Tool-Calling Text-to-Image Agents by Orchestration-Guided Fuzzing | 2026-05-08 | https://arxiv.org/abs/2605.07414 | tools-and-protocols, workflows-and-orchestration, safety-and-security | medium | catalogued |
+| arxiv:2605.07492 | How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean, Degraded, and Real-World Settings | 2026-05-08 | https://arxiv.org/abs/2605.07492 | retrieval-and-rag, projects-memory | high | noted |
 | arxiv:2605.07769 | Coding Agents Don't Know When to Act | 2026-05-08 | https://arxiv.org/abs/2605.07769 | agentic-software-development, human-oversight, practice | high | noted |
 | arxiv:2605.08538 | Human-Inspired Memory Architecture for LLM Agents | 2026-05-08 | https://arxiv.org/abs/2605.08538 | memory, human-oversight | medium | catalogued |
 | arxiv:2605.08956 | Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery | 2026-05-09 | https://arxiv.org/abs/2605.08956 | industry-scientific-research | medium | catalogued |

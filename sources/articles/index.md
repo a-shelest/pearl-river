@@ -94,6 +94,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Hugging Face: Security incident disclosure, July 2026](huggingface.co-blog-security-incident-july-2026-d0a05b.md) | 2026-07-16 | C | safety-and-security |
 | [State of Open Models: Summer 2026 Observations](huggingface.co-blog-state-of-open-models-summer-2026-92a6f3.md) | 2026-08-14 | C | companies, models-for-agents |
 | [smolagents documentation](huggingface.co-docs-smolagents-index-dc684c.md) | unknown | C | frameworks-and-platforms |
+| [The Kotlin Benchmark](kotlinlang.org-benchmark-7fd3be.md) | 2026-11-20 | C | practice-languages, models-for-agents, evaluation |
 | [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](langchain.com-blog-evaluation-of-agentic-products-powered-by-langsmith-at-expedi-5a874d.md) | 2026-12-11 | C | evaluation, operations-and-cost, industry-travel |
 | [How current models misbehave](langchain.com-blog-how-current-models-misbehave-b9d7d6.md) | 2026-12-23 | C | safety-and-security, models-for-agents, human-oversight |
 | [How we rebuilt LangSmith Chat into a persistent agent](langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md) | 2026-12-14 | C | evaluation, frameworks-and-platforms, tools-and-protocols |
@@ -120,6 +121,7 @@ Built by `scripts/run.py`. Do not edit.
 | [We are Changing our Developer Productivity Experiment Design](metr.org-blog-2026-02-24-uplift-update-73ea08.md) | 2026-02-24 | B | agentic-software-development, evaluation |
 | [Many SWE-bench-Passing PRs Would Not Be Merged into Main](metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) | 2026-03-10 | B | evaluation, agentic-software-development |
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |
+| [Next.js evals](nextjs.org-evals-a350c7.md) | 2026-12-28 | C | practice-languages, models-for-agents, evaluation |
 | [OATI and California ISO: from AI pilot to production in the control room](oati.com-p-2793-ad08c5.md) | unknown | C | industry-energy |
 | [OpenAI: The Hugging Face incident and the road ahead](openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md) | 2026-08-26 | C | safety-and-security, multi-agent-systems, human-oversight |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
@@ -133,6 +135,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Improving smallholder agriculture with generative AI: The impact of Farmer.Chat in Kenya](socialscienceregistry.org-trials-17035-6483ef.md) | 2026-07-27 | C | industry-agriculture |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
 | [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |
+| [SWE-rebench Leaderboard, final update](swe-rebench.com-4c981d.md) | 2026-12-15 | B | models-for-agents, evaluation |
 | [SWE-bench Multilingual](swebench.com-multilingual.html-f7605f.md) | unknown | B | evaluation, agentic-software-development, practice |
 | [Deutsche Telekom: MINDR and the RAN Guardian Agent](telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md) | 2026-02-25 | C | industry-telecoms, human-oversight |
 | [GOV.UK AI chat completes public pilot](ukauthority.com-articles-gov-uk-ai-chat-completes-public-pilot-47ddc5.md) | 2026-03-25 | C | industry-public-sector, retrieval-and-rag |

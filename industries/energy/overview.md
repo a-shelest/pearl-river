@@ -5,7 +5,7 @@ applies_to: "Power grids and homes, up to the end of 2026. Mostly tests on digit
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 11
 disagreement: "None found"
 ---
 # Energy
@@ -20,6 +20,7 @@ Let an agent read, check and prepare, and let approved tools and people act. One
 
 - At the operator of California's grid, agents check more than 500 requests each night in under eight minutes, and operators decide. This is the supplier's claim, without a measure of quality. ([outage review in California](../../sources/articles/oati.com-p-2793-ad08c5.md))
 - On a digital copy of the Greek grid, rules outside the model held in all 1,416 runs. Without them the same model carried out all 45 actions that needed approval. ([rules for a control room](../../sources/papers/2609.22476.md))
+- In a simulated nuclear plant 8.7 to 12.1% of attacks by messages made a team of agents lose a safety function. ([attacks on agents in a control room](../../sources/papers/2606.20408.md))
 - A review of 199 works finds that agents can run the usual calculations, and that no complete test in real operation exists. ([review of helpers for power grids](../../sources/papers/doi.org-10.1016-j.nexus.2026.100870-3a96e8.md))
 - Less information helped an agent for liquid cooling, 71.5 against 65.2% right, but not one for power grids. ([giving agents less to see](../../sources/papers/2608.17433.md))
 - Many home agents that follow the same price can create a new peak. Choosing by chance among similar hours lowered the peak by 13 to 31% in a simulation. ([homes that all charge at once](../../sources/papers/2612.37185.md))
@@ -71,3 +72,4 @@ This rests on one test and one supplier's report, so confidence is low.
 - [A Training-Free LLM-based Agentic System for Natural-Language-Guided Customized Power Grid Model Generation](../../sources/papers/2612.09039.md), grade B
 - [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](../../sources/papers/2612.16954.md), grade B
 - [A multi-domain physical AI agent for operating energy systems](../../sources/papers/2611.39146.md), grade B
+- [NRT-Bench: Benchmarking Multi-Turn Red-Teaming of LLM Operator Agents in Safety-Critical Control Rooms](../../sources/papers/2606.20408.md), grade B

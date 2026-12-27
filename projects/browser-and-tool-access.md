@@ -5,7 +5,7 @@ applies_to: "Letting an agent use websites and other applications"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 11
 disagreement: "None found"
 ---
 # Browser and tool access compared
@@ -23,6 +23,7 @@ Use a service's interface for programs whenever it has one. Use a browser only w
 - Giving the model only the visible or usable part of a page halved its size with no loss. Stagehand does something similar. ([page filtering](../sources/papers/2612.38033.md), [stagehand](../sources/repos/browserbase--stagehand.md))
 - Attackers who know the protection succeed about 92% of the time. ([attacks on web agents](../sources/papers/2611.29268.md))
 - Pages can change between looking and clicking. A quick check just before the action removed all 14 such cases in three frameworks. ([pages that change before the click](../sources/papers/2603.00476.md))
+- Researchers argue for fixed functions in place of clicks, because clicking is brittle, dear and hard to check. ([fixed functions in place of clicks](../sources/papers/2602.17245.md))
 - Private facts from one website leak through the agent's choices on the next. Use a new session for each. ([browser agents give away secrets](../sources/papers/2609.32915.md))
 - Stagehand mixes fixed commands with steps in plain language in one script. ([Stagehand's guide](../sources/articles/docs.stagehand.dev-7bec97.md))
 - Models do more than the user needs, such as booking twice, and still do so in about a third of cases when told not to. ([harm to others](../sources/papers/2612.39754.md))
@@ -72,3 +73,4 @@ Nothing yet.
 - [Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents](../sources/papers/2603.00476.md), grade B
 - [AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents](../sources/papers/2609.32915.md), grade B
 - [Introducing Stagehand](../sources/articles/docs.stagehand.dev-7bec97.md), grade C
+- [Web Agents Should Use Typed Actions Instead of Click-Based Browsing](../sources/papers/2602.17245.md), grade D

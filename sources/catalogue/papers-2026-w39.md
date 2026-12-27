@@ -16,5 +16,6 @@
 | arxiv:2609.30657 | Prompt Injection Detection for Email Agents Through Attack Chain Modeling | 2026-09-25 | https://arxiv.org/abs/2609.30657 | safety-and-security | medium | catalogued |
 | arxiv:2609.30863 | Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development | 2026-09-25 | https://arxiv.org/abs/2609.30863 | agentic-software-development, practice | high | noted |
 | arxiv:2609.32516 | REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers | 2026-09-26 | https://arxiv.org/abs/2609.32516 | industry-cybersecurity, memory | high | noted |
+| arxiv:2609.32528 | Fail Loudly: An Auditable Runtime for Agentic Data Analysis | 2026-09-26 | https://arxiv.org/abs/2609.32528 | industry-data, practice-languages | high | noted |
 | arxiv:2609.32915 | AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents | 2026-09-26 | https://arxiv.org/abs/2609.32915 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2609.35875 | Beyond Symmetric Agents: Cognitive Diversity and Multi-Agent Debate in Small Language Models | 2026-09-26 | https://arxiv.org/abs/2609.35875 | multi-agent-systems, models-for-agents | medium | catalogued |

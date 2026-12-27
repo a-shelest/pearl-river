@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 57
+independent_sources: 58
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -55,6 +55,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - On known bugs the results differ widely by test: about a third found in 584 changes, and 32.5 to 78.1% of the security holes in 265 real commits. ([code review agents on known bugs](../../sources/papers/2611.02566.md), [security review of real commits](../../sources/papers/2610.33509.md))
 - Bad changes that solve a real issue get through: 16 review setups blocked 25.0% of them on average. ([reviewers that miss planted holes](../../sources/papers/2612.05271.md))
 - Reviewers judge a change by its scope, its reason, its testing and an owner after the merge, not by whether an agent wrote it. ([what reviewers want from agent changes](../../sources/papers/2610.11179.md))
+- Of 239 practitioners 64.9% trust changes by agents less at first. They want a small change, a named owner and proof of testing. ([what reviewers want from agents' changes](../../sources/papers/2610.21144.md))
 - Developers acted on 33 to 52% of 22,000 comments by review agents. ([comments that lead to action](../../sources/papers/2612.24188.md))
 - At a Swedish company developers liked a first review by AI best, above all for large or unknown changes. ([review help at WirelessCar](../../sources/papers/doi.org-10.1109-esem64174.2025.00013-44fec3.md))
 - In public projects 45% of changes that only an agent reviewed were merged, against 68% of those that only people reviewed. ([review by agents only](../../sources/papers/2604.03196.md))
@@ -217,3 +218,4 @@ Only the abstracts of these papers were read.
 - [From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX](../../sources/papers/2612.27705.md), grade C
 - [How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](../../sources/papers/2607.10856.md), grade B
 - [Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md), grade A
+- [Plausible Is Not Enough: Trust and Evidence in AI-Authored Pull Request Review](../../sources/papers/2610.21144.md), grade B

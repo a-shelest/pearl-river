@@ -16,6 +16,7 @@
 | arxiv:2610.19433 | EvoProbe: Evaluation-Driven Benchmark Evolution for LLM Agents | 2026-10-14 | https://arxiv.org/abs/2610.19433 | evaluation | medium | catalogued |
 | arxiv:2610.19439 | Progress-Aware Distillation for Mitigating Stagnation in Small Language Model Agents | 2026-10-14 | https://arxiv.org/abs/2610.19439 | models-for-agents | medium | catalogued |
 | arxiv:2610.20673 | HPCAgent-Bench: A Framework for Sound Benchmarking of Code-Optimizing Agents, Harnesses, and Skills | 2026-10-14 | https://arxiv.org/abs/2610.20673 | tools-and-protocols, workflows-and-orchestration, evaluation | medium | catalogued |
+| arxiv:2610.21144 | Plausible Is Not Enough: Trust and Evidence in AI-Authored Pull Request Review | 2026-10-15 | https://arxiv.org/abs/2610.21144 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2610.21914 | CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests | 2026-10-15 | https://arxiv.org/abs/2610.21914 | practice, operations-and-cost | high | noted |
 | arxiv:2610.21948 | Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI | 2026-10-15 | https://arxiv.org/abs/2610.21948 | operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2610.23044 | Where Does the Performance Go? Understanding and Recovering Performance Regressions in C-to-Rust Translation | 2026-10-16 | https://arxiv.org/abs/2610.23044 | practice, agentic-software-development | high | noted |

@@ -5,7 +5,7 @@ applies_to: "Choosing a model for an agent. The page does not rank named models,
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 23
 disagreement: "An independent test finds no gain from switching between models, and GitHub reports one for its own product. See What is known"
 ---
 # Models for agents
@@ -36,6 +36,7 @@ Start with one of the strongest models available and get the job working. The mo
 - Fitting the instructions and tools to a small model closed the gap to a large one in 7 of 21 business cases. The best reached 89.7% of the result for 4% of the cost. ([small models with a fitted harness](../../sources/papers/2607.08938.md))
 - Open models came close in coding by autumn 2026. On one test with the same harness GLM-5.3 solved 69% for 3.99 dollars a task, Claude Fable 5 70% for 13.41, and the best model 74%. In scientific work the distance stayed large, 13 against 63%. The numbers were collected by a company that lives from open models. ([open models in autumn 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md))
 - Price says little about success in coding. In September 2026 four models shared the top of one test at 73 to 74%, for 2.36 to 11.84 dollars a task. A cheap one solved 67% for 0.61 dollars, and a small open one 63% for 0.24. ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md))
+- In December 2026 the gap at the top was small again, and the gap in price large: 82.7% for 3.93 dollars each, 72.7% for 0.51 and 55.0% for 0.15. ([last SWE-rebench table](../../sources/articles/swe-rebench.com-4c981d.md))
 - Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
 - A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
 - Storing a local model in fewer bits saves energy per token, but can use up to 3.5 times as much per finished task. ([energy per task](../../sources/papers/2610.32417.md))
@@ -47,6 +48,20 @@ Start with one of the strongest models available and get the job working. The mo
 | One strong commercial model | Getting it right, varied tasks | Price per token, data leaves your computers | [agents in production](../../sources/papers/2512.04123.md), [HarnessTax](../../sources/papers/2612.05657.md) |
 | A router over several models | Nothing proven for coding yet | Fewer tasks solved at no lower cost | [routers](../../sources/papers/2612.09311.md) |
 | A small local model | Narrow steps, private data | One run in five may not finish | [small models in finance](../../sources/papers/2604.19299.md), [small coding models](../../sources/papers/2612.30224.md) |
+
+What 100 fresh problems from real projects showed in December 2026, with the same simple harness for each model ([last SWE-rebench table](../../sources/articles/swe-rebench.com-4c981d.md)):
+
+| Model | Solved | Dollars for each task |
+|---|---|---|
+| Gemini 4 Neon | 82.7% | 3.93 |
+| GPT-6.3 Astra | 79.3% | 1.87 |
+| Claude Fable 5.2 | 78.0% | 6.83 |
+| GPT-6.2 Sol | 72.7% | 0.51 |
+| Claude Opus 5.5 | 68.3% | 1.31 |
+| DeepSeek-V4.1 Flash, open | 55.0% | 0.15 |
+| GLM-5.4, open | 48.7% | 2.58 |
+
+The order depends on the kind of work. On whole web applications in the same month Claude Fable 5.2 (44%) and Opus 5.6 (42%) led, and GPT-6.3 Astra (19%) and Gemini 4 Neon (15%) followed ([tests by Next.js](../../sources/articles/nextjs.org-evals-a350c7.md)). In Kotlin Opus 5.5 led ([the Kotlin Benchmark](../../sources/articles/kotlinlang.org-benchmark-7fd3be.md)).
 
 What one test of long coding tasks showed on 22 September 2026, with the same harness for each model ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md)):
 
@@ -71,7 +86,7 @@ Choose something else when:
 - Data may not leave your computers: use the largest open model you can run, keep each task narrow, and check every result.
 - Volume is high and the task is simple: use a small model for that step and pass failures to the strong one. This is our reasoning from the results above. No source here tested it.
 
-This page names no model on purpose. For current rankings use the links below, then test on your own tasks.
+Names change every few weeks, so no model is the default here. For coding in December 2026 a sensible short list to try is GPT-6.2 Sol for price, and Gemini 4 Neon, GPT-6.3 Astra and a leading Claude model for hard work. It rests on three tests with about 100 tasks or fewer each. Test on your own tasks before you choose.
 
 ## Practical examples
 
@@ -113,3 +128,6 @@ Nothing yet.
 - [Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation](../../sources/papers/2607.08938.md), grade B
 - [State of Open Source on Hugging Face: Fall 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md), grade C
 - [SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution](../../sources/papers/2502.18449.md), grade A
+- [SWE-rebench Leaderboard, final update](../../sources/articles/swe-rebench.com-4c981d.md), grade B
+- [Next.js evals](../../sources/articles/nextjs.org-evals-a350c7.md), grade C
+- [The Kotlin Benchmark](../../sources/articles/kotlinlang.org-benchmark-7fd3be.md), grade C

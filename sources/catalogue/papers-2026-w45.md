@@ -18,4 +18,5 @@
 | arxiv:2612.31436 | looktap: A Compact Text Interface for LLM Agents to See and Operate Mobile Apps | 2026-11-05 | https://arxiv.org/abs/2612.31436 | practice, tools-and-protocols, operations-and-cost | high | noted |
 | arxiv:2611.09550 | Deliberate Pacing for Human Oversight in Agentic Software Development | 2026-11-06 | https://arxiv.org/abs/2611.09550 | human-oversight, agentic-software-development | medium | catalogued |
 | arxiv:2611.09658 | Differentially Private GraphRAG: Protecting Relation Connectivity and Semantics | 2026-11-06 | https://arxiv.org/abs/2611.09658 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2611.10304 | Longtail-SWE: High-Quality SWE Tasks for Underrepresented Languages | 2026-11-06 | https://arxiv.org/abs/2611.10304 | practice-languages, models-for-agents, evaluation | high | noted |
 | arxiv:2611.10477 | PatternBloom: Empowering Agentic RAG with Externalized RL-Distilled Graph Patterns | 2026-11-07 | https://arxiv.org/abs/2611.10477 | retrieval-and-rag, models-for-agents | medium | catalogued |

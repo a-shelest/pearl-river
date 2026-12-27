@@ -5,7 +5,7 @@ applies_to: "Code that sets up cloud services"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
+independent_sources: 12
 disagreement: "None found"
 ---
 # Language for infrastructure
@@ -14,7 +14,7 @@ What to describe cloud services in, so that they can be built again.
 
 ## Short answer
 
-Terraform, or its open twin OpenTofu, because it works for every cloud and agents write it about as cleanly as people do. Run at least two security scanners over every change, and let a person read the plan before anything is applied. Valid setup code by an agent is often not safe.
+Terraform, or its open twin OpenTofu, because it works for every cloud, agents write it about as cleanly as people do, and models did better in it than in two other formats. Run at least two security scanners over every change, and let a person read the plan before anything is applied. Valid setup code by an agent is often not safe.
 
 ## What is known
 
@@ -24,6 +24,8 @@ Terraform, or its open twin OpenTofu, because it works for every cloud and agent
 - Older models got only 20.8 to 30.2% of setups to deploy at the first try. Feeding back the messages of a real trial run raised this to 54.6 to 91.6%, but only 8.4% met the rules on security. ([settings that really deploy](../../sources/papers/doi.org-10.1145-3797142-3f4299.md))
 - Ordered facts about the settings of each service raised right answers from 27.1 to 62.7%. ([facts about cloud settings](../../sources/papers/doi.org-10.1145-3817608-56fc5b.md))
 - A small model trained with the messages of checking programs beat much larger ones on two of three tests. ([a small model for Terraform](../../sources/papers/doi.org-10.1145-3786583.3786898-943ab4.md))
+- With the same models, Terraform passed the format check most often and matched the wish best. CDK did worst of three formats. ([three formats for setup code](../../sources/papers/2509.05303.md)) In real CDK projects the best model of early 2025 made only 34% of the changes rightly. ([changes to real CDK projects](../../sources/papers/2606.05249.md))
+- Changes by hand make the code go stale. An agent can read the cloud's own record of calls and write them back. ([changes made beside the setup code](../../sources/papers/doi.org-10.1145-3832121-1c6102.md))
 - Amazon lets agents write the rules that approve safe changes to its warehouse networks. Two engineers approve each rule. ([network rules](../../sources/papers/2612.20439.md))
 - Agents miss things in a live cloud. With the usual tools they stopped by choice in 70 to 100% of unfinished runs, before they had found every resource. Showing the cloud as folders, with a check before each change, helped every model. ([cloud as files](../../sources/papers/2612.23711.md))
 - The best of 18 setups finished 61% of 45 cloud tasks on a copy of AWS, and most finished fewer than half. In 84% of failures the agent had looked at only part of the account. ([agents on cloud tasks](../../sources/papers/2612.35297.md))
@@ -64,7 +66,7 @@ Nothing yet.
 
 ## Open questions
 
-- Do agents write Pulumi or CDK better than Terraform?
+- Do agents write Pulumi better than Terraform? CDK did worse in one test.
 - How often does an agent's change to the setup cause an outage?
 
 ## Where to look next
@@ -83,3 +85,6 @@ Nothing yet.
 - [Deployability-Centric Infrastructure-as-Code Generation: Fail, Learn, Refine, and Succeed through LLM-Empowered DevOps Simulation](../../sources/papers/doi.org-10.1145-3797142-3f4299.md), grade A
 - [IaC Generation with LLMs: An Error Taxonomy and A Study on Configuration Knowledge Injection](../../sources/papers/doi.org-10.1145-3817608-56fc5b.md), grade A
 - [TerraFormer: Automated Infrastructure-as-Code with LLMs Fine-Tuned via Policy-Guided Verifier Feedback](../../sources/papers/doi.org-10.1145-3786583.3786898-943ab4.md), grade A
+- [Multi-IaC-Eval: Benchmarking Cloud Infrastructure as Code Across Multiple Formats](../../sources/papers/2509.05303.md), grade B
+- [SWE-InfraBench: Evaluating Language Models on Cloud Infrastructure Code](../../sources/papers/2606.05249.md), grade B
+- [NSync: Automated Cloud Infrastructure-as-Code Reconciliation with AI Agents](../../sources/papers/doi.org-10.1145-3832121-1c6102.md), grade A

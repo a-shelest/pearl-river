@@ -6,7 +6,7 @@ disagreement: "Whether a layer of defined measures is needed, or a short documen
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 18
 ---
 # Questions to databases
 
@@ -24,6 +24,7 @@ Do not give managers numbers that nobody checked. With the tables alone, strong 
 
 - In a test with real company databases, an agent solved 21.3% of the tasks in 2024, against 91.2% in an older and simpler test. ([Spider 2.0](../../sources/papers/2411.07763.md))
 - On the usual public test the best model of 2023 was right in 40% and people in 93%. ([the BIRD test](../../sources/papers/2305.03111.md))
+- A good result in one kind of SQL does not carry over to all. Over 16 kinds, the average ran from 29.0 to 48.9%. ([the same question in 16 kinds of SQL](../../sources/papers/2606.08018.md))
 - By 2026 an agent that looks at the data first reached about 60% on versions of that test. ([look at the data, then ask](../../sources/papers/2606.05836.md))
 - Experts judged 53% of the answers of LinkedIn's chatbot correct or close. More than 300 people use it each week. ([LinkedIn's data chatbot](../../sources/papers/2507.14372.md))
 - With unclear requests and follow-up questions, GPT-5 finished 9% to 17% of the tasks. ([data questions with follow-ups](../../sources/papers/2510.05318.md))
@@ -102,3 +103,4 @@ All tests of defined measures that we found come from companies that sell them. 
 - [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](../../sources/papers/2611.36888.md), grade B
 - [Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents](../../sources/papers/doi.org-10.18653-2026.emnlp-main.1872-f641dd.md), grade A
 - [Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs](../../sources/papers/2305.03111.md), grade A
+- [UniQL: Towards Dialect-Universal Benchmarking for Text-to-SQL](../../sources/papers/2606.08018.md), grade B

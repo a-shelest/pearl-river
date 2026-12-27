@@ -5,7 +5,7 @@ applies_to: "Teams that release web software and use coding agents"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 20
 disagreement: "None found"
 ---
 # Build, test and release
@@ -22,6 +22,7 @@ Keep changes small and always be ready to release. Every change goes through the
 - Google's report for 2025 says that AI makes strong teams stronger and weak teams weaker. ([DORA 2025](../../sources/papers/dora.dev-research-2025-dora-report-2f33ca.md))
 - Agents caused 79% of failed automatic checks in a sample where they wrote about two thirds of the changes. They made 61% of the repairs, and were about four times faster at it than people. ([agents in CI](../../sources/papers/doi.org-10.1145-3793302.3793585-e75463.md))
 - Once review is the tight spot, writing faster adds nothing. In a simulation, limits on size, checks before review and a limit on open work kept a team stable. ([review bottleneck](../../sources/papers/doi.org-10.5281-zenodo.24935905-76a5eb.md))
+- Changes of about ten files had the lowest risk of later bugs in 330,343 changes. Each further file lowered the chance of any comment by 8.7%. ([order and size of a change](../../sources/papers/2609.22610.md))
 - The release step can be the longest one of all: 16 to 106 hours in good teams, by a supplier's records. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
 - A large clean-up by an agent flooded the build machines and reviewers with small changes. Grouping them by folder helped. ([cleaning up with an agent](../../sources/papers/2609.29172.md))
 - A large company uses agents to repair failing tests in its pipeline. ([repair of failing tests](../../sources/papers/2612.14604.md))
@@ -66,7 +67,7 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 ## Open questions
 
 - Do teams with agents have more failures after release? No study with a good comparison was read.
-- What size of change can a person still review well?
+- What size of change can a person still review well? One large study points to about ten files.
 - How many tries should an agent get before a person steps in?
 
 ## Where to look next
@@ -95,3 +96,4 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines](../../sources/papers/2611.23251.md), grade B
 - [Demystifying and Detecting Agentic Workflow Injection Vulnerabilities in GitHub Actions](../../sources/papers/2605.07135.md), grade B
 - [Loop Engineering: Version-Bound, Evidence-Gated Coordination for Production Coding Agents](../../sources/papers/2611.18571.md), grade B
+- [Does Order Matter? An Empirical Investigation into the Impact of File Ordering on Code Review Effectiveness](../../sources/papers/2609.22610.md), grade B

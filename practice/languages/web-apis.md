@@ -5,7 +5,7 @@ applies_to: "Web services that agents mostly write. The evidence comes from smal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 14
 disagreement: "none found"
 ---
 # Language for a web API written by agents
@@ -29,6 +29,7 @@ Changed on 2026-12-28: before, TypeScript came first by judgement alone. Then te
 - In records of thirteen models, by our own sums, Go was lowest for twelve of them, at 52.9% on average. Rust, Java, PHP, C and JavaScript with TypeScript lay between 65 and 71%, which is too close to call. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md))
 - In early 2025 the lead of Python was far larger, at about half solved against 12 to 23% elsewhere. Part of that came from harder problems. ([repairs in eight languages](../../sources/papers/2504.02605.md), [Amazon's test in four languages](../../sources/papers/2504.08703.md))
 - In C# the same agents and models of 2025 solved 40% of tasks, against 70% of a known Python set. The tasks may differ in difficulty. ([repairs in C#](../../sources/papers/2511.02352.md))
+- On 85 small tasks in C# four leading models of 2026 were right in 96.4 to 98.5%. That says nothing about whole projects. ([four models in C#](../../sources/papers/2608.22529.md))
 - Checking with the compiler while the agent writes gave up to 11% more passed tests in C, C++ and TypeScript. ([compiler inside the agent](../../sources/papers/2605.15238.md))
 - A method that only allows fitting types halved compile faults in TypeScript. ([types that guide the model](../../sources/papers/2504.09246.md))
 
@@ -86,3 +87,4 @@ Nothing yet.
 - [AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents](../../sources/papers/2512.22387.md), grade B
 - [Which Programming Language Is Best for AI Coding Agents?](../../sources/repos/mame--ai-coding-lang-bench.md), grade B
 - [PolyCodeEval: Benchmarking Multilingual Code Generation from Functions to Repositories](../../sources/papers/2610.11618.md), grade B
+- [Benchmarking the Titans: A Multi-Dimensional Empirical Evaluation of LLM Code Generation Quality in the .NET Ecosystem](../../sources/papers/2608.22529.md), grade B
