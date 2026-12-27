@@ -80,6 +80,7 @@ tasks/               the instructions each scheduled run follows
 config.md            run times, lengths and thresholds
 factory/
   readiness.md       what the evidence covers so far, and what is missing
+  samples/           sample designs and their results
 scripts/             download, duplicate check, index building, quality checks
 ```
 
@@ -155,7 +156,8 @@ The snapshot is done when the catalogue is complete, every topic has at least po
 | News: new papers, releases, articles | Daily, about 6am | 30 minutes |
 | Gap research: top of the queue, in depth | Daily, evening | 60 to 90 minutes |
 | Trends and coverage: state of play, duplicates, stale pages | Weekly | 60 minutes |
-| Factory check: update readiness | Weekly | 60 minutes |
+| Sample check: is there enough data to design a sample prototype | Daily, after gap research | About 5 minutes if nothing relevant changed, up to 30 if it did |
+| Factory check: use readiness and sample results to decide on a factory snapshot | Weekly | 60 minutes |
 | Source check: are sources still good, are there new ones | Monthly | 60 minutes |
 
 If usage is short, gap research is shortened first.
@@ -205,9 +207,30 @@ Alexy's view is that there may be no overall winner, but there is a best choice 
 
 ## Factory readiness
 
-Each week the factory check lists combinations of software type, cloud and methodology. A combination is covered when its topics are "Answered" and there is at least one practical example with results. Until then `readiness.md` says there is not enough information yet, and the missing pieces go to the queue.
+The knowledge base tracks combinations of software type, cloud and methodology. A combination is covered when its topics are "Answered" and there is at least one practical example with results. Until then `readiness.md` says there is not enough information yet, and the missing pieces go to the queue.
 
-Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. Sample builds start two weeks after the first snapshot run. By then there is evidence for them to test, and they do not compete with the snapshot for usage. How samples are built belongs to the factory design.
+Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. A daily sample check decides when there is enough data to start one (below). How samples are built belongs to the factory design.
+
+### Daily sample check
+
+This is its own scheduled task. It runs every day from the first snapshot day, and there is no fixed start date for samples.
+
+1. A script lists what changed since the last check in the topics a sample depends on. If nothing changed, the run writes one ledger line and stops.
+2. Otherwise it checks each candidate sample against the test below and records a verdict for each point, with links.
+3. If a candidate fails, the missing pieces go to the queue, so the next gap research works on them.
+4. If a candidate passes, the run writes its design in `factory/samples/`: what it sets up, the choices and their evidence, and how success is measured.
+
+There is enough data when all five are true **(call)**:
+
+- Every choice the sample needs (process, language, tests, CI/CD, release, runtime, logging, monitoring) has a best choice backed by at least two independent sources, one of them strong.
+- No open disagreement between sources would change one of those choices.
+- Every tool has trusted documentation or a template, with a licence that allows its use.
+- It can run on free GitHub Actions.
+- Building it would answer a stated question, with a clear pass or fail.
+
+### How it fits with the weekly factory check
+
+The daily check asks "can we build a sample to test this?" and updates `readiness.md`. The weekly check reads those verdicts and the results of finished samples, and asks "can the factory recommend this to people?" The daily check never publishes a factory snapshot, and the weekly check does not repeat the daily work.
 
 The first covered combination is the signal to publish a first factory snapshot under the separate factory design.
 
