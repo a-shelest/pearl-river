@@ -5,7 +5,7 @@ applies_to: "Software written with coding agents, and the pipeline that builds i
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 14
 disagreement: "Two studies seem to differ on invented packages. See What is known"
 ---
 # Security in the development process
@@ -24,6 +24,8 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 - In 307 tasks with tests for both, the best of 10 models gave code that was correct and safe in under 15% of cases. Longer thinking did not reliably help. ([correct and safe at once](../../sources/papers/2511.20709.md))
 - As reviewers of real commits leading models found 32.5 to 78.1% of security holes. ([security review of real commits](../../sources/papers/2610.33509.md))
 - Agents solved about half of 22 moves to encryption that quantum computers cannot break. ([moving to new encryption](../../sources/papers/2612.06106.md))
+- Repairs of weaknesses look better than they are. Usual tests count 1.83 times too many as solved, because many only stop the crash. ([repairs that only hide the crash](../../sources/papers/2609.04075.md))
+- For missing checks of rights, a test that shows the unwanted access helped more than a better model. ([repairing missing access checks](../../sources/papers/2610.34290.md))
 - AI tools added about 1.5 times as many security problems as they removed, in real projects. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - Setup code that is valid is often not safe, and two scanners gave very different results. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
 - Scanners and types miss faults between files, such as a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
@@ -94,3 +96,5 @@ Nothing yet.
 - [DualGauge: Automated Joint Security-Functionality Benchmarking of Specification-Only Code Generation by LLMs and Coding Agents](../../sources/papers/2511.20709.md), grade B
 - [Can Agentic Code Review Catch Vulnerabilities Before They Are Merged?](../../sources/papers/2610.33509.md), grade B
 - [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](../../sources/papers/2612.06106.md), grade B
+- [PatchBench: Evaluating AI Agents for Vulnerability Patching](../../sources/papers/2609.04075.md), grade B
+- [Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study](../../sources/papers/2610.34290.md), grade B

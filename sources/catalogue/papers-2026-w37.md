@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2609.08040 | VEX-Bench: Benchmarking LLM Agents for Assessing Exploitability of Software Supply Chain Vulnerabilities | 2026-09-07 | https://arxiv.org/abs/2609.08040 | industry-cybersecurity, agentic-software-development | high | noted |
 | arxiv:2609.08887 | Q2D-Web: A Large-Scale Benchmark for Retrieval in Agentic RAG Systems | 2026-09-08 | https://arxiv.org/abs/2609.08887 | retrieval-and-rag, evaluation | medium | catalogued |
 | arxiv:2610.00093 | Safety in Self-Evolving Agents: A Survey | 2026-09-08 | https://arxiv.org/abs/2610.00093 | safety-and-security, reasoning-and-planning, foundations | medium | catalogued |
 | arxiv:2609.10105 | Beyond Training: A Feasibility Taxonomy for Inference-Time AI Governance | 2026-09-09 | https://arxiv.org/abs/2609.10105 | safety-and-security, operations-and-cost, models-for-agents | medium | catalogued |

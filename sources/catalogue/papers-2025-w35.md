@@ -4,3 +4,5 @@
 |---|---|---|---|---|---|---|
 | arxiv:2508.18489 | Experiences with Model Context Protocol Servers for Science and High Performance Computing | 2025-08-25 | https://arxiv.org/abs/2508.18489 | tools-and-protocols | medium | catalogued |
 | arxiv:2508.19239 | Model Context Protocols in Adaptive Transport Systems: A Survey | 2025-08-26 | https://arxiv.org/abs/2508.19239 | tools-and-protocols, foundations | medium | catalogued |
+| arxiv:2508.20816 | Multi-Agent Penetration Testing AI for the Web | 2025-08-28 | https://arxiv.org/abs/2508.20816 |  |  | catalogued |
+| arxiv:2509.00462 | AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights | 2025-08-30 | https://arxiv.org/abs/2509.00462 | industry-human-resources, evaluation | high | noted |

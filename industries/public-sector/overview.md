@@ -5,7 +5,7 @@ applies_to: "Government offices, mostly British, with assistants from 2024 and 2
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 5
+independent_sources: 6
 disagreement: "None found"
 ---
 # Public sector
@@ -23,6 +23,7 @@ Expect small savings of time from assistants in office work, and measure them pr
 - In an experiment caseworkers gained 27 points with a chatbot that is nearly always right. Wrong advice cut their right answers by two thirds on questions that are easy without it. ([caseworkers with a chatbot](../../sources/papers/2603.11213.md))
 - Of the tests in more than 1,300 papers, none met all the needs of public services. ([tests and the public sector](../../sources/papers/doi.org-10.1609-iaseai.v2i1.43059-90bae5.md))
 - Agents can find mistakes in public rules. In seven building codes, engineers judged 82% of 292 reported contradictions as real. ([mistakes in building codes](../../sources/papers/2612.40338.md))
+- A service desk for residents in a large East Asian city uses an agent every day. An expert gave its answers 7.74 of 10, and 5.86 before it was trained to promise only what the desk can keep. ([service desk for residents](../../sources/papers/2611.01836.md))
 
 ## Approaches compared
 
@@ -61,3 +62,4 @@ Expect small savings of time from assistants in office work, and measure them pr
 - [Agent Benchmarks Fail Public Sector Requirements](../../sources/papers/doi.org-10.1609-iaseai.v2i1.43059-90bae5.md), grade A
 - [A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes](../../sources/papers/2612.40338.md), grade B
 - [LLMs in social services: How does chatbot accuracy affect human accuracy?](../../sources/papers/2603.11213.md), grade B
+- [NEIGHBOR: Aligning Service Behaviour and Evidence Use in an LLM Agent for Community Resident Services](../../sources/papers/2611.01836.md), grade B

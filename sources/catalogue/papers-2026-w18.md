@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2604.24118 | AgentVisor: Defending LLM Agents Against Prompt Injection via Semantic Virtualization | 2026-04-27 | https://arxiv.org/abs/2604.24118 | safety-and-security | medium | catalogued |
+| web:doi.org/10.1287/mnsc.2024.07027 | Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring | 2026-04-27 | https://doi.org/10.1287/mnsc.2024.07027 | industry-human-resources | high | noted |
 | arxiv:2604.25562 | SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents | 2026-04-28 | https://arxiv.org/abs/2604.25562 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2604.25899 | Pythia: Exploiting Workflow Predictability for Efficient Agent-Native LLM Serving | 2026-04-28 | https://arxiv.org/abs/2604.25899 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2604.26805 | Bian Que: An Agentic Framework with Flexible Skill Arrangement for Online System Operations | 2026-04-29 | https://arxiv.org/abs/2604.26805 | operations-and-cost, practice | high | noted |

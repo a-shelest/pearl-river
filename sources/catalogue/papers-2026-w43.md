@@ -20,4 +20,5 @@
 | arxiv:2610.33588 | Developers as Managers of AI Agents: A Workplace Shadowing Study | 2026-10-24 | https://arxiv.org/abs/2610.33588 | agentic-software-development, human-oversight, practice | high | noted |
 | arxiv:2611.23283 | When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review | 2026-10-24 | https://arxiv.org/abs/2611.23283 | multi-agent-systems, agentic-software-development | high | noted |
 | arxiv:2610.34073 | Memory Tax: Dissecting the Net Value of Agent Memory | 2026-10-25 | https://arxiv.org/abs/2610.34073 | memory, retrieval-and-rag, evaluation | high | noted |
+| arxiv:2610.34290 | Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study | 2026-10-25 | https://arxiv.org/abs/2610.34290 | industry-cybersecurity, practice | high | noted |
 | arxiv:2610.34613 | Do AI Coding Agents Write Infrastructure as Code Like Humans? An Empirical Study of GitHub Pull Requests | 2026-10-25 | https://arxiv.org/abs/2610.34613 | practice, agentic-software-development | high | noted |

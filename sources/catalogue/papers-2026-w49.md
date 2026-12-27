@@ -312,7 +312,7 @@
 | arxiv:2612.04470 | TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises | 2026-12-02 | https://arxiv.org/abs/2612.04470 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.04531 | ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning | 2026-12-02 | https://arxiv.org/abs/2612.04531 |  |  | skipped |
 | arxiv:2612.04538 | BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents | 2026-12-02 | https://arxiv.org/abs/2612.04538 | industry-finance, human-oversight | high | noted |
-| arxiv:2612.04546 | Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents | 2026-12-02 | https://arxiv.org/abs/2612.04546 | multi-agent-systems, safety-and-security, agentic-software-development | medium | catalogued |
+| arxiv:2612.04546 | Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents | 2026-12-02 | https://arxiv.org/abs/2612.04546 | industry-cybersecurity, agentic-software-development | high | noted |
 | arxiv:2612.04570 | Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error | 2026-12-02 | https://arxiv.org/abs/2612.04570 | multi-agent-systems, reasoning-and-planning, evaluation | high | noted |
 | arxiv:2612.04571 | TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents | 2026-12-02 | https://arxiv.org/abs/2612.04571 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.04598 | AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks | 2026-12-02 | https://arxiv.org/abs/2612.04598 | evaluation | medium | catalogued |
@@ -509,7 +509,7 @@
 | arxiv:2612.08199 | AVANT: Agentic Audio-Video Editing with Attention Control | 2026-12-04 | https://arxiv.org/abs/2612.08199 |  | low | skipped |
 | arxiv:2612.08227 | Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale | 2026-12-04 | https://arxiv.org/abs/2612.08227 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2612.08233 | Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks | 2026-12-04 | https://arxiv.org/abs/2612.08233 | safety-and-security, agentic-software-development | low | catalogued |
-| arxiv:2612.08243 | Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes | 2026-12-04 | https://arxiv.org/abs/2612.08243 | evaluation, operations-and-cost | medium | catalogued |
+| arxiv:2612.08243 | Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes | 2026-12-04 | https://arxiv.org/abs/2612.08243 | industry-cybersecurity, evaluation, reasoning-and-planning | high | noted |
 | arxiv:2612.08248 | What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa | 2026-12-04 | https://arxiv.org/abs/2612.08248 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.08264 | Evaluating language agents on exact restatements of structural optimization benchmarks | 2026-12-04 | https://arxiv.org/abs/2612.08264 | evaluation | medium | catalogued |
 | arxiv:2612.08265 | When forward diagnostics help language agents hand off verified inverse designs | 2026-12-04 | https://arxiv.org/abs/2612.08265 | evaluation, reasoning-and-planning | medium | catalogued |

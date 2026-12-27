@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2604.17860 | TitanCA: Lessons from Orchestrating LLM Agents to Discover 100+ CVEs | 2026-04-20 | https://arxiv.org/abs/2604.17860 | industry-cybersecurity, agentic-software-development | high | noted |
 | arxiv:2604.17886 | Latent Preference Modeling for Multi-Session Personalized Tool Calling | 2026-04-20 | https://arxiv.org/abs/2604.17886 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2604.18224 | WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models | 2026-04-20 | https://arxiv.org/abs/2604.18224 | agentic-software-development, evaluation, practice | high | noted |
 | arxiv:2604.18805 | AI scientists produce results without reasoning scientifically | 2026-04-20 | https://arxiv.org/abs/2604.18805 | reasoning-and-planning | medium | catalogued |

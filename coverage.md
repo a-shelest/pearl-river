@@ -4,7 +4,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 18 |
+| Answered | 20 |
 | Partial | 57 |
 | Pointers only | 0 |
 | Not started | 0 |
@@ -52,7 +52,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | medium | 25 | 2026-12-28 | 2027-03-28 |
-| [Security in the development process](practice/process/security.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
+| [Security in the development process](practice/process/security.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Testing](practice/process/testing.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Tools to monitor agents compared](projects/agent-monitoring.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
@@ -74,14 +74,16 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Agriculture](industries/agriculture/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Construction and building design](industries/construction/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Customer service](industries/customer-service/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
+| [Cybersecurity](industries/cybersecurity/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Partial | high | 6 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
 | [Finance](industries/finance/overview.md) | Partial | low | 13 | 2026-12-28 | 2027-03-28 |
 | [Health and life sciences](industries/health-and-life-sciences/overview.md) | Partial | medium | 20 | 2026-12-28 | 2027-03-28 |
+| [Hiring and human resources](industries/human-resources/overview.md) | Answered | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Legal](industries/legal/overview.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
 | [Logistics and supply chains](industries/logistics/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
-| [Public sector](industries/public-sector/overview.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
+| [Public sector](industries/public-sector/overview.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Retail](industries/retail/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Scientific research](industries/scientific-research/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Software and IT](industries/software/overview.md) | Partial | medium | 11 | 2026-12-28 | 2027-03-28 |
