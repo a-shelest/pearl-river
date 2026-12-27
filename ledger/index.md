@@ -4,6 +4,7 @@ Newest first. Built by `scripts/run.py`. Do not edit.
 
 | run | task | status | started (UTC) | finished (UTC) | items done |
 |---|---|---|---|---|---|
+| [2026-12-28-0133-sample-check-d935](runs/2026-12-28-0133-sample-check-d935.md) | sample-check | finished | 2026-12-27T15:33:58Z | 2026-12-27T15:34:22Z | 0 |
 | [2026-12-28-0133-learning-review-2e12](runs/2026-12-28-0133-learning-review-2e12.md) | learning-review | finished | 2026-12-27T15:33:06Z | 2026-12-27T15:33:53Z | 0 |
 | [2026-12-28-0131-gap-research-fdfc](runs/2026-12-28-0131-gap-research-fdfc.md) | gap-research | finished | 2026-12-27T15:31:51Z | 2026-12-27T15:33:01Z | 1 |
 | [2026-12-28-0130-trends-d3f7](runs/2026-12-28-0130-trends-d3f7.md) | trends | finished | 2026-12-27T15:30:43Z | 2026-12-27T15:31:43Z | 0 |
