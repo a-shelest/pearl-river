@@ -5,7 +5,7 @@ applies_to: "Teams that release web software and use coding agents"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 12
 disagreement: "None found"
 ---
 # Build, test and release
@@ -22,6 +22,8 @@ Keep changes small and always be ready to release. Every change goes through the
 - Google's report for 2025 says that AI makes strong teams stronger and weak teams weaker. ([DORA 2025](../../sources/papers/dora.dev-research-2025-dora-report-2f33ca.md))
 - Agents caused 79% of failed automatic checks in a sample where they wrote about two thirds of the changes. They made 61% of the repairs, and were about four times faster at it than people. ([agents in CI](../../sources/papers/doi.org-10.1145-3793302.3793585-e75463.md))
 - Once review is the tight spot, writing faster adds nothing. In a simulation, limits on size, checks before review and a limit on open work kept a team stable. ([review bottleneck](../../sources/papers/doi.org-10.5281-zenodo.24935905-76a5eb.md))
+- The release step can be the longest one of all: 16 to 106 hours in good teams, by a supplier's records. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
+- A large clean-up by an agent flooded the build machines and reviewers with small changes. Grouping them by folder helped. ([cleaning up with an agent](../../sources/papers/2609.29172.md))
 - A large company uses agents to repair failing tests in its pipeline. ([repair of failing tests](../../sources/papers/2612.14604.md))
 - Microsoft changed 350 repositories with agents. 285 passed at the first try, and people reviewed 11 groups in place of 4,036 single edits. ([changes across 350 repositories](../../sources/papers/2612.06202.md))
 - Occasional contributors more often merge agent changes without running the checks. So let the system require them. ([who checks agent changes](../../sources/papers/2601.20106.md))
@@ -77,3 +79,5 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](../../sources/papers/2612.06202.md), grade C
 - [Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers Use of Coding Agents](../../sources/papers/2601.20106.md), grade B
 - [What Will Replace Pull Requests? Rethinking Software Collaboration for AI Agents](../../sources/papers/2610.34933.md), grade B
+- [Software delivery: find the phase where work stops](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md), grade C
+- [Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository](../../sources/papers/2609.29172.md), grade B

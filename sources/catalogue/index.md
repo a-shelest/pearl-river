@@ -29,7 +29,7 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w48](articles-2026-w48.md) | 1 |
 | [articles-2026-w49](articles-2026-w49.md) | 2 |
 | [articles-2026-w51](articles-2026-w51.md) | 3 |
-| [articles-undated](articles-undated.md) | 46 |
+| [articles-undated](articles-undated.md) | 48 |
 | [papers-2009-w32](papers-2009-w32.md) | 1 |
 | [papers-2015-w19](papers-2015-w19.md) | 1 |
 | [papers-2016-w20](papers-2016-w20.md) | 1 |
@@ -163,7 +163,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2025-w50](papers-2025-w50.md) | 7 |
 | [papers-2025-w51](papers-2025-w51.md) | 4 |
 | [papers-2025-w52](papers-2025-w52.md) | 2 |
-| [papers-2026-w01](papers-2026-w01.md) | 7 |
+| [papers-2026-w01](papers-2026-w01.md) | 8 |
 | [papers-2026-w02](papers-2026-w02.md) | 5 |
 | [papers-2026-w03](papers-2026-w03.md) | 10 |
 | [papers-2026-w04](papers-2026-w04.md) | 7 |
@@ -180,7 +180,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w15](papers-2026-w15.md) | 13 |
 | [papers-2026-w16](papers-2026-w16.md) | 9 |
 | [papers-2026-w17](papers-2026-w17.md) | 11 |
-| [papers-2026-w18](papers-2026-w18.md) | 8 |
+| [papers-2026-w18](papers-2026-w18.md) | 9 |
 | [papers-2026-w19](papers-2026-w19.md) | 17 |
 | [papers-2026-w20](papers-2026-w20.md) | 15 |
 | [papers-2026-w21](papers-2026-w21.md) | 17 |
@@ -196,12 +196,12 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w31](papers-2026-w31.md) | 18 |
 | [papers-2026-w32](papers-2026-w32.md) | 15 |
 | [papers-2026-w33](papers-2026-w33.md) | 13 |
-| [papers-2026-w34](papers-2026-w34.md) | 11 |
+| [papers-2026-w34](papers-2026-w34.md) | 12 |
 | [papers-2026-w35](papers-2026-w35.md) | 19 |
 | [papers-2026-w36](papers-2026-w36.md) | 16 |
 | [papers-2026-w37](papers-2026-w37.md) | 9 |
 | [papers-2026-w38](papers-2026-w38.md) | 11 |
-| [papers-2026-w39](papers-2026-w39.md) | 11 |
+| [papers-2026-w39](papers-2026-w39.md) | 12 |
 | [papers-2026-w40](papers-2026-w40.md) | 25 |
 | [papers-2026-w41](papers-2026-w41.md) | 20 |
 | [papers-2026-w42](papers-2026-w42.md) | 16 |

@@ -5,7 +5,7 @@ applies_to: "Small and medium software teams that work with coding agents, 2025 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 10
 disagreement: "One team dropped sprints and did well, and one person reports success with weekly sprints. Neither compared the two"
 ---
 # Project management
@@ -32,6 +32,9 @@ Use a steady flow of small, checkable tasks, limit how many wait for review, and
 ### Where the time goes
 
 - Review is the tight spot when agents write the code. The load on each reviewer doubled in one company. See [agentic software development](../../topics/agentic-software-development/overview.md). ([enterprise study](../../sources/papers/2607.01904.md))
+- Changes by agents wait 17.6 hours for a reviewer, against 3.4 for others, in a supplier's records of 8.1 million changes. In the same records the release step is the longest one in good teams. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
+- With much use of AI, finished tasks for each developer rose 33.7% and incidents for each merged change more than tripled, in another supplier's records. ([Faros on teams with much AI](../../sources/articles/faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md))
+- At one large company, using AI for reviews did not help people to keep up. Time for reviewing and checks before the review did. ([review at one large company](../../sources/papers/2611.18939.md))
 - Engineers often carry responsibility for agent code without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
 
 ## Approaches compared
@@ -74,3 +77,6 @@ The weak points in the first two rows are our judgement.
 - [Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development](../../sources/papers/2609.30863.md), grade B
 - [AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise "2x" Mandate](../../sources/papers/2607.01904.md), grade B
 - [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](../../sources/papers/2612.41096.md), grade B
+- [Software delivery: find the phase where work stops](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md), grade C
+- [Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash](../../sources/articles/faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md), grade C
+- [Level Up! AI-Driven Challenges and Adaptations to Code Review Practices](../../sources/papers/2611.18939.md), grade B

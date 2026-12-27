@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 13
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -24,6 +24,7 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 - Most specification files are saved once and never updated, so they describe a change and not the system. ([specifications in practice](../../sources/papers/2608.25202.md))
 - Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
 - No study read here measured whether projects with specifications turn out better than projects without. ([specifications in practice](../../sources/papers/2608.25202.md))
+- For strong models the form of a design hardly matters. Weaker models do much better with exact interfaces, such as OpenAPI or typed contracts. ([ways to write down a design](../../sources/papers/2608.21747.md))
 
 ### Instruction files for agents
 
@@ -90,3 +91,4 @@ Confidence is low. The advice joins studies of parts and has not been tested as 
 - [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../../sources/papers/2612.40537.md), grade B
 - [From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study of How Coding Agents Discover, Read, and Write Technical Documentation](../../sources/papers/2608.20195.md), grade B
 - [Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](../../sources/papers/2612.34047.md), grade B
+- [Architecture as Capability Equalizer for Coding Agents](../../sources/papers/2608.21747.md), grade B

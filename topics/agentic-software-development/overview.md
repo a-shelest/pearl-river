@@ -5,7 +5,7 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 26
+independent_sources: 30
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -25,6 +25,10 @@ This page covers output, review and merging. Other parts have their own pages: [
 - The gain followed use, not the announcement. Heavy users gained about 3 times and light users nothing, though productive people may also simply use AI more. ([enterprise study](../../sources/papers/2607.01904.md))
 - Newer code gained more: 44% in projects started since 2022, against a statistically unclear 12% in older ones. ([enterprise study](../../sources/papers/2607.01904.md))
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
+- Changes by agents mostly wait for somebody to start: 17.6 hours against 3.4 for others. Once started, they are read faster although they are larger, which is a warning sign. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
+- Studies of public projects can point either way, depending on how the data are cut. ([what decides the effect on review](../../sources/papers/2607.07980.md))
+- A small model trained on your own project can find most changes that will need much review at the moment they are opened. ([which changes need much review](../../sources/papers/2601.00753.md))
+- Studies disagree about speed because tasks, age of the code and experience differ. ([faster and less reliable](../../sources/papers/2605.01160.md))
 - No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. The next study followed single lines for longer and did find a difference. ([enterprise study](../../sources/papers/2607.01904.md))
 - Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
 - Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
@@ -128,3 +132,7 @@ Only the abstracts of these papers were read.
 - [Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions](../../sources/papers/2607.02294.md), grade B
 - [ANCHOR: Assessing Naturalistic Constraint Hierarchies and Ordering in Repository-Grounded Agentic Coding](../../sources/papers/2610.16859.md), grade B
 - [Developer Experience with AI Coding Agents: HTTP Behavioral Signatures in Documentation Portals](../../sources/papers/2604.02544.md), grade B
+- [Software delivery: find the phase where work stops](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md), grade C
+- [3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse](../../sources/papers/2607.07980.md), grade B
+- [Early-Stage Prediction of Review Effort in AI-Generated Pull Requests](../../sources/papers/2601.00753.md), grade B
+- [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](../../sources/papers/2605.01160.md), grade B

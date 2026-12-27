@@ -7,6 +7,7 @@
 | arxiv:2609.24971 | DolphinBench: Mapping the Pareto Frontier of Agent Memory | 2026-09-21 | https://arxiv.org/abs/2609.24971 | memory, evaluation | medium | catalogued |
 | arxiv:2609.31713 | Agentic Video Understanding: A Survey | 2026-09-21 | https://arxiv.org/abs/2609.31713 | foundations | medium | catalogued |
 | arxiv:2609.25766 | Neurosymbolic Action Model Learning under Partial Observability | 2026-09-22 | https://arxiv.org/abs/2609.25766 | operations-and-cost | medium | catalogued |
+| arxiv:2609.29172 | Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository | 2026-09-24 | https://arxiv.org/abs/2609.29172 | agentic-software-development, practice | high | noted |
 | arxiv:2609.30120 | Evaluating Agent Skills for Version-Specific Plugin Migration: A Retrospective Study | 2026-09-24 | https://arxiv.org/abs/2609.30120 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2609.30578 | Reinforcement Learning of Communication in a Mesh of Small Language Models | 2026-09-24 | https://arxiv.org/abs/2609.30578 | models-for-agents | medium | catalogued |
 | arxiv:2609.30657 | Prompt Injection Detection for Email Agents Through Attack Chain Modeling | 2026-09-25 | https://arxiv.org/abs/2609.30657 | safety-and-security | medium | catalogued |

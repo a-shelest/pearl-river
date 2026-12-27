@@ -11,7 +11,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 26 | 2026-12-28 | 2027-03-28 |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 30 | 2026-12-28 | 2027-03-28 |
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 29 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Partial | medium | 22 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
@@ -46,12 +46,12 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
 | [Architecture](practice/process/architecture.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
-| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
+| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
-| [Project management](practice/process/project-management.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
-| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | low | 12 | 2026-12-28 | 2027-03-28 |
+| [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
+| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | low | 13 | 2026-12-28 | 2027-03-28 |
 | [Security in the development process](practice/process/security.md) | Partial | medium | 9 | 2026-12-28 | 2027-03-28 |
 | [Testing](practice/process/testing.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |

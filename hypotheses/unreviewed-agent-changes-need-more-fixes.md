@@ -33,3 +33,4 @@ Nothing yet.
 
 - 2026-12-28: opened.
 - 2026-12-28, weekly review: stays open, with no evidence on either side. [Meta's report](../sources/papers/2605.30208.md) has fewer reverts for changes that skipped a person, but most of them had an AI review and all were chosen for low risk, so they are not similar changes. [The study of public pull requests](../sources/papers/2612.33959.md) does not follow what happened after the merge.
+- 2026-12-28, first snapshot: read [Faros on teams with much AI](../sources/articles/faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md). Unreviewed changes and incidents rose together, but it does not compare similar changes, so it counts for neither side.

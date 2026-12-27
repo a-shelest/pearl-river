@@ -17,7 +17,7 @@
 | arxiv:2611.17880 | Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents | 2026-11-13 | https://arxiv.org/abs/2611.17880 | safety-and-security, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.18098 | Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents | 2026-11-13 | https://arxiv.org/abs/2611.18098 | multi-agent-systems, safety-and-security | high | noted |
 | arxiv:2611.18517 | OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking | 2026-11-13 | https://arxiv.org/abs/2611.18517 |  |  | skipped |
-| arxiv:2611.18939 | Level Up! AI-Driven Challenges and Adaptations to Code Review Practices | 2026-11-13 | https://arxiv.org/abs/2611.18939 | agentic-software-development | medium | catalogued |
+| arxiv:2611.18939 | Level Up! AI-Driven Challenges and Adaptations to Code Review Practices | 2026-11-13 | https://arxiv.org/abs/2611.18939 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2611.19029 | SurveyWeave: An Agentic Framework for Automated Survey Generation | 2026-11-14 | https://arxiv.org/abs/2611.19029 | foundations, frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.19275 | Beyond Clumsy Agentic Tool Calling: How Cueing and Spotting Make the Difference | 2026-11-14 | https://arxiv.org/abs/2611.19275 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.19982 | Autonomous Multi-modal Agents for ITOps Observability | 2026-11-15 | https://arxiv.org/abs/2611.19982 | operations-and-cost | medium | catalogued |

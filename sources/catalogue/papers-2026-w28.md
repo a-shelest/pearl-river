@@ -8,7 +8,7 @@
 | arxiv:2607.06411 | RuBench: A Repository-Level Agentic Coding Benchmark with Natively Authored Russian Task Specifications | 2026-07-07 | https://arxiv.org/abs/2607.06411 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2607.06873 | Mining Workflow Graphs for Black-Box Boundary Testing of Conversational LLM Agents | 2026-07-08 | https://arxiv.org/abs/2607.06873 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2607.07774 | ScopeJudge: Cost-Aware Pre-Execution Gating for Offensive Security Agents | 2026-07-08 | https://arxiv.org/abs/2607.07774 | evaluation, safety-and-security, operations-and-cost | medium | catalogued |
-| arxiv:2607.07980 | 3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse | 2026-07-08 | https://arxiv.org/abs/2607.07980 | agentic-software-development, foundations | medium | catalogued |
+| arxiv:2607.07980 | 3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse | 2026-07-08 | https://arxiv.org/abs/2607.07980 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2608.28606 | Cognitive Cells: A Compositional Framework for Populations of Small Language Models | 2026-07-08 | https://arxiv.org/abs/2608.28606 | models-for-agents, frameworks-and-platforms | medium | catalogued |
 | arxiv:2607.08147 | Prismata: Confining Cross-Site Prompt Injection in Web Agents | 2026-07-09 | https://arxiv.org/abs/2607.08147 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2607.08691 | ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation | 2026-07-09 | https://arxiv.org/abs/2607.08691 | agentic-software-development, retrieval-and-rag | medium | catalogued |

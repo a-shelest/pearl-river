@@ -50,6 +50,7 @@ Built by `scripts/run.py`. Do not edit.
 | [How Meta Built Forum With AI-Native Engineering](engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md) | 2026-10-15 | C | agentic-software-development, practice |
 | [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md) | 2026-10-19 | C | multi-agent-systems, workflows-and-orchestration |
 | [Exploring AI-Assisted Privacy Vulnerability Discovery](engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md) | 2026-12-14 | C | safety-and-security, practice |
+| [Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash](faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md) | unknown | C | agentic-software-development, practice |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
 | [UK Government Digital Service: AI coding assistant trial](gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md) | 2025-09-12 | B | industry-public-sector, agentic-software-development |
@@ -73,6 +74,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Choose between Azure Event Grid, Event Hubs, and Service Bus](learn.microsoft.com-en-us-azure-service-bus-messaging-compare-messaging-services-392e27.md) | 2026-06-12 | C | practice |
 | [Workload identity federation concepts](learn.microsoft.com-en-us-entra-workload-id-workload-identity-federation-608f12.md) | unknown | C | practice |
 | [Azure Retail Prices REST API](learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md) | unknown | C | practice |
+| [Software delivery: find the phase where work stops](linearb.io-library-software-delivery-c81e2f.md) | unknown | C | agentic-software-development, practice |
 | [We are Changing our Developer Productivity Experiment Design](metr.org-blog-2026-02-24-uplift-update-73ea08.md) | 2026-02-24 | B | agentic-software-development, evaluation |
 | [Many SWE-bench-Passing PRs Would Not Be Merged into Main](metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) | 2026-03-10 | B | evaluation, agentic-software-development |
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |
