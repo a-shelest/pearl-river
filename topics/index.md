@@ -15,7 +15,9 @@ Built by `scripts/run.py`. Do not edit.
 | [multi-agent-systems](multi-agent-systems/index.md) | 1 |
 | [operations-and-cost](operations-and-cost/index.md) | 1 |
 | [reasoning-and-planning](reasoning-and-planning/index.md) | 1 |
-| [retrieval-and-rag](retrieval-and-rag/index.md) | 2 |
+| [retrieval-and-rag](retrieval-and-rag/index.md) | 3 |
 | [safety-and-security](safety-and-security/index.md) | 1 |
+| [simulating-people](simulating-people/index.md) | 1 |
 | [tools-and-protocols](tools-and-protocols/index.md) | 1 |
+| [voice-agents](voice-agents/index.md) | 1 |
 | [workflows-and-orchestration](workflows-and-orchestration/index.md) | 1 |

@@ -23,6 +23,7 @@
 | arxiv:2611.26531 | Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models | 2026-11-19 | https://arxiv.org/abs/2611.26531 | operations-and-cost | medium | catalogued |
 | arxiv:2611.27106 | Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations | 2026-11-20 | https://arxiv.org/abs/2611.27106 | frameworks-and-platforms, evaluation | high | noted |
 | arxiv:2611.27112 | Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries | 2026-11-20 | https://arxiv.org/abs/2611.27112 | agentic-software-development, safety-and-security | high | noted |
+| arxiv:2611.27449 | Answering the persona, not the person: Over-determination in the construction of synthetic respondents | 2026-11-20 | https://arxiv.org/abs/2611.27449 | simulating-people | high | noted |
 | arxiv:2611.27895 | TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code? | 2026-11-20 | https://arxiv.org/abs/2611.27895 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2611.28197 | From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment | 2026-11-20 | https://arxiv.org/abs/2611.28197 | industry-construction, evaluation | high | noted |
 | arxiv:2611.28763 | Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub | 2026-11-21 | https://arxiv.org/abs/2611.28763 | safety-and-security, agentic-software-development | high | noted |

@@ -90,6 +90,9 @@ Built by `scripts/run.py`. Do not edit.
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
 | [UK Government Digital Service: AI coding assistant trial](gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md) | 2025-09-12 | B | industry-public-sector, agentic-software-development |
 | [UK Department for Work and Pensions: evaluation of its Microsoft 365 Copilot trial](gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md) | 2026-01-29 | B | industry-public-sector |
+| [Evaluating the Impact of Microsoft Copilot in HMRC](gov.uk-government-publications-evaluation-report-phase-3-trial-of-microsoft-copi-fa9ec5.md) | 2026-07-09 | B | industry-office-work, industry-public-sector |
+| [Home Office: M365 Copilot evaluation report](gov.uk-government-publications-m365-copilot-evaluation-report-m365-copilot-evalu-368821.md) | 2026-12-15 | B | industry-office-work, industry-public-sector |
+| [Microsoft 365 Copilot Experiment: Cross-Government Findings Report](gov.uk-government-publications-microsoft-365-copilot-experiment-cross-government-d4a0b1.md) | 2025-06-02 | B | industry-office-work, industry-public-sector |
 | [Harvey: Initial Results on Legal Agent Benchmark](harvey.ai-blog-legal-agent-benchmark-initial-results-228cd5.md) | 2026-05-26 | C | industry-legal, evaluation |
 | [State of Open Source on Hugging Face: Fall 2026](huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md) | unknown | C | companies, models-for-agents, operations-and-cost |
 | [Hugging Face: Security incident disclosure, July 2026](huggingface.co-blog-security-incident-july-2026-d0a05b.md) | 2026-07-16 | C | safety-and-security |

@@ -317,7 +317,7 @@
 | arxiv:2612.04546 | Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents | 2026-12-02 | https://arxiv.org/abs/2612.04546 | industry-cybersecurity, agentic-software-development | high | noted |
 | arxiv:2612.04570 | Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error | 2026-12-02 | https://arxiv.org/abs/2612.04570 | multi-agent-systems, reasoning-and-planning, evaluation | high | noted |
 | arxiv:2612.04571 | TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents | 2026-12-02 | https://arxiv.org/abs/2612.04571 | tools-and-protocols | medium | catalogued |
-| arxiv:2612.04598 | AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks | 2026-12-02 | https://arxiv.org/abs/2612.04598 | evaluation | medium | catalogued |
+| arxiv:2612.04598 | AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks | 2026-12-02 | https://arxiv.org/abs/2612.04598 | voice-agents, evaluation | high | noted |
 | arxiv:2612.04609 | The Agent Amendments: Repairing exams for trustworthy evaluation | 2026-12-02 | https://arxiv.org/abs/2612.04609 | evaluation, safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2612.04613 | Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It | 2026-12-02 | https://arxiv.org/abs/2612.04613 | agentic-software-development | medium | catalogued |
 | arxiv:2612.04626 | Is an AI Agent a Medical Reader? A Controlled Human-Agent Annotation Study for Medical Image Segmentation | 2026-12-02 | https://arxiv.org/abs/2612.04626 | human-oversight | medium | catalogued |
@@ -429,6 +429,7 @@
 | arxiv:2612.06385 | HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift | 2026-12-03 | https://arxiv.org/abs/2612.06385 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.06387 | Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories | 2026-12-03 | https://arxiv.org/abs/2612.06387 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.06392 | VideoPkg: Bringing Code-as-Action to Small Video Agents | 2026-12-03 | https://arxiv.org/abs/2612.06392 | agentic-software-development | medium | catalogued |
+| arxiv:2612.06451 | Understanding the Divergence Between Human and Synthetic Participants in Privacy Research | 2026-12-03 | https://arxiv.org/abs/2612.06451 | simulating-people | high | noted |
 | arxiv:2612.06455 | NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems | 2026-12-03 | https://arxiv.org/abs/2612.06455 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.06478 | O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding | 2026-12-03 | https://arxiv.org/abs/2612.06478 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.06489 | Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance | 2026-12-03 | https://arxiv.org/abs/2612.06489 | multi-agent-systems, safety-and-security, operations-and-cost | medium | catalogued |

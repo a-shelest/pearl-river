@@ -10,3 +10,4 @@
 | arxiv:2603.05189 | Small Changes, Big Impact: Demographic Bias in LLM-Based Hiring Through Subtle Sociocultural Markers in Anonymised Resumes | 2026-03-05 | https://arxiv.org/abs/2603.05189 | industry-human-resources | high | noted |
 | arxiv:2603.05207 | Core-based Hierarchies for Efficient GraphRAG | 2026-03-05 | https://arxiv.org/abs/2603.05207 | retrieval-and-rag, knowledge-graphs, operations-and-cost | medium | catalogued |
 | arxiv:2603.05637 | Real Faults in Model Context Protocol (MCP) Software: a Comprehensive Taxonomy | 2026-03-05 | https://arxiv.org/abs/2603.05637 | tools-and-protocols, agentic-software-development, foundations | medium | catalogued |
+| arxiv:2603.05912 | DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality | 2026-03-06 | https://arxiv.org/abs/2603.05912 | evaluation, human-oversight, retrieval-and-rag | high | noted |

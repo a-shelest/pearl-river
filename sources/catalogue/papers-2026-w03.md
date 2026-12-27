@@ -8,6 +8,7 @@
 | web:doi.org/10.1038/s41467-025-67922-y | Transforming wearable data into personal health insights using large language model agents | 2026-01-12 | https://doi.org/10.1038/s41467-025-67922-y | industry-health | high | noted |
 | arxiv:2601.08323 | AtomMem : Learnable Dynamic Agentic Memory with Atomic Memory Operation | 2026-01-13 | https://arxiv.org/abs/2601.08323 | memory | medium | catalogued |
 | arxiv:2601.08343 | When KV Cache Reuse Fails in Multi-Agent Systems: Cross-Candidate Interaction is Crucial for LLM Judges | 2026-01-13 | https://arxiv.org/abs/2601.08343 | multi-agent-systems, evaluation, operations-and-cost | medium | catalogued |
+| arxiv:2601.08536 | DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Reports | 2026-01-13 | https://arxiv.org/abs/2601.08536 | retrieval-and-rag, evaluation | high | noted |
 | arxiv:2601.08699 | RAGShaper: Eliciting Sophisticated Agentic RAG Skills via Automated Data Synthesis | 2026-01-13 | https://arxiv.org/abs/2601.08699 | retrieval-and-rag, tools-and-protocols | medium | catalogued |
 | arxiv:2601.08778 | Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards | 2026-01-13 | https://arxiv.org/abs/2601.08778 | evaluation, retrieval-and-rag | high | noted |
 | arxiv:2602.06052 | A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents | 2026-01-14 | https://arxiv.org/abs/2602.06052 | memory, foundations | high | noted |

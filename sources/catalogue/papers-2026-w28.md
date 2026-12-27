@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2607.04718 | FORGE: Research-Trajectory Hijacking Attacks on Deep Research Agents | 2026-07-06 | https://arxiv.org/abs/2607.04718 | safety-and-security, retrieval-and-rag | high | noted |
 | arxiv:2607.05391 | LLM-as-a-Verifier: A General-Purpose Verification Framework | 2026-07-06 | https://arxiv.org/abs/2607.05391 | evaluation | high | noted |
 | arxiv:2607.05677 | From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software | 2026-07-06 | https://arxiv.org/abs/2607.05677 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2607.05785 | Can Large Language Models Generate Observability-Aware Code? | 2026-07-07 | https://arxiv.org/abs/2607.05785 | practice, operations-and-cost, agentic-software-development | high | noted |
@@ -12,6 +13,7 @@
 | arxiv:2607.07946 | DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks | 2026-07-08 | https://arxiv.org/abs/2607.07946 | evaluation, agentic-software-development | high | noted |
 | arxiv:2607.07980 | 3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse | 2026-07-08 | https://arxiv.org/abs/2607.07980 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2608.28606 | Cognitive Cells: A Compositional Framework for Populations of Small Language Models | 2026-07-08 | https://arxiv.org/abs/2608.28606 | models-for-agents, frameworks-and-platforms | medium | catalogued |
+| web:doi.org/10.1038/s41586-026-10742-x | Large language models can predict the results of social science experiments | 2026-07-08 | https://doi.org/10.1038/s41586-026-10742-x | simulating-people, evaluation | high | noted |
 | arxiv:2607.08147 | Prismata: Confining Cross-Site Prompt Injection in Web Agents | 2026-07-09 | https://arxiv.org/abs/2607.08147 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2607.08691 | ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation | 2026-07-09 | https://arxiv.org/abs/2607.08691 | agentic-software-development, retrieval-and-rag | medium | catalogued |
 | arxiv:2607.08706 | Directional AI Advice: Experimental Evidence from Healthcare | 2026-07-09 | https://arxiv.org/abs/2607.08706 | industry-health-and-life-sciences, human-oversight | high | noted |

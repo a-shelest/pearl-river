@@ -131,7 +131,7 @@
 | arxiv:2612.23711 | CloudFS: An Agent-Native Interface for Cloud Infrastructure Management | 2026-12-15 | https://arxiv.org/abs/2612.23711 | practice, tools-and-protocols | high | noted |
 | arxiv:2612.23724 | VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents | 2026-12-15 | https://arxiv.org/abs/2612.23724 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.23740 | Controlling False Discoveries via Auditing Scientific Agents | 2026-12-15 | https://arxiv.org/abs/2612.23740 | industry-scientific-research, human-oversight | low | catalogued |
-| arxiv:2612.23753 | CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows | 2026-12-15 | https://arxiv.org/abs/2612.23753 | workflows-and-orchestration, evaluation | medium | catalogued |
+| arxiv:2612.23753 | CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows | 2026-12-15 | https://arxiv.org/abs/2612.23753 | voice-agents, evaluation, industry-customer-service | high | noted |
 | arxiv:2612.23755 | TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents | 2026-12-15 | https://arxiv.org/abs/2612.23755 | operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2612.23805 | Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift | 2026-12-15 | https://arxiv.org/abs/2612.23805 | workflows-and-orchestration, industry-manufacturing, planning-and-reasoning | high | noted |
 | arxiv:2612.23819 | From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents | 2026-12-15 | https://arxiv.org/abs/2612.23819 | frameworks-and-platforms | medium | catalogued |

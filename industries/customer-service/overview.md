@@ -59,6 +59,7 @@ Agents make support faster, and customers can like it less. In the best study re
 
 ## Where to look next
 
+- [Voice agents](../../topics/voice-agents/overview.md) covers how agents do on the phone and how to test them.
 - [Generative AI at Work](https://arxiv.org/abs/2304.11771) measured a tool that suggests answers to 5,000 support workers. They solved about 15% more issues per hour. Only a summary was read.
 - [tau-bench and its faults](../../topics/evaluation/overview.md) are covered on the evaluation page. It is a common test for service agents.
 

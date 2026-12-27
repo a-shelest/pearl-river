@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2611.30360 | ArguShield: Enforcing Minimum-Necessary Disclosure in Tool-Calling LLM Agents | 2026-11-23 | https://arxiv.org/abs/2611.30360 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.30405 | Optimistic Online Learning for Coding Agents with Aggregate Feedback | 2026-11-23 | https://arxiv.org/abs/2611.30405 | agentic-software-development, models-for-agents | medium | catalogued |
+| arxiv:2611.30674 | The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing | 2026-11-23 | https://arxiv.org/abs/2611.30674 | simulating-people, practice-requirements | high | noted |
 | arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | industry-health-and-life-sciences, reasoning-and-planning | high | noted |
 | arxiv:2611.31316 | Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review | 2026-11-23 | https://arxiv.org/abs/2611.31316 | agentic-software-development, evaluation | high | noted |
 | arxiv:2611.31460 | Below the Stopwatch: Checking the Performance Claims of Coding Agents in the Kernel | 2026-11-23 | https://arxiv.org/abs/2611.31460 | agentic-software-development | medium | catalogued |
@@ -183,6 +184,7 @@
 | arxiv:2611.38571 | SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD | 2026-11-28 | https://arxiv.org/abs/2611.38571 | operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2611.38579 | LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents | 2026-11-28 | https://arxiv.org/abs/2611.38579 | retrieval-and-rag, evaluation | medium | catalogued |
 | arxiv:2611.38588 | SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions | 2026-11-28 | https://arxiv.org/abs/2611.38588 | human-oversight | medium | catalogued |
+| arxiv:2611.38608 | Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs | 2026-11-28 | https://arxiv.org/abs/2611.38608 | simulating-people, industry-health | high | noted |
 | arxiv:2611.38609 | WorldSmith: Unified Agentic 3D and 4D Content Creation | 2026-11-28 | https://arxiv.org/abs/2611.38609 |  | low | skipped |
 | arxiv:2611.38629 | JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference | 2026-11-28 | https://arxiv.org/abs/2611.38629 | operations-and-cost | medium | catalogued |
 | arxiv:2611.38632 | Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision | 2026-11-28 | https://arxiv.org/abs/2611.38632 |  |  | skipped |

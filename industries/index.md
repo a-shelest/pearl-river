@@ -17,6 +17,7 @@ Built by `scripts/run.py`. Do not edit.
 | [logistics](logistics/index.md) | 1 |
 | [manufacturing](manufacturing/index.md) | 1 |
 | [media-and-marketing](media-and-marketing/index.md) | 1 |
+| [office-work](office-work/index.md) | 1 |
 | [public-sector](public-sector/index.md) | 1 |
 | [retail](retail/index.md) | 1 |
 | [scientific-research](scientific-research/index.md) | 1 |

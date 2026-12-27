@@ -7,14 +7,17 @@
 | arxiv:2609.24348 | A Lean and Spec-Driven AI-Assisted Software Development Lifecycle for Applied AI Education: The AI-SDLC Approach | 2026-09-21 | https://arxiv.org/abs/2609.24348 |  |  | catalogued |
 | arxiv:2609.24971 | DolphinBench: Mapping the Pareto Frontier of Agent Memory | 2026-09-21 | https://arxiv.org/abs/2609.24971 | memory, evaluation | medium | catalogued |
 | arxiv:2609.31713 | Agentic Video Understanding: A Survey | 2026-09-21 | https://arxiv.org/abs/2609.31713 | foundations | medium | catalogued |
+| arxiv:2609.35820 | $τ$-Multilingual: Benchmarking Voice Agents Across Languages | 2026-09-21 | https://arxiv.org/abs/2609.35820 | voice-agents, evaluation | high | noted |
 | arxiv:2609.25766 | Neurosymbolic Action Model Learning under Partial Observability | 2026-09-22 | https://arxiv.org/abs/2609.25766 | operations-and-cost | medium | catalogued |
 | arxiv:2609.29172 | Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository | 2026-09-24 | https://arxiv.org/abs/2609.29172 | agentic-software-development, practice | high | noted |
 | arxiv:2609.30120 | Evaluating Agent Skills for Version-Specific Plugin Migration: A Retrospective Study | 2026-09-24 | https://arxiv.org/abs/2609.30120 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2609.30137 | Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale | 2026-09-24 | https://arxiv.org/abs/2609.30137 | evaluation, industry-finance, industry-customer-service | high | noted |
+| arxiv:2609.30514 | Inquesto Score: A reliability Protocol For Voice Agents | 2026-09-24 | https://arxiv.org/abs/2609.30514 | voice-agents, evaluation | high | noted |
 | arxiv:2609.30578 | Reinforcement Learning of Communication in a Mesh of Small Language Models | 2026-09-24 | https://arxiv.org/abs/2609.30578 | models-for-agents | medium | catalogued |
 | arxiv:2611.23251 | Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines | 2026-09-24 | https://arxiv.org/abs/2611.23251 | practice, safety-and-security, human-oversight | high | noted |
 | arxiv:2609.30657 | Prompt Injection Detection for Email Agents Through Attack Chain Modeling | 2026-09-25 | https://arxiv.org/abs/2609.30657 | safety-and-security | medium | catalogued |
 | arxiv:2609.30863 | Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development | 2026-09-25 | https://arxiv.org/abs/2609.30863 | agentic-software-development, practice | high | noted |
+| arxiv:2609.31906 | EmailBench: A Benchmark for Evaluating LLM Agents on Enterprise Email and Productivity Tasks | 2026-09-25 | https://arxiv.org/abs/2609.31906 | industry-office-work, evaluation | high | noted |
 | arxiv:2609.32414 | How AI Changes DevOps Performance: A Mechanism-Based Simulation | 2026-09-26 | https://arxiv.org/abs/2609.32414 | practice-ci-cd, agentic-software-development | high | noted |
 | arxiv:2609.32516 | REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers | 2026-09-26 | https://arxiv.org/abs/2609.32516 | industry-cybersecurity, memory | high | noted |
 | arxiv:2609.32528 | Fail Loudly: An Auditable Runtime for Agentic Data Analysis | 2026-09-26 | https://arxiv.org/abs/2609.32528 | industry-data, practice-languages | high | noted |

@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2602.01590 | Wiki Live Challenge: Challenging Deep Research Agents with Expert-Level Wikipedia Articles | 2026-02-02 | https://arxiv.org/abs/2602.01590 | retrieval-and-rag, evaluation | high | noted |
 | arxiv:2602.02053 | WildGraphBench: Benchmarking GraphRAG with Wild-Source Corpora | 2026-02-02 | https://arxiv.org/abs/2602.02053 | retrieval-and-rag, knowledge-graphs, evaluation | medium | catalogued |
 | arxiv:2602.02905 | FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights | 2026-02-02 | https://arxiv.org/abs/2602.02905 | industry-science, evaluation | high | noted |
 | arxiv:2602.03117 | AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments? | 2026-02-03 | https://arxiv.org/abs/2602.03117 | safety-and-security, evaluation | high | noted |

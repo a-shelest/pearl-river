@@ -4,7 +4,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 33 |
+| Answered | 37 |
 | Partial | 48 |
 | Pointers only | 0 |
 | Not started | 0 |
@@ -24,8 +24,11 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 2026-12-28 | 2027-03-28 |
 | [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 2026-12-28 | 2027-03-28 |
+| [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 2026-12-28 | 2027-03-28 |
+| [Simulating people](topics/simulating-people/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 2026-12-28 | 2027-03-28 |
+| [Voice agents](topics/voice-agents/overview.md) | Answered | medium | 15 | 2026-12-28 | 2027-03-28 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 24 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Databases](practice/cloud/databases.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
@@ -86,6 +89,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Logistics and supply chains](industries/logistics/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Media and marketing](industries/media-and-marketing/overview.md) | Answered | medium | 6 | 2026-12-28 | 2027-03-28 |
+| [Office work](industries/office-work/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |
 | [Public sector](industries/public-sector/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Retail](industries/retail/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Scientific research](industries/scientific-research/overview.md) | Answered | medium | 35 | 2026-12-28 | 2027-03-28 |

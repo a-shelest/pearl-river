@@ -7,6 +7,7 @@
 | arxiv:2606.09692 | Observability for Delegated Execution in Agentic AI Systems | 2026-06-08 | https://arxiv.org/abs/2606.09692 | operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2606.10525 | Assessing Automated Prompt Injection Attacks in Agentic Environments | 2026-06-09 | https://arxiv.org/abs/2606.10525 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2606.10933 | Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages | 2026-06-09 | https://arxiv.org/abs/2606.10933 | agentic-software-development, tools-and-protocols | high | noted |
+| arxiv:2606.10956 | Mind the Gap: Can Frontier LLMs Pass a Standardized Office Proficiency Exam? | 2026-06-09 | https://arxiv.org/abs/2606.10956 | industry-office-work, evaluation | high | noted |
 | arxiv:2606.11447 | AI Coding Agents Can Reproduce Social Science Findings | 2026-06-09 | https://arxiv.org/abs/2606.11447 | industry-science, evaluation | high | noted |
 | web:doi.org/10.1007/s10664-026-10889-1 | Echoes of AI: Investigating the downstream effects of AI assistants on software maintainability | 2026-06-09 | https://doi.org/10.1007/s10664-026-10889-1 | agentic-software-development, practice | high | noted |
 | arxiv:2606.12065 | Automating Geometry-Intensive Compliance Checking in BIM: Graph-Based Semantic Reasoning Framework | 2026-06-10 | https://arxiv.org/abs/2606.12065 | industry-construction, knowledge-graphs | high | noted |

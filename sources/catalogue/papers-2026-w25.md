@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2606.16748 | MyPCBench: A Benchmark for Personally Intelligent Computer-Use Agents | 2026-06-15 | https://arxiv.org/abs/2606.16748 | industry-office-work, projects-browser, evaluation | high | noted |
 | arxiv:2606.16987 | Consensus-based Agentic Large Language Model Framework for Harmonized Tariff Schedule Code Classification | 2026-06-15 | https://arxiv.org/abs/2606.16987 | industry-logistics, retrieval-and-rag | high | noted |
 | arxiv:2606.20717 | MIRAGE: Stealthy Visual Prompt Injection for Vulnerability Detection in Web Agents | 2026-06-16 | https://arxiv.org/abs/2606.20717 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2606.18829 | GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents | 2026-06-17 | https://arxiv.org/abs/2606.18829 | memory, evaluation, safety-and-security | medium | catalogued |

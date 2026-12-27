@@ -52,6 +52,7 @@ Nothing yet.
 
 ## Where to look next
 
+- [Office work](../industries/office-work/overview.md) shows how far agents get with email, documents and spreadsheets.
 - [Taming OpenClaw](https://arxiv.org/abs/2603.11619) goes through threats and protections step by step.
 
 ## Sources

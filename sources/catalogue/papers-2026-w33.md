@@ -19,5 +19,6 @@
 | arxiv:2608.13558 | OmniScientist: An Omni-Modal Omni-Discipline AI Scientist | 2026-08-13 | https://arxiv.org/abs/2608.13558 | industry-scientific-research | medium | catalogued |
 | arxiv:2608.13883 | MemoryLake on MemoryArena: A Matched Study of Agent Memory Backends | 2026-08-14 | https://arxiv.org/abs/2608.13883 | memory, evaluation | high | noted |
 | arxiv:2608.14407 | The Past and Future of AI Scientists | 2026-08-14 | https://arxiv.org/abs/2608.14407 | industry-scientific-research | medium | catalogued |
+| arxiv:2608.14747 | WANDR: A Benchmark for Wide and Deep Research | 2026-08-14 | https://arxiv.org/abs/2608.14747 | retrieval-and-rag, evaluation | high | noted |
 | arxiv:2608.15008 | Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents | 2026-08-15 | https://arxiv.org/abs/2608.15008 | memory, evaluation | high | noted |
 | arxiv:2608.18167 | Adversarial Review: Structured Disagreement for Grounded Agentic Code Review | 2026-08-16 | https://arxiv.org/abs/2608.18167 | safety-and-security, agentic-software-development | medium | catalogued |

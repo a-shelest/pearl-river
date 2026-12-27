@@ -73,10 +73,25 @@ Source: [note](sources/papers/2610.13668.md). More: [agentic software developmen
 The text a model can take into account at one time. When it is full, older text must be shortened, dropped or stored elsewhere. Also called: context. Label: common.
 Source: [note](sources/papers/2606.22953.md). More: [memory](topics/memory/overview.md).
 
+### Deep research
+
+An agent searches the web for minutes or hours and writes a long report with sources. Label: common.
+Source: [note](sources/papers/2506.11763.md). More: [web research and reports](topics/retrieval-and-rag/web-research.md).
+
+### Digital twin of a person
+
+A model that gets many facts about one real person and answers in their place. In industry a digital twin is a computer copy of a machine or plant. Label: new for people, common for machines.
+Source: [note](sources/papers/2509.19088.md). More: [simulating people](topics/simulating-people/overview.md).
+
 ### Embedding
 
 A list of numbers that stands for the meaning of a text, so that texts with similar meaning can be found by search. Also called: vector. A store of them is a vector database. Label: common.
 Source: [note](sources/papers/2608.15008.md). More: [memory](topics/memory/overview.md).
+
+### Full duplex
+
+A voice agent that can listen and speak at the same time, like people on the phone. Label: common.
+Source: [note](sources/papers/2603.13686.md). More: [voice agents](topics/voice-agents/overview.md).
 
 ### Grader
 
@@ -157,6 +172,11 @@ Source: [note](sources/papers/2601.07711.md). More: [retrieval and rag](topics/r
 
 A description of data that a machine can check: which fields exist, their types and the allowed values. Label: common.
 Source: [note](sources/papers/2609.00035.md). More: [tools and protocols](topics/tools-and-protocols/overview.md).
+
+### Silicon sample
+
+Answers to a survey that a model writes in place of people. Also called synthetic participants. Label: new.
+Source: [note](sources/papers/2509.13397.md). More: [simulating people](topics/simulating-people/overview.md).
 
 ### Small language model
 

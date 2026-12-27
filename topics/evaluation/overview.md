@@ -163,6 +163,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 
 ## Where to look next
 
+- [Simulating people](../simulating-people/overview.md) says when agents can stand in for users.
 - [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) is a step-by-step guide to building your own tests, from a supplier.
 - [Evaluation and Benchmarking of LLM Agents](https://doi.org/10.1145/3711896.3736570) surveys what to measure and which tests exist.
 - [Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416) lists benchmarks by ability and by field.

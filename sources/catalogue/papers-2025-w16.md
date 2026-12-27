@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2504.10147 | A Survey of Personalization: From RAG to Agent | 2025-04-14 | https://arxiv.org/abs/2504.10147 | retrieval-and-rag, foundations | medium | catalogued |
+| arxiv:2504.11436 | Shifting Work Patterns with Generative AI | 2025-04-15 | https://arxiv.org/abs/2504.11436 | industry-office-work | high | noted |
 | arxiv:2504.11703 | Progent: Securing AI Agents with Privilege Control | 2025-04-16 | https://arxiv.org/abs/2504.11703 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2504.12143 | ARCeR: an Agentic RAG for the Automated Definition of Cyber Ranges | 2025-04-16 | https://arxiv.org/abs/2504.12143 | retrieval-and-rag, foundations | medium | catalogued |
 | arxiv:2504.12516 | BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents | 2025-04-16 | https://arxiv.org/abs/2504.12516 | evaluation, retrieval-and-rag | high | noted |

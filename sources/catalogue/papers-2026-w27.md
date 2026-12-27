@@ -2,7 +2,9 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2606.29955 | SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows | 2026-06-29 | https://arxiv.org/abs/2606.29955 | industry-office-work, industry-finance, evaluation | high | noted |
 | arxiv:2606.29981 | Hephaestus: Toward a Cybersecurity AI Scientist | 2026-06-29 | https://arxiv.org/abs/2606.29981 | safety-and-security | medium | catalogued |
+| arxiv:2606.30085 | Tastes without distinction: silicon samples and the synthetic construction of tastes | 2026-06-29 | https://arxiv.org/abs/2606.30085 | simulating-people, industry-media-and-marketing | high | noted |
 | arxiv:2606.30524 | The Illusion of Agentic Complexity in README.md Generation: Evaluating Single-Agent vs. Multi-Agent RAG Systems | 2026-06-29 | https://arxiv.org/abs/2606.30524 | retrieval-and-rag, multi-agent-systems, evaluation | medium | catalogued |
 | arxiv:2606.30639 | Self-Evolving World Models for LLM Agent Planning | 2026-06-29 | https://arxiv.org/abs/2606.30639 | reasoning-and-planning | medium | catalogued |
 | arxiv:2606.30783 | Security--Fidelity Tradeoffs: The Hidden Cost of Prompt Injection Defense | 2026-06-29 | https://arxiv.org/abs/2606.30783 | safety-and-security, evaluation | high | noted |
