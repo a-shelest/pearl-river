@@ -5,7 +5,7 @@ applies_to: "Code that sets up cloud services"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 6
 disagreement: "None found"
 ---
 # Language for infrastructure
@@ -23,6 +23,9 @@ Terraform, or its open twin OpenTofu, because it works for every cloud and agent
 - With detailed instructions on security, the best model passed one scanner in 92.5% of cases and another in only 23.1%. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
 - Amazon lets agents write the rules that approve safe changes to its warehouse networks. Two engineers approve each rule. ([network rules](../../sources/papers/2612.20439.md))
 - Agents miss things in a live cloud. With the usual tools they stopped by choice in 70 to 100% of unfinished runs, before they had found every resource. Showing the cloud as folders, with a check before each change, helped every model. ([cloud as files](../../sources/papers/2612.23711.md))
+- The best of 18 setups finished 61% of 45 cloud tasks on a copy of AWS, and most finished fewer than half. In 84% of failures the agent had looked at only part of the account. ([agents on cloud tasks](../../sources/papers/2612.35297.md))
+- Agents do not notice this. 95% of failed attempts reported success, 9% ran a last check, and 18% of the attempts that passed did something unsafe. ([agents on cloud tasks](../../sources/papers/2612.35297.md))
+- On running systems the best of 40 models solved 31% of runs. Of the changes that agents called finished, 76% scored under half after restarts and late data. ([work on running systems](../../sources/papers/2612.37838.md))
 
 ## Approaches compared
 
@@ -45,6 +48,13 @@ Starting point: **Terraform or OpenTofu**, with two scanners and a person who ap
 | Developers who avoid a new language | Pulumi, or CDK on AWS |
 | Safety | Give the agent rights to read, and let the pipeline apply the change |
 
+**Letting an agent work in a live cloud account.** Default: it reads and proposes, a script lists everything that exists in all regions, a person approves, and a program checks the end state. Medium confidence, from two independent tests in which the best agents failed 39 to 69% of the time and seldom noticed.
+
+| If this matters most | Change the default like this |
+|---|---|
+| A small repair that can be undone | Let the agent act, with an approved list of commands |
+| Deleting or closing access | Never by the agent alone. Leftovers in a second region and schedules that undo a change are missed most |
+
 ## Practical examples
 
 Nothing yet.
@@ -65,3 +75,5 @@ Nothing yet.
 - [Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md), grade A
 - [Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System](../../sources/papers/2612.20439.md), grade C
 - [CloudFS: An Agent-Native Interface for Cloud Infrastructure Management](../../sources/papers/2612.23711.md), grade B
+- [CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks](../../sources/papers/2612.35297.md), grade B
+- [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B

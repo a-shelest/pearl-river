@@ -5,7 +5,7 @@ applies_to: "Choosing between fixed steps and a free agent. Links between severa
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 16
 disagreement: "None found. The studies differ on how much an agent adds, because the tasks differ"
 ---
 # Workflows and orchestration
@@ -28,6 +28,7 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 - Code is the better place for rules. In one travel service, 80% of fixes to the agent's behaviour changed only code, and 2% only the instructions. ([travel agent](../../sources/papers/2612.40356.md))
 - Loops that check and redo work help for a few rounds and then hurt. With a weak checker they make good answers worse. ([checking loops](../../sources/papers/2612.35337.md))
 - Writing a plan does not make an agent follow it. Only 22% to 45% of runs kept the structure of their plan unless code enforced it. ([declared plans](../../sources/papers/2609.38108.md))
+- Planning once, checking by rules and thinking again only at surprises was as good as thinking at every step in a live assistant, for about 40% less money. ([plan once, think at surprises](../../sources/papers/2612.06883.md))
 - A saved conversation does not prove that a step was done. Keep a separate receipt for each request, and let the receiving system refuse a repeat. ([durable agents at Microsoft](../../sources/articles/devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md))
 - A search program can design workflows better than people when there is a reliable score. ([agents that design agents](../../sources/papers/2408.08435.md))
 - A model can direct other models that it picks by their descriptions. ([HuggingGPT](../../sources/papers/2303.17580.md))
@@ -85,3 +86,4 @@ Choose something else when:
 - [Automated Design of Agentic Systems](../../sources/papers/2408.08435.md), grade B
 - [HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face](../../sources/papers/2303.17580.md), grade B
 - [Engineering Durable AI Agents for Production](../../sources/articles/devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md), grade C
+- [Reasoning on Demand for Production Multi-Agent Assistants](../../sources/papers/2612.06883.md), grade C

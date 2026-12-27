@@ -11,4 +11,4 @@
 | arxiv:2510.14537 | JSPLIT: A Taxonomy-based Solution for Prompt Bloating in Model Context Protocol | 2025-10-16 | https://arxiv.org/abs/2510.14537 | tools-and-protocols, foundations | medium | catalogued |
 | arxiv:2510.14808 | Agentic NL2SQL to Reduce Computational Costs | 2025-10-16 | https://arxiv.org/abs/2510.14808 | operations-and-cost | medium | catalogued |
 | arxiv:2510.15253 | Scaling Beyond Context: A Survey of Multimodal Retrieval-Augmented Generation for Document Understanding | 2025-10-17 | https://arxiv.org/abs/2510.15253 | retrieval-and-rag, foundations | medium | catalogued |
-| arxiv:2510.16786 | More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents | 2025-10-19 | https://arxiv.org/abs/2510.16786 | operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2510.16786 | More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents | 2025-10-19 | https://arxiv.org/abs/2510.16786 | operations-and-cost, agentic-software-development | high | noted |

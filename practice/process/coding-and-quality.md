@@ -5,7 +5,7 @@ applies_to: "Code by agents in public projects, checked with automatic tools"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 13
 disagreement: "none found"
 ---
 # Coding and code quality
@@ -26,6 +26,7 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - With strong models, simple software around the model is enough: a command line, a plan and simple rules for dropping old output. ([harness design](../../sources/papers/2609.20804.md))
 - Agents do not stop by themselves when asked to improve code, and may rewrite it many times over. Name one problem and a point to stop. ([endless tidying](../../sources/papers/2610.36346.md))
 - About 11% of the code in solved tasks was not needed, and most of that changed what the program does. Changes by people were no better. ([edits nobody needed](../../sources/papers/2611.34875.md))
+- Two thirds of wrong patches came from a false belief about the code or the task, and correcting it led to a repair in 89% of cases. Look for the wrong assumption before you ask for another try. ([wrong beliefs behind wrong patches](../../sources/papers/2610.32338.md))
 - Of 30 merged speed improvements by agents, 18 kept their promise when tested again. Only 11% came with a speed test. ([speed fixes tested again](../../sources/papers/2609.37985.md), [speed claims without numbers](../../sources/papers/2610.03969.md))
 - Agents ignored clear requests about log messages in 67% of cases. A rule in the build works better than words. ([agents and log messages](../../sources/papers/2604.09409.md))
 - Writing a part anew from its tests is possible, but nobody has shown that doing so again and again is safe or cheap. ([disposable code](../../sources/papers/2611.04383.md))
@@ -76,3 +77,4 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 - [Merged, Not Measured: An Empirical Study of Performance Issues Fixed by Coding Agents](../../sources/papers/2609.37985.md), grade B
 - [How Do Coding Agents Optimize Software and Report Performance Validation? A Large-Scale Empirical Study of Open-Source Pull Requests](../../sources/papers/2610.03969.md), grade B
 - [Do AI Coding Agents Log Like Humans? An Empirical Study](../../sources/papers/2604.09409.md), grade B
+- [From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents](../../sources/papers/2610.32338.md), grade B

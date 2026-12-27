@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 43
+independent_sources: 45
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -73,6 +73,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Stopping an agent may not stop the action. A second worker sent a message anyway when the stop looked like a timeout. ([when stop is not stop](../../sources/papers/2612.20191.md))
 - An isolated space for each task works at very large scale. ([sandboxes at Alibaba](../../sources/papers/2612.38219.md))
 - A guard that sees the history caught slow drift in 89.5% of cases, against 10.5% for one that sees single actions. ([small guard for a large agent](../../sources/papers/2612.30197.md))
+- For an agent that writes to a simulated plant, fixed limits in front of a supervising model cut successful attacks from 29.9 to 10.9%. Attacks spread over several harmless steps still passed, unless the whole sequence was simulated first. ([agents that write to machines](../../sources/papers/2612.33286.md))
+- Small models that only give a verdict judged most steps as well as large ones. Large models stayed better on tool calls and outside text. ([small judges for safety](../../sources/papers/2612.19660.md))
 - In a four-day exercise, five simple alarms noticed 94.5% of the environments that agents had broken into. ([four days of attack and defence](../../sources/papers/2612.24947.md))
 - Separate containers do not prove who did what. One bad agent could write under another's name in every attempt, until each agent had its own password. ([false names in the record](../../sources/papers/2611.40996.md))
 - An agent that only reads and another that acts are not safe if the first can pass free text on. In finance teams this raised attacks that worked from 36 to 73% with one model. ([teams obey each other](../../sources/papers/2612.35728.md))
@@ -180,3 +182,5 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents](../../sources/papers/2609.32915.md), grade B
 - [SWE-MISBEHAVIOR: Benchmarking and Mitigating Boundary Violations in Software Coding Agents](../../sources/papers/2610.18206.md), grade B
 - [How current models misbehave](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md), grade C
+- [Defending LLM Agents That Write to Industrial Controllers](../../sources/papers/2612.33286.md), grade B
+- [Decision Models as Safety Judges for LLM Agents: An Empirical Study](../../sources/papers/2612.19660.md), grade B

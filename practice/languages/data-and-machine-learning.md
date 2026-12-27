@@ -5,7 +5,7 @@ applies_to: "Analysis, data pipelines and training of models"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 4
 disagreement: "None found"
 ---
 # Language for data and machine learning
@@ -23,6 +23,7 @@ The advice on libraries is general knowledge. No study was read that compares la
 - Python costs the fewest tokens for small problems with most models. ([languages and tokens](../../sources/papers/2607.22807.md))
 - SQL is used by 58.4% and Python by 58.0% of people in a large survey. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
 - Agents that wrote whole pieces of analysis made at least one silent mistake in method in 49.9% of them. The code ran, and the score looked good. ([silent failures](../../sources/papers/2610.14115.md))
+- Once the request is clear, the best models write pandas, Polars, Ibis and PySpark equally well. Vague answers to their questions can make the result worse. ([agents that work with tables](../../sources/papers/2612.04701.md))
 
 ## Approaches compared
 
@@ -63,3 +64,4 @@ Nothing yet.
 - [The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages](../../sources/papers/2607.22807.md), grade B
 - [Stack Overflow Developer Survey 2026: technology](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md), grade C
 - [The Silent Failures in Agentic Data Science](../../sources/papers/2610.14115.md), grade B
+- [dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming](../../sources/papers/2612.04701.md), grade B

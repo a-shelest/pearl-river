@@ -77,7 +77,7 @@
 | arxiv:2611.41535 | ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation | 2026-11-30 | https://arxiv.org/abs/2611.41535 | operations-and-cost | low | catalogued |
 | arxiv:2611.41580 | OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory | 2026-11-30 | https://arxiv.org/abs/2611.41580 | memory, evaluation | medium | catalogued |
 | arxiv:2611.41619 | Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory | 2026-11-30 | https://arxiv.org/abs/2611.41619 | workflows-and-orchestration, agentic-software-development, foundations | medium | catalogued |
-| arxiv:2611.41685 | FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work | 2026-11-30 | https://arxiv.org/abs/2611.41685 | evaluation | medium | catalogued |
+| arxiv:2611.41685 | FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work | 2026-11-30 | https://arxiv.org/abs/2611.41685 | evaluation | high | noted |
 | arxiv:2611.41691 | Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support | 2026-11-30 | https://arxiv.org/abs/2611.41691 | tools-and-protocols, evaluation, operations-and-cost | high | noted |
 | arxiv:2611.41714 | Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation | 2026-11-30 | https://arxiv.org/abs/2611.41714 | evaluation, human-oversight | medium | catalogued |
 | arxiv:2611.41723 | The second half of harness design: from agents to Bots | 2026-11-30 | https://arxiv.org/abs/2611.41723 | workflows-and-orchestration | medium | catalogued |
@@ -326,7 +326,7 @@
 | arxiv:2612.04686 | Papersmith: Agent Tutors and Workspace Orchestration for Researcher-Led Scientific Paper Production | 2026-12-02 | https://arxiv.org/abs/2612.04686 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2612.04688 | Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents | 2026-12-02 | https://arxiv.org/abs/2612.04688 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.04700 | Climate-driven agent-based scenario modeling of Puccinia menthae epidemics in oregano-growing areas of northern Chile | 2026-12-02 | https://arxiv.org/abs/2612.04700 |  |  | skipped |
-| arxiv:2612.04701 | dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming | 2026-12-02 | https://arxiv.org/abs/2612.04701 | agentic-software-development | medium | catalogued |
+| arxiv:2612.04701 | dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming | 2026-12-02 | https://arxiv.org/abs/2612.04701 | practice, evaluation | high | noted |
 | arxiv:2612.04727 | Residual-Guided Model Selection for Terminal-Based Coding Agents | 2026-12-02 | https://arxiv.org/abs/2612.04727 | agentic-software-development | medium | catalogued |
 | arxiv:2612.04729 | Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset | 2026-12-02 | https://arxiv.org/abs/2612.04729 | human-oversight | medium | catalogued |
 | arxiv:2612.04738 | Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents | 2026-12-02 | https://arxiv.org/abs/2612.04738 | agentic-software-development | low | catalogued |
@@ -451,7 +451,7 @@
 | arxiv:2612.06851 | Asynchronous Agentic Poisoning | 2026-12-04 | https://arxiv.org/abs/2612.06851 | safety-and-security | medium | catalogued |
 | arxiv:2612.06857 | Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale | 2026-12-04 | https://arxiv.org/abs/2612.06857 | agentic-software-development | medium | catalogued |
 | arxiv:2612.06859 | How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code? | 2026-12-04 | https://arxiv.org/abs/2612.06859 | agentic-software-development | medium | catalogued |
-| arxiv:2612.06883 | Reasoning on Demand for Production Multi-Agent Assistants | 2026-12-04 | https://arxiv.org/abs/2612.06883 | multi-agent-systems, operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.06883 | Reasoning on Demand for Production Multi-Agent Assistants | 2026-12-04 | https://arxiv.org/abs/2612.06883 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | high | noted |
 | arxiv:2612.06884 | Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies | 2026-12-04 | https://arxiv.org/abs/2612.06884 | multi-agent-systems, evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2612.06885 | Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections and Harms | 2026-12-04 | https://arxiv.org/abs/2612.06885 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.06903 | PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution | 2026-12-04 | https://arxiv.org/abs/2612.06903 | reasoning-and-planning | medium | catalogued |

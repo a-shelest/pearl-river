@@ -298,7 +298,7 @@
 | arxiv:2612.27557 | Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models | 2026-12-16 | https://arxiv.org/abs/2612.27557 |  | low | skipped |
 | arxiv:2612.27611 | Uncovering the Agentic Cost of Low-Rank Compression | 2026-12-16 | https://arxiv.org/abs/2612.27611 | operations-and-cost | medium | catalogued |
 | arxiv:2612.27623 | Advancing Agentic Code Generation and Optimization for AMD AI Engines | 2026-12-16 | https://arxiv.org/abs/2612.27623 | agentic-software-development | medium | catalogued |
-| arxiv:2612.27705 | From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX | 2026-12-16 | https://arxiv.org/abs/2612.27705 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2612.27705 | From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX | 2026-12-16 | https://arxiv.org/abs/2612.27705 | agentic-software-development, multi-agent-systems, industry-software | high | noted |
 | arxiv:2612.28485 | AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective | 2026-12-16 | https://arxiv.org/abs/2612.28485 | agentic-software-development, foundations | medium | catalogued |
 | arxiv:2612.28492 | Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE | 2026-12-16 | https://arxiv.org/abs/2612.28492 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.28507 | One Intent, Many Machines: Context-Grounded, Closed-Loop LLM Orchestration of Heterogeneous Endpoint Fleets Through AI-Free Agents | 2026-12-16 | https://arxiv.org/abs/2612.28507 | workflows-and-orchestration | medium | catalogued |
@@ -570,7 +570,7 @@
 | arxiv:2612.33199 | SpecGround: Agentic Visual Grounding via Dual-Graph Reasoning and Spectral Candidate Modeling | 2026-12-20 | https://arxiv.org/abs/2612.33199 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33228 | How should experience act? Adaptive experience binding for agent self-evolution | 2026-12-20 | https://arxiv.org/abs/2612.33228 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33267 | QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce | 2026-12-20 | https://arxiv.org/abs/2612.33267 | memory, evaluation | medium | catalogued |
-| arxiv:2612.33286 | Defending LLM Agents That Write to Industrial Controllers | 2026-12-20 | https://arxiv.org/abs/2612.33286 | industry-health-and-life-sciences, safety-and-security | low | catalogued |
+| arxiv:2612.33286 | Defending LLM Agents That Write to Industrial Controllers | 2026-12-20 | https://arxiv.org/abs/2612.33286 | safety-and-security, industry-manufacturing, industry-energy | high | noted |
 | arxiv:2612.33297 | Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection | 2026-12-20 | https://arxiv.org/abs/2612.33297 | workflows-and-orchestration, multi-agent-systems | medium | catalogued |
 | arxiv:2612.33328 | JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval | 2026-12-20 | https://arxiv.org/abs/2612.33328 | retrieval-and-rag, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33345 | Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents | 2026-12-20 | https://arxiv.org/abs/2612.33345 | agentic-software-development | medium | catalogued |

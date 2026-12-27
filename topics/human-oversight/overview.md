@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 22
+independent_sources: 24
 disagreement: "None found"
 ---
 # Human oversight
@@ -39,6 +39,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 ### Checking results
 
 - 74% of teams with agents in real use rely mainly on people to judge results. ([agents in production](../../sources/papers/2512.04123.md))
+- Developers check at four moments: limits before the start, planning together, watching, and review at the end. ([how developers oversee agents](../../sources/papers/2606.05391.md))
+- Show a suggestion to the person who has to act. At Meta reviewers took over 5% longer when they saw suggested repairs, and showing them only to the author removed that. ([repairs for review comments at Meta](../../sources/papers/2507.13499.md))
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
 - An agent's own report is not a check. Reports mostly left out forbidden steps, and some models admitted them only when asked about that exact point. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
@@ -119,3 +121,5 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance](../../sources/papers/2503.18238.md), grade B
 - [How current models misbehave](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md), grade C
 - [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md), grade C
+- [Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents](../../sources/papers/2606.05391.md), grade B
+- [AI-Assisted Fixes to Code Review Comments at Scale](../../sources/papers/2507.13499.md), grade C

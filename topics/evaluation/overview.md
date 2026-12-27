@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 35
+independent_sources: 39
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -28,6 +28,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Some tests need a name that the task never mentions. Affected parts failed in 81% of runs, against 48% for others. ([hidden names in tests](../../sources/papers/2610.30635.md))
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
 - Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
+- Old public tests may be in the models' training. Two models found the right files three times as often on SWE-bench Verified as on similar sets. ([tests that models remember](../../sources/papers/2512.10218.md))
 - Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
 
 ### Who should judge
@@ -65,6 +66,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Websites: the best agent finished 14.41% and people 78.24% in 2023. ([WebArena](../../sources/papers/2307.13854.md))
 - Desktop computers: the best model finished 12.24% and people over 72.36% in 2024. ([OSWorld](../../sources/papers/2404.07972.md))
 - Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
+- Usable office work at the end of 2026: the best of ten systems scored 58.2 of 100 on 120 tasks. ([office work test](../../sources/papers/2611.41685.md))
+- Cloud and running systems: the best passed 61% of attempts on a copy of AWS, and 31% where the system kept running and the ticket was incomplete. ([agents on cloud tasks](../../sources/papers/2612.35297.md), [work on running systems](../../sources/papers/2612.37838.md))
 - Defence against planted instructions: 97 tasks with 629 attacks. ([AgentDojo](../../sources/papers/2406.13352.md))
 - Many settings at once: long reasoning, decisions and following instructions were the weak points. ([AgentBench](../../sources/papers/2308.03688.md))
 - Length of tasks: the best model of early 2025 finished tasks of about 50 minutes half of the time, and that length doubled about every seven months. ([length of tasks](../../sources/papers/2503.14499.md))
@@ -149,3 +152,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [How we rebuilt LangSmith Chat into a persistent agent](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md), grade C
 - [Evaluating sandbox agents with Harbor on Gemini platform](../../sources/articles/developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md), grade C
 - [What classic machine learning finds in your eval scores](../../sources/articles/langchain.com-blog-machine-learning-eval-scores-d9c0ed.md), grade C
+- [Does SWE-Bench-Verified Test Agent Ability or Model Memory?](../../sources/papers/2512.10218.md), grade B
+- [FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work](../../sources/papers/2611.41685.md), grade B
+- [CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks](../../sources/papers/2612.35297.md), grade B
+- [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B

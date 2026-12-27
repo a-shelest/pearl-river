@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 27
+independent_sources: 29
 disagreement: "None found"
 ---
 # Operations and cost
@@ -27,6 +27,8 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
 - A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
 - Removing tools that a job does not need lowered the cost of two coding agents by 23 to 24% on two test sets, with the same success. ([fewer tools](../../sources/papers/2612.08852.md))
+- Inside one coding agent, a stable cache and shorter tool output cut a long session's cost by 28 to 51%. Medium effort in place of high cut 17 to 40%. Savings measured on single questions mostly vanished. ([costs inside a coding agent](../../sources/papers/2612.11850.md))
+- A limit at the number of steps that three quarters of runs stay under cut the cost by 24 to 68% with little loss. Letting the agent ask for more saved another 12 to 24%. ([limits on steps](../../sources/papers/2510.16786.md))
 - A bare user story in place of a full description cost 29.7% more tokens in one test. ([cost of short requests](../../sources/papers/2608.25399.md))
 
 ### Keeping the cache
@@ -117,3 +119,5 @@ Choose something else when:
 - [Bian Que: An Agentic Framework with Flexible Skill Arrangement for Online System Operations](../../sources/papers/2604.26805.md), grade C
 - [RIVA: Leveraging LLM Agents for Reliable Configuration Drift Detection](../../sources/papers/2603.02345.md), grade B
 - [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](../../sources/papers/2612.29465.md), grade C
+- [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](../../sources/papers/2612.11850.md), grade C
+- [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](../../sources/papers/2510.16786.md), grade B

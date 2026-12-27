@@ -97,7 +97,7 @@
 | arxiv:2612.35246 | NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation | 2026-12-21 | https://arxiv.org/abs/2612.35246 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.35259 | RoboNemesis: Active Testing of Agentic Robotics | 2026-12-21 | https://arxiv.org/abs/2612.35259 |  | low | skipped |
 | arxiv:2612.35284 | Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration | 2026-12-21 | https://arxiv.org/abs/2612.35284 | tools-and-protocols | low | catalogued |
-| arxiv:2612.35297 | CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks | 2026-12-21 | https://arxiv.org/abs/2612.35297 | evaluation | medium | catalogued |
+| arxiv:2612.35297 | CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks | 2026-12-21 | https://arxiv.org/abs/2612.35297 | practice, evaluation, safety-and-security | high | noted |
 | arxiv:2612.35333 | Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment | 2026-12-21 | https://arxiv.org/abs/2612.35333 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.35337 | Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them | 2026-12-21 | https://arxiv.org/abs/2612.35337 | workflows-and-orchestration, reasoning-and-planning | high | noted |
 | arxiv:2612.35342 | From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins | 2026-12-21 | https://arxiv.org/abs/2612.35342 | safety-and-security | medium | catalogued |
@@ -223,7 +223,7 @@
 | arxiv:2612.37736 | Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction | 2026-12-22 | https://arxiv.org/abs/2612.37736 |  |  | skipped |
 | arxiv:2612.37753 | UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation | 2026-12-22 | https://arxiv.org/abs/2612.37753 | tools-and-protocols, workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2612.37772 | Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate | 2026-12-22 | https://arxiv.org/abs/2612.37772 | reasoning-and-planning | medium | catalogued |
-| arxiv:2612.37838 | Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems | 2026-12-22 | https://arxiv.org/abs/2612.37838 | evaluation, operations-and-cost | medium | catalogued |
+| arxiv:2612.37838 | Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems | 2026-12-22 | https://arxiv.org/abs/2612.37838 | practice, evaluation, operations-and-cost | high | noted |
 | arxiv:2612.37895 | Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification | 2026-12-22 | https://arxiv.org/abs/2612.37895 | evaluation, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.37911 | SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing | 2026-12-22 | https://arxiv.org/abs/2612.37911 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.37939 | One Session or Many? Comparing How LLM Agents Search Code for Specification Violations | 2026-12-22 | https://arxiv.org/abs/2612.37939 | agentic-software-development | medium | catalogued |

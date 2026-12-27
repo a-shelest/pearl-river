@@ -5,7 +5,7 @@ applies_to: "Teams that release web software and use coding agents"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 14
+independent_sources: 16
 disagreement: "None found"
 ---
 # Build, test and release
@@ -29,6 +29,8 @@ Keep changes small and always be ready to release. Every change goes through the
 - Occasional contributors more often merge agent changes without running the checks. So let the system require them. ([who checks agent changes](../../sources/papers/2601.20106.md))
 - Few projects have replaced pull requests. Most add tools or limit who may send them. ([what replaces pull requests](../../sources/papers/2610.34933.md))
 - A pipeline is also a target. Give it the least access, fix outside actions to an exact version, and sign in to the cloud without stored keys. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md), [GitHub sign-in to clouds](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md))
+- Build on a clean machine. Only 68.3% of 300 small projects by agents started with the packages that the agent had named. ([does the project start?](../../sources/papers/2512.22387.md))
+- Look at a change again some days after the release. Of changes to running systems that agents called finished, 76% scored under half once restarts, schedules and late data had passed. ([work on running systems](../../sources/papers/2612.37838.md))
 - Google offers automatic repairs when tests fail before a merge. Developers used about one in ten, and 67% were right in a check by hand. ([Google repairs failed tests](../../sources/papers/2610.07289.md))
 - Comments by strangers could take over agents in 4,714 GitHub workflows, for example to steal passwords. ([comments that hijack workflows](../../sources/papers/2605.11229.md))
 
@@ -85,3 +87,5 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository](../../sources/papers/2609.29172.md), grade B
 - [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](../../sources/papers/2605.11229.md), grade B
 - [Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale](../../sources/papers/2610.07289.md), grade C
+- [AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents](../../sources/papers/2512.22387.md), grade B
+- [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B

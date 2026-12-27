@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 19
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -38,6 +38,8 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Dropping old messages is costly. Success fell from 56.7 to 22.0% in one simulated task, and saving only the plan did not repair it. ([plans fade fast](../../sources/papers/2606.22953.md))
 - A summary can lose the direction of the work. After one, a coding agent switched from its solution to a workaround. Write decisions into a file first. ([direction lost in summaries](../../sources/papers/2611.38421.md))
 - A wrong record can cost more than no memory. Read first and with no test afterwards, it cut the number of solved functions by 44% and 78% for two small models. ([memory in the last place](../../sources/papers/2612.41406.md))
+- Agents trust their own notes. Four strong models failed long work with easy steps, some on wrong values from their own records, and one followed a record that had been changed in secret. ([records nobody checks](../../sources/papers/2612.11030.md))
+- Lessons that an agent draws from its own work often do nothing. Of seven that could be tested, two solved the problem and four had no effect. ([lessons that do not help](../../sources/papers/2610.34938.md))
 - When one rule had changed, agents that reused an old note got all changed cases wrong and checked less than before. Tie each stored rule to its source and date. ([rules that change](../../sources/papers/2612.38409.md))
 - Stored notes can turn into permission by mistake. Keep permissions outside memory. ([memory is not permission](../../sources/papers/2612.40629.md))
 - No method of shortening keeps everything. None kept more than about two thirds of facts spread through prose, so keep the original too. ([what summaries keep](../../sources/papers/2612.22551.md))
@@ -105,3 +107,5 @@ These were not read, only their titles or abstracts.
 - [MemCtrl: Do users have control over their agent's memory?](../../sources/papers/2612.16892.md), grade B
 - [MemGPT: Towards LLMs as Operating Systems](../../sources/papers/2310.08560.md), grade B
 - [An Organizational Second Brain: Building an AI That Learns From Experts](../../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md), grade C
+- [Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It](../../sources/papers/2612.11030.md), grade B
+- [How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation](../../sources/papers/2610.34938.md), grade B

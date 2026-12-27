@@ -12,20 +12,20 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
 | [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 32 | 2026-12-28 | 2027-03-28 |
-| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 35 | 2026-12-28 | 2027-03-28 |
+| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 39 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Answered | medium | 22 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
-| [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 22 | 2026-12-28 | 2027-03-28 |
+| [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 24 | 2026-12-28 | 2027-03-28 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Memory](topics/memory/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Memory](topics/memory/overview.md) | Answered | medium | 19 | 2026-12-28 | 2027-03-28 |
 | [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 15 | 2026-12-28 | 2027-03-28 |
-| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 25 | 2026-12-28 | 2027-03-28 |
-| [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 27 | 2026-12-28 | 2027-03-28 |
-| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 26 | 2026-12-28 | 2027-03-28 |
+| [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 29 | 2026-12-28 | 2027-03-28 |
+| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 18 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
-| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 43 | 2026-12-28 | 2027-03-28 |
+| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 45 | 2026-12-28 | 2027-03-28 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 38 | 2026-12-28 | 2027-03-28 |
-| [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 15 | 2026-12-28 | 2027-03-28 |
+| [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Databases](practice/cloud/databases.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Delivery pipelines](practice/cloud/delivery-pipelines.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
@@ -39,15 +39,15 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [File and object storage](practice/cloud/storage.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Language for building agents](practice/languages/building-agents.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Language for command-line tools](practice/languages/command-line-tools.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
-| [Language for data and machine learning](practice/languages/data-and-machine-learning.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
-| [Language for infrastructure](practice/languages/infrastructure.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
+| [Language for data and machine learning](practice/languages/data-and-machine-learning.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
+| [Language for infrastructure](practice/languages/infrastructure.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Language for mobile applications](practice/languages/mobile.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Language for systems software](practice/languages/systems.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
-| [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
+| [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 11 | 2026-12-28 | 2027-03-28 |
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
 | [Architecture](practice/process/architecture.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
-| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |
-| [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
+| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 16 | 2026-12-28 | 2027-03-28 |
+| [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
@@ -68,7 +68,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Google](companies/google.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Hugging Face](companies/hugging-face.md) | Partial | low | 1 | 2026-12-28 | 2027-03-28 |
 | [LangChain](companies/langchain.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
-| [Meta](companies/meta.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
+| [Meta](companies/meta.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Microsoft and GitHub](companies/microsoft-and-github.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [OpenAI](companies/openai.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Customer service](industries/customer-service/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |

@@ -52,7 +52,7 @@
 | arxiv:2612.11008 | Optimizing LLM Personas for the Two-Agent Divergent Association Task | 2026-12-07 | https://arxiv.org/abs/2612.11008 | foundations | low | catalogued |
 | arxiv:2612.11019 | CATS: Evaluating Agentic LLMs Without Rollouts via Capability-Aware Trajectory Scoring | 2026-12-07 | https://arxiv.org/abs/2612.11019 | evaluation | medium | catalogued |
 | arxiv:2612.11024 | R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents | 2026-12-07 | https://arxiv.org/abs/2612.11024 |  |  | skipped |
-| arxiv:2612.11030 | Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It | 2026-12-07 | https://arxiv.org/abs/2612.11030 | memory, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.11030 | Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It | 2026-12-07 | https://arxiv.org/abs/2612.11030 | memory, evaluation | high | noted |
 | arxiv:2612.11035 | Practice Makes Perfect: Evolving Requirements Interviewer Agents via Skill Accumulation | 2026-12-07 | https://arxiv.org/abs/2612.11035 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.11062 | HOI-GPT: Agentic 4D Hand-Object Reconstruction | 2026-12-07 | https://arxiv.org/abs/2612.11062 |  | low | skipped |
 | arxiv:2612.11071 | LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction | 2026-12-07 | https://arxiv.org/abs/2612.11071 | operations-and-cost | medium | catalogued |
@@ -87,7 +87,7 @@
 | arxiv:2612.11660 | Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe | 2026-12-07 | https://arxiv.org/abs/2612.11660 | human-oversight, models-for-agents | medium | catalogued |
 | arxiv:2612.11675 | HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models | 2026-12-07 | https://arxiv.org/abs/2612.11675 | memory, multi-agent-systems | medium | catalogued |
 | arxiv:2612.11687 | MedNav: Grounding LLM Agents in Executable Guideline Graphs for Surgical Procedure Coding | 2026-12-07 | https://arxiv.org/abs/2612.11687 | agentic-software-development | medium | catalogued |
-| arxiv:2612.11850 | Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent | 2026-12-07 | https://arxiv.org/abs/2612.11850 | workflows-and-orchestration, operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.11850 | Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent | 2026-12-07 | https://arxiv.org/abs/2612.11850 | operations-and-cost, agentic-software-development | high | noted |
 | arxiv:2612.11854 | When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents | 2026-12-07 | https://arxiv.org/abs/2612.11854 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2612.11858 | Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey | 2026-12-07 | https://arxiv.org/abs/2612.11858 | safety-and-security, human-oversight, agentic-software-development | medium | catalogued |
 | arxiv:2612.11927 | CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments | 2026-12-07 | https://arxiv.org/abs/2612.11927 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
@@ -453,7 +453,7 @@
 | arxiv:2612.19621 | MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale | 2026-12-12 | https://arxiv.org/abs/2612.19621 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.19624 | Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions | 2026-12-12 | https://arxiv.org/abs/2612.19624 | tools-and-protocols, evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.19648 | Communication-Aware Hybrid Quantum--Classical Multi-Agent RL for Self-Adaptive Multi-Source Tracking | 2026-12-12 | https://arxiv.org/abs/2612.19648 | multi-agent-systems, models-for-agents | medium | catalogued |
-| arxiv:2612.19660 | Decision Models as Safety Judges for LLM Agents: An Empirical Study | 2026-12-12 | https://arxiv.org/abs/2612.19660 | evaluation, safety-and-security, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.19660 | Decision Models as Safety Judges for LLM Agents: An Empirical Study | 2026-12-12 | https://arxiv.org/abs/2612.19660 | safety-and-security, operations-and-cost | high | noted |
 | arxiv:2612.19711 | Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation | 2026-12-12 | https://arxiv.org/abs/2612.19711 | industry-scientific-research | low | catalogued |
 | arxiv:2612.19718 | SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation | 2026-12-12 | https://arxiv.org/abs/2612.19718 | foundations | low | catalogued |
 | arxiv:2612.19731 | A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents | 2026-12-12 | https://arxiv.org/abs/2612.19731 | reasoning-and-planning | medium | catalogued |

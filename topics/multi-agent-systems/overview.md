@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 25
+independent_sources: 26
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -31,6 +31,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Another exception: a program at Meta that only routes, with 14 specialised agents, beat one agent that knew the rules of every system and mixed them up. ([Meta's thin orchestrator](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md))
 - When all agents use the same model, one agent playing all the roles did as well at a lower cost. ([strong single agent](../../sources/papers/2601.12307.md))
 - Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
+- Debate goes wrong for a reason: agents mislead to win, or agree too soon. Rules that reward honest help did better than one agent at the same cost, in the authors' own test. ([why debate fails](../../sources/papers/2510.20963.md))
 - The first study of debate found gains in mathematics and facts. Another found that one model with a strong prompt does almost as well. ([debate between models](../../sources/papers/2305.14325.md), [discussion against one good prompt](../../sources/papers/2402.18272.md))
 - Combining the answers of several open models beat one stronger model in a test of preferred answers, 65.1 against 57.5%. It multiplies the calls. ([mixture of agents](../../sources/papers/2406.04692.md))
 - One agent reviewed code about as well as a team of specialised reviewers. ([single agent for review](../../sources/papers/2611.23283.md))
@@ -118,3 +119,4 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md), grade C
 - [Evidence from scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md), grade C
 - [The political economy of multi-agent governance](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md), grade C
+- [When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?](../../sources/papers/2510.20963.md), grade B
