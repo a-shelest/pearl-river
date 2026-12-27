@@ -5,7 +5,7 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 9
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -16,7 +16,7 @@ How methods, languages, databases, architecture, quality gates, merging, CI/CD, 
 
 Plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
 
-This page covers output, review and merging. It says nothing yet about languages, databases, architecture or release.
+This page covers output, review and merging. Other parts have their own pages: [requirements and planning](../../practice/process/requirements-and-planning.md), [testing](../../practice/process/testing.md), [coding and quality](../../practice/process/coding-and-quality.md) and [the language for a web API](../../practice/languages/web-apis.md). Databases, architecture and release are not covered yet.
 
 ## What is known
 
@@ -33,6 +33,8 @@ This page covers output, review and merging. It says nothing yet about languages
 - Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
 - People and review agents miss different things. Agents were better at severe bugs, people at maintainability. Agents did worst on large or mixed changes, on bug fixes, and on bugs that need knowledge from outside the change. ([review agents](../../sources/papers/2610.13668.md))
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- The best known trial is out of date. In early 2025 experienced open-source developers were 19% slower with AI. In the repeat from August 2025, ten of them were 18% faster and 47 new ones 4% faster, but both ranges include no effect. METR thinks the real gain is higher, because developers held back the tasks where AI helps most. ([METR update](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md))
+- In public projects the extra speed can fade while the loss of quality stays: warnings rose by about 18% and complexity by about 39%. ([impact of coding agents](../../sources/papers/2601.13597.md))
 - Studies disagree on speed. The enterprise paper lists trials with 21 to 56% faster work on separate tasks, and one with experienced open-source developers who were 19% slower. Its authors suggest that short studies and older code explain part of the difference. ([enterprise study](../../sources/papers/2607.01904.md))
 
 ## Approaches compared
@@ -55,7 +57,7 @@ This page covers output, review and merging. It says nothing yet about languages
 | Running cost | Use a small model for simple changes. One found 78% as many bugs as the best model for 21% of the cost ([review agents](../../sources/papers/2610.13668.md)) |
 | Large private code | Expect the agent to miss more. Give it notes on the project, and test it on your own past bugs |
 
-There is no default yet for languages, architecture, testing or release.
+There is no default yet for databases, architecture or release.
 
 - 2026-12-28: this section used to say the evidence was too thin for any default. Two more studies, on review agents and on code after the merge, now support a cautious one for review.
 
@@ -72,18 +74,13 @@ There is no default yet for languages, architecture, testing or release.
 - Which changes can safely skip a human review? "Small and low consequence" is what the authors of one benchmark advise, and Meta and Roblox each drew their own line. No independent study read here tests where it should be. Whether possible harm is a better guide than size is [an open hypothesis](../../hypotheses/judging-harm-beats-size.md).
 - Would more review have prevented the extra fixes to agent code? This is [an open hypothesis](../../hypotheses/unreviewed-agent-changes-need-more-fixes.md).
 - What happens to agent code in companies after the merge? The one study read here covers open source for one year.
-- Which languages, architectures and test methods help agents most?
+- Which architectures help agents most?
 
 ## Where to look next
 
 Only the abstracts of these papers were read.
 
-- [Measuring the Impact of Early-2025 AI](https://arxiv.org/abs/2507.09089) is the original trial in which experienced open-source developers were slower with AI.
-- [Rebuilding an Enterprise Software Development Lifecycle](https://arxiv.org/abs/2612.15607) describes one team that dropped sprints and estimates, and what it did instead.
 - [The Road to Merge](https://arxiv.org/abs/2612.32253) covers what makes a pull request by an agent more likely to be accepted.
-- [Spec-Driven Development as Prescribed and as Practiced](https://arxiv.org/abs/2608.25202) shows how developers really use written specifications with agents, and what it costs them.
-- [The Best Programming Language for Tokenmaxxing](https://arxiv.org/abs/2607.22807) compares what the same tasks cost agents in Python, Java, Rust and OCaml.
-- [Do programming languages still matter to your AI coding agent teammate?](https://arxiv.org/abs/2606.13763) compares 34 chess programs that agents wrote in 17 languages.
 - [DORA](https://dora.dev/research/) surveys how teams deliver software, with AI included in recent years.
 
 ## Sources
@@ -95,3 +92,5 @@ Only the abstracts of these papers were read.
 - [Characterizing Human-Agent Dynamics in Agent-authored Pull Requests](../../sources/papers/2612.33959.md), grade B
 - [Automating Low-Risk Code Review at Meta](../../sources/papers/2605.30208.md), grade C
 - [Scaling Engineering Judgment at Roblox](../../sources/papers/2612.17494.md), grade C
+- [We are Changing our Developer Productivity Experiment Design](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md), grade B
+- [AI IDEs or Autonomous Agents?](../../sources/papers/2601.13597.md), grade B

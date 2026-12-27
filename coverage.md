@@ -5,13 +5,13 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 1 |
-| Partial | 13 |
+| Partial | 17 |
 | Pointers only | 4 |
 | Not started | 9 |
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [Evaluation](topics/evaluation/overview.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Pointers only | low | 1 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Not started |  |  |  |  |
@@ -27,6 +27,10 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Not started |  |  |  |  |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Not started |  |  |  |  |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
+| [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
+| [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
+| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
+| [Testing](practice/process/testing.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Customer service](industries/customer-service/overview.md) | Partial | medium | 2 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Partial | medium | 2 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Pointers only | low | 0 | 2026-12-28 | 2027-03-28 |

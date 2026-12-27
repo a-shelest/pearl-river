@@ -12,13 +12,11 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
-| gap:test-f5 | 2 | F5 unanswered: no default language for a web API written by agents. Start with arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:review-share-of-time | 3 | Evidence for or against hypotheses/human-review-limits-delivery.md: what share of the time from first commit to merge or release goes to human review, before and after agents, measured by someone outside the company | 2026-12-27 |
 | gap:sample-1-defaults | 3 | Sample 1 needs default choices for language, database and architecture, and tools with a checked licence | 2026-12-27 |
 | gap:sample-1-process | 3 | Sample 1 needs an independent source that compares a guided process with one direct request. Start with arXiv 2608.25202 | 2026-12-27 |
 | gap:sample-2-languages | 3 | Sample 2 needs independent sources on TypeScript, Go and C#, and notes on arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
-| gap:sample-4-static-analysis | 3 | Sample 4 needs an independent source on what static analysis catches in code written by agents | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
 | company:alibaba-cloud | 4 | Alibaba Cloud: news, direction, case studies, examples and learning pages. Page: companies/alibaba-cloud.md | 2026-12-27 |
 | company:anthropic | 4 | Anthropic: news, direction, case studies, examples and learning pages. Page: companies/anthropic.md | 2026-12-27 |
@@ -87,15 +85,11 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | practice:languages-infrastructure | 4 | Languages by job: describing infrastructure | 2026-12-27 |
 | practice:languages-mobile | 4 | Languages by job: mobile applications | 2026-12-27 |
 | practice:languages-systems | 4 | Languages by job: systems programming | 2026-12-27 |
-| practice:languages-web-apis | 4 | Languages by job: web APIs | 2026-12-27 |
 | practice:languages-web-front-ends | 4 | Languages by job: web front ends | 2026-12-27 |
 | practice:process-architecture | 4 | Development process: architecture: modular applications, microservices and micro frontends, ACID and SOLID | 2026-12-27 |
 | practice:process-ci-cd-and-release | 4 | Development process: CI/CD and release | 2026-12-27 |
-| practice:process-coding-and-review | 4 | Development process: coding and review | 2026-12-27 |
 | practice:process-monitoring-and-gardening | 4 | Development process: monitoring, dependency updates, technical debt and outdated documents | 2026-12-27 |
-| practice:process-requirements-and-planning | 4 | Development process: requirements, planning and dividing work | 2026-12-27 |
 | practice:process-security | 4 | Development process: security in the development process | 2026-12-27 |
-| practice:process-testing | 4 | Development process: testing | 2026-12-27 |
 | question:acid-and-solid | 4 | ACID and SOLID: which parts can be checked automatically, and which need judgement? | 2026-12-27 |
 | question:apis-over-a-database | 4 | APIs over a database: when is agent search through MCP the better choice? | 2026-12-27 |
 | question:concise-languages | 4 | Concise languages: do agents do better with languages that catch more mistakes? | 2026-12-27 |
@@ -109,7 +103,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | question:reusing-code | 4 | Reusing code: when is it cheaper to write it again? | 2026-12-27 |
 | question:sprints | 4 | Sprints: do agents need them, and what is the least project management that works? | 2026-12-27 |
 | question:story-points | 4 | Story points: how should agent work be sized and forecast? | 2026-12-27 |
-| question:tests-after-the-code | 4 | Tests after the code: should tests that define the result come first? | 2026-12-27 |
 | topic:foundations | 4 | Foundations: what an agent is, how agents differ from other software, and the ideas everything else builds on. Page: topics/foundations/overview.md | 2026-12-27 |
 | topic:frameworks-and-platforms | 4 | Frameworks and platforms: what agent frameworks and platforms do, and when to use one. Page: topics/frameworks-and-platforms/overview.md | 2026-12-27 |
 | topic:human-oversight | 4 | Human oversight: when people should approve, review or take over, and what makes that work. Page: topics/human-oversight/overview.md | 2026-12-27 |
