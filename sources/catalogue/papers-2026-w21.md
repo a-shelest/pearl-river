@@ -9,6 +9,7 @@
 | arxiv:2605.18918 | ESLD (External Surrogate Latent Defense): A Latent-Space Architecture for Faster, Stronger Prompt-Injection Defense | 2026-05-18 | https://arxiv.org/abs/2605.18918 | safety-and-security | medium | catalogued |
 | arxiv:2605.19194 | MMoA: An AI-Agent framework with recurrence for Memoried Mixure-of-Agent | 2026-05-18 | https://arxiv.org/abs/2605.19194 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2605.19196 | Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents? | 2026-05-18 | https://arxiv.org/abs/2605.19196 | evaluation, industry-scientific-research | high | noted |
+| web:doi.org/10.1109/sp63933.2026.00154 | Parasites in the Toolchain: A Large-Scale Analysis of Attacks on the MCP Ecosystem | 2026-05-18 | https://doi.org/10.1109/sp63933.2026.00154 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2605.20923 | Causal Past Logic for Runtime Verification of Distributed LLM Agent Workflows | 2026-05-20 | https://arxiv.org/abs/2605.20923 | workflows-and-orchestration, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.21027 | Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs | 2026-05-20 | https://arxiv.org/abs/2605.21027 | tools-and-protocols, practice | high | noted |
 | arxiv:2605.21384 | SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents | 2026-05-20 | https://arxiv.org/abs/2605.21384 | evaluation, agentic-software-development | high | noted |

@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 32
+independent_sources: 33
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -28,6 +28,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - What a large team buys is time. At Anthropic 100 agents reached 95% of the final score about ten times as fast as 10, for 1.14 times the tokens. Ten agents got there too when they had longer. ([scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md))
 - In the same report a better model did more than a larger team: one newer agent sped up a step 1.9 times, four older ones 1.4 times. ([scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md))
 - Five of six team designs lost to one agent over ten tests. The sixth gained 3 points for 1.27 times the tokens. ([do more agents help](../../sources/papers/2606.05670.md))
+- Teams that a program designs did worse than asking one model several times, for up to ten times the cost. ([automatic teams fall short](../../sources/papers/2606.13003.md))
 - Many systems are simpler than they sound. Of 443 open projects 67.3% are fixed workflows or have one agent. ([really several agents?](../../sources/papers/2612.05071.md))
 - An exception: 128 agents on a small open model beat one strong agent on one large task that has tests. ([teams of small models](../../sources/papers/2612.31619.md))
 - Searching in many places is a job for a team. A planner with specialists broke into unknown weaknesses up to 4.3 times as often as earlier single agents, on 14 cases. ([teams that find new holes](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md))
@@ -100,7 +101,7 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 
 ## Sources
 
-- [Towards a Science of Scaling Agent Systems](../../sources/papers/2512.08296.md), grade B
+- [Towards a Science of Scaling Agent Systems](../../sources/papers/2512.08296.md), grade A
 - [Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows](../../sources/papers/2606.05670.md), grade B
 - [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](../../sources/papers/2601.12307.md), grade B
 - [Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error](../../sources/papers/2612.04570.md), grade B
@@ -132,3 +133,4 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents](../../sources/papers/2408.00989.md), grade A
 - [CooperBench: Why Coding Agents Cannot be Your Teammates Yet](../../sources/papers/2601.13295.md), grade B
 - [Teams of LLM Agents can Exploit Zero-Day Vulnerabilities](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md), grade A
+- [The Illusion of Multi-Agent Advantage](../../sources/papers/2606.13003.md), grade B

@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 25
+independent_sources: 27
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -23,6 +23,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Taking the history before a specialist.** In a randomised trial with 2,069 patients, a chatbot shortened the talk with the physician by 28.7%, and both sides rated the visit better. It needed no staff beside it. ([chatbot before the specialist](../../sources/papers/doi.org-10.1038-s41591-025-04176-7-4c8f5b.md))
 - **Preparing the whole stay.** In a randomised use with 8,240 patients on a bone ward, patients for each bed rose from 11.90 to 13.06 in eight months. Physicians decided everything. The makers ran it. ([agent on a bone ward in Shanghai](../../sources/papers/2607.12527.md))
 - **Harm from advice.** Blindly following advice from 24 systems could do severe harm in up to 24.6% of written cases, mostly through something left out. Physicians with AI did better than without, but dropped good advice. ([harm from medical advice](../../sources/papers/2512.01241.md))
+- **Tampering.** Text planted between patient and chatbot changed the advice in 94.4% of 108 simulated dialogues. ([tricking medical chatbots](../../sources/papers/doi.org-10.1001-jamanetworkopen.2025.49963-7e4f3f.md))
 - **Taking a history before a visit.** Google's AMIE talked with 100 patients in Boston. No conversation had to be stopped. The right diagnosis was in its list in 90% of cases, but clinicians made more practical plans. There was no comparison group. ([AMIE](../../sources/papers/2603.08448.md))
 - **Preparing for a visit.** In a randomised study of 802 adults by Google, 73.8% felt prepared with a guided agent and 57.0% with a plain chatbot on the same model. ([visit preparation](../../sources/papers/2610.41437.md))
 - **Asking a chatbot first.** Patients who could ask one before their visit got fewer prescriptions and more tests, followed the doctor less and were less satisfied. Chance decided who could ask. ([patients who ask a chatbot first](../../sources/papers/2607.08706.md))
@@ -40,6 +41,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Drug trials.** Strong agents analyse trial data well. Over a whole program of decisions, simple fixed rules still did better. ([drug trial decisions](../../sources/papers/2611.30916.md))
 - **The evidence as a whole.** A review of 557 studies found mostly public tests, simulations and old records. Of 8,532 registered trials of AI, 184 test systems that act partly by themselves. ([review of medical agents](../../sources/papers/2607.25489.md), [registered trials of AI](../../sources/papers/2607.22607.md))
 - **Agents that act by themselves.** A review found only seven studies in care, and one with patients. ([review of agents in care](../../sources/papers/doi.org-10.1038-s41746-026-02517-5-e2dd93.md))
+- **The same picture.** Another review found 43 studies up to the end of 2025, most of them in simulations. ([43 studies of agents in care](../../sources/papers/doi.org-10.1371-journal.pone.0342182-4a8364.md))
 
 ## Approaches compared
 
@@ -106,3 +108,5 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [Transforming wearable data into personal health insights using large language model agents](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md), grade A
 - [Evaluating clinical AI summaries with large language models as judges](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md), grade A
 - [The role of agentic artificial intelligence in healthcare: a scoping review](../../sources/papers/doi.org-10.1038-s41746-026-02517-5-e2dd93.md), grade A
+- [Vulnerability of Large Language Models to Prompt Injection When Providing Medical Advice](../../sources/papers/doi.org-10.1001-jamanetworkopen.2025.49963-7e4f3f.md), grade A
+- [Artificial intelligence agents in healthcare research: A scoping review](../../sources/papers/doi.org-10.1371-journal.pone.0342182-4a8364.md), grade A

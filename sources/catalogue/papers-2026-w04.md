@@ -12,4 +12,5 @@
 | arxiv:2601.15195 | Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub | 2026-01-21 | https://arxiv.org/abs/2601.15195 | agentic-software-development | high | noted |
 | arxiv:2601.15709 | AgentSM: Semantic Memory for Agentic Text-to-SQL | 2026-01-22 | https://arxiv.org/abs/2601.15709 | memory | medium | catalogued |
 | arxiv:2601.16280 | When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems | 2026-01-22 | https://arxiv.org/abs/2601.16280 | tools-and-protocols, multi-agent-systems, evaluation | medium | catalogued |
+| arxiv:2601.16746 | SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents | 2026-01-23 | https://arxiv.org/abs/2601.16746 | operations-and-cost, agentic-software-development | high | noted |
 | arxiv:2601.16809 | Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source | 2026-01-23 | https://arxiv.org/abs/2601.16809 | agentic-software-development, practice | high | noted |

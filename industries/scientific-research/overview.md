@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 21
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -38,6 +38,7 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - In chemistry a plain agent beat a special search program by 16 to 29 points at a quarter of the cost, when both planned how to make new molecules. ([simple agent plans chemistry](../../sources/papers/2612.38860.md))
 - Passing the proof checker is not enough. People had to correct what some statements meant in proofs made from 20 papers. ([papers to checked proofs](../../sources/papers/2611.26272.md))
 - Models are poor stand-ins for people in studies. In one well-known game nearly all setups failed to answer as people do. ([models in place of people](../../sources/papers/doi.org-10.1073-pnas.2501660122-c3f448.md))
+- An agent passed 99.8% of the checks that online surveys use to find robots. ([robots that answer surveys](../../sources/papers/doi.org-10.1073-pnas.2518075122-933b6d.md))
 - An agent wrote working plans for simulated automatic laboratories at the first try in 97% of cases. ([setting up laboratory runs](../../sources/papers/2605.16552.md))
 
 ## Approaches compared
@@ -100,3 +101,4 @@ Confidence is low for each single row, which rests on one to three studies.
 - [The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses](../../sources/papers/2612.38860.md), grade B
 - [Mathematical discovery and exploration can be done at scale](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md), grade A
 - [Reimagining research papers as interactive and reliable AI agents](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md), grade A
+- [The potential existential threat of large language models to online survey research](../../sources/papers/doi.org-10.1073-pnas.2518075122-933b6d.md), grade A

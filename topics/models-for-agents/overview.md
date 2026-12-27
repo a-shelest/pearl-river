@@ -5,7 +5,7 @@ applies_to: "Choosing a model for an agent. The page does not rank named models,
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 16
+independent_sources: 18
 disagreement: "An independent test finds no gain from switching between models, and GitHub reports one for its own product. See What is known"
 ---
 # Models for agents
@@ -21,6 +21,7 @@ Start with one of the strongest models available and get the job working. The mo
 - The model matters most for success. Between harnesses success differed by 1.8 points, between models by 15.9. ([HarnessTax](../../sources/papers/2612.05657.md))
 - A second study with seven models agrees: on average no harness led, and a change of harness moved about as many results as running the same one again. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - The same holds for frameworks: on a fixed model, four frameworks nearly always reached the same success rate. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- A further study with five designs and five models finds up to 12 points between designs, and more between models. General agents kept up with special ones on four of six tests. ([general agents compared](../../sources/papers/2602.22953.md))
 - Teams with agents in real use mostly choose ready-made strong models. 70% do no further training. ([agents in production](../../sources/papers/2512.04123.md))
 - [Routers](../../glossary.md#model-router) solved fewer coding tasks than the best single model and were not cheaper. A perfect choice for each task would more than halve the cost, so the idea may still pay later. ([routers](../../sources/papers/2612.09311.md))
 - GitHub says that this has changed: its mix of models solved 71.2% of tasks at 6.02 dollars each, against 65.8% at 14.30 for the runner-up. This is the seller's own test, with models that check each other, and nobody has repeated it yet. ([Copilot Fusion](../../sources/articles/github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md))
@@ -31,6 +32,7 @@ Start with one of the strongest models available and get the job working. The mo
 - With strong models a minimal harness beat the makers' own in all 11 settings, for 45% less. With weaker models the makers' harness won. ([Freehand](../../sources/papers/2612.02442.md))
 - New versions can break working code, as Anthropic says of its December 2026 models. Fix the version and test before you move. ([Claude release notes](../../sources/articles/platform.claude.com-docs-en-release-notes-overview-38b691.md))
 - Good skills lift small models most. The newest strong models gain little from them. ([skills lost in a library](../../sources/papers/2612.10543.md))
+- Fitting the instructions and tools to a small model closed the gap to a large one in 7 of 21 business cases. The best reached 89.7% of the result for 4% of the cost. ([small models with a fitted harness](../../sources/papers/2607.08938.md))
 - Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
 - A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
 - Storing a local model in fewer bits saves energy per token, but can use up to 3.5 times as much per finished task. ([energy per task](../../sources/papers/2610.32417.md))
@@ -90,3 +92,5 @@ Nothing yet.
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses](../../sources/papers/2612.02442.md), grade B
 - [Claude Platform release notes](../../sources/articles/platform.claude.com-docs-en-release-notes-overview-38b691.md), grade C
 - [Relay-Router: A Model Routing System for Real-World Agents](../../sources/papers/2612.10269.md), grade B
+- [General Agent Evaluation](../../sources/papers/2602.22953.md), grade B
+- [Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation](../../sources/papers/2607.08938.md), grade B

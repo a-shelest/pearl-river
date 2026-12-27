@@ -9,8 +9,11 @@
 | arxiv:2602.21806 | Where Agent Frameworks Fall Short | 2026-02-25 | https://arxiv.org/abs/2602.21806 | frameworks-and-platforms | high | noted |
 | arxiv:2602.22406 | Towards Autonomous Memory Agents | 2026-02-25 | https://arxiv.org/abs/2602.22406 | memory | medium | catalogued |
 | web:doi.org/10.1109/tse.2026.3667895 | Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents | 2026-02-25 | https://doi.org/10.1109/tse.2026.3667895 | industry-manufacturing, multi-agent-systems | high | noted |
+| arxiv:2602.22953 | General Agent Evaluation | 2026-02-26 | https://arxiv.org/abs/2602.22953 | frameworks-and-platforms, models-for-agents, evaluation | high | noted |
 | arxiv:2603.00214 | Agentic Scientific Simulation: Execution-Grounded Model Construction and Reconstruction | 2026-02-27 | https://arxiv.org/abs/2603.00214 | industry-scientific-research | low | catalogued |
+| web:doi.org/10.1287/mnsc.2025.00535 | The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers | 2026-02-27 | https://doi.org/10.1287/mnsc.2025.00535 | agentic-software-development, practice | high | noted |
 | arxiv:2603.00476 | Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents | 2026-02-28 | https://arxiv.org/abs/2603.00476 | tools-and-protocols, safety-and-security | high | noted |
+| arxiv:2603.00520 | SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark | 2026-02-28 | https://arxiv.org/abs/2603.00520 | evaluation, agentic-software-development | high | noted |
 | arxiv:2603.00532 | DenoiseFlow: Uncertainty-Aware Denoising for Reliable LLM Agentic Workflows | 2026-02-28 | https://arxiv.org/abs/2603.00532 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2603.00846 | Tiny-Critic RAG: Empowering Agentic Fallback with Parameter-Efficient Small Language Models | 2026-03-01 | https://arxiv.org/abs/2603.00846 | retrieval-and-rag, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2603.00902 | Clawdrain: Exploiting Tool-Calling Chains for Stealthy Token Exhaustion in OpenClaw Agents | 2026-03-01 | https://arxiv.org/abs/2603.00902 | tools-and-protocols, operations-and-cost | medium | catalogued |

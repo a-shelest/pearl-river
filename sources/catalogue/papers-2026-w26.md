@@ -14,4 +14,5 @@
 | web:doi.org/10.1038/s41591-026-04503-6 | Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial | 2026-06-26 | https://doi.org/10.1038/s41591-026-04503-6 | human-oversight | high | noted |
 | arxiv:2606.28756 | AICID: Unique Identifiers for AI Scientists | 2026-06-27 | https://arxiv.org/abs/2606.28756 | industry-scientific-research | medium | catalogued |
 | arxiv:2606.29116 | Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem | 2026-06-27 | https://arxiv.org/abs/2606.29116 | workflows-and-orchestration, frameworks-and-platforms | high | noted |
+| arxiv:2606.29537 | OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks | 2026-06-28 | https://arxiv.org/abs/2606.29537 | evaluation, tools-and-protocols | high | noted |
 | arxiv:2606.30689 | Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code | 2026-06-28 | https://arxiv.org/abs/2606.30689 | agentic-software-development, practice, evaluation | high | noted |

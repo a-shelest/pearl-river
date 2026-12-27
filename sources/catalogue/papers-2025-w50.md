@@ -10,3 +10,4 @@
 | arxiv:2512.11143 | Automated Penetration Testing with LLM Agents and Classical Planning | 2025-12-11 | https://arxiv.org/abs/2512.11143 | reasoning-and-planning | medium | catalogued |
 | arxiv:2512.11426 | AgentBalance: Backbone-then-Topology Design for Cost-Effective Multi-Agent Systems under Budget Constraints | 2025-12-12 | https://arxiv.org/abs/2512.11426 | multi-agent-systems, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2512.13725 | Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy | 2025-12-13 | https://arxiv.org/abs/2512.13725 | retrieval-and-rag, knowledge-graphs, human-oversight | medium | catalogued |
+| arxiv:2512.12594 | ceLLMate: Sandboxing Browser AI Agents | 2025-12-14 | https://arxiv.org/abs/2512.12594 | safety-and-security, tools-and-protocols | high | noted |

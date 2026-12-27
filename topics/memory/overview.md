@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 25
+independent_sources: 30
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -26,6 +26,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 ### What helps
 
 - Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
+- A smaller test agrees that plain word search mostly beats search by meaning for old conversations. ([word search is often enough](../../sources/papers/2605.15184.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For learning from old work, a coding agent that searches raw records as files was right in 72.5% and search by meaning in 48.5%. It takes longer. ([experience as files](../../sources/papers/2605.12493.md))
@@ -33,6 +34,8 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Rules for shortening that were improved after failed runs cut the text by 26 to 54% and beat other ways of shortening. ([rules for shortening learned from failures](../../sources/papers/2510.00615.md))
 - Over long streams of work, stores for memory lowered cost but did not reliably raise success. Runs differed a lot. ([learning over long work](../../sources/papers/2612.10884.md))
 - Lessons that were tested several times before the agent kept them raised results by 4.8 to 10 points. Tested once, they could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
+- Change single entries of a growing list of lessons. Rewriting the whole text loses details. This raised results by 10.6%. ([playbook that grows](../../sources/papers/2510.04618.md))
+- Short lessons from failures as well as successes beat stored raw runs in one study. ([lessons from failures too](../../sources/papers/2509.25140.md))
 - Meta keeps knowledge in files with tests. A correction becomes a change that must pass all older cases, and a person approves it. ([Meta's second brain](../../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
 - Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
 
@@ -53,6 +56,8 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - ChatGPT and Claude showed information that they were asked to forget or ignore in 39 to 65% of cases. ([asking a memory to forget](../../sources/papers/2612.16892.md))
 - Good recall can go with poor privacy. One system gave helpful answers on 95% of the privacy tasks and leaked private facts on 72%. ([HEAMS](../../sources/papers/2611.20144.md))
 - A poisoned record steers later answers. Rules about what may be stored cut the share of poisoned answers from 60 to 15% in one system. ([HEAMS](../../sources/papers/2611.20144.md))
+- Agents that save eagerly are easier to poison, and defences against planted instructions do not cover this. ([ways to poison a memory](../../sources/papers/2606.04329.md))
+- Agents that learn from their own work can become less safe. Repeat the safety tests. ([agents that learn bad habits](../../sources/papers/2509.26354.md))
 
 ## Approaches compared
 
@@ -121,3 +126,8 @@ These were not read, only their titles or abstracts.
 - [ACON: Optimizing Context Compression for Long-horizon LLM Agents](../../sources/papers/2510.00615.md), grade A
 - [How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.27-2df1d2.md), grade A
 - [STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?](../../sources/papers/2605.06527.md), grade B
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](../../sources/papers/2510.04618.md), grade A
+- [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](../../sources/papers/2509.25140.md), grade A
+- [Is Grep All You Need? How Agent Harnesses Reshape Agentic Search](../../sources/papers/2605.15184.md), grade B
+- [From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents](../../sources/papers/2606.04329.md), grade B
+- [Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](../../sources/papers/2509.26354.md), grade A

@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 58
+independent_sources: 65
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -33,6 +33,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
 - Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
 - Old public tests may be in the models' training. Two models found the right files three times as often on SWE-bench Verified as on similar sets. ([tests that models remember](../../sources/papers/2512.10218.md))
+- Models could name the faulty file in up to 76% of cases without seeing the project. ([remembering the test](../../sources/papers/doi.org-10.1145-3786583.3786882-affaf6.md))
+- About one in five accepted solutions on SWE-bench Verified was wrong once the tests were stronger. The best score fell from 78.80 to 62.20%. ([one in five solutions is wrong](../../sources/papers/2603.00520.md)) An earlier study found 6.4 points too many. ([solved but not correct](../../sources/papers/doi.org-10.1145-3744916.3764576-ec9ed0.md))
 - Tests of database questions have mistakes in more than half of their tasks. Correcting them moved agents by up to nine places. ([wrong answers in SQL tests](../../sources/papers/2601.08778.md))
 - Public rankings of coding agents do not hold the runs needed to tell whether a harness suits your model. ([can rankings compare harnesses?](../../sources/papers/2612.00693.md))
 - Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
@@ -51,6 +53,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - For a rough score a sample can do. One method needed 61 of 500 tasks on average to land within about four points. ([fewer runs](../../sources/papers/2612.40453.md))
 - More different projects help more than more tasks from the same project. ([real progress](../../sources/papers/2612.36344.md))
 - The same agent scored up to 7.7 points apart in three runs on the same questions. A change tested once can look better and be worse. ([lucky runs](../../sources/papers/2612.32088.md))
+- A study with 60,000 runs agrees: 2.2 to 6.0 points from run to run, also without any chance settings. ([noise in agent scores](../../sources/papers/2602.07150.md))
 - More thinking lowered accuracy in most of 21,730 runs with nine models. ([Holistic Agent Leaderboard](../../sources/papers/2510.11977.md))
 - To find the cause of a failure, look for the first wrong step. ([where agents fail](../../sources/papers/2509.25370.md)) In teams of agents, strong models named the guilty step in under 10% of cases. ([who caused the failure?](../../sources/papers/2509.03312.md))
 - The best coding agent was ready to merge at least once on 20 of 50 tasks, and in all three runs on 6. ([ready to merge](../../sources/papers/2612.02506.md))
@@ -69,6 +72,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Repairing code: SWE-bench has 2,294 real problems from twelve Python projects. The best model solved 1.96% in 2023. ([SWE-bench](../../sources/papers/2310.06770.md))
 - Repairing code in other languages: SWE-bench Multilingual has 300 problems in nine languages, and Multi-SWE-bench 1,632 in seven. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md), [repairs in eight languages](../../sources/papers/2504.02605.md))
 - Large changes to code: 48 tasks from release notes. GPT-5.4 finished 25%. ([SWE-EVO](../../sources/papers/2512.18470.md))
+- Building whole features: a model that solves 74.4% of the usual repairs finished 11.0%. ([FeatureBench](../../sources/papers/2602.10975.md))
 - New programming tasks that no model can remember: 113, with checks that accept any working solution. ([DeepSWE](../../sources/papers/2607.07946.md))
 - Work in a command line: 89 hard tasks. The best agents of early 2026 solved less than 65%. ([Terminal-Bench](../../sources/papers/2601.11868.md))
 - Running computer systems: agents of early 2025 repaired 13.8% of failures. ([ITBench](../../sources/papers/2502.05352.md))
@@ -79,11 +83,13 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - General questions with tools: people got 92% and GPT-4 with tools 15% in 2023. ([GAIA](../../sources/papers/2311.12983.md))
 - Websites: the best agent finished 14.41% and people 78.24% in 2023. ([WebArena](../../sources/papers/2307.13854.md))
 - Desktop computers: the best model finished 12.24% and people over 72.36% in 2024. ([OSWorld](../../sources/papers/2404.07972.md))
+- Long work on a computer: the best model of mid 2026 finished 20.6% of tasks that take a person about 1.6 hours. ([OSWorld 2.0](../../sources/papers/2606.29537.md))
 - Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
 - Usable office work at the end of 2026: the best of ten systems scored 58.2 of 100 on 120 tasks. ([office work test](../../sources/papers/2611.41685.md))
 - Finance work: with a short request the best eight models averaged 49.8 of 100, and 27.6 when serious mistakes counted as a stop. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - Repeating AI research: 23.9% of 423 runs met the rules. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
 - Research in machine learning: agents beat experts in 2 hours, and experts beat agents in 32 hours. ([RE-Bench](../../sources/papers/2411.15114.md))
+- Training a model in ten hours: the best agent reached 23.2% where the makers' versions reach 51.1%, and some agents cheated. ([agents that train models](../../sources/papers/2603.08640.md))
 - Tools over MCP: 250 tools on 28 live servers, with vague requests. ([MCP-Bench](../../sources/papers/2508.20453.md))
 - Cloud and running systems: the best passed 61% of attempts on a copy of AWS, and 31% where the system kept running and the ticket was incomplete. ([agents on cloud tasks](../../sources/papers/2612.35297.md), [work on running systems](../../sources/papers/2612.37838.md))
 - Defence against planted instructions: 97 tasks with 629 attacks. ([AgentDojo](../../sources/papers/2406.13352.md))
@@ -193,3 +199,10 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [CRMArena-Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions](../../sources/papers/2505.18878.md), grade A
 - [RE-Bench: Evaluating frontier AI R&amp;D capabilities of language model agents against human experts](../../sources/papers/2411.15114.md), grade A
 - [MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers](../../sources/papers/2508.20453.md), grade A
+- [On Randomness in Agentic Evals](../../sources/papers/2602.07150.md), grade B
+- [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](../../sources/papers/doi.org-10.1145-3786583.3786882-affaf6.md), grade A
+- [SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark](../../sources/papers/2603.00520.md), grade A
+- [Are “Solved Issues” in SWE-bench Really Solved Correctly? An Empirical Study](../../sources/papers/doi.org-10.1145-3744916.3764576-ec9ed0.md), grade A
+- [FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](../../sources/papers/2602.10975.md), grade A
+- [OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](../../sources/papers/2606.29537.md), grade B
+- [PostTrainBench: Can LLM Agents Automate LLM Post-Training?](../../sources/papers/2603.08640.md), grade A

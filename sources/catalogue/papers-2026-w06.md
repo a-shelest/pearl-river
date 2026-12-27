@@ -10,6 +10,7 @@
 | arxiv:2602.04935 | ASA: Backbone-Training-Free Representation Engineering for Tool-Calling Agents | 2026-02-04 | https://arxiv.org/abs/2602.04935 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2602.05066 | Agent-as-a-Proxy: Indirect Prompt Injection Attacks Against Trusted Monitors | 2026-02-04 | https://arxiv.org/abs/2602.05066 | safety-and-security, operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2602.06547 | "Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild | 2026-02-06 | https://arxiv.org/abs/2602.06547 | safety-and-security, tools-and-protocols | high | noted |
+| arxiv:2602.07150 | On Randomness in Agentic Evals | 2026-02-06 | https://arxiv.org/abs/2602.07150 | evaluation | high | noted |
 | arxiv:2603.29875 | UnWeaving the knots of GraphRAG -- turns out VectorRAG is almost enough | 2026-02-06 | https://arxiv.org/abs/2603.29875 | retrieval-and-rag, knowledge-graphs | high | noted |
 | arxiv:2602.07359 | W&D:Scaling Parallel Tool Calling for Efficient Deep Research Agents | 2026-02-07 | https://arxiv.org/abs/2602.07359 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2602.10133 | AgentTrace: A Structured Logging Framework for Agent System Observability | 2026-02-07 | https://arxiv.org/abs/2602.10133 | operations-and-cost, frameworks-and-platforms | medium | catalogued |

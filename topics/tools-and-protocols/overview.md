@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 46
+independent_sources: 48
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -76,6 +76,8 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
 - Agents that see old screens click where a button used to be. Send only the current screen for the click. ([clicking on the past](../../sources/papers/2612.33907.md))
 - Typed commands beat the screen where they exist. On phones the best agent reached 55.7% with both. ([commands on the phone](../../sources/papers/2612.37049.md))
+- On desktop computers tools helped a weaker model from 8.3 to 20.4% and a stronger one from 40.1 to 43.3%. ([tools beside the screen](../../sources/papers/2510.24563.md))
+- Trying a task several times and choosing the best run reached the level of people on one older test, at a higher cost. ([try several times and choose](../../sources/papers/2510.02250.md))
 - On a computer in use, the best agent did what the user meant in 59.9% of tasks. Stating what is open or unsaved helped far more than rules for choosing between commands and clicks. ([shell or screen](../../sources/papers/2612.04217.md))
 - Agents that act on websites do more than people need, and even the best model broke the operator's rules in about one of three difficult requests. ([too much help](../../sources/papers/2612.39754.md))
 - A safer design lets the model propose, while a program outside it decides and keeps the passwords. ([safe computer use](../../sources/papers/2612.29645.md))
@@ -166,3 +168,5 @@ Choose something else when:
 - [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](../../sources/papers/2602.12670.md), grade B
 - [SkillReducer: Optimizing LLM Agent Skills for Token Efficiency](../../sources/papers/2603.29919.md), grade B
 - [Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale](../../sources/papers/2601.10338.md), grade B
+- [OSWorld-MCP: Benchmarking MCP Tool Invocation In Computer-Use Agents](../../sources/papers/2510.24563.md), grade A
+- [Scaling Agents for Computer Use](../../sources/papers/2510.02250.md), grade A

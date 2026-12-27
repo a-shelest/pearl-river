@@ -7,6 +7,7 @@
 | arxiv:2606.09863 | From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents | 2026-06-01 | https://arxiv.org/abs/2606.09863 | evaluation, operations-and-cost | high | noted |
 | arxiv:2606.03152 | Cost-Aware Optimization for Agentic Query Execution | 2026-06-02 | https://arxiv.org/abs/2606.03152 | operations-and-cost | medium | catalogued |
 | arxiv:2606.04220 | Dead Science Walking: Publication Bias and the AI Scientist Pipeline | 2026-06-02 | https://arxiv.org/abs/2606.04220 | workflows-and-orchestration | medium | catalogued |
+| arxiv:2606.04329 | From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents | 2026-06-03 | https://arxiv.org/abs/2606.04329 | safety-and-security, memory | high | noted |
 | arxiv:2606.04425 | What If Prompt Injection Never Left? Rethinking Agent Security through Cross-Session Stored Prompt Injection | 2026-06-03 | https://arxiv.org/abs/2606.04425 | safety-and-security | medium | catalogued |
 | arxiv:2606.04602 | Parthenon Law: A Self-Evolving Legal-Agent Framework | 2026-06-03 | https://arxiv.org/abs/2606.04602 | industry-legal, evaluation, workflows-and-orchestration | high | noted |
 | arxiv:2606.04874 | Agent Planning Benchmark: A Diagnostic Framework for Planning Capabilities in LLM Agents | 2026-06-03 | https://arxiv.org/abs/2606.04874 | evaluation, reasoning-and-planning, frameworks-and-platforms | medium | catalogued |

@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 44
+independent_sources: 46
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -30,6 +30,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Studies disagree about speed because tasks, age of the code and experience differ. ([faster and less reliable](../../sources/papers/2605.01160.md))
 - Engineers now direct agents and answer for code they did not write, often without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
 - The best known trial is out of date. In early 2025 experienced open-source developers were 19% slower with AI. In the repeat from August 2025, ten of them were 18% faster and 47 new ones 4% faster, but both ranges include no effect. METR thinks the real gain is higher, because developers held back the tasks where AI helps most. ([METR update](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md))
+- The largest trials found a gain, for code completion and not for agents: 4,867 developers in three companies finished about 26% more tasks, with a wide margin of error. ([4,867 developers with code completion](../../sources/papers/doi.org-10.1287-mnsc.2025.00535-4ffaab.md))
 - In that trial people still believed that they had been 20% faster. The feeling of speed is not evidence. ([slower with AI in 2025](../../sources/papers/2507.09089.md))
 - In public projects the extra speed can fade while the loss of quality stays: warnings rose by about 18% and complexity by about 39%. ([impact of coding agents](../../sources/papers/2601.13597.md))
 - A comparison of similar projects agrees. Those that began with Cursor added three to five times as many lines in the first month, and after two months the gain was gone. Warnings rose by about 30% and complexity by about 41% and stayed. ([Cursor and speed over time](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md))
@@ -50,6 +51,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Bad changes that solve a real issue get through: 16 review setups blocked 25.0% of them on average. ([reviewers that miss planted holes](../../sources/papers/2612.05271.md))
 - Reviewers judge a change by its scope, its reason, its testing and an owner after the merge, not by whether an agent wrote it. ([what reviewers want from agent changes](../../sources/papers/2610.11179.md))
 - Developers acted on 33 to 52% of 22,000 comments by review agents. ([comments that lead to action](../../sources/papers/2612.24188.md))
+- At a Swedish company developers liked a first review by AI best, above all for large or unknown changes. ([review help at WirelessCar](../../sources/papers/doi.org-10.1109-esem64174.2025.00013-44fec3.md))
 - In public projects 45% of changes that only an agent reviewed were merged, against 68% of those that only people reviewed. ([review by agents only](../../sources/papers/2604.03196.md))
 - Showing the reviewing agent a short summary of how the change was made raises what it finds by 4 to 7 points. ([reviewing with the agent's steps](../../sources/papers/2611.31316.md))
 - A review agent that knows the project was right in 96% of its reports at Ericsson, as judged by its own developers. ([review at Ericsson](../../sources/papers/2609.15877.md))
@@ -193,3 +195,5 @@ Only the abstracts of these papers were read.
 - [ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases](../../sources/papers/2510.20270.md), grade A
 - [On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents](../../sources/papers/2601.20404.md), grade B
 - [Agentic Much? Adoption of Coding Agents on GitHub](../../sources/papers/doi.org-10.1145-3822180-5e1aac.md), grade A
+- [The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers](../../sources/papers/doi.org-10.1287-mnsc.2025.00535-4ffaab.md), grade A
+- [Rethinking Code Review Workflows with LLM Assistance: An Empirical Study](../../sources/papers/doi.org-10.1109-esem64174.2025.00013-44fec3.md), grade A

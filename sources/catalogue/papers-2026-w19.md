@@ -14,6 +14,7 @@
 | arxiv:2605.06285 | LatentRAG: Latent Reasoning and Retrieval for Efficient Agentic RAG | 2026-05-07 | https://arxiv.org/abs/2605.06285 | retrieval-and-rag, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.06464 | To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study | 2026-05-07 | https://arxiv.org/abs/2605.06464 | agentic-software-development, practice | high | noted |
 | arxiv:2605.06527 | STALE: Can LLM Agents Know When Their Memories Are No Longer Valid? | 2026-05-07 | https://arxiv.org/abs/2605.06527 | memory, evaluation | high | noted |
+| arxiv:2605.06635 | Cited but Not Verified: Parsing and Evaluating Source Attribution in LLM Deep Research Agents | 2026-05-07 | https://arxiv.org/abs/2605.06635 | retrieval-and-rag, evaluation | high | noted |
 | arxiv:2605.06716 | From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms | 2026-05-07 | https://arxiv.org/abs/2605.06716 | memory, foundations | medium | catalogued |
 | arxiv:2605.06957 | Learning and Reusing Policy Decompositions for Hierarchical Generalized Planning with LLM Agents | 2026-05-07 | https://arxiv.org/abs/2605.06957 | reasoning-and-planning | medium | catalogued |
 | arxiv:2605.07112 | Switchcraft: AI Model Router for Agentic Tool Calling | 2026-05-08 | https://arxiv.org/abs/2605.07112 | tools-and-protocols, models-for-agents | medium | catalogued |

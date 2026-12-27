@@ -17,6 +17,7 @@
 | arxiv:2605.14892 | Beyond Individual Intelligence: Surveying Collaboration, Failure Attribution, and Self-Evolution in LLM-based Multi-Agent Systems | 2026-05-14 | https://arxiv.org/abs/2605.14892 | multi-agent-systems, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.15030 | WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections | 2026-05-14 | https://arxiv.org/abs/2605.15030 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2605.15109 | Why Neighborhoods Matter: Traversal Context and Provenance in Agentic GraphRAG | 2026-05-14 | https://arxiv.org/abs/2605.15109 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2605.15184 | Is Grep All You Need? How Agent Harnesses Reshape Agentic Search | 2026-05-14 | https://arxiv.org/abs/2605.15184 | retrieval-and-rag, memory | high | noted |
 | arxiv:2605.15238 | Trellis: Bringing Compiler-Guided Repair into Agentic Code Generation | 2026-05-14 | https://arxiv.org/abs/2605.15238 | agentic-software-development, tools-and-protocols | high | noted |
 | arxiv:2605.15710 | SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory | 2026-05-15 | https://arxiv.org/abs/2605.15710 | memory, evaluation | medium | catalogued |
 | arxiv:2605.16552 | From Prompts to Protocols: An AI Agent for Laboratory Automation | 2026-05-15 | https://arxiv.org/abs/2605.16552 | industry-scientific-research | high | noted |

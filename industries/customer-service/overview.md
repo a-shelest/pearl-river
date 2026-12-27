@@ -5,7 +5,7 @@ applies_to: "Chat support for consumers, where an agent handles simple cases and
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
+independent_sources: 10
 disagreement: "none found"
 ---
 # Customer service
@@ -25,6 +25,7 @@ Agents make support faster, and customers can like it less. In the best study re
 - At a large bank, five agents pleased customers more than their older versions did, and still less than expert people: by 1.1 points for cards and 23.6 for debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
 - Testing on simulated customers first foretold how versions did with real ones. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
 - A tool that suggests answers let 5,172 support workers solve 15% more issues an hour. New workers gained most, and the best became slightly worse. ([help for support workers](../../sources/papers/2304.11771.md))
+- Suggestions also worked for chat staff at a company that delivers meals. They helped least with repeated complaints that came from faults in the company itself. ([suggestions for chat staff](../../sources/papers/doi.org-10.1287-mnsc.2022.03920-86f272.md))
 - A second trial, at Alibaba, found the same pattern: faster answers and better ratings, most for the weakest staff, and worse results for the best. ([assistant for support staff](../../sources/papers/2603.29888.md))
 - Voice agents that interviewed 70,000 applicants for jobs led to 12% more offers and longer stays, while people made each decision. ([interviews by voice agents](../../sources/papers/2607.28222.md))
 - Sorting requests by kind and giving each kind its own design did best in a test made from the logs of an Indonesian company, with 73% success. ([customer service routes](../../sources/papers/2612.30753.md))
@@ -69,3 +70,4 @@ Agents make support faster, and customers can like it less. In the best study re
 - [Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework](../../sources/papers/2606.08867.md), grade B
 - [Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale](../../sources/papers/2609.30137.md), grade C
 - [Predefined vs. LLM-Based Responses in Conversational AI: A Study of Customer Service Dialogues in the Wild](../../sources/papers/doi.org-10.1080-10447318.2026.2774635-958865.md), grade A
+- [Engaging Customers with AI in Online Chats: Evidence from a Randomized Field Experiment](../../sources/papers/doi.org-10.1287-mnsc.2022.03920-86f272.md), grade A

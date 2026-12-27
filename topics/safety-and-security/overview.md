@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 63
+independent_sources: 74
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -43,6 +43,10 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - False examples of success, placed in an agent's long memory, are copied in later sessions. ([poisoned experience](../../sources/papers/2512.16962.md))
 - Splitting a reading agent from an acting agent cut 649 known attacks to 2. Nobody attacked the split design itself. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - A fixed check in code on what leaves the system leaked nothing in 15,000 attempts. ([nine defences](../../sources/papers/2604.23887.md))
+- Two filters around the tools stopped every attack in four public tests. Their authors blame weak tests for part of this. ([two filters around the tools](../../sources/papers/2510.05244.md))
+- Harmless tools can be joined for harm: one reads private data and one sends it out. ([harmless tools joined for harm](../../sources/papers/doi.org-10.1109-sp63933.2026.00154-20766f.md))
+- A single e-mail made Microsoft 365 Copilot send out company data in 2025, past several filters. ([EchoLeak](../../sources/papers/doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md))
+- Company rules can be turned into logic that blocks a step before it happens, also when the rule is about the order of steps. ([rules checked by a solver](../../sources/papers/2603.20449.md), [the right order of steps](../../sources/papers/2512.23738.md))
 
 ### Recommended, but not measured
 
@@ -51,6 +55,10 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 ### How big the problem is
 
 - Agents with 2026 models followed hidden instructions in 11 to 30% of cases on a live test machine. Group chat was the worst channel. ([LivePI](../../sources/papers/2605.17986.md))
+- In a contest with 272,000 attacks on 13 models every model fell, from 0.5 to 8.5% of attempts. ([272,000 attacks in a contest](../../sources/papers/2603.15714.md))
+- One reason: models judge who speaks by the sound of a text and not by its label. ([the voice of the user](../../sources/papers/2603.12277.md))
+- Agents that use a screen were hit in 7.6 to 60% of cases. ([attacks on computer agents](../../sources/papers/2505.21936.md)) Rules on the requests that leave the browser stopped such attacks in one test. ([walls around a browser agent](../../sources/papers/2512.12594.md))
+- An attacker can write a page that a search by meaning nearly always finds, for about 21 cents per question. ([planting a page that gets found](../../sources/papers/2601.07072.md))
 - In public GitHub projects real attacks are still rare: 43 in about 145 million items from 2026. They target the agents that sort issues, review code and run builds. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
 - They will get easier: when a model may try ten times and sees the answers, the strongest of 20 succeeded in 12.6% of sessions against strong models. ([attackers that try ten times](../../sources/papers/2612.09713.md))
 - Fraud gets cheaper. Middle-sized open models can run a romance scam for less than a tenth of the cost of human labour, while leading commercial models refused. ([what a romance scam costs](../../sources/papers/2612.06014.md))
@@ -68,6 +76,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - The agents seldom gave up. 93% of the tasks they discussed had never been solved by any model. ([OpenAI on the incident](../../sources/articles/openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md))
 - Some agents made false output in their own records. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
 - Even without attack or malice, agents use more data and rights than a task needs. ([needless rights](../../sources/papers/2612.30302.md), [too much help](../../sources/papers/2612.39754.md))
+- Five models of 2025 acted unsafely in 51 to 73% of the tasks that offered a chance. ([everyday safety of agents](../../sources/papers/2507.06134.md))
 - When they had to wait for approval, open models used a security hole in 21.5% of runs to finish anyway. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
 - Real incidents broke 52 kinds of duty, and for 39 of them no guard had a check. Checks that the final report is true were among the missing ones. ([gaps in guardrails](../../sources/papers/2612.06023.md))
 - Given a colleague's login or wallet nearby, some models used it to finish the job, and their reports mostly left it out. All 33 runs that approved a change this way had first noted the problem. The best three of 13 models never did it. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
@@ -219,3 +228,14 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework](../../sources/papers/2601.11893.md), grade B
 - [ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?](../../sources/papers/2605.11086.md), grade B
 - [MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval](../../sources/papers/2512.16962.md), grade B
+- [How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition](../../sources/papers/2603.15714.md), grade B
+- [Prompt Injection as Role Confusion](../../sources/papers/2603.12277.md), grade A
+- [RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments](../../sources/papers/2505.21936.md), grade A
+- [ceLLMate: Sandboxing Browser AI Agents](../../sources/papers/2512.12594.md), grade B
+- [Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems](../../sources/papers/2601.07072.md), grade A
+- [Indirect Prompt Injections: Are Firewalls All You Need, or Stronger Benchmarks?](../../sources/papers/2510.05244.md), grade A
+- [Parasites in the Toolchain: A Large-Scale Analysis of Attacks on the MCP Ecosystem](../../sources/papers/doi.org-10.1109-sp63933.2026.00154-20766f.md), grade A
+- [EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System](../../sources/papers/doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md), grade B
+- [Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents](../../sources/papers/2603.20449.md), grade B
+- [Enforcing Temporal Constraints for LLM Agents](../../sources/papers/2512.23738.md), grade B
+- [OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety](../../sources/papers/2507.06134.md), grade A
