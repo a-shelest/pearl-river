@@ -5,7 +5,7 @@ applies_to: "Finding facts in your own documents to answer questions. Memory of 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 14
+independent_sources: 17
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
 # Retrieval and RAG
@@ -25,12 +25,15 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - Search agents often guess the answer and then find pages that contain their guess. 92% of wrong numbers also came back in the first results. ([guessing before searching](../../sources/papers/2612.40000.md))
 - Links in reports by research agents mostly work, but only 39 to 77% of claims are supported by the page behind them. More searching made this worse. ([links that do not prove it](../../sources/papers/2605.06635.md))
 - Letting an agent search in several rounds lifts plain vector search a lot and narrows the gap to graphs. ([RAGSearch](../../sources/papers/2604.09666.md))
+- More searches help only up to a small number. Joining word search with search by meaning and sorting the hits again gained most. ([search with a budget](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md))
+- Give the agent three tools: word search, search by meaning, and reading a passage. That beat fixed designs in one study. ([three search tools for the agent](../../sources/papers/2602.03442.md))
 - Plain search does better on questions about one fact. Graphs do better on questions that need several steps. On one test set, each solved about one question in eight that the other missed. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - One study finds plain vector search better than the standard graph method and close to the best ones, at a fraction of the cost. ([UnWeaver](../../sources/papers/2603.29875.md))
 - Splitting text by meaning did not beat splitting it by size on long academic texts. ([chunking](../../sources/papers/2607.01852.md))
 - For finding files in code, plain word search matches search by meaning once a model adds likely names to the question. ([searching code by word or meaning](../../sources/papers/2611.20455.md))
 - Models of 2023 used facts at the start or end of a long text best and missed those in the middle. Send few passages, with the best ones first. ([lost in the middle](../../sources/papers/2307.03172.md))
 - A model trained to look things up only when needed was better at facts than one that always looks up. ([Self-RAG](../../sources/papers/2310.11511.md))
+- Rewarding each good search step, and not only the answer, made search agents better on new subjects. ([training the search and not the answer](../../sources/papers/doi.org-10.1038-s41467-026-78807-z-8505bb.md))
 - Checking rights only by instruction or filter leaks secret documents. The search must see only what everyone in the conversation may see. ([rights in shared search](../../sources/papers/2509.14608.md))
 - Names of things stored beside each text, in an ordinary database, helped most on questions with several steps. ([graph at question time](../../sources/papers/2606.15971.md))
 - The same holds for memory of conversations: search over the raw text is a strong default. See [memory](../memory/overview.md). ([memory comparison](../../sources/papers/2608.15008.md))
@@ -90,3 +93,6 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](../../sources/papers/2310.11511.md), grade B
 - [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](../../sources/papers/2611.20455.md), grade B
 - [Cited but Not Verified: Parsing and Evaluating Source Attribution in LLM Deep Research Agents](../../sources/papers/2605.06635.md), grade B
+- [Quantifying the Accuracy and Cost Impact of Design Decisions in Budget-Constrained Agentic LLM Search](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md), grade A
+- [A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces](../../sources/papers/2602.03442.md), grade B
+- [Supervising the search process produces reliable and generalizable information-seeking agents](../../sources/papers/doi.org-10.1038-s41467-026-78807-z-8505bb.md), grade A

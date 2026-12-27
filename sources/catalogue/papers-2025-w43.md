@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2510.17149 | ProtocolBench: Which LLM MultiAgent Protocol to Choose? | 2025-10-20 | https://arxiv.org/abs/2510.17149 | tools-and-protocols, multi-agent-systems | high | noted |
 | arxiv:2510.18355 | KrishokBondhu: A Retrieval-Augmented Voice-Based Agricultural Advisory Call Center for Bengali Farmers | 2025-10-21 | https://arxiv.org/abs/2510.18355 | industry-agriculture, retrieval-and-rag | high | noted |
 | arxiv:2510.18585 | CLASP: Cost-Optimized LLM-based Agentic System for Phishing Detection | 2025-10-21 | https://arxiv.org/abs/2510.18585 | operations-and-cost | medium | catalogued |
 | arxiv:2510.20270 | ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases | 2025-10-23 | https://arxiv.org/abs/2510.20270 | evaluation, agentic-software-development, safety-and-security | high | noted |

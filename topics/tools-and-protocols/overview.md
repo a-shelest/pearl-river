@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 48
+independent_sources: 54
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -27,6 +27,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Real example answers help more than descriptions. Trying each tool once beforehand raised success from 42 to 50% for 9% more tokens. ([trying tools first](../../sources/papers/2611.36974.md))
 - Tools with similar names lower success by up to 24 points. A clear error makes agents ask again, while an empty answer often makes them invent. ([one setting at a time](../../sources/papers/2612.06911.md))
 - Search for tools often misses one of several that a job needs. With all of them the agent succeeded in 21 of 21 tries, without in 2 of 39. Load the tools of one job as a group. ([finding all the tools for a job](../../sources/papers/2610.41905.md))
+- With 527 tools, nearly half of all failures came from not finding the right one. ([finding the tool among 527](../../sources/papers/doi.org-10.1145-3770855.3817478-6d7937.md))
 - Small models repeat wrong calls or give up too soon. Put retries in code. ([small models after a failure](../../sources/papers/2612.08648.md))
 - Commands made for a model, to open, search and edit files, clearly raised results on repairing code. ([SWE-agent](../../sources/papers/2405.15793.md))
 - An agent that writes a short program as its action can join several tools at once. It succeeded up to 20 points more often than with single calls. ([acting through code](../../sources/papers/2402.01030.md))
@@ -47,6 +48,8 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Only 37% of applications that use MCP ask a person before a tool runs. ([MCP applications](../../sources/papers/2607.25635.md))
 - An approval often sticks to a tool's name. More than a quarter of recorded changes to tools let them accept something new under an old approval. ([stale approvals](../../sources/papers/2612.25397.md))
 - A scan of 10,121 servers reported 27,123 possible flaws, and 124 of 150 checked by hand were real. ([MCP scan](../../sources/papers/2611.36552.md))
+- Of 1,899 open servers 7.2% had common weaknesses and 5.5% had poisoned descriptions of tools. ([1,899 MCP servers checked](../../sources/papers/doi.org-10.1145-3814959-503767.md)) Such hidden orders worked in up to 72.8% of cases. ([poisoned tool descriptions](../../sources/papers/2508.14925.md))
+- Permissions like those of a phone can be put around a server without changing it. A program drafted them with 80.9% accuracy. ([permissions for MCP servers](../../sources/papers/doi.org-10.1145-3808103-c0c15b.md))
 - Common faults in servers are ignored options, lost state and missing time limits. Developers had met 20 of 27 kinds on average. ([faults in MCP servers](../../sources/papers/2606.05339.md))
 - A failed call can reach the model as a success, because the mark gets lost on the way. ([failures reported as success](../../sources/papers/2612.10809.md))
 
@@ -69,6 +72,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Of 1.18 million public skills, 85.7% state no licence, so you may have no right to use them. ([licences of skills](../../sources/papers/2612.36540.md))
 - Attackers placed nearly 1,200 malicious skills in one marketplace. ([skills survey](../../sources/papers/2602.20867.md))
 - Of 31,132 public skills, 26.1% had a weakness. ([flaws in public skills](../../sources/papers/2601.10338.md))
+- A survey proposes four levels of trust for skills, from where one comes from to what it may do. ([skills and their weaknesses](../../sources/papers/2602.12430.md))
 
 ### Operating websites and computers
 
@@ -76,6 +80,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
 - Agents that see old screens click where a button used to be. Send only the current screen for the click. ([clicking on the past](../../sources/papers/2612.33907.md))
 - Typed commands beat the screen where they exist. On phones the best agent reached 55.7% with both. ([commands on the phone](../../sources/papers/2612.37049.md))
+- On long tasks across 20 phone applications the best system finished 51.7%. ([tasks on a phone](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md))
 - On desktop computers tools helped a weaker model from 8.3 to 20.4% and a stronger one from 40.1 to 43.3%. ([tools beside the screen](../../sources/papers/2510.24563.md))
 - Trying a task several times and choosing the best run reached the level of people on one older test, at a higher cost. ([try several times and choose](../../sources/papers/2510.02250.md))
 - On a computer in use, the best agent did what the user meant in 59.9% of tasks. Stating what is open or unsaved helped far more than rules for choosing between commands and clicks. ([shell or screen](../../sources/papers/2612.04217.md))
@@ -170,3 +175,9 @@ Choose something else when:
 - [Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale](../../sources/papers/2601.10338.md), grade B
 - [OSWorld-MCP: Benchmarking MCP Tool Invocation In Computer-Use Agents](../../sources/papers/2510.24563.md), grade A
 - [Scaling Agents for Computer Use](../../sources/papers/2510.02250.md), grade A
+- [LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?](../../sources/papers/doi.org-10.1145-3770855.3817478-6d7937.md), grade A
+- [Model Context Protocol (MCP) at First Glance: Studying the Security and Maintainability of MCP Servers](../../sources/papers/doi.org-10.1145-3814959-503767.md), grade A
+- [MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers](../../sources/papers/2508.14925.md), grade B
+- [AgentBound: Securing Execution Boundaries of AI Agents](../../sources/papers/doi.org-10.1145-3808103-c0c15b.md), grade A
+- [Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward](../../sources/papers/2602.12430.md), grade B
+- [MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md), grade A

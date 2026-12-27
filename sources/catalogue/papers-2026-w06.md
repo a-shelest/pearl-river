@@ -5,6 +5,7 @@
 | arxiv:2602.02053 | WildGraphBench: Benchmarking GraphRAG with Wild-Source Corpora | 2026-02-02 | https://arxiv.org/abs/2602.02053 | retrieval-and-rag, knowledge-graphs, evaluation | medium | catalogued |
 | arxiv:2602.03117 | AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments? | 2026-02-03 | https://arxiv.org/abs/2602.03117 | safety-and-security, evaluation | high | noted |
 | arxiv:2602.03146 | General Agents Contain World Models, even under Partial Observability and Stochasticity | 2026-02-03 | https://arxiv.org/abs/2602.03146 | operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2602.03442 | A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces | 2026-02-03 | https://arxiv.org/abs/2602.03442 | retrieval-and-rag | high | noted |
 | arxiv:2602.03792 | WebSentinel: Detecting and Localizing Prompt Injection Attacks for Web Agents | 2026-02-03 | https://arxiv.org/abs/2602.03792 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2602.04071 | Agentic AI-Empowered Dynamic Survey Framework | 2026-02-03 | https://arxiv.org/abs/2602.04071 | foundations, frameworks-and-platforms | medium | catalogued |
 | arxiv:2602.04935 | ASA: Backbone-Training-Free Representation Engineering for Tool-Calling Agents | 2026-02-04 | https://arxiv.org/abs/2602.04935 | tools-and-protocols, models-for-agents | medium | catalogued |

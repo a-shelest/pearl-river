@@ -23,6 +23,7 @@
 | arxiv:2610.37459 | M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents | 2026-10-27 | https://arxiv.org/abs/2610.37459 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2610.38361 | Manifest-Assisted Retrieval in Artificial Intelligence Search: Evidence Gaps and a Security Evaluation | 2026-10-28 | https://arxiv.org/abs/2610.38361 | practice, tools-and-protocols | high | noted |
 | arxiv:2610.38521 | Security Impact of Coding Agent's Memory Files | 2026-10-28 | https://arxiv.org/abs/2610.38521 | safety-and-security, memory, agentic-software-development | high | noted |
+| web:doi.org/10.1038/s41467-026-78807-z | Supervising the search process produces reliable and generalizable information-seeking agents | 2026-10-28 | https://doi.org/10.1038/s41467-026-78807-z | retrieval-and-rag | high | noted |
 | arxiv:2610.39733 | Bank-World: A Benchmark for Evaluating Agents on Banking Workflows | 2026-10-29 | https://arxiv.org/abs/2610.39733 | industry-finance, evaluation | high | noted |
 | arxiv:2610.40256 | When Requirements Interact: Scaling Long-Horizon Coding via Interdependent Specifications | 2026-10-29 | https://arxiv.org/abs/2610.40256 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.29465 | VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control | 2026-10-29 | https://arxiv.org/abs/2612.29465 | evaluation, operations-and-cost | high | noted |

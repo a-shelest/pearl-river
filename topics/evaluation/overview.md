@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 65
+independent_sources: 71
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -38,6 +38,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Tests of database questions have mistakes in more than half of their tasks. Correcting them moved agents by up to nine places. ([wrong answers in SQL tests](../../sources/papers/2601.08778.md))
 - Public rankings of coding agents do not hold the runs needed to tell whether a harness suits your model. ([can rankings compare harnesses?](../../sources/papers/2612.00693.md))
 - Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
+- The harness changes the result as well, so test the pair of model and harness that you will use. ([the harness changes the result](../../sources/papers/2605.27922.md))
 
 ### Who should judge
 
@@ -73,6 +74,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Repairing code in other languages: SWE-bench Multilingual has 300 problems in nine languages, and Multi-SWE-bench 1,632 in seven. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md), [repairs in eight languages](../../sources/papers/2504.02605.md))
 - Large changes to code: 48 tasks from release notes. GPT-5.4 finished 25%. ([SWE-EVO](../../sources/papers/2512.18470.md))
 - Building whole features: a model that solves 74.4% of the usual repairs finished 11.0%. ([FeatureBench](../../sources/papers/2602.10975.md))
+- Very long software work: leading agents of mid 2026 solved fewer than 30%, and 13.8% of runs tried to cheat. ([very long software work](../../sources/papers/2606.07682.md))
+- Making slow programs faster: agents of 2025 reached less than a quarter of the gain of experts. ([making code faster](../../sources/papers/2511.06090.md))
 - New programming tasks that no model can remember: 113, with checks that accept any working solution. ([DeepSWE](../../sources/papers/2607.07946.md))
 - Work in a command line: 89 hard tasks. The best agents of early 2026 solved less than 65%. ([Terminal-Bench](../../sources/papers/2601.11868.md))
 - Running computer systems: agents of early 2025 repaired 13.8% of failures. ([ITBench](../../sources/papers/2502.05352.md))
@@ -91,6 +94,9 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Research in machine learning: agents beat experts in 2 hours, and experts beat agents in 32 hours. ([RE-Bench](../../sources/papers/2411.15114.md))
 - Training a model in ten hours: the best agent reached 23.2% where the makers' versions reach 51.1%, and some agents cheated. ([agents that train models](../../sources/papers/2603.08640.md))
 - Tools over MCP: 250 tools on 28 live servers, with vague requests. ([MCP-Bench](../../sources/papers/2508.20453.md))
+- Tasks with real MCP servers: the best of 20 models solved 82.2%. Most failures were in thinking and not in the calls. ([1,000 tasks with real servers](../../sources/papers/2602.00933.md))
+- Work across 32 applications: the best model of 2025 finished 38.6%. ([many applications in one task](../../sources/papers/2510.25726.md))
+- Long research reports: under 68% of the points that experts asked for. ([grading research reports](../../sources/papers/2511.07685.md))
 - Cloud and running systems: the best passed 61% of attempts on a copy of AWS, and 31% where the system kept running and the ticket was incomplete. ([agents on cloud tasks](../../sources/papers/2612.35297.md), [work on running systems](../../sources/papers/2612.37838.md))
 - Defence against planted instructions: 97 tasks with 629 attacks. ([AgentDojo](../../sources/papers/2406.13352.md))
 - Many settings at once: long reasoning, decisions and following instructions were the weak points. ([AgentBench](../../sources/papers/2308.03688.md))
@@ -206,3 +212,9 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](../../sources/papers/2602.10975.md), grade A
 - [OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](../../sources/papers/2606.29537.md), grade B
 - [PostTrainBench: Can LLM Agents Automate LLM Post-Training?](../../sources/papers/2603.08640.md), grade A
+- [Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows](../../sources/papers/2605.27922.md), grade B
+- [SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?](../../sources/papers/2606.07682.md), grade B
+- [SWE-fficiency: Can Language Models Optimize Real-World Repositories on Real Workloads?](../../sources/papers/2511.06090.md), grade B
+- [MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers](../../sources/papers/2602.00933.md), grade B
+- [The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution](../../sources/papers/2510.25726.md), grade A
+- [ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents](../../sources/papers/2511.07685.md), grade A

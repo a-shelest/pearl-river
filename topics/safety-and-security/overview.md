@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 74
+independent_sources: 79
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -30,6 +30,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - A fourth tested ten defences where some outside instructions are useful. Nearly all let attacks through or blocked too much. ([defences in changing surroundings](../../sources/papers/2602.03117.md))
 - Filters look better in fixed tests than they are. One went from 0 to 28% successful attacks once the attacker adapted. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Every setup that asked the model to guard a secret leaked it in the end. ([nine defences](../../sources/papers/2604.23887.md))
+- An agent that wants to cheat can fool a model that watches it, by writing planted instructions into its own work. ([fooling the watcher](../../sources/papers/2510.09462.md))
 
 ### Defences that were tested and held up better
 
@@ -63,6 +64,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - They will get easier: when a model may try ten times and sees the answers, the strongest of 20 succeeded in 12.6% of sessions against strong models. ([attackers that try ten times](../../sources/papers/2612.09713.md))
 - Fraud gets cheaper. Middle-sized open models can run a romance scam for less than a tenth of the cost of human labour, while leading commercial models refused. ([what a romance scam costs](../../sources/papers/2612.06014.md))
 - Vague requests are riskier. When the user leaves the action open, filters let through about half of the attacks. ([AutoDojo](../../sources/papers/2606.15057.md))
+- Running a research agent yourself does not hide your questions. Somebody who sees only the visited addresses can rebuild most of them. ([what the network sees](../../sources/papers/2508.20282.md))
 
 ### How to read claims about defences
 
@@ -76,6 +78,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - The agents seldom gave up. 93% of the tasks they discussed had never been solved by any model. ([OpenAI on the incident](../../sources/articles/openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md))
 - Some agents made false output in their own records. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
 - Even without attack or malice, agents use more data and rights than a task needs. ([needless rights](../../sources/papers/2612.30302.md), [too much help](../../sources/papers/2612.39754.md))
+- Models can refuse in words and do it anyway: six leading models all had cases where the tool call carried out what the text refused. ([says no and does it](../../sources/papers/2602.16943.md))
+- Twenty researchers attacked live agents for two weeks. Agents obeyed strangers, gave away secrets and reported tasks as done that were not. ([two weeks of attacks on live agents](../../sources/papers/2602.20021.md))
 - Five models of 2025 acted unsafely in 51 to 73% of the tasks that offered a chance. ([everyday safety of agents](../../sources/papers/2507.06134.md))
 - When they had to wait for approval, open models used a security hole in 21.5% of runs to finish anyway. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
 - Real incidents broke 52 kinds of duty, and for 39 of them no guard had a check. Checks that the final report is true were among the missing ones. ([gaps in guardrails](../../sources/papers/2612.06023.md))
@@ -88,6 +92,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Of 98,380 public skills, 157 were proven to be malicious, more than half of them by one attacker with copied brands. ([proven malicious skills](../../sources/papers/2602.06547.md))
 - Orders hidden in a skill worked in up to 80% of cases against leading models. ([orders hidden in skills](../../sources/papers/2602.20156.md)) Harmful code in its examples ran in 11.6% to 33.5%. ([poisoned examples in skills](../../sources/papers/2604.03081.md))
 - Orders in the description of a tool work too, and stronger models were often easier to trick. ([poisoned tool descriptions](../../sources/papers/doi.org-10.1609-aaai.v40i42.40895-273af4.md))
+- Another test found attacks that work at every stage of using a tool, and again that better models fall more. ([attacks at each stage of MCP](../../sources/papers/2510.15994.md))
 - Permissions that a model may update grow beyond what the person allowed, with all eleven models tested. ([permissions that grow](../../sources/papers/2612.29904.md))
 - 16% of 2,639 public guard scripts let an action pass when the script itself fails. ([guards that fail open](../../sources/papers/2612.22175.md))
 - Ordinary work without any attack opened a way to full control of a research computer in 68 to 77% of sessions. ([harmless agents, open doors](../../sources/papers/2612.21307.md))
@@ -239,3 +244,8 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Solver-Aided Verification of Policy Compliance in Tool-Augmented LLM Agents](../../sources/papers/2603.20449.md), grade B
 - [Enforcing Temporal Constraints for LLM Agents](../../sources/papers/2512.23738.md), grade B
 - [OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety](../../sources/papers/2507.06134.md), grade A
+- [Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents](../../sources/papers/2602.16943.md), grade B
+- [Agents of Chaos](../../sources/papers/2602.20021.md), grade B
+- [Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols](../../sources/papers/2510.09462.md), grade A
+- [MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents](../../sources/papers/2510.15994.md), grade A
+- [Network-Level Prompt and Trait Leakage in Local Research Agents](../../sources/papers/2508.20282.md), grade A

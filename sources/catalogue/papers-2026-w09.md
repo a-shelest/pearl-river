@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2602.19439 | OptiRepair: Closed-Loop Diagnosis and Repair of Supply Chain Optimization Models with LLM Agents | 2026-02-23 | https://arxiv.org/abs/2602.19439 | industry-logistics, reasoning-and-planning, models-for-agents | high | noted |
+| arxiv:2602.20021 | Agents of Chaos | 2026-02-23 | https://arxiv.org/abs/2602.20021 | safety-and-security, human-oversight | high | noted |
 | arxiv:2602.20156 | Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks | 2026-02-23 | https://arxiv.org/abs/2602.20156 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2603.00123 | CT-Flow: Orchestrating CT Interpretation Workflow with Model Context Protocol Servers | 2026-02-23 | https://arxiv.org/abs/2603.00123 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |
 | arxiv:2602.20867 | SoK: Agentic Skills, Beyond Tool Use in LLM Agents | 2026-02-24 | https://arxiv.org/abs/2602.20867 | tools-and-protocols, safety-and-security | high | noted |

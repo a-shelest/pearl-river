@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 27
+independent_sources: 28
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -23,6 +23,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Taking the history before a specialist.** In a randomised trial with 2,069 patients, a chatbot shortened the talk with the physician by 28.7%, and both sides rated the visit better. It needed no staff beside it. ([chatbot before the specialist](../../sources/papers/doi.org-10.1038-s41591-025-04176-7-4c8f5b.md))
 - **Preparing the whole stay.** In a randomised use with 8,240 patients on a bone ward, patients for each bed rose from 11.90 to 13.06 in eight months. Physicians decided everything. The makers ran it. ([agent on a bone ward in Shanghai](../../sources/papers/2607.12527.md))
 - **Harm from advice.** Blindly following advice from 24 systems could do severe harm in up to 24.6% of written cases, mostly through something left out. Physicians with AI did better than without, but dropped good advice. ([harm from medical advice](../../sources/papers/2512.01241.md))
+- **People in a crisis.** Five models were mostly reliable when somebody spoke openly of a crisis, but gave some harmful answers, above all on self-harm. An assistant for the public needs a fixed way to human help. ([people in a crisis](../../sources/papers/doi.org-10.2196-88435-ce6e22.md))
 - **Tampering.** Text planted between patient and chatbot changed the advice in 94.4% of 108 simulated dialogues. ([tricking medical chatbots](../../sources/papers/doi.org-10.1001-jamanetworkopen.2025.49963-7e4f3f.md))
 - **Taking a history before a visit.** Google's AMIE talked with 100 patients in Boston. No conversation had to be stopped. The right diagnosis was in its list in 90% of cases, but clinicians made more practical plans. There was no comparison group. ([AMIE](../../sources/papers/2603.08448.md))
 - **Preparing for a visit.** In a randomised study of 802 adults by Google, 73.8% felt prepared with a guided agent and 57.0% with a plain chatbot on the same model. ([visit preparation](../../sources/papers/2610.41437.md))
@@ -110,3 +111,4 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [The role of agentic artificial intelligence in healthcare: a scoping review](../../sources/papers/doi.org-10.1038-s41746-026-02517-5-e2dd93.md), grade A
 - [Vulnerability of Large Language Models to Prompt Injection When Providing Medical Advice](../../sources/papers/doi.org-10.1001-jamanetworkopen.2025.49963-7e4f3f.md), grade A
 - [Artificial intelligence agents in healthcare research: A scoping review](../../sources/papers/doi.org-10.1371-journal.pone.0342182-4a8364.md), grade A
+- [Between Help and Harm: An Evaluation Study of Mental Health Crisis Handling by Large Language Models](../../sources/papers/doi.org-10.2196-88435-ce6e22.md), grade A

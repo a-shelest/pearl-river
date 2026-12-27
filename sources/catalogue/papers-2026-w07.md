@@ -12,4 +12,5 @@
 | arxiv:2602.11583 | The Five Ws of Multi-Agent Communication: Who Talks to Whom, When, What, and Why -- A Survey from MARL to Emergent Language and LLMs | 2026-02-12 | https://arxiv.org/abs/2602.11583 | multi-agent-systems, foundations | low | catalogued |
 | arxiv:2602.11988 | Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents? | 2026-02-12 | https://arxiv.org/abs/2602.11988 | agentic-software-development, evaluation | high | noted |
 | arxiv:2602.12144 | On the Adoption of AI Coding Agents in Open-source Android and iOS Development | 2026-02-12 | https://arxiv.org/abs/2602.12144 | agentic-software-development, practice | high | noted |
+| arxiv:2602.12430 | Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward | 2026-02-12 | https://arxiv.org/abs/2602.12430 | tools-and-protocols, safety-and-security | high | noted |
 | arxiv:2602.12670 | SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks | 2026-02-13 | https://arxiv.org/abs/2602.12670 | tools-and-protocols, evaluation | high | noted |

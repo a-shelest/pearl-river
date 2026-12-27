@@ -5,7 +5,7 @@ applies_to: "Tutors built on language models, for school and university students
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 11
 disagreement: "Careful tutors helped in some trials, and access to a tutor lowered grades in one. The design and the way of use seem to explain the difference"
 ---
 # Education
@@ -28,10 +28,12 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 - In a trial with 2,379 American students, sections with a tutor got lower grades. Only 14.6% of the students ever used it, so the reason is not clear. ([tutor inside university courses](../../sources/papers/docs.iza.org-dp18989.pdf-de13a5.md))
 - In 18 American schools a tutor inside daily exercises raised results in mathematics a little over two years, about as much as the same exercises without AI. Students seldom wrote to it after a mistake. ([two years with an AI tutor](../../sources/papers/doi.org-10.3386-w35620-7edc2f.md))
 - Gains from AI lasted a week for students who let it explain, and faded for those who let it write. ([essays with and without AI](../../sources/papers/2607.08849.md))
+- Open and tested designs exist, but nobody has shown their effect on learning: a tutor that remembers the learner, and a classroom of agents that more than 500 students at Tsinghua University used. ([tutor that remembers the learner](../../sources/papers/2604.26962.md), [classroom of agents](../../sources/papers/doi.org-10.1007-s11390-025-6000-0-3773f7.md))
 
 ### Safety of the answers
 
 - Human tutors passed 94.7% of 94,385 messages by the model unchanged. Fewer than 3 in 1,000 had a mistake in mathematics. A year before it was 76.4%. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md), [first British tutoring trial](../../sources/papers/2512.23633.md))
+- A program that plays a student and wants the solution got tutors to give it away. Simple defences lowered this. ([students who want the answer](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1412-2b823a.md))
 
 ### When agents do the students' work
 
@@ -81,3 +83,6 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 - [Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code](../../sources/papers/2611.21501.md), grade B
 - [One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment](../../sources/papers/doi.org-10.3386-w35620-7edc2f.md), grade B
 - [Specialists or Generalists? Multi-Agent and Single-Agent LLMs for Essay Grading](../../sources/papers/2601.22386.md), grade B
+- [Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1412-2b823a.md), grade A
+- [DeepTutor: Towards Agentic Personalized Tutoring](../../sources/papers/2604.26962.md), grade B
+- [From MOOC to MAIC: Reimagine Online Teaching and Learning Through LLM-Driven Agents](../../sources/papers/doi.org-10.1007-s11390-025-6000-0-3773f7.md), grade A

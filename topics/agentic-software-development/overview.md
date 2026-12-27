@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 46
+independent_sources: 47
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -40,6 +40,7 @@ This page covers output, review and merging, and gives [one way of working from 
 
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
 - Changes by agents mostly wait for somebody to start: 17.6 hours against 3.4 for others. Once started, they are read faster although they are larger, which is a warning sign. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
+- In 456,000 requests by five agents, their changes were simpler than those of people and were accepted less often. ([456,000 requests by agents](../../sources/papers/2507.15003.md))
 - Studies of public projects can point either way, depending on how the data are cut. ([what decides the effect on review](../../sources/papers/2607.07980.md))
 - A small model trained on your own project can find most changes that will need much review at the moment they are opened. ([which changes need much review](../../sources/papers/2601.00753.md))
 - A merge in public does not show that somebody checked. 73.4% of 325,523 public pull requests by agents had no visible review or comment from anyone but the author. For people's changes it was nearly the same. ([public pull requests](../../sources/papers/2612.33959.md))
@@ -197,3 +198,4 @@ Only the abstracts of these papers were read.
 - [Agentic Much? Adoption of Coding Agents on GitHub](../../sources/papers/doi.org-10.1145-3822180-5e1aac.md), grade A
 - [The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers](../../sources/papers/doi.org-10.1287-mnsc.2025.00535-4ffaab.md), grade A
 - [Rethinking Code Review Workflows with LLM Assistance: An Empirical Study](../../sources/papers/doi.org-10.1109-esem64174.2025.00013-44fec3.md), grade A
+- [The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering](../../sources/papers/2507.15003.md), grade B

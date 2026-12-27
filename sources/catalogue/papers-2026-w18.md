@@ -16,3 +16,4 @@
 | arxiv:2605.01133 | When Embedding-Based Defenses Fail: Rethinking Safety in LLM-Based Multi-Agent Systems | 2026-05-01 | https://arxiv.org/abs/2605.01133 | multi-agent-systems, safety-and-security | medium | catalogued |
 | arxiv:2605.01160 | The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development | 2026-05-01 | https://arxiv.org/abs/2605.01160 | agentic-software-development, practice | high | noted |
 | web:doi.org/10.1016/j.fmre.2026.03.026 | Chatlaw: A Multi-Agent Legal Assistant based on a Role-Aligned Mixture-of-Experts Architecture | 2026-05-01 | https://doi.org/10.1016/j.fmre.2026.03.026 |  |  | catalogued |
+| web:doi.org/10.63317/3wfsiry9yjog | Quantifying the Accuracy and Cost Impact of Design Decisions in Budget-Constrained Agentic LLM Search | 2026-05-01 | https://doi.org/10.63317/3wfsiry9yjog | retrieval-and-rag, operations-and-cost | high | noted |

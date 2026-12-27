@@ -5,7 +5,7 @@ applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 17
 disagreement: "none found"
 ---
 # Finance
@@ -20,7 +20,9 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 
 - The best agent of early 2025 got 46.8% of realistic analyst questions right, at 3.79 dollars each. ([Finance Agent Benchmark](../../sources/papers/2508.00828.md))
 - Great profits of trading agents on past prices vanish once the time after the model's training begins. ([profits from memory](../../sources/papers/2510.07920.md))
+- In live trading most of six models earned poor returns. ([live trading test](../../sources/papers/2512.10971.md))
 - At the end of 2026 no model reached 40 of 100 on 28 long tasks by senior people once serious mistakes counted as a stop. A detailed description of the work added 12.2 to 23.8 points. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
+- With real, untidy spreadsheets from companies the best system finished 38.4% of the work. ([real spreadsheets](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md))
 - A bank with over 100 million users tested five support agents on customers divided by chance. Satisfaction rose by 4.5 to 40 points against its older agents, and stayed 1.1 to 23.6 points below expert people, lowest with debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
 - A large British bank uses one agent to gather the facts of a complaint. Experts found it as good as or better than earlier work by people in 90% of 187 cases, and the usual time fell from 30 minutes to 23 seconds, before the check by a person. ([complaints at a British bank](../../sources/papers/doi.org-10.18653-2026.emnlp-industry.227-3c02de.md))
 - Marks from simulated customers moved together with marks from real ones at the same bank, over four versions. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
@@ -83,3 +85,5 @@ Nothing yet.
 - [ClaimPilot: An Open Multi-Agent Pipeline for Veterinary Insurance Claims Adjudication](../../sources/papers/doi.org-10.3390-fi18090465-c67706.md), grade A
 - [Deploying LLM Agents for Auditable Complaint Investigation in Banking](../../sources/papers/doi.org-10.18653-2026.emnlp-industry.227-3c02de.md), grade A
 - [Profit Mirage: Revisiting Information Leakage in LLM-based Financial Agents](../../sources/papers/2510.07920.md), grade B
+- [Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md), grade A
+- [AI-Trader: Benchmarking Autonomous Agents in Real-Time Financial Markets](../../sources/papers/2512.10971.md), grade B

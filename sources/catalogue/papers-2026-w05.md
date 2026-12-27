@@ -13,4 +13,5 @@
 | arxiv:2602.00180 | Spec-Driven Development:From Code to Contract in the Age of AI Coding Assistants | 2026-01-30 | https://arxiv.org/abs/2602.00180 |  |  | catalogued |
 | arxiv:2602.00409 | Are Coding Agents Generating Over-Mocked Tests? An Empirical Study | 2026-01-30 | https://arxiv.org/abs/2602.00409 | agentic-software-development, practice | high | noted |
 | arxiv:2602.00887 | EffGen: Enabling Small Language Models as Capable Autonomous Agents | 2026-01-31 | https://arxiv.org/abs/2602.00887 | models-for-agents | medium | catalogued |
+| arxiv:2602.00933 | MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers | 2026-01-31 | https://arxiv.org/abs/2602.00933 | evaluation, tools-and-protocols | high | noted |
 | arxiv:2602.01129 | SMCP: Secure Model Context Protocol | 2026-02-01 | https://arxiv.org/abs/2602.01129 | tools-and-protocols, safety-and-security | medium | catalogued |
