@@ -233,6 +233,17 @@ class Run(unittest.TestCase):
         self.assertIn("## Pages changed\n\n- topics/new.md\n", text)
         self.assertIn("All checks passed.", text)
 
+    def test_run_file_leaves_out_what_others_changed_meanwhile(self):
+        name = self.start(self.one)
+        git(self.alexy, "pull", "-q")
+        commit(self.alexy, "tasks/news.md", "Alexy's change\n")
+        git(self.alexy, "push", "-q")
+        self.page(self.one, "topics/first.md", PAGE.format("First"))
+        self.call(self.one, "save", "-m", "Add a page")
+        self.page(self.one, "topics/last.md", PAGE.format("Last"))
+        self.assertEqual(self.call(self.one, "finish"), 0, self.output)
+        self.assertIn("## Pages changed\n\n- topics/first.md\n- topics/last.md\n\n", self.on_main(f"ledger/runs/{name}.md"))
+
     def test_unexpected_error_has_its_own_code(self):
         self.start(self.one)
         with mock.patch.object(run, "load_catalogue", side_effect=KeyError("x")), \
@@ -357,6 +368,15 @@ class Run(unittest.TestCase):
         self.call(self.one, "next", "--items", "1")
         self.assertIn("Topic b", self.output)
         self.assertEqual(read_page(self.one / f"ledger/runs/{name}.md")[0]["planned"], ["a", "b"])
+
+    def test_no_queued_items_does_not_read_like_a_reason_to_stop(self):
+        self.start(self.one, "--only", "news")
+        self.assertIn("No queued items for this run. Follow the steps in tasks/learning-loop.md.", self.output)
+        self.call(self.one, "next", "--only", "news")
+        self.assertIn("No more queued items of these kinds: news.", self.output)
+        self.call(self.one, "next", "--items", "9")
+        self.call(self.one, "next")
+        self.assertIn("No more queued items.", self.output)
 
     def test_only_some_kinds_of_items(self):
         for name in ("topic:rag", "practice:ci"):
