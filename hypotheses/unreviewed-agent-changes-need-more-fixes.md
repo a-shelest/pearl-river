@@ -1,0 +1,34 @@
+---
+status: open
+job: Deciding which agent changes may merge without review
+opened: "2026-12-28"
+result_expires: none
+---
+# Agent changes merged without any review need more bug fixes later than similar agent changes that were reviewed
+
+## What would disprove it
+
+Written before looking for evidence. "Similar" means the same project, about the same size, and the same kind of work. Any one of these makes it wrong:
+
+- In at least two independent studies or data sets that compare similar agent changes, those merged without review are not corrected more often within 180 days.
+- The difference goes away once size, kind of work and project are taken into account.
+- Projects that start to review agent changes see no fall in later bug fixes on them, over at least six months.
+
+If only changes above a certain size or risk show the difference, the hypothesis is too broad and must be rewritten for those changes. Human and agent review should be counted separately, because one may help and the other not.
+
+## Evidence it came from
+
+- [Measuring the Post-Merge Fate of Agentic Code](../sources/papers/2607.09902.md) suggested it: projects that merge more without review have more upkeep of agent code. It compares whole projects and counts all upkeep, so it cannot show this for single changes. This does not count as proof.
+- [Benchmarking Code Review Agents on Bug Detection](../sources/papers/2610.13668.md) suggested that review finds real bugs before the merge. This does not count as proof.
+
+## Evidence for
+
+Nothing yet.
+
+## Evidence against
+
+Nothing yet.
+
+## History
+
+- 2026-12-28: opened.

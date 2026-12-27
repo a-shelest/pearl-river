@@ -13,6 +13,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | id | reason | what | added |
 |---|---|---|---|
 | gap:review-load-second-company | 3 | Evidence for or against hypotheses/human-review-limits-delivery.md: review time and load measured in at least two other teams where agents write most changes. Start with arXiv 2612.33959 | 2026-12-27 |
+| gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
 | company:alibaba-cloud | 4 | Alibaba Cloud: news, direction, case studies, examples and learning pages. Page: companies/alibaba-cloud.md | 2026-12-27 |
 | company:anthropic | 4 | Anthropic: news, direction, case studies, examples and learning pages. Page: companies/anthropic.md | 2026-12-27 |
 | company:aws | 4 | AWS: news, direction, case studies, examples and learning pages. Page: companies/aws.md | 2026-12-27 |
@@ -24,6 +25,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | company:openai | 4 | OpenAI: news, direction, case studies, examples and learning pages. Page: companies/openai.md | 2026-12-27 |
 | gap:evaluation-beyond-code | 4 | Evaluation page covers coding agents and grader faults only. Missing: agents for research, customer service and other work, models as judges, and how many runs are enough | 2026-12-27 |
 | gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
+| gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
 | github:aaif-goose/goose | 4 | Study aaif-goose/goose (personal assistants) and write what it teaches | 2026-12-27 |
 | github:agno-agi/agno | 4 | Study agno-agi/agno (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
 | github:aider-ai/aider | 4 | Study Aider-AI/aider (coding agents) and write what it teaches | 2026-12-27 |
@@ -111,7 +113,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | question:sprints | 4 | Sprints: do agents need them, and what is the least project management that works? | 2026-12-27 |
 | question:story-points | 4 | Story points: how should agent work be sized and forecast? | 2026-12-27 |
 | question:tests-after-the-code | 4 | Tests after the code: should tests that define the result come first? | 2026-12-27 |
-| topic:agentic-software-development | 4 | Agentic software development: how methods, languages, databases, architecture, quality gates, merging, CI/CD, testing and release change when agents write the code. Page: topics/agentic-software-development/overview.md | 2026-12-27 |
 | topic:foundations | 4 | Foundations: what an agent is, how agents differ from other software, and the ideas everything else builds on. Page: topics/foundations/overview.md | 2026-12-27 |
 | topic:frameworks-and-platforms | 4 | Frameworks and platforms: what agent frameworks and platforms do, and when to use one. Page: topics/frameworks-and-platforms/overview.md | 2026-12-27 |
 | topic:human-oversight | 4 | Human oversight: when people should approve, review or take over, and what makes that work. Page: topics/human-oversight/overview.md | 2026-12-27 |

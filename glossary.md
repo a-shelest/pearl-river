@@ -18,10 +18,25 @@ Source: [note](sources/papers/2601.00001.md). More: [topic](topics/memory/overvi
 
 ## Terms
 
+### Agent
+
+A program in which a model chooses its own next steps and tools to reach a goal. There is no agreed definition: OpenAI stresses doing a task for you on its own, Anthropic stresses that the model directs its own steps. Also called: AI agent, LLM agent. Label: common.
+Source: [note](sources/papers/2609.11018.md). More: [foundations](topics/foundations/overview.md).
+
+### Autonomy
+
+How far an agent acts without a person. It is a design choice, and separate from how capable the agent is. Several scales exist, with four or five levels each. Label: common.
+Source: [note](sources/papers/2609.11018.md). More: [foundations](topics/foundations/overview.md).
+
 ### Benchmark
 
 A fixed set of tasks with a way to score them, used to compare agents or models. Label: common.
 Source: [note](sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md). More: [evaluation](topics/evaluation/overview.md).
+
+### Code review agent
+
+An agent that reads a proposed change and reports problems before it is merged. Also called: review agent, automated review. Label: common.
+Source: [note](sources/papers/2610.13668.md). More: [agentic software development](topics/agentic-software-development/overview.md).
 
 ### Grader
 
@@ -32,6 +47,11 @@ Source: [note](sources/papers/2610.16067.md). More: [evaluation](topics/evaluati
 
 The software around a model or a test. Sources use the word for two things: METR means the program that lets a model act as an agent, and the study of faulty graders means the software that runs and scores the tests. Label: common.
 Source: [note](sources/papers/2610.16067.md). More: [evaluation](topics/evaluation/overview.md).
+
+### Human in the loop
+
+The system suggests an action and waits until a person approves it. With a human on the loop, it acts unless a person stops it. Many writers use the first term loosely for any human involvement. Label: common.
+Source: [note](sources/papers/2609.11018.md). More: [foundations](topics/foundations/overview.md).
 
 ### Pull request
 

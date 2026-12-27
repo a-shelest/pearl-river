@@ -5,8 +5,8 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 2
-disagreement: Studies disagree on whether AI tools speed developers up. See What is known
+independent_sources: 4
+disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
 
@@ -14,7 +14,7 @@ How methods, languages, databases, architecture, quality gates, merging, CI/CD, 
 
 ## Short answer
 
-Plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one, and decide in advance which changes may merge without a person reading them.
+Plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
 
 This page covers output, review and merging. It says nothing yet about languages, databases, architecture or release.
 
@@ -24,17 +24,38 @@ This page covers output, review and merging. It says nothing yet about languages
 - The gain followed use, not the announcement. Heavy users gained about 3 times and light users nothing, though productive people may also simply use AI more. ([enterprise study](../../sources/papers/2607.01904.md))
 - Newer code gained more: 44% in projects started since 2022, against a statistically unclear 12% in older ones. ([enterprise study](../../sources/papers/2607.01904.md))
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
-- No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. ([enterprise study](../../sources/papers/2607.01904.md))
+- No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. The next study followed single lines for longer and did find a difference. ([enterprise study](../../sources/papers/2607.01904.md))
+- Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
+- Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
+- Projects that merged more changes without any review had more upkeep of agent code. This is a link and not proof of a cause. ([after the merge](../../sources/papers/2607.09902.md))
+- Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
+- People and review agents miss different things. Agents were better at severe bugs, people at maintainability. Agents did worst on large or mixed changes, on bug fixes, and on bugs that need knowledge from outside the change. ([review agents](../../sources/papers/2610.13668.md))
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - Studies disagree on speed. The enterprise paper lists trials with 21 to 56% faster work on separate tasks, and one with experienced open-source developers who were 19% slower. Its authors suggest that short studies and older code explain part of the difference. ([enterprise study](../../sources/papers/2607.01904.md))
 
 ## Approaches compared
 
-Nothing yet.
+| Way of reviewing | Good for | Weak point | Evidence |
+|---|---|---|---|
+| A person reads every change | Maintainability and knowledge of the project | Did not keep pace in the one company studied | [enterprise study](../../sources/papers/2607.01904.md), [review agents](../../sources/papers/2610.13668.md) |
+| An agent reviews alone | Small changes with low consequences, at about $3 each with the best agent | Missed 28% of known bugs, and more in private code | [review agents](../../sources/papers/2610.13668.md) |
+| An agent reviews everything, and a person approves by risk | Most teams | No study read here has compared its results with the other ways | [review agents](../../sources/papers/2610.13668.md) |
+| No review | Nothing found so far | Goes together with more upkeep of agent code | [after the merge](../../sources/papers/2607.09902.md) |
 
 ## Best choice for each type of job
 
-The evidence is too thin to name a default in [best-fit.md](../../best-fit.md). One company and one benchmark study show where the problem is, but not which way of handling review works best. No source read so far compares review by people, by agents and by risk level.
+**Reviewing changes written by agents.** Default: one agent reviews every change, and a person approves everything except small, single-purpose changes that would do little harm if wrong. Confidence is low, because this follows from what people and agents each miss, not from a comparison of teams. ([review agents](../../sources/papers/2610.13668.md), [after the merge](../../sources/papers/2607.09902.md))
+
+| If this matters most | Change the default like this |
+|---|---|
+| Correctness and security | A person approves every change. Scan each one for security problems and vulnerable dependencies |
+| Delivery speed | Make changes smaller first, so that more of them count as low risk. Do not start by dropping review |
+| Running cost | Use a small model for simple changes. One found 78% as many bugs as the best model for 21% of the cost ([review agents](../../sources/papers/2610.13668.md)) |
+| Large private code | Expect the agent to miss more. Give it notes on the project, and test it on your own past bugs |
+
+There is no default yet for languages, architecture, testing or release.
+
+- 2026-12-28: this section used to say the evidence was too thin for any default. Two more studies, on review agents and on code after the merge, now support a cautious one for review.
 
 ## Practical examples
 
@@ -43,8 +64,9 @@ The evidence is too thin to name a default in [best-fit.md](../../best-fit.md). 
 ## Open questions
 
 - Is human review also the limit in other companies? This is [an open hypothesis](../../hypotheses/human-review-limits-delivery.md).
-- Which changes can safely skip a human review?
-- What happens to defects and maintenance after a year of code written by agents?
+- Which changes can safely skip a human review? "Small and low consequence" is the advice of one paper's authors, and no study read here tests where the line should be.
+- Would more review have prevented the extra fixes to agent code? This is [an open hypothesis](../../hypotheses/unreviewed-agent-changes-need-more-fixes.md).
+- What happens to agent code in companies after the merge? The one study read here covers open source for one year.
 - Which languages, architectures and test methods help agents most?
 
 ## Where to look next
@@ -55,9 +77,14 @@ Only the abstracts of these papers were read.
 - [Rebuilding an Enterprise Software Development Lifecycle](https://arxiv.org/abs/2612.15607) describes one team that dropped sprints and estimates, and what it did instead.
 - [Characterizing Human-Agent Dynamics](https://arxiv.org/abs/2612.33959) shows how 325,523 public pull requests by agents were reviewed, or not.
 - [The Road to Merge](https://arxiv.org/abs/2612.32253) covers what makes a pull request by an agent more likely to be accepted.
+- [Spec-Driven Development as Prescribed and as Practiced](https://arxiv.org/abs/2608.25202) shows how developers really use written specifications with agents, and what it costs them.
+- [The Best Programming Language for Tokenmaxxing](https://arxiv.org/abs/2607.22807) compares what the same tasks cost agents in Python, Java, Rust and OCaml.
+- [Do programming languages still matter to your AI coding agent teammate?](https://arxiv.org/abs/2606.13763) compares 34 chess programs that agents wrote in 17 languages.
 - [DORA](https://dora.dev/research/) surveys how teams deliver software, with AI included in recent years.
 
 ## Sources
 
 - [AI Writes Faster Than Humans Can Review](../../sources/papers/2607.01904.md), grade B
 - [Many SWE-bench-Passing PRs Would Not Be Merged into Main](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md), grade B
+- [Measuring the Post-Merge Fate of Agentic Code](../../sources/papers/2607.09902.md), grade B
+- [Benchmarking Code Review Agents on Bug Detection](../../sources/papers/2610.13668.md), grade B

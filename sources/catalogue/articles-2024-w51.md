@@ -2,4 +2,4 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| web:anthropic.com/engineering/building-effective-agents | Building effective agents | 2024-12-19 | https://www.anthropic.com/engineering/building-effective-agents |  |  | catalogued |
+| web:anthropic.com/engineering/building-effective-agents | Building effective agents | 2024-12-19 | https://www.anthropic.com/engineering/building-effective-agents | foundations, workflows-and-orchestration | high | catalogued |
