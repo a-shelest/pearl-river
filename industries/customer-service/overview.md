@@ -1,0 +1,54 @@
+---
+status: Partial
+confidence: medium
+applies_to: "Chat support for consumers, where an agent handles simple cases and people the rest"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 2
+disagreement: "none found"
+---
+# Customer service
+
+Where agents have a measured result in customer service.
+
+## Short answer
+
+Agents make support faster, and customers can like it less. In the best study read so far, chats handled with an agent were 16.8% shorter, repeat contacts hardly changed, and ratings fell. Give the agent only suitable cases, hand over to a person before the customer is upset, and watch ratings as well as speed.
+
+## What is known
+
+- In a randomised experiment at Alibaba's Taobao, chats of a suitable kind became 16.8% shorter on average. Ratings fell by 0.41 points. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+- People repaired technical failures of the agent well, but not conversations with customers who were already angry. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+- Workers gave more attention to the other chats, which became better. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+- An agent that has failed once in a conversation is more likely to fail again. That comes from a study of a game companion and not of customer service. ([deployed AI teammate](../../sources/papers/2612.17122.md))
+
+## Approaches compared
+
+Nothing yet.
+
+## Best choice for each type of job
+
+| Job | Default | Choose something else when |
+|---|---|---|
+| Consumer chat support | An agent for simple cases, with an early handover to a person | Customer satisfaction comes first: let the agent suggest and a person answer. Running cost comes first: accept lower ratings knowingly |
+
+## Practical examples
+
+- The Alibaba study is a real deployment with real customers. Fewer than 10% of chats were suitable for the agent at that time. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+
+## Open questions
+
+- Do ratings recover as customers and agents improve?
+- Which signs show best that it is time to hand over?
+- How do voice agents compare with chat?
+
+## Where to look next
+
+- [Generative AI at Work](https://arxiv.org/abs/2304.11771) measured a tool that suggests answers to 5,000 support workers. They solved about 15% more issues per hour. Only a summary was read.
+- [tau-bench and its faults](../../topics/evaluation/overview.md) are covered on the evaluation page. It is a common test for service agents.
+
+## Sources
+
+- [Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations](../../sources/papers/2605.14830.md), grade B
+- [When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](../../sources/papers/2612.17122.md), grade B

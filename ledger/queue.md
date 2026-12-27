@@ -12,7 +12,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
-| gap:test-f4 | 2 | F4 unanswered: no measured result of agents in health and life sciences | 2026-12-27 |
 | gap:test-f5 | 2 | F5 unanswered: no default language for a web API written by agents. Start with arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:review-share-of-time | 3 | Evidence for or against hypotheses/human-review-limits-delivery.md: what share of the time from first commit to merge or release goes to human review, before and after agents, measured by someone outside the company | 2026-12-27 |
@@ -72,18 +71,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | github:screenpipe/screenpipe | 4 | Study screenpipe/screenpipe (personal assistants) and write what it teaches | 2026-12-27 |
 | github:significant-gravitas/autogpt | 4 | Study Significant-Gravitas/AutoGPT (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
 | github:the-pr-agent/pr-agent | 4 | Study The-PR-Agent/pr-agent (coding agents) and write what it teaches | 2026-12-27 |
-| industry:customer-service | 4 | Customer service: real uses of agents with a measurable result. Folder: industries/customer-service/ | 2026-12-27 |
-| industry:education | 4 | Education: real uses of agents with a measurable result. Folder: industries/education/ | 2026-12-27 |
-| industry:energy | 4 | Energy: real uses of agents with a measurable result. Folder: industries/energy/ | 2026-12-27 |
-| industry:finance | 4 | Finance: real uses of agents with a measurable result. Folder: industries/finance/ | 2026-12-27 |
-| industry:health-and-life-sciences | 4 | Health and life sciences: real uses of agents with a measurable result. Folder: industries/health-and-life-sciences/ | 2026-12-27 |
-| industry:legal | 4 | Legal: real uses of agents with a measurable result. Folder: industries/legal/ | 2026-12-27 |
-| industry:manufacturing | 4 | Manufacturing: real uses of agents with a measurable result. Folder: industries/manufacturing/ | 2026-12-27 |
-| industry:public-sector | 4 | Public sector: real uses of agents with a measurable result. Folder: industries/public-sector/ | 2026-12-27 |
-| industry:retail | 4 | Retail: real uses of agents with a measurable result. Folder: industries/retail/ | 2026-12-27 |
-| industry:scientific-research | 4 | Scientific research: real uses of agents with a measurable result. Folder: industries/scientific-research/ | 2026-12-27 |
 | industry:software | 4 | Software: real uses of agents with a measurable result. Folder: industries/software/ | 2026-12-27 |
-| industry:telecoms | 4 | Telecoms: real uses of agents with a measurable result. Folder: industries/telecoms/ | 2026-12-27 |
 | practice:cloud-databases | 4 | Cloud services by job: databases | 2026-12-27 |
 | practice:cloud-delivery-pipelines | 4 | Cloud services by job: delivery pipelines | 2026-12-27 |
 | practice:cloud-identity-and-secrets | 4 | Cloud services by job: identity and secrets | 2026-12-27 |
@@ -132,4 +120,5 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | topic:retrieval-and-rag | 4 | Retrieval and RAG: how agents find the right information, and the main types of retrieval. Page: topics/retrieval-and-rag/overview.md | 2026-12-27 |
 | topic:tools-and-protocols | 4 | Tools and protocols: how agents call tools and each other, including MCP and A2A. Page: topics/tools-and-protocols/overview.md | 2026-12-27 |
 | topic:workflows-and-orchestration | 4 | Workflows and orchestration: types of workflow, when to fix the steps, and when to let the agent decide. Page: topics/workflows-and-orchestration/overview.md | 2026-12-27 |
+| gap:industry-real-use | 4 | Industry pages for finance, legal, manufacturing, public sector, energy, telecoms and retail lack an independent measurement of agents in real use | 2026-12-28 |
 | gap:safety-beyond-injection | 4 | Safety page covers hidden instructions only. Missing: poisoned tools and skills, isolation, permissions in practice, agents acting against their owner, attacks across agents. Start with arXiv 2603.18063 and 2612.06023 | 2026-12-28 |
