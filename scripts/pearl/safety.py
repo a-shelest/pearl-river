@@ -39,7 +39,7 @@ def _findings(text):
     return found
 
 
-def _changed(root, commit):
+def changed_files(root, commit):
     fields = run_git(root, "diff-tree", "-r", "-m", "--root", "--no-renames", "--no-commit-id", "--name-only", "-z", commit)
     return sorted({name for name in fields.split("\0") if name})
 
@@ -74,7 +74,7 @@ def check_outgoing(root, base="origin/main"):
         details = run_git(root, "show", "-s", "--format=%an <%ae>%n%cn <%ce>%n%B", commit)
         problems += [f"{where} message or author: contains {what}" for what in _findings(details)]
         suspicious = bool(_findings(_added(root, commit)))
-        for path in _changed(root, commit):
+        for path in changed_files(root, commit):
             shown = "a file name" if _findings(path) else path
             if _findings(path):
                 problems.append(f"{where}: a file name contains {_findings(path)[0]}")
