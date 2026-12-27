@@ -3,15 +3,31 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | web:a2a-protocol.org/latest/topics/a2a-and-mcp | A2A and MCP: Detailed Comparison |  | https://a2a-protocol.org/latest/topics/a2a-and-mcp/ | tools-and-protocols, multi-agent-systems | high | noted |
+| web:alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-function-compute | What is Function Compute |  | https://www.alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-function-compute | practice | high | noted |
 | web:alibabacloud.com/help/en/model-studio/application-introduction | Alibaba Cloud Model Studio: agent and workflow applications |  | https://www.alibabacloud.com/help/en/model-studio/application-introduction | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
 | web:aws.amazon.com/bedrock/agentcore/pricing | Amazon Bedrock AgentCore pricing |  | https://aws.amazon.com/bedrock/agentcore/pricing/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
 | web:azure.microsoft.com/en-us/pricing/details/foundry-agent-service | Foundry Agent Service pricing |  | https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
 | web:docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | What is Amazon Bedrock AgentCore? |  | https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
+| web:docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | AWS Fargate or AWS Lambda? |  | https://docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | practice | high | noted |
+| web:docs.aws.amazon.com/decision-guides/latest/sns-or-sqs-or-eventbridge/sns-or-sqs-or-eventbridge.html | Amazon SQS, Amazon SNS, or Amazon EventBridge? |  | https://docs.aws.amazon.com/decision-guides/latest/sns-or-sqs-or-eventbridge/sns-or-sqs-or-eventbridge.html | practice | high | noted |
+| web:docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html | AWS Lambda quotas |  | https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html | practice | high | noted |
+| web:docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html | What is AWS Secrets Manager? |  | https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html | practice | high | noted |
+| web:docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-basics.html | NAT gateway basics |  | https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-basics.html | practice | high | noted |
 | web:docs.cloud.google.com/gemini-enterprise-agent-platform/overview | Gemini platform overview |  | https://docs.cloud.google.com/gemini-enterprise-agent-platform/overview | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
+| web:docs.cloud.google.com/pubsub/docs/overview | What is Pub/Sub? |  | https://docs.cloud.google.com/pubsub/docs/overview | practice | high | noted |
+| web:docs.cloud.google.com/run/docs/overview/what-is-cloud-run | What is Cloud Run |  | https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run | practice | high | noted |
+| web:docs.cloud.google.com/sql/docs/introduction | Cloud SQL overview |  | https://docs.cloud.google.com/sql/docs/introduction | practice | high | noted |
+| web:docs.github.com/en/actions/concepts/security/openid-connect | OpenID Connect in GitHub Actions |  | https://docs.github.com/en/actions/concepts/security/openid-connect | practice | high | noted |
+| web:docs.github.com/en/actions/reference/security/secure-use | Secure use reference for GitHub Actions |  | https://docs.github.com/en/actions/reference/security/secure-use | practice | high | noted |
 | web:docs.langchain.com/oss/python/langgraph/overview | LangGraph overview |  | https://docs.langchain.com/oss/python/langgraph/overview | frameworks-and-platforms, workflows-and-orchestration | high | noted |
+| web:dora.dev/capabilities/continuous-delivery | Continuous delivery |  | https://dora.dev/capabilities/continuous-delivery/ | practice | high | noted |
 | web:huggingface.co/docs/smolagents/index | smolagents documentation |  | https://huggingface.co/docs/smolagents/index | frameworks-and-platforms | high | noted |
 | web:langchain.com/state-of-agent-engineering | 2027 State of Agent Engineering |  | https://www.langchain.com/state-of-agent-engineering | evaluation, safety-and-security, frameworks-and-platforms | high | noted |
 | web:learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview | Microsoft Agent Framework overview |  | https://learn.microsoft.com/en-us/agent-framework/overview/agent-framework-overview | frameworks-and-platforms | high | noted |
+| web:learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/storage-options | Review your storage options on Azure |  | https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/storage-options | practice | high | noted |
+| web:learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview | Azure Monitor overview |  | https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview | practice | high | noted |
 | web:learn.microsoft.com/en-us/azure/foundry/agents/overview | Agents in Microsoft Foundry |  | https://learn.microsoft.com/en-us/azure/foundry/agents/overview | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
+| web:learn.microsoft.com/en-us/azure/key-vault/general/overview | About Azure Key Vault |  | https://learn.microsoft.com/en-us/azure/key-vault/general/overview | practice | high | noted |
+| web:learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | Workload identity federation concepts |  | https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | practice | high | noted |
 | web:openai.github.io/openai-agents-python | OpenAI Agents SDK |  | https://openai.github.io/openai-agents-python/ | frameworks-and-platforms | high | noted |
 | web:strandsagents.com | Strands Agents |  | https://strandsagents.com/ | frameworks-and-platforms | high | noted |

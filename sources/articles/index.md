@@ -5,6 +5,7 @@ Built by `scripts/run.py`. Do not edit.
 | page | published | grade | topics |
 |---|---|---|---|
 | [A2A and MCP: Detailed Comparison](a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md) | unknown | C | tools-and-protocols, multi-agent-systems |
+| [What is Function Compute](alibabacloud.com-help-en-functioncompute-fc-product-overview-what-is-function-co-785975.md) | unknown | C | practice |
 | [Alibaba Cloud Model Studio: agent and workflow applications](alibabacloud.com-help-en-model-studio-application-introduction-36ad35.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
 | [Building effective agents](anthropic.com-engineering-building-effective-agents-090bba.md) | 2024-12-19 | C | workflows-and-orchestration, foundations, frameworks-and-platforms |
 | [How we built Claude Code auto mode](anthropic.com-engineering-claude-code-auto-mode-6cdaef.md) | 2026-03-25 | C | human-oversight, safety-and-security |
@@ -15,16 +16,39 @@ Built by `scripts/run.py`. Do not edit.
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
 | [What is Amazon Bedrock AgentCore?](docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
+| [Choosing an AWS database service](docs.aws.amazon.com-decision-guides-latest-databases-on-aws-how-to-choose-databa-07bd6b.md) | 2026-12-17 | C | practice |
 | [Choosing an AWS container service](docs.aws.amazon.com-decision-guides-latest-decision-guides-choosing-aws-containe-2d42db.md) | 2026-11-11 | C | practice |
+| [AWS Fargate or AWS Lambda?](docs.aws.amazon.com-decision-guides-latest-fargate-or-lambda-fargate-or-lambda.h-646ed9.md) | unknown | C | practice |
+| [Choosing an AWS monitoring and observability service](docs.aws.amazon.com-decision-guides-latest-monitoring-on-aws-how-to-choose-monit-10c76d.md) | 2026-11-20 | C | practice |
+| [Amazon SQS, Amazon SNS, or Amazon EventBridge?](docs.aws.amazon.com-decision-guides-latest-sns-or-sqs-or-eventbridge-sns-or-sqs-21f1e5.md) | unknown | C | practice |
+| [Choosing an AWS storage service](docs.aws.amazon.com-decision-guides-latest-storage-on-aws-how-to-choose-choosing-696487.md) | 2026-11-24 | C | practice |
+| [AWS Lambda quotas](docs.aws.amazon.com-lambda-latest-dg-gettingstarted-limits.html-c939a6.md) | unknown | C | practice |
+| [What is AWS Secrets Manager?](docs.aws.amazon.com-secretsmanager-latest-userguide-intro.html-2d4cb0.md) | unknown | C | practice |
+| [NAT gateway basics](docs.aws.amazon.com-vpc-latest-userguide-nat-gateway-basics.html-a683df.md) | unknown | C | practice |
 | [Gemini platform overview](docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
+| [What is Pub/Sub?](docs.cloud.google.com-pubsub-docs-overview-91ee3b.md) | unknown | C | practice |
+| [What is Cloud Run](docs.cloud.google.com-run-docs-overview-what-is-cloud-run-5ad0cf.md) | unknown | C | practice |
+| [Cloud SQL overview](docs.cloud.google.com-sql-docs-introduction-ba3cb5.md) | unknown | C | practice |
+| [OpenID Connect in GitHub Actions](docs.github.com-en-actions-concepts-security-openid-connect-44d818.md) | unknown | C | practice |
+| [Secure use reference for GitHub Actions](docs.github.com-en-actions-reference-security-secure-use-03b05e.md) | unknown | C | practice |
 | [LangGraph overview](docs.langchain.com-oss-python-langgraph-overview-2c25b7.md) | unknown | C | frameworks-and-platforms, workflows-and-orchestration |
+| [Continuous delivery](dora.dev-capabilities-continuous-delivery-6a600d.md) | unknown | C | practice |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
 | [smolagents documentation](huggingface.co-docs-smolagents-index-dc684c.md) | unknown | C | frameworks-and-platforms |
 | [2027 State of Agent Engineering](langchain.com-state-of-agent-engineering-7c5d29.md) | unknown | C | evaluation, safety-and-security, frameworks-and-platforms |
 | [Microsoft Agent Framework overview](learn.microsoft.com-en-us-agent-framework-overview-agent-framework-overview-f81a10.md) | unknown | C | frameworks-and-platforms |
+| [Choose an Azure compute service](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-compute-de-47cbeb.md) | 2026-02-19 | C | practice |
+| [Choose a data store for your Azure workload](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-data-store-3d575a.md) | 2026-12-01 | C | practice |
+| [Load balancing options on Azure](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-load-balan-53b3a1.md) | 2025-11-12 | C | practice |
+| [Review your storage options on Azure](learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-storage-op-44ad8f.md) | unknown | C | practice |
+| [Azure Functions hosting options](learn.microsoft.com-en-us-azure-azure-functions-functions-scale-e7a3dd.md) | 2026-11-17 | C | practice |
+| [Azure Monitor overview](learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md) | unknown | C | practice |
 | [Comparing Container Apps with other Azure container options](learn.microsoft.com-en-us-azure-container-apps-compare-options-95aea3.md) | 2026-02-18 | C | practice |
 | [Agents in Microsoft Foundry](learn.microsoft.com-en-us-azure-foundry-agents-overview-7eebf4.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
+| [About Azure Key Vault](learn.microsoft.com-en-us-azure-key-vault-general-overview-179b77.md) | unknown | C | practice |
+| [Choose between Azure Event Grid, Event Hubs, and Service Bus](learn.microsoft.com-en-us-azure-service-bus-messaging-compare-messaging-services-392e27.md) | 2026-06-12 | C | practice |
+| [Workload identity federation concepts](learn.microsoft.com-en-us-entra-workload-id-workload-identity-federation-608f12.md) | unknown | C | practice |
 | [We are Changing our Developer Productivity Experiment Design](metr.org-blog-2026-02-24-uplift-update-73ea08.md) | 2026-02-24 | B | agentic-software-development, evaluation |
 | [Many SWE-bench-Passing PRs Would Not Be Merged into Main](metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) | 2026-03-10 | B | evaluation, agentic-software-development |
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |

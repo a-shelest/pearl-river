@@ -18,20 +18,13 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:sample-1-process | 3 | Sample 1 needs an independent source that compares a guided process with one direct request. Start with arXiv 2608.25202 | 2026-12-27 |
 | gap:sample-2-languages | 3 | Sample 2 needs independent sources on TypeScript, Go and C#, and notes on arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
+| gap:cloud-prices-and-alibaba | 3 | Cloud pages lack prices for a small system, and mostly lack Alibaba Cloud and Google Cloud | 2026-12-28 |
 | gap:containers-comparison-rest | 4 | Containers page covers AWS and Azure from supplier guides. Missing: Google Cloud, Alibaba Cloud and open source, a real application with numbers, AKS pricing, and an independent comparison of working time | 2026-12-27 |
 | gap:news-before-2026-12-24 | 4 | News run catalogued only the newest 30 arXiv papers, all from 2026-12-24. Older agent papers and the news pages in the registry still need a first pass | 2026-12-27 |
 | gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
 | gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
 | gap:unchecked-registry-sources | 4 | Most rows in sources/registry.md were never checked. The source check of 2026-12-28 did three | 2026-12-27 |
 | industry:software | 4 | Software: real uses of agents with a measurable result. Folder: industries/software/ | 2026-12-27 |
-| practice:cloud-databases | 4 | Cloud services by job: databases | 2026-12-27 |
-| practice:cloud-delivery-pipelines | 4 | Cloud services by job: delivery pipelines | 2026-12-27 |
-| practice:cloud-identity-and-secrets | 4 | Cloud services by job: identity and secrets | 2026-12-27 |
-| practice:cloud-messaging | 4 | Cloud services by job: messaging and events | 2026-12-27 |
-| practice:cloud-monitoring | 4 | Cloud services by job: monitoring | 2026-12-27 |
-| practice:cloud-networking | 4 | Cloud services by job: networking | 2026-12-27 |
-| practice:cloud-running-code | 4 | Cloud services by job: running code without managing servers | 2026-12-27 |
-| practice:cloud-storage | 4 | Cloud services by job: file and object storage | 2026-12-27 |
 | practice:languages-agents | 4 | Languages by job: building agents | 2026-12-27 |
 | practice:languages-command-line-tools | 4 | Languages by job: command-line tools | 2026-12-27 |
 | practice:languages-data-and-machine-learning | 4 | Languages by job: data and machine learning | 2026-12-27 |

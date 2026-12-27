@@ -123,6 +123,11 @@ Source: [note](sources/papers/2612.09311.md). More: [models for agents](topics/m
 Several agents that work on one task, each with its own role or context. Also called: MAS, agent team. Label: common.
 Source: [note](sources/papers/2503.13657.md). More: [multi agent systems](topics/multi-agent-systems/overview.md).
 
+### OpenTelemetry
+
+An open, shared format for the measures, logs and traces that software records, so that the tool that shows them can be changed later Label: common.
+Source: [note](sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md). More: [operations and cost](topics/operations-and-cost/overview.md).
+
 ### Orchestration
 
 The part of a system that decides which model call or agent runs next and with what information. Label: common.
