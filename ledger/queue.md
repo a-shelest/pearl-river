@@ -12,6 +12,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
+| gap:review-load-second-company | 3 | Evidence for or against hypotheses/human-review-limits-delivery.md: review time and load measured in at least two other teams where agents write most changes. Start with arXiv 2612.33959 | 2026-12-27 |
 | company:alibaba-cloud | 4 | Alibaba Cloud: news, direction, case studies, examples and learning pages. Page: companies/alibaba-cloud.md | 2026-12-27 |
 | company:anthropic | 4 | Anthropic: news, direction, case studies, examples and learning pages. Page: companies/anthropic.md | 2026-12-27 |
 | company:aws | 4 | AWS: news, direction, case studies, examples and learning pages. Page: companies/aws.md | 2026-12-27 |
@@ -21,6 +22,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | company:meta | 4 | Meta: news, direction, case studies, examples and learning pages. Page: companies/meta.md | 2026-12-27 |
 | company:microsoft-and-github | 4 | Microsoft and GitHub: news, direction, case studies, examples and learning pages. Page: companies/microsoft-and-github.md | 2026-12-27 |
 | company:openai | 4 | OpenAI: news, direction, case studies, examples and learning pages. Page: companies/openai.md | 2026-12-27 |
+| gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
 | github:aaif-goose/goose | 4 | Study aaif-goose/goose (personal assistants) and write what it teaches | 2026-12-27 |
 | github:agno-agi/agno | 4 | Study agno-agi/agno (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
 | github:aider-ai/aider | 4 | Study Aider-AI/aider (coding agents) and write what it teaches | 2026-12-27 |
