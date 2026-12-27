@@ -66,9 +66,9 @@ The loop is Alexy's. The last column is Claude's mapping of it to tasks **(call)
 | 3. Find duplicates and gaps | Skip what is known, record what is missing | Every run, and weekly trends and coverage |
 | 4. Save current interests | Keep the queue of gaps and open questions | Every run |
 | 5. Test against hypotheses | Look for evidence for and against each open one | Gap research |
-| 6. Build hypotheses | Form new ones from what was found | Weekly hypothesis review |
+| 6. Build hypotheses | Form new ones from what was found | Weekly learning review |
 | 7. Test in practice | Build a validated sample when reading cannot settle it | Daily sample check, then sample build |
-| 8. Explain the results | Say what was learned and update the pages that relied on it | Weekly hypothesis review |
+| 8. Explain the results | Say what was learned and update the pages that relied on it | Weekly learning review |
 | 9. Repeat | New gaps and hypotheses feed the queue | Every run |
 
 ### Hypothesis rules **(proposed)**
@@ -81,6 +81,24 @@ Each hypothesis has one file in `hypotheses/`: the statement, the type of job it
 - **Judge before inventing.** The weekly review first settles open hypotheses, then adds new ones. At most ten are open at once, so research stays focused.
 - **Three results:** supported, rejected or open. A rejected one stays on record with the reason.
 - **Results expire.** A supported hypothesis is tested again after 90 days, or sooner if new evidence disagrees.
+
+### A self-learning system
+
+Alexy's framing: this is a self-learning system. It learns about agentic AI, and it also learns how to research better.
+
+**How it learns to research better (proposed).** The weekly learning review also looks at the system itself: which sources led to useful findings, which hypotheses failed and why, which test questions it could not answer, and which runs were cut off or wasted. It records this in `ledger/lessons.md`.
+
+| It changes by itself | It proposes, and Alexy approves |
+|---|---|
+| Queue order and what to research next | Its instructions, scripts and settings |
+| How often a source is read | Run times and lengths |
+| Which hypotheses are open | How evidence is graded |
+
+Each approved change records what it should improve. A later review checks whether it did, and proposes undoing it if not.
+
+The test questions are partly replaced each month. Otherwise the system would learn to answer the test instead of learning the field.
+
+### First hypotheses
 
 The first hypotheses come from Alexy's original questions. For example: "When agents write the code, build and test speed matter more than ease of writing when choosing a language."
 
@@ -105,6 +123,7 @@ sources/
 ledger/
   index.md           list of all runs
   queue.md           gaps and next work, in priority order
+  lessons.md         what the system learned about its own research
   runs/              one file per run
 tasks/               the instructions each scheduled run follows
 config.md            run times, lengths and thresholds
@@ -186,7 +205,7 @@ The snapshot is done when the catalogue is complete, every topic has at least po
 | News: new papers, releases, articles | Daily, about 6am | 30 minutes |
 | Gap research: top of the queue in depth, including evidence for and against open hypotheses | Daily, evening | 60 to 90 minutes |
 | Trends and coverage: state of play, duplicates, stale pages, the 30-question test | Weekly | 60 minutes |
-| Hypothesis review: judge open ones, explain results, form new ones | Weekly | 60 minutes |
+| Learning review: judge open hypotheses, explain results, form new ones, review how well the system itself is learning | Weekly | 60 minutes |
 | Sample check: is there enough data to design a sample prototype | Daily, after gap research | About 5 minutes if nothing relevant changed, up to 30 if it did |
 | Sample build: build and measure one validated sample | Only after a human validates its design | Set in the design |
 | Factory check: use readiness and sample results to decide on a factory snapshot | Weekly | 60 minutes |
