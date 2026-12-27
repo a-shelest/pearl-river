@@ -12,6 +12,7 @@
 | arxiv:2608.25202 | Spec-Driven Development as Prescribed and as Practiced | 2026-08-25 | https://arxiv.org/abs/2608.25202 | agentic-software-development | high | noted |
 | arxiv:2608.26199 | Benchmarking AI Agents for Hardware Design Automation via MCP Tool Calling | 2026-08-25 | https://arxiv.org/abs/2608.26199 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2608.25241 | A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption | 2026-08-26 | https://arxiv.org/abs/2608.25241 | agentic-software-development | high | noted |
+| arxiv:2608.25399 | Can your AI agent be cheaper? Investigating the effects of task specifications on token spend in agentic coding tasks | 2026-08-26 | https://arxiv.org/abs/2608.25399 | practice, operations-and-cost | high | noted |
 | arxiv:2608.25523 | TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving | 2026-08-26 | https://arxiv.org/abs/2608.25523 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2608.25992 | ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs | 2026-08-26 | https://arxiv.org/abs/2608.25992 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2608.26226 | LLM Agents for Time-Series: A Survey | 2026-08-26 | https://arxiv.org/abs/2608.26226 | foundations | medium | catalogued |

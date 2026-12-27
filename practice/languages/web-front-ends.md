@@ -1,0 +1,65 @@
+---
+status: Partial
+confidence: low
+applies_to: "Websites and web applications in the browser that agents mostly write"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 3
+disagreement: "None found"
+---
+# Language for web front ends
+
+What to write the part of an application that runs in the browser in.
+
+## Short answer
+
+TypeScript with strict types. The choice of framework matters more, and there the evidence is thin: take the one your team knows, and React if it knows none, because there is most to learn from. Make the agent look at the page in a real browser, because code that compiles can still look or work wrong.
+
+Confidence is low. React as a default is our own judgement, and no comparison of frameworks was found.
+
+## What is known
+
+- JavaScript is the most used language in a survey of 30,903 people, with 62.0%. TypeScript has 43.8%. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
+- Code by models can pass type checks and tests and still break, for example with a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
+- Turning a picture of a page into code is harder for React, Vue and Angular than for plain HTML, because the project must also compile. ([page from a picture](../../sources/papers/2611.01383.md))
+
+## Approaches compared
+
+| Option | For | Against |
+|---|---|---|
+| TypeScript | Types catch wrong data before the page runs | More settings to begin with |
+| JavaScript | Nothing to compile | Mistakes show only when the page runs |
+| Mostly HTML from the server | Little code for an agent to break | Less suited to pages that work like an application |
+
+The rows without a link are general knowledge of the languages, and nothing in them was measured for agents.
+
+## Best choice for each type of job
+
+Starting point: **TypeScript with strict types**.
+
+| If this matters most | Change the starting point like this |
+|---|---|
+| A site that is mostly text | HTML from the server, or a generator for static sites |
+| Few people to maintain it | The framework with the fewest parts that the team can read |
+| Accessibility for all users | Tests in a real browser, whatever the language |
+
+## Practical examples
+
+Nothing yet.
+
+## Open questions
+
+- Do agents make fewer mistakes in React, Vue, Svelte or plain HTML?
+- How well do agents judge the look of a page?
+
+## Where to look next
+
+- [DesignBench](https://arxiv.org/abs/2506.06251) tests models on several front-end frameworks, not read yet.
+- [MCP-Web](https://arxiv.org/abs/2612.19621) is about letting agents use a web page through tools, not read yet.
+
+## Sources
+
+- [Stack Overflow Developer Survey 2026: technology](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md), grade C
+- [The Patchwork Problem in LLM-Generated Code](../../sources/papers/2607.08981.md), grade B
+- [Toward Executable Multi-framework Front-end Code Generation with Self-Correction](../../sources/papers/2611.01383.md), grade B

@@ -26,3 +26,4 @@
 | arxiv:2610.04672 | MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability | 2026-10-03 | https://arxiv.org/abs/2610.04672 | multi-agent-systems, evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.05034 | Agentic RAG Evaluation: Budget Allocation Across Questions, Trajectories, and Reads | 2026-10-04 | https://arxiv.org/abs/2610.05034 | retrieval-and-rag, evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.05266 | Who Is Your Agent Serving? Provider-Side Indirect Prompt Injection in Proactive Agents | 2026-10-04 | https://arxiv.org/abs/2610.05266 | safety-and-security, operations-and-cost | medium | catalogued |
+| web:doi.org/10.5281/zenodo.23134431 | Failure Modes of Autonomous Coding Agents: Architectural Drift, Rule Adherence, and 100B-Token Telemetry | 2026-10-04 | https://doi.org/10.5281/zenodo.23134431 | practice, agentic-software-development | high | noted |

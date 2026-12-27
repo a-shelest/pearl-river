@@ -13,6 +13,7 @@
 | arxiv:2607.08147 | Prismata: Confining Cross-Site Prompt Injection in Web Agents | 2026-07-09 | https://arxiv.org/abs/2607.08147 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2607.08691 | ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation | 2026-07-09 | https://arxiv.org/abs/2607.08691 |  |  | catalogued |
 | arxiv:2607.08849 | Experimental Evidence on the Learning Impact of Generative AI | 2026-07-09 | https://arxiv.org/abs/2607.08849 |  |  | catalogued |
+| arxiv:2607.08981 | The Patchwork Problem in LLM-Generated Code | 2026-07-09 | https://arxiv.org/abs/2607.08981 | practice, agentic-software-development | high | noted |
 | arxiv:2607.09822 | Memory-Conditioned Tool Calling for Camera-First Visual Agents | 2026-07-10 | https://arxiv.org/abs/2607.09822 | memory, tools-and-protocols | medium | catalogued |
 | arxiv:2607.09902 | Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code | 2026-07-10 | https://arxiv.org/abs/2607.09902 | agentic-software-development, human-oversight | high | read |
 | web:doi.org/10.5281/zenodo.21300359 | An Empirical Comparison of Agentic AI Frameworks Across Six Language Models | 2026-07-10 | https://doi.org/10.5281/zenodo.21300359 | frameworks-and-platforms, operations-and-cost | high | noted |

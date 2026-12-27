@@ -31,3 +31,4 @@
 | web:learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | Workload identity federation concepts |  | https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | practice | high | noted |
 | web:openai.github.io/openai-agents-python | OpenAI Agents SDK |  | https://openai.github.io/openai-agents-python/ | frameworks-and-platforms | high | noted |
 | web:strandsagents.com | Strands Agents |  | https://strandsagents.com/ | frameworks-and-platforms | high | noted |
+| web:survey.stackoverflow.co/2026/technology | Stack Overflow Developer Survey 2026: technology |  | https://survey.stackoverflow.co/2026/technology | practice | high | noted |

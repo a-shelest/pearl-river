@@ -104,6 +104,7 @@
 | arxiv:2612.12163 | When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents | 2026-12-07 | https://arxiv.org/abs/2612.12163 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2612.13783 | Correlated Risk in Agentic Liability | 2026-12-07 | https://arxiv.org/abs/2612.13783 |  |  | catalogued |
 | arxiv:2612.15592 | Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection | 2026-12-07 | https://arxiv.org/abs/2612.15592 | safety-and-security | medium | catalogued |
+| web:doi.org/10.5281/zenodo.24935905 | The Verification Bottleneck in AI-Assisted Software Delivery | 2026-12-07 | https://doi.org/10.5281/zenodo.24935905 | practice, agentic-software-development, human-oversight | high | noted |
 | arxiv:2612.12229 | Coding Agents (Don't) Adhere to Process Requirements | 2026-12-08 | https://arxiv.org/abs/2612.12229 | agentic-software-development | medium | catalogued |
 | arxiv:2612.12278 | Witnessing Discrepant Multi-Agent Behavior in Wargaming Simulations | 2026-12-08 | https://arxiv.org/abs/2612.12278 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.12289 | AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing | 2026-12-08 | https://arxiv.org/abs/2612.12289 | human-oversight | medium | catalogued |

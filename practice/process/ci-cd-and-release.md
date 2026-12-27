@@ -1,0 +1,73 @@
+---
+status: Partial
+confidence: medium
+applies_to: "Teams that release web software and use coding agents"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 7
+disagreement: "None found"
+---
+# Build, test and release
+
+How to check every change automatically, and how often to release.
+
+## Short answer
+
+Keep changes small and always be ready to release. Every change goes through the same automatic checks, whoever wrote it. Let the agent repair its own failed checks, with a limit of two or three tries, and then call a person. Cap the size of changes and the number that are open, because review is the tight spot. Release behind a switch, so that a fault can be turned off.
+
+## What is known
+
+- In surveys, teams that can release at any time also have better stability. This does not mean that every change must be released at once. ([DORA](../../sources/articles/dora.dev-capabilities-continuous-delivery-6a600d.md))
+- Google's report for 2025 says that AI makes strong teams stronger and weak teams weaker. ([DORA 2025](../../sources/papers/dora.dev-research-2025-dora-report-2f33ca.md))
+- Agents caused 79% of failed automatic checks in a sample where they wrote about two thirds of the changes. They made 61% of the repairs, and were about four times faster at it than people. ([agents in CI](../../sources/papers/doi.org-10.1145-3793302.3793585-e75463.md))
+- Once review is the tight spot, writing faster adds nothing. In a simulation, limits on size, checks before review and a limit on open work kept a team stable. ([review bottleneck](../../sources/papers/doi.org-10.5281-zenodo.24935905-76a5eb.md))
+- A large company uses agents to repair failing tests in its pipeline. ([repair of failing tests](../../sources/papers/2612.14604.md))
+- A pipeline is also a target. Give it the least access, fix outside actions to an exact version, and sign in to the cloud without stored keys. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md), [GitHub sign-in to clouds](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md))
+
+## Approaches compared
+
+| Approach | Good for | Avoid when |
+|---|---|---|
+| Always ready, a person presses release | Most teams, and where rules are strict | Nobody trusts the tests yet |
+| Every change released automatically | Web services with strong tests and a quick way back | Phone applications, devices, or weak tests |
+| Large releases on fixed dates | Customers who must prepare for each version | You can choose, because faults are harder to find in a large batch |
+
+The table is partly our reading of the notes above.
+
+## Best choice for each type of job
+
+**A web service with agents that write code.** Default: small changes, the same automatic checks for all, two or three tries for the agent, and a person who presses release. Medium confidence.
+
+| If this matters most | Change the default like this |
+|---|---|
+| Delivery speed | Release small changes with little risk automatically, after the checks have proved themselves |
+| Correctness and security | A second person for changes to data, sign-in, payments and the pipeline itself |
+| Running cost | Run quick checks first, and long tests only when these pass |
+
+The service to run this on is chosen on the page about [delivery pipelines](../cloud/delivery-pipelines.md).
+
+## Practical examples
+
+- A company's [repair of failing tests](../../sources/papers/2612.14604.md) describes a system in daily use.
+
+## Open questions
+
+- Do teams with agents have more failures after release? No study with a good comparison was read.
+- What size of change can a person still review well?
+- How many tries should an agent get before a person steps in?
+
+## Where to look next
+
+- [DORA's guide to continuous delivery](https://dora.dev/capabilities/continuous-delivery/) lists the practices behind it.
+- [The Verification Bottleneck](https://doi.org/10.5281/zenodo.24935905) has the calculation, with code to repeat it.
+
+## Sources
+
+- [Continuous delivery](../../sources/articles/dora.dev-capabilities-continuous-delivery-6a600d.md), grade C
+- [DORA Research 2025: State of AI-assisted Software Development](../../sources/papers/dora.dev-research-2025-dora-report-2f33ca.md), grade C
+- [On the Reliability of Agentic AI in Continuous Integration Pipelines](../../sources/papers/doi.org-10.1145-3793302.3793585-e75463.md), grade A
+- [The Verification Bottleneck in AI-Assisted Software Delivery](../../sources/papers/doi.org-10.5281-zenodo.24935905-76a5eb.md), grade B
+- [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](../../sources/papers/2612.14604.md), grade C
+- [Secure use reference for GitHub Actions](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md), grade C
+- [OpenID Connect in GitHub Actions](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md), grade C

@@ -54,3 +54,4 @@ Built by `scripts/run.py`. Do not edit.
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
+| [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |

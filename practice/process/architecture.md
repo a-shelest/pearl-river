@@ -1,0 +1,84 @@
+---
+status: Partial
+confidence: medium
+applies_to: "New business applications by small and middle-sized teams. The evidence on modules and services is older than most use of agents"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 8
+disagreement: "None found"
+---
+# Architecture
+
+How to divide an application so that people and agents can change it safely.
+
+## Short answer
+
+Build one program with strict modules, and split off a service only when you can name the reason, such as a part that must grow or be released by itself. Tell the agent which structure you want in a few concrete rules, and let the build fail when a rule is broken. Keep files small. Written rules alone fade during long sessions.
+
+## What is known
+
+### One program or many services
+
+- Some teams went back from many services to one program. The reasons were cost, complexity, scaling, speed and organization. ([back to one program](../../sources/papers/doi.org-10.3390-electronics13081452-8a5d63.md))
+- One program with strict modules is seen by practitioners as another way, or as a step before services. ([one program in modules](../../sources/papers/doi.org-10.1145-3643657.3643911-445620.md))
+- Setup code by agents is as clean as that of people in one measure, but their changes are four times larger. More services mean more of it. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
+
+### Keeping the structure
+
+- A few design rules in the request gave most of the gain in structure in a test with small programs. ([design rules in the request](../../sources/papers/doi.org-10.32604-cmc.2026.086004-b40fba.md))
+- In a nine-month build with agents, rules were broken most in the middle of long sessions. Checks in the build found this, and clear messages let the agent repair 38 of 41 cases within two tries. ([nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md))
+- Faults between files, such as a missing setting or a route without its check for sign-in, pass types and tests. ([patchwork faults](../../sources/papers/2607.08981.md))
+- Tidier code costs fewer tokens to review, mostly because its files are smaller. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
+
+### ACID and SOLID
+
+- Models were poor at finding code that breaks SOLID rules, above all when the code was complex. The models tested are old. ([finding SOLID faults](../../sources/papers/doi.org-10.1109-ase63991.2025.00350-6d7bca.md))
+
+## Approaches compared
+
+| Approach | Good for | Avoid when |
+|---|---|---|
+| One program with strict modules | Most new applications | Parts need very different scaling, or separate teams must release alone |
+| Several services | Several teams, or parts with very different load | One small team would run them all |
+| Micro frontends | Large companies with many front-end teams | One team owns the page |
+| Functions on events | Small, separate jobs | The logic is one connected whole |
+
+The table is general knowledge, supported in part by the notes above.
+
+Our own view on ACID, without a source: it is a promise of the database, so choosing PostgreSQL settles most of it. What remains is to put the right steps into one transaction, and that needs judgement and tests. See [databases](../cloud/databases.md).
+
+## Best choice for each type of job
+
+**A new business application.** Default: one program with strict modules, and design rules that the build enforces. Medium confidence, and lower for the claim that it suits agents.
+
+| If this matters most | Change the default like this |
+|---|---|
+| Several teams that must release alone | Services along the borders of the teams |
+| Build and test speed | Build and test only the modules that changed |
+| Freedom to change later | Clear interfaces between modules, so that one can become a service |
+
+## Practical examples
+
+- The [nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md) turned rules of design into checks that explain the repair to the agent.
+
+## Open questions
+
+- Do agents work better on one program with modules, or on many services? No study was found that tests this.
+- Which tools enforce the borders between modules best in each language?
+
+## Where to look next
+
+- [Microskill Architecture](https://arxiv.org/abs/2606.05720) is a proposal to split work for agents, not read yet.
+- [Microservices, by Martin Fowler](https://martinfowler.com/microservices/) collects guides, with the advice to begin with one program.
+
+## Sources
+
+- [From Microservice to Monolith: A Multivocal Literature Review](../../sources/papers/doi.org-10.3390-electronics13081452-8a5d63.md), grade A
+- [Modular Monolith: Is This the Trend in Software Architecture?](../../sources/papers/doi.org-10.1145-3643657.3643911-445620.md), grade A
+- [Do AI Coding Agents Write Infrastructure as Code Like Humans? An Empirical Study of GitHub Pull Requests](../../sources/papers/2610.34613.md), grade B
+- [From Prompts to Patterns: How Architectural Constraints Improve LLM-Generated Code](../../sources/papers/doi.org-10.32604-cmc.2026.086004-b40fba.md), grade A
+- [Failure Modes of Autonomous Coding Agents: Architectural Drift, Rule Adherence, and 100B-Token Telemetry](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md), grade C
+- [The Patchwork Problem in LLM-Generated Code](../../sources/papers/2607.08981.md), grade B
+- [CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests](../../sources/papers/2610.21914.md), grade B
+- [Are We SOLID Yet? An Empirical Study on Prompting LLMs to Detect Design Principle Violations](../../sources/papers/doi.org-10.1109-ase63991.2025.00350-6d7bca.md), grade A

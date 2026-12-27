@@ -10,7 +10,7 @@
 | arxiv:2610.36100 | CohortFlow: A Steerable Clinical Cohort Curation Agent with Localized Semantic Correction | 2026-10-26 | https://arxiv.org/abs/2610.36100 |  |  | catalogued |
 | arxiv:2610.36188 | Skill Dreaming: Evolving Repository Skills through Pull Request Streams | 2026-10-26 | https://arxiv.org/abs/2610.36188 |  |  | catalogued |
 | arxiv:2610.36335 | OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning | 2026-10-26 | https://arxiv.org/abs/2610.36335 | retrieval-and-rag, knowledge-graphs, reasoning-and-planning | medium | catalogued |
-| arxiv:2610.36346 | Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents | 2026-10-26 | https://arxiv.org/abs/2610.36346 |  |  | catalogued |
+| arxiv:2610.36346 | Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents | 2026-10-26 | https://arxiv.org/abs/2610.36346 | practice, agentic-software-development | high | noted |
 | arxiv:2610.36484 | CogArena: Benchmarking Multimodal Agents on Interactive Behavioral Experiments | 2026-10-27 | https://arxiv.org/abs/2610.36484 | evaluation | medium | catalogued |
 | arxiv:2610.36511 | Do AI Scientists Know What's New? | 2026-10-27 | https://arxiv.org/abs/2610.36511 |  |  | catalogued |
 | arxiv:2610.36553 | NextEval: An Agent-Based Solver and Benchmark for Derivative-Free Optimization | 2026-10-27 | https://arxiv.org/abs/2610.36553 | evaluation | medium | catalogued |
@@ -26,6 +26,7 @@
 | arxiv:2610.41905 | Completeness and Cost of Retrieval Structures for Multi-Tool Requests in LLM Agents | 2026-10-30 | https://arxiv.org/abs/2610.41905 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2610.42141 | RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory | 2026-10-30 | https://arxiv.org/abs/2610.42141 |  |  | skipped |
 | arxiv:2611.00628 | AgentPRO: Coordinating Compiler Optimizations for LLM Agent Workflows | 2026-10-31 | https://arxiv.org/abs/2611.00628 | workflows-and-orchestration, multi-agent-systems, agentic-software-development | medium | catalogued |
+| arxiv:2611.01383 | Toward Executable Multi-framework Front-end Code Generation with Self-Correction | 2026-11-01 | https://arxiv.org/abs/2611.01383 | practice | high | noted |
 | arxiv:2611.01446 | I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents | 2026-11-01 | https://arxiv.org/abs/2611.01446 | tools-and-protocols, agentic-software-development | medium | catalogued |
 | arxiv:2611.01953 | Step-Zero Attack: Agent Safety Before Observability | 2026-11-01 | https://arxiv.org/abs/2611.01953 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2611.01976 | Beyond Prompt Injection: The Tool Update Gap in LLM Agent Security | 2026-11-01 | https://arxiv.org/abs/2611.01976 | tools-and-protocols, safety-and-security | medium | catalogued |

@@ -1,0 +1,79 @@
+---
+status: Partial
+confidence: low
+applies_to: "Software in use that agents help to look after"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 7
+disagreement: "None found"
+---
+# Monitoring and gardening
+
+How to notice failures, and how to keep code, packages and documents in good order over time.
+
+## Short answer
+
+Give the upkeep to agents as many small, named tasks, and never as an open request to improve the code. A tool finds the problem, the agent repairs that one problem, the checks run, and a person approves. For failures in use, let an agent collect the evidence and suggest a cause, and give it a map of which service depends on which. A person decides what to change in the running system.
+
+## What is known
+
+### Gardening
+
+- Agents never stopped by themselves when asked to improve code. They rewrote up to 31 times the size of the original. ([endless tidying](../../sources/papers/2610.36346.md))
+- Much of the tidying by agents is on the surface, such as names. The gain in structure is small but real. ([refactoring by agents](../../sources/papers/2511.04824.md))
+- About a quarter of the problems that AI tools added to code were never removed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
+- Packages added by agents nearly always exist. More common faults are versions left open and a forgotten lockfile. ([packages by agents](../../sources/papers/doi.org-10.1109-access.2026.3764482-b6230e.md))
+- Tidier code makes later reviews by agents cheaper. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
+
+### Failures in use
+
+- An agent that knows which service depends on which finds the cause more often than one with logs alone, on test systems. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
+- Only 12% of people in a supplier's survey were very confident that they would quickly notice an agent getting worse. ([LangChain survey](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
+
+## Approaches compared
+
+| Job | Tool finds it | Agent does | Person does |
+|---|---|---|---|
+| Old packages | A bot for updates | Repairs what an update breaks | Approves large steps |
+| Problems in code | A code checker | Repairs one named problem | Chooses which ones matter |
+| Old documents | A check that links and examples still work | Suggests the new text | Reads it |
+| Failures in use | Alarms | Collects evidence and suggests a cause | Decides on the repair |
+
+This division is our own proposal from the notes above. It was not tested as a whole.
+
+## Best choice for each type of job
+
+**Regular upkeep of code.** Default: small named tasks from a tool, one change each, with the usual checks. Low confidence.
+
+| If this matters most | Change the default like this |
+|---|---|
+| Little time to review | Only updates that close a security hole |
+| Correctness | No tidying without tests around the code first |
+| An old system that few people understand | Let the agent write tests and explain first, and change nothing |
+
+## Practical examples
+
+Nothing yet.
+
+## Open questions
+
+- Does regular upkeep by agents lower the number of failures?
+- How can outdated documents be found automatically?
+- How often is the cause that an agent names wrong in real use?
+
+## Where to look next
+
+- [Dependabot](https://docs.github.com/en/code-security/dependabot) and [Renovate](https://docs.renovatebot.com/) are two common bots for updates.
+- [Google's books on reliability](https://sre.google/books/) explain alarms and learning from failures.
+- [Monitoring in the cloud](../cloud/monitoring.md) helps to choose a service.
+
+## Sources
+
+- [Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents](../../sources/papers/2610.36346.md), grade B
+- [Agentic Refactoring: An Empirical Study of AI Coding Agents](../../sources/papers/2511.04824.md), grade A
+- [Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild](../../sources/papers/2603.28592.md), grade B
+- [Dependency Hygiene in Agent-Authored Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3764482-b6230e.md), grade A
+- [CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests](../../sources/papers/2610.21914.md), grade B
+- [GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md), grade A
+- [2027 State of Agent Engineering](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md), grade C

@@ -1,0 +1,90 @@
+---
+status: Partial
+confidence: medium
+applies_to: "Software written with coding agents, and the pipeline that builds it"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 9
+disagreement: "Two studies seem to differ on invented packages. See What is known"
+---
+# Security in the development process
+
+How to keep software safe when agents write much of it.
+
+## Short answer
+
+Treat every change by an agent as written by a skilled stranger. Run a security scanner, a search for secrets and a check of new packages on each change, and write tests for what must never happen. A person reviews everything that touches sign-in, payments, personal data or the pipeline. Asking the agent to write safe code is not enough. Give the agent itself little access, because text that it reads can mislead it.
+
+## What is known
+
+### The code
+
+- In tasks where people had once made a security mistake, the best agent made 57% of the features work, but only 11.8% were also safe. Hints in the request did not solve it. ([unsafe features](../../sources/papers/2512.03262.md))
+- AI tools added about 1.5 times as many security problems as they removed, in real projects. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
+- Setup code that is valid is often not safe, and two scanners gave very different results. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
+- Scanners and types miss faults between files, such as a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
+
+### The packages
+
+- Models sometimes name packages that do not exist, and an attacker can publish one under that name. ([invented packages](../../sources/papers/2605.01047.md))
+- In changes that agents handed in, only 0.13% of added packages did not exist. Open versions and forgotten lockfiles were far more common. ([packages by agents](../../sources/papers/doi.org-10.1109-access.2026.3764482-b6230e.md))
+
+### The agent and the pipeline
+
+- Anyone who can write to a repository on GitHub can read its secrets. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md))
+- Hidden text on GitHub already tries to mislead coding agents. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
+- Isolation comes first, because every check by a model misses something. ([containing Claude](../../sources/articles/anthropic.com-engineering-how-we-contain-claude-65f1b7.md))
+
+## Approaches compared
+
+| Check | Finds | Misses |
+|---|---|---|
+| Security scanner | Known bad patterns | Missing checks, and mistakes in logic |
+| Search for secrets | Keys in the code | Keys that were shown to the agent |
+| Check of packages | Invented, old and unsafe ones | A trusted package that turns bad |
+| Tests for what must not happen | Mistakes in rights and logic | What nobody thought of |
+| Review by an agent | Some mistakes in logic | See [agentic software development](../../topics/agentic-software-development/overview.md) |
+| Review by a person | Risks that need knowledge of the business | Much, when tired or when the change is large |
+
+The table is partly our reading of the notes above.
+
+The two findings on invented packages can both be true, in our reading: models invent names while they work, and few of these reach a finished change. The danger is during the work, when an agent installs a package.
+
+## Best choice for each type of job
+
+**A change by an agent to software in real use.** Default: scanner, search for secrets, check of packages and tests for what must not happen, on every change. A person reviews the risky parts. Medium confidence that asking is not enough, low for this exact mix.
+
+| If this matters most | Change the default like this |
+|---|---|
+| Delivery speed | Keep all automatic checks, and ask a person only for risky files |
+| Correctness and security | Two different scanners, and a person for every change |
+| An agent that works without a person | An isolated space without secrets, and a list of allowed packages |
+
+## Practical examples
+
+Nothing yet.
+
+## Open questions
+
+- Which scanner finds most of the mistakes that agents make?
+- How well do newer models do on the same 186 features?
+- How often are coding agents attacked in real use?
+
+## Where to look next
+
+- [Safety and security of agents](../../topics/safety-and-security/overview.md) covers attacks on the agent itself.
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/) lists the most common risks in web applications.
+- [Identity and secrets](../cloud/identity-and-secrets.md) helps to avoid stored keys.
+
+## Sources
+
+- [Is Vibe Coding Safe? Benchmarking Vulnerability of Agent-Generated Code in Real-World Tasks](../../sources/papers/2512.03262.md), grade A
+- [Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild](../../sources/papers/2603.28592.md), grade B
+- [Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md), grade A
+- [The Patchwork Problem in LLM-Generated Code](../../sources/papers/2607.08981.md), grade B
+- [LLM Ghostbusters: Surgical Package Hallucination Suppression via Adaptive Unlearning](../../sources/papers/2605.01047.md), grade B
+- [Dependency Hygiene in Agent-Authored Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3764482-b6230e.md), grade A
+- [Secure use reference for GitHub Actions](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md), grade C
+- [Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub](../../sources/papers/2611.28763.md), grade B
+- [How we contain Claude across products](../../sources/articles/anthropic.com-engineering-how-we-contain-claude-65f1b7.md), grade C
