@@ -12,9 +12,9 @@ Find what was published since the last news run and keep only what changes what 
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
 2. `python3 scripts/run.py start --task news --minutes 30 --items 1 --only news`
-3. Open the last finished news run in [the run list](../ledger/index.md) and note its date.
+3. Open the last finished news run in [the run list](../ledger/index.md) and note its date. If there is none, go back seven days.
 4. Fetch papers since then: `python3 scripts/run.py fetch arxiv "ti:agent OR ti:agentic" --count 100`. If all 100 are new, fetch the next page with `--start 100`.
-5. Read the news pages of the companies and projects in [the registry](../sources/registry.md) that are due. Catalogue what is about agents.
+5. In [the registry](../sources/registry.md), open the sources of the kind `news`, starting with the ones checked longest ago. Catalogue what is about agents, and write today's date under "last checked".
 6. Tag every new item with topics and importance. Skip what is not about agents.
 7. For the few items that contradict or clearly extend a page, write a note and update the page. A contradiction of a page people may rely on goes to the queue first: `python3 scripts/run.py gap --reason 1 --what "New study contradicts the memory page on summaries"`.
 8. Save after every batch: `python3 scripts/run.py save -m "Catalogue new papers"`

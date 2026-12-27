@@ -11,7 +11,7 @@ Decide once a week whether a combination of software type, cloud and way of work
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task factory-check --minutes 60 --items 1 --only factory`
+2. `python3 scripts/run.py start --task factory-check --minutes 60 --items 1 --only factory`. It normally offers no items. What a combination lacks is in [the queue](../ledger/queue.md) as `gap:factory-`, where gap research works on it.
 3. Read [readiness](../factory/readiness.md) and the results of finished samples.
 4. Check each result against "Ready to recommend":
    - the options were compared, in samples or by strong independent evidence;

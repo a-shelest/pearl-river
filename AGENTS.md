@@ -49,7 +49,7 @@ A run follows one file in `tasks/`. These rules apply to every run.
 Take one item at a time:
 
 1. Check it first with `python3 scripts/run.py known https://arxiv.org/abs/2601.00001`. Exit code 1 means it is new. Look for the same idea under its other names in the glossary too.
-2. Catalogue it with `fetch`, which prints titles. Add `--summaries` when a title is not enough, and `--sort relevance` when you research a topic and not the news. For anything else, use `python3 scripts/run.py add https://example.org/page --title "Page title" --date 2026-01-31`. Then set its topics and importance with `python3 scripts/run.py tag ITEM --topics memory,evaluation --importance high`. It takes several items at once.
+2. Catalogue it with `fetch`, which prints titles. Add `--summaries` when a title is not enough, and `--sort relevance` when you research a topic and not the news. For anything else, use `python3 scripts/run.py add https://example.org/page --title "Page title" --date 2026-01-31`. Then set its topics and importance with `python3 scripts/run.py tag ITEM --topics memory,evaluation --importance high`. It takes several items at once. Tag a paper about robots or another special field only if its lesson holds for other agents. Otherwise set its status to `skipped`.
 3. Read it. If it is worth a note, copy [the note template](templates/note.md) to the file name that `known` prints. Fill in every section in your own words. Quote a sentence at most.
 4. Compare it with the topic page. Add what is new or conflicting. If it only repeats what is known, add it as another source.
 5. A topic is done when its page is useful, its status is honest, and each important thing it lacks is a gap in the queue. It does not have to be "Answered". Record it with `python3 scripts/run.py done ITEM --result "Note written. Memory page now covers forgetting."`.
@@ -86,7 +86,7 @@ An item that starts with `rescue:` is work from an interrupted run that clashed 
 | C | A company's claim about its own product or project, including its own case studies |
 | D | Opinion or popularity, including stars on a repository |
 
-A and B are strong. A weak method lowers the grade, and the note says why. Official documentation is reliable for what a product does, and C for how well it works. Sources that repeat the same study count as one independent source.
+A and B are strong. A weak method lowers the grade, and the note says why. A survey that does not say how it chose its sources is C. Official documentation is reliable for what a product does, and C for how well it works. Sources that repeat the same study count as one independent source.
 
 ### Hypotheses
 
