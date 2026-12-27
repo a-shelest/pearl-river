@@ -28,7 +28,7 @@
 | arxiv:2612.39207 | Coding Agents Can Write Code. Can They Delete It? | 2026-12-23 | https://arxiv.org/abs/2612.39207 |  |  | catalogued |
 | arxiv:2612.39844 | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | 2026-12-23 | https://arxiv.org/abs/2612.39844 |  |  | catalogued |
 | arxiv:2612.40388 | DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma | 2026-12-24 | https://arxiv.org/abs/2612.40388 |  |  | catalogued |
-| arxiv:2612.40453 | Titrate: Evaluating LLM agents with fewer executions | 2026-12-24 | https://arxiv.org/abs/2612.40453 |  |  | catalogued |
+| arxiv:2612.40453 | Titrate: Evaluating LLM agents with fewer executions | 2026-12-24 | https://arxiv.org/abs/2612.40453 | evaluation | medium | catalogued |
 | arxiv:2612.40708 | Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked | 2026-12-24 | https://arxiv.org/abs/2612.40708 |  |  | catalogued |
 | arxiv:2612.41014 | Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41014 |  |  | catalogued |
 | arxiv:2612.41217 | What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41217 |  |  | catalogued |

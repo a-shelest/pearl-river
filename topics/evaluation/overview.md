@@ -6,7 +6,7 @@ tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
 independent_sources: 2
-disagreement: Sources differ on how often SWE-bench Verified fails a correct solution. See What is known
+disagreement: Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions
 ---
 # Evaluation
 
@@ -23,7 +23,6 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - A grader can be wrong without any sign of it. In one setup a side effect in the grading code raised success from 65.5% to 94.3% and changed which agent came first. The fault appeared because the author scored runs after they ended, so it does not show that published scores for that benchmark are wrong. ([faulty graders](../../sources/papers/2610.16067.md))
 - Simple checks catch many grader faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. They missed graders that accept wrong numbers too easily. ([faulty graders](../../sources/papers/2610.16067.md))
 - The test setup changes the result. Switching the language of the simulated user made one agent stall more often in one set of tasks and less often in another. ([faulty graders](../../sources/papers/2610.16067.md))
-- Sources differ on tests that refuse correct work. METR found this in 1 of 27 tasks in a small check. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md)) OpenAI reports it for about a third of 138 tasks, which it picked because a model often failed them. The samples differ too much to say which is typical. The OpenAI article is linked under Where to look next and has no note yet.
 
 ## Approaches compared
 
@@ -43,6 +42,7 @@ Nothing yet.
 
 ## Open questions
 
+- How often do tests refuse correct work? METR found it in 1 of 27 tasks in a small check. OpenAI reports it for about a third of 138 tasks, picked because a model often failed them. The samples differ too much to say which is typical. (The [METR note](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) is here. The OpenAI article is linked below and has no note yet.)
 - How large is the gap between tests and acceptance for models released in 2026?
 - How should agents that do not write code be judged, such as those for research or customer service?
 - When can another model do the judging, and how is that model checked?
@@ -57,7 +57,7 @@ Only the abstracts of the papers below were read, and most of the OpenAI article
 - [How Much of Agent-Benchmark Progress Is Certifiable?](https://arxiv.org/abs/2612.36344) covers which benchmark gains hold up on new tasks and new projects.
 - [Titrate](https://arxiv.org/abs/2612.40453) covers how many tasks you need to run for a score of a given accuracy.
 - [OpenAI on SWE-bench Verified](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/) explains why OpenAI stopped using it: faulty tests, and models that had seen the answers.
-- [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) is a supplier's guide to building your own tests. Not read yet.
+- [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) is a supplier's guide to building your own tests. Not read yet.
 
 ## Sources
 

@@ -5,14 +5,14 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 0 |
-| Partial | 0 |
+| Partial | 2 |
 | Pointers only | 0 |
-| Not started | 15 |
+| Not started | 13 |
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Not started |  |  |  |  |
-| [Evaluation](topics/evaluation/overview.md) | Not started |  |  |  |  |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
+| [Evaluation](topics/evaluation/overview.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Not started |  |  |  |  |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Not started |  |  |  |  |
 | [Human oversight](topics/human-oversight/overview.md) | Not started |  |  |  |  |

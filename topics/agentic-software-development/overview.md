@@ -14,7 +14,7 @@ How methods, languages, databases, architecture, quality gates, merging, CI/CD, 
 
 ## Short answer
 
-Plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and people stopped looking at about a third of the changes. Treat passing tests as the first gate and not the last one, and decide in advance which changes may merge without a person reading them.
+Plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one, and decide in advance which changes may merge without a person reading them.
 
 This page covers output, review and merging. It says nothing yet about languages, databases, architecture or release.
 
@@ -25,7 +25,7 @@ This page covers output, review and merging. It says nothing yet about languages
 - Newer code gained more: 44% in projects started since 2022, against a statistically unclear 12% in older ones. ([enterprise study](../../sources/papers/2607.01904.md))
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
 - No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. ([enterprise study](../../sources/papers/2607.01904.md))
-- Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged, mostly judged on models from 2024 and 2025 with one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - Studies disagree on speed. The enterprise paper lists trials with 21 to 56% faster work on separate tasks, and one with experienced open-source developers who were 19% slower. Its authors suggest that short studies and older code explain part of the difference. ([enterprise study](../../sources/papers/2607.01904.md))
 
 ## Approaches compared
@@ -38,7 +38,7 @@ The evidence is too thin to name a default in [best-fit.md](../../best-fit.md). 
 
 ## Practical examples
 
-- A software company with several hundred engineers moved most first reviews to automated reviewers and approved some changes without a person. Waiting times came down in 2026 mainly because more changes skipped human review, not because review got faster. ([enterprise study](../../sources/papers/2607.01904.md))
+- A software company with several hundred engineers gave 84% of changes an automated review and let some merge without a person's approval. Waiting times came down in 2026 mainly because more changes skipped human review, not because review got faster. ([enterprise study](../../sources/papers/2607.01904.md))
 
 ## Open questions
 
