@@ -1,0 +1,70 @@
+"""Save work to main. Nothing reaches main unless this run holds the lock at that moment."""
+import time
+
+from scripts.pearl.lock import WAITS, fetch, holder, write_lock
+from scripts.pearl.safety import check_outgoing, run_git
+
+
+class Unsafe(Exception):
+    """The checks found a problem, so nothing was pushed."""
+
+
+class _Stopped(Exception):
+    def __init__(self, reason, branch):
+        saved = f"The work is on the branch {branch}." if branch else "The work could not be saved to GitHub."
+        super().__init__(f"{reason} {saved}")
+        self.branch = branch
+
+
+class LostLock(_Stopped):
+    """Another run took over."""
+
+
+class Rescued(_Stopped):
+    """The work could not go to main."""
+
+
+def _check(root):
+    problems = check_outgoing(root)
+    if problems:
+        # Take the commits apart but keep the files, so that a fixed file leaves no trace in the history.
+        run_git(root, "reset", "-q", run_git(root, "merge-base", "HEAD", "origin/main").strip())
+        raise Unsafe("\n".join(problems))
+
+
+def _rescue(root, run_id):
+    _check(root)
+    branch = f"claude/rescue-{run_id}"
+    try:
+        run_git(root, "push", "-q", "origin", f"HEAD:refs/heads/{branch}")
+    except RuntimeError:
+        return None
+    return branch
+
+
+def push_batch(root, run_id, message, now, sleep=time.sleep, release=False, before_push=None):
+    """Commit everything and push it to main. The same commit renews the lock, or frees it."""
+    write_lock(root, None if release else run_id, now)
+    run_git(root, "add", "-A")
+    if run_git(root, "status", "--porcelain"):
+        run_git(root, "commit", "-q", "-m", message)
+    for attempt in range(len(WAITS) + 1):
+        try:
+            fetch(root)
+            owner = holder(root)[0]
+            if owner != run_id:
+                raise LostLock(f"The lock now belongs to {owner or 'nobody'}.", _rescue(root, run_id))
+            try:
+                run_git(root, "rebase", "-q", "origin/main")
+            except RuntimeError:
+                run_git(root, "rebase", "--abort", check=False)
+                raise Rescued("Someone changed the same lines on main.", _rescue(root, run_id)) from None
+            _check(root)
+            if before_push:
+                before_push(attempt)
+            run_git(root, "push", "-q", "origin", "HEAD:refs/heads/main")
+            return run_git(root, "rev-parse", "HEAD").strip()
+        except RuntimeError:
+            if attempt < len(WAITS):
+                sleep(WAITS[attempt])
+    raise Rescued("GitHub refused every push.", _rescue(root, run_id))

@@ -1,0 +1,206 @@
+import datetime
+import unittest
+
+from scripts.pearl.files import read_page
+from scripts.pearl.lock import LockBusy, acquire, holder
+from scripts.pearl.sync import LostLock, Rescued, Unsafe, push_batch
+from tests.helpers import clone, commit, git, make_repo
+
+NOW = datetime.datetime(2026, 12, 27, 20, 0, tzinfo=datetime.timezone.utc)
+FAKE_KEY = "AKIA" + "ABCDEFGHIJKLMNOP"
+
+
+def later(minutes):
+    return NOW + datetime.timedelta(minutes=minutes)
+
+
+def nosleep(seconds):
+    pass
+
+
+class LockAndSync(unittest.TestCase):
+    def setUp(self):
+        self.remote, self.alexy = make_repo()
+        commit(self.alexy, "topics/rag.md", "first line\nsecond line\n")
+        git(self.alexy, "push", "-q")
+        self.a, self.b = clone(self.remote), clone(self.remote)
+
+    def main(self):
+        return git(self.remote, "rev-parse", "main")
+
+    def on_main(self, path):
+        return git(self.remote, "show", f"main:{path}")
+
+    def branches(self):
+        return git(self.remote, "branch", "--format=%(refname:short)").split()
+
+    def write(self, root, path, text):
+        (root / path).parent.mkdir(parents=True, exist_ok=True)
+        (root / path).write_text(text, "utf-8")
+
+    def break_pushes(self):
+        hook = self.remote / "hooks" / "pre-receive"
+        hook.parent.mkdir(exist_ok=True)
+        hook.write_text("#!/bin/sh\ncat > /dev/null\nexit 1\n")
+        hook.chmod(0o755)
+        return hook
+
+    def test_only_one_of_two_gets_the_lock(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        with self.assertRaises(LockBusy):
+            acquire(self.b, "run-b", NOW, 0, nosleep)
+        self.assertEqual(holder(self.b), ("run-a", later(30)))
+
+    def test_simultaneous_takers(self):
+        def a_is_faster(event):
+            acquire(self.a, "run-a", NOW, 0, nosleep)
+
+        with self.assertRaises(LockBusy):
+            acquire(self.b, "run-b", NOW, 0, nosleep, before_push=a_is_faster)
+        self.assertEqual(holder(self.a)[0], "run-a")
+        self.assertEqual(git(self.b, "status", "--porcelain"), "")
+
+    def test_busy_run_waits_for_the_lock(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        waited = []
+
+        def sleep(seconds):
+            waited.append(seconds)
+            if len(waited) == 3:
+                push_batch(self.a, "run-a", "done", NOW, nosleep, release=True)
+
+        acquire(self.b, "run-b", NOW, 10, sleep)
+        self.assertEqual(waited, [60, 60, 60])
+        self.assertEqual(holder(self.b), ("run-b", later(33)))
+
+    def test_expired_lock_can_be_taken(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        with self.assertRaises(LockBusy):
+            acquire(self.b, "run-b", later(29), 0, nosleep)
+        acquire(self.b, "run-b", later(31), 0, nosleep)
+        self.assertEqual(holder(self.b)[0], "run-b")
+
+    def test_local_work_is_never_thrown_away(self):
+        self.write(self.a, "topics/new.md", "not saved\n")
+        with self.assertRaisesRegex(RuntimeError, "not saved"):
+            acquire(self.a, "run-a", NOW, 0, nosleep)
+        commit(self.a, "topics/new.md", "saved, not pushed\n")
+        with self.assertRaisesRegex(RuntimeError, "not saved"):
+            acquire(self.a, "run-a", NOW, 0, nosleep)
+
+    def test_push_saves_work_and_renews_the_lock(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        self.write(self.a, "topics/mcp.md", "x\n")
+        pushed = push_batch(self.a, "run-a", "Add MCP", later(9), nosleep)
+        self.assertEqual(pushed, self.main())
+        self.assertEqual(self.on_main("topics/mcp.md"), "x")
+        self.assertEqual(holder(self.a), ("run-a", later(39)))
+
+    def test_last_push_frees_the_lock(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        push_batch(self.a, "run-a", "done", later(9), nosleep, release=True)
+        self.assertEqual(holder(self.b), (None, None))
+        acquire(self.b, "run-b", later(10), 0, nosleep)
+
+    def test_woken_run_cannot_write_to_main(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        self.write(self.a, "topics/rag.md", "late work\n")
+        acquire(self.b, "run-b", later(31), 0, nosleep)
+        before = self.main()
+        with self.assertRaises(LostLock) as lost:
+            push_batch(self.a, "run-a", "late", later(40), nosleep)
+        self.assertEqual(self.main(), before)
+        self.assertEqual(lost.exception.branch, "claude/rescue-run-a")
+        self.assertEqual(git(self.remote, "show", "claude/rescue-run-a:topics/rag.md"), "late work")
+
+    def test_lock_lost_between_retries(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        self.write(self.a, "topics/rag.md", "late work\n")
+        hook, waits = self.break_pushes(), []
+
+        def sleep(seconds):
+            waits.append(seconds)
+            hook.unlink()
+            acquire(self.b, "run-b", later(31), 0, nosleep)
+
+        with self.assertRaises(LostLock):
+            push_batch(self.a, "run-a", "late", later(29), sleep)
+        self.assertEqual(waits, [2])
+        self.assertEqual(holder(self.b)[0], "run-b")
+        self.assertIn("first line", self.on_main("topics/rag.md"))
+
+    def test_lock_lost_just_before_the_push(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        self.write(self.a, "topics/rag.md", "late work\n")
+
+        def b_takes_over(attempt):
+            if attempt == 0:
+                acquire(self.b, "run-b", later(31), 0, nosleep)
+
+        with self.assertRaises(LostLock):
+            push_batch(self.a, "run-a", "late", later(29), nosleep, before_push=b_takes_over)
+        self.assertIn("first line", self.on_main("topics/rag.md"))
+
+    def test_push_that_keeps_failing(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        self.write(self.a, "topics/rag.md", "work\n")
+        self.break_pushes()
+        waits = []
+        with self.assertRaises(Rescued) as rescued:
+            push_batch(self.a, "run-a", "x", later(5), waits.append)
+        self.assertEqual(waits, [2, 4, 8, 16])
+        self.assertIsNone(rescued.exception.branch)
+        self.assertIn("could not be saved", str(rescued.exception))
+
+    def test_keeps_alexys_changes(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        git(self.alexy, "pull", "-q")
+        commit(self.alexy, "topics/alexy.md", "from Alexy\n")
+        git(self.alexy, "push", "-q")
+        self.write(self.a, "topics/run.md", "from the run\n")
+        push_batch(self.a, "run-a", "work", later(5), nosleep)
+        self.assertEqual(self.on_main("topics/alexy.md"), "from Alexy")
+        self.assertEqual(self.on_main("topics/run.md"), "from the run")
+
+    def test_same_line_conflict_is_rescued(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        git(self.alexy, "pull", "-q")
+        commit(self.alexy, "topics/rag.md", "Alexy's line\nsecond line\n")
+        git(self.alexy, "push", "-q")
+        self.write(self.a, "topics/rag.md", "the run's line\nsecond line\n")
+        with self.assertRaises(Rescued) as rescued:
+            push_batch(self.a, "run-a", "work", later(5), nosleep)
+        self.assertEqual(self.on_main("topics/rag.md"), "Alexy's line\nsecond line")
+        self.assertIn("the run's line", git(self.remote, "show", f"{rescued.exception.branch}:topics/rag.md"))
+        self.assertEqual(git(self.a, "status", "--porcelain"), "")
+
+    def test_secret_is_never_pushed_and_can_be_fixed(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        before = self.main()
+        self.write(self.a, "topics/rag.md", f"key {FAKE_KEY}\n")
+        with self.assertRaises(Unsafe) as unsafe:
+            push_batch(self.a, "run-a", "work", later(5), nosleep)
+        self.assertNotIn(FAKE_KEY, str(unsafe.exception))
+        self.assertEqual((self.main(), self.branches()), (before, ["main"]))
+        self.write(self.a, "topics/rag.md", "clean\n")
+        push_batch(self.a, "run-a", "work", later(6), nosleep)
+        self.assertEqual(self.on_main("topics/rag.md"), "clean")
+        self.assertEqual(git(self.remote, "log", "--all", "--format=%h", f"-S{FAKE_KEY}"), "")
+
+    def test_secret_is_not_pushed_to_a_rescue_branch(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        self.write(self.a, "topics/rag.md", f"key {FAKE_KEY}\n")
+        acquire(self.b, "run-b", later(31), 0, nosleep)
+        with self.assertRaises(Unsafe):
+            push_batch(self.a, "run-a", "late", later(40), nosleep)
+        self.assertEqual(self.branches(), ["main"])
+
+    def test_lock_file_can_be_read_by_people(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        meta, body = read_page(self.a / "ledger/lock.md")
+        self.assertEqual(meta["run"], "run-a")
+        self.assertIn("one run", body)
+
+
+if __name__ == "__main__":
+    unittest.main()
