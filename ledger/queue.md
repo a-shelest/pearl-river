@@ -12,6 +12,10 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
+| gap:test-f1 | 2 | F1 unanswered: no page names the kinds of agent memory, which job each suits, or an independent test | 2026-12-27 |
+| gap:test-f3 | 2 | F3 unanswered: no page says which defences against hidden instructions were tested and which are only recommended | 2026-12-27 |
+| gap:test-f4 | 2 | F4 unanswered: no measured result of agents in health and life sciences | 2026-12-27 |
+| gap:test-f5 | 2 | F5 unanswered: no default language for a web API written by agents. Start with arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
 | gap:review-load-second-company | 3 | Evidence for or against hypotheses/human-review-limits-delivery.md: review time and load measured in at least two other teams where agents write most changes. Start with arXiv 2612.33959 | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
 | company:alibaba-cloud | 4 | Alibaba Cloud: news, direction, case studies, examples and learning pages. Page: companies/alibaba-cloud.md | 2026-12-27 |

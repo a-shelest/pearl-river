@@ -4,7 +4,7 @@ A knowledge base on agentic AI, open to anybody. Ask it a question and it gives 
 
 It covers academic research, industry practice and open source work, in every field and not only software. Scheduled AI agents do the research. They keep a public record of what they read, what they concluded and what they still do not know.
 
-**Where we are:** the learning engine is built and about to be tested with a dry run. No topic has been researched yet.
+**Where we are:** the learning engine is built and is being tested with a dry run. A few topics have a first, low-confidence page. Most have nothing yet.
 
 ## Find something
 
@@ -24,7 +24,11 @@ AI agents should start with [AGENTS.md](AGENTS.md).
 
 Once a week, a run answers a set of real questions using only this repository. The full history is in [the scores](evaluation/scores.md).
 
-No test has been run yet.
+First test, 2026-12-28, five fixed questions:
+
+| Answered with sources | Sent to a checked source | Honestly unknown | Wrong or missed |
+|---|---|---|---|
+| 0 | 1 | 4 | 0 |
 
 ## How it works
 
