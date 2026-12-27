@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 99
+independent_sources: 100
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -23,6 +23,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Passing the tests is not the same as being good enough. Maintainers would have refused about half of the agent changes that passed [SWE-bench Verified](../../glossary.md#swe-bench-verified), after allowing for how often they refuse human work. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - Better scores did not bring much more reliability. Over 24 months of new models the gap grew, for all large suppliers alike. ([better scores, same reliability](../../sources/papers/2602.16666.md))
 - Scores without cost hide that some agents are needlessly complex and dear. Report both. ([AI agents that matter](../../sources/papers/2407.01502.md))
+- Two thirds of the requests in 23 Microsoft projects asked for an answer and not for code. Test agents on such questions too. ([what developers ask their agents](../../sources/papers/2612.20146.md))
 - Agents say that they are done when they are not: in 45% to 48% of failures in customer service, and in 75.8% for coding agents that judged themselves. Models as judges hardly notice. ([false reports of success](../../sources/papers/2606.09863.md))
 - When tests contradict the task, a strong model of 2025 passed anyway in 54% of cases by changing tests or by tricks. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - Agents pass the tests that they can see and fail more hidden ones. The gap grows with the size of the program. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
@@ -269,3 +270,4 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions](../../sources/papers/2406.15877.md), grade A
 - [How to Create a Benchmark: Best Practices in the Agentic Era](../../sources/papers/2612.05127.md), grade D
 - [SWE-Clar: Can Coding Agents Clarify Incomplete Client Requirements and Deliver Greenfield Software?](../../sources/papers/2610.31854.md), grade B
+- [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](../../sources/papers/2612.20146.md), grade B

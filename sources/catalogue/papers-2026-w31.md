@@ -16,6 +16,7 @@
 | arxiv:2607.27879 | ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents | 2026-07-30 | https://arxiv.org/abs/2607.27879 | operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2607.28218 | Bridging Probabilistic LLMs and Deterministic Statistical Validation: The PROVE Multi-Agent Framework for Clinical Trial Reporting | 2026-07-30 | https://arxiv.org/abs/2607.28218 | multi-agent-systems, frameworks-and-platforms | medium | catalogued |
 | arxiv:2607.28222 | Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews | 2026-07-30 | https://arxiv.org/abs/2607.28222 | industry-human-resources | high | noted |
+| arxiv:2607.28271 | Agentic Method for Deterministic Validation of Legacy Code Migration | 2026-07-30 | https://arxiv.org/abs/2607.28271 | practice-testing, practice-coding | high | noted |
 | arxiv:2607.28545 | ORCA-bench: How Ready Are Language Model Agents for Oncall? | 2026-07-30 | https://arxiv.org/abs/2607.28545 | operations-and-cost, evaluation, agentic-software-development | high | noted |
 | arxiv:2608.00101 | Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale | 2026-07-30 | https://arxiv.org/abs/2608.00101 | agentic-software-development, operations-and-cost | high | noted |
 | arxiv:2608.02650 | HyperAgent: Planning and Acting over Tool-Schema Hypergraphs for Tool-Use LLM Agents | 2026-07-31 | https://arxiv.org/abs/2608.02650 | tools-and-protocols, reasoning-and-planning | medium | catalogued |

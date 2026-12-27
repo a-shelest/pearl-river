@@ -12,6 +12,7 @@
 | arxiv:2608.11888 | Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents | 2026-08-12 | https://arxiv.org/abs/2608.11888 | tools-and-protocols | high | noted |
 | arxiv:2608.12002 | CTBench: Evaluating Troubleshooting Capabilities of AI Agents in Realistic Telecom Network Operations | 2026-08-12 | https://arxiv.org/abs/2608.12002 | evaluation, industry-telecoms | high | noted |
 | arxiv:2608.12440 | Specification-first convergence with an AI coding agent: a case study of dismantling a core architectural invariant across 189 files in a 717k-line codebase with no test oracle and no human code review | 2026-08-12 | https://arxiv.org/abs/2608.12440 | agentic-software-development | high | noted |
+| arxiv:2609.28488 | IaC-Guard-V: A Verification Framework for LLM-Generated Infrastructure-as-Code Repairs | 2026-08-12 | https://arxiv.org/abs/2609.28488 | practice-languages, practice-security | high | noted |
 | arxiv:2608.13050 | Operationalizing Cyber Threat Intelligence with GraphRAG | 2026-08-13 | https://arxiv.org/abs/2608.13050 | retrieval-and-rag, knowledge-graphs, safety-and-security | medium | catalogued |
 | arxiv:2608.13122 | Validation-Centric AI-Assisted GPU Porting of a 250,000+ Line Legacy Weather Simulation Code | 2026-08-13 | https://arxiv.org/abs/2608.13122 | industry-scientific-research, agentic-software-development | medium | catalogued |
 | arxiv:2608.13331 | Training AI Scientists to Replicate Research | 2026-08-13 | https://arxiv.org/abs/2608.13331 | models-for-agents | medium | catalogued |

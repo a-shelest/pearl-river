@@ -16,6 +16,7 @@
 | arxiv:2611.16114 | ADAPT: Agentic Diff-Aware Patch Testing for Pull Requests | 2026-11-11 | https://arxiv.org/abs/2611.16114 | agentic-software-development | medium | catalogued |
 | arxiv:2611.16289 | Eliciting and Mitigating Specification Satisficing in Coding Agents | 2026-11-12 | https://arxiv.org/abs/2611.16289 | agentic-software-development | medium | catalogued |
 | arxiv:2611.16315 | Shared Item-Level Error Limits the Aggregation of Small Language Models in Fermi Estimation | 2026-11-12 | https://arxiv.org/abs/2611.16315 | models-for-agents | medium | catalogued |
+| arxiv:2611.17304 | Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning | 2026-11-12 | https://arxiv.org/abs/2611.17304 | practice-monitoring, practice-cloud | high | noted |
 | arxiv:2611.17440 | Interpreting Coding Agents Through Their Behavioral Trajectories | 2026-11-12 | https://arxiv.org/abs/2611.17440 | evaluation, agentic-software-development | high | noted |
 | arxiv:2611.17880 | Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents | 2026-11-13 | https://arxiv.org/abs/2611.17880 | safety-and-security, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.18098 | Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents | 2026-11-13 | https://arxiv.org/abs/2611.18098 | multi-agent-systems, safety-and-security | high | noted |

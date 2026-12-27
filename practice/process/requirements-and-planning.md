@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 31
+independent_sources: 32
 disagreement: "Tests with agents favour a full text at the start. A large study of public projects found no fewer bugs with specifications"
 ---
 # Requirements, planning and dividing work
@@ -23,6 +23,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - Practitioners use specifications mostly for new features. They report more reliable agents, and more time for planning and review. ([specifications in practice](../../sources/papers/2608.25202.md))
 - Most specification files are saved once and never updated, so they describe a change and not the system. ([specifications in practice](../../sources/papers/2608.25202.md))
 - Among 114 open projects with specifications, the third with the best texts spent 11.8% of commits on bug fixes and the worst third 20.4%. The better ones also had more contributors. ([what good specifications contain](../../sources/papers/2610.07534.md))
+- Agents are weak at improving a design. The best of 23 got 0.447 of 1 on real proposals, and no agent saw 35.6% of the experts' points. ([agents that improve a design](../../sources/papers/2605.30314.md))
 - Security rules written for the application lowered failed tests of a server from 50 to 36 of 221. ([security in specifications](../../sources/papers/2606.00167.md))
 - Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
 - The largest comparison found no fewer bugs. In 100,247 changes of 119 open projects, work by the same person with a specification was redone more often, by 5 points. Specifications were written for harder tasks, which explains part of it. ([do specifications prevent bugs](../../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
@@ -128,3 +129,4 @@ Changed on 2026-12-28: this page said that nobody had measured whether specifica
 - [Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks](../../sources/papers/2609.23270.md), grade B
 - [How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](../../sources/papers/2607.10856.md), grade B
 - [Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md), grade A
+- [SLR-Eval: Benchmarking LLM Agents on Real-World Software Specification Design](../../sources/papers/2605.30314.md), grade B

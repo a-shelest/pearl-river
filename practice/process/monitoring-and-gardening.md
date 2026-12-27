@@ -5,7 +5,7 @@ applies_to: "Software in use that agents help to look after"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 18
 disagreement: "None found"
 ---
 # Monitoring and gardening
@@ -23,6 +23,8 @@ Give the upkeep to agents as many small, named tasks, and never as an open reque
 - Agents never stopped by themselves when asked to improve code. They rewrote up to 31 times the size of the original. ([endless tidying](../../sources/papers/2610.36346.md))
 - Programs by agents hide their faults. In 200 small systems at most 13.99% of failures left a clear sign, although logs were written. ([programs that hide their faults](../../sources/papers/2607.05785.md))
 - A strong model with the data and a query tool found the right cause first in 65 to 77% of cases. Agents with fixed steps and roles managed 16 to 53%. ([simple design finds causes best](../../sources/papers/2610.35767.md))
+- In 20 faults in real applications the best models stayed below 64.3%, and with overlapping faults the best way reached 41.3 of 100. ([faults in real applications](../../sources/papers/2610.00648.md), [faults that overlap](../../sources/papers/2609.33023.md))
+- An agent that could not see locks and live data guessed the cause wrongly in all five database failures that came from things happening at the same time. ([wrong guesses about a live database](../../sources/papers/2611.17304.md))
 - When an update of a package breaks something without notice, the best agent repaired 51.2% of 203 cases. ([updates that break without a word](../../sources/papers/2608.30300.md))
 - Much of the tidying by agents is on the surface, such as names. The gain in structure is small but real. ([refactoring by agents](../../sources/papers/2511.04824.md))
 - About a quarter of the problems that AI tools added to code were never removed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
@@ -100,3 +102,6 @@ Nothing yet.
 - [Update from Hell: Can Coding Agents Survive Hidden Breakage in Dependency Upgrades?](../../sources/papers/2608.30300.md), grade B
 - [HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction](../../sources/papers/2612.30905.md), grade B
 - [Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes](../../sources/papers/2612.10222.md), grade C
+- [Incident-Arena: Getting agents to the last nine of reliability](../../sources/papers/2610.00648.md), grade B
+- [SRE-Marathon: A Continuous, Change-Driven Benchmark for Autonomous Site Reliability Agents](../../sources/papers/2609.33023.md), grade B
+- [Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning](../../sources/papers/2611.17304.md), grade B

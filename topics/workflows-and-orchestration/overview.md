@@ -5,7 +5,7 @@ applies_to: "Choosing between fixed steps and a free agent. Links between severa
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 23
+independent_sources: 24
 disagreement: "Most studies favour fixed steps in code. One found the whole procedure in the prompt better for simulated conversations"
 ---
 # Workflows and orchestration
@@ -23,6 +23,7 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 - An agent in charge of searching documents cost up to 3.6 times as much as a fixed pipeline, and was not better in every test. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
 - Repeated jobs do not need an agent each time. Workflows made from an agent's own runs solved every test case at 98 times lower cost, and paid for themselves after 31 to 50 runs. ([compiled workflows](../../sources/papers/2611.36322.md))
 - A plan by a strong model with steps filled in by small ones cost 49 to 74% less than one agent doing everything, with no clear difference in quality on new cases. ([skeleton first](../../sources/papers/2611.40322.md), [knowledge in tools or in code](../../sources/papers/2612.02555.md))
+- For moving old programs, fixed steps were as correct as steps chosen by the model, with less variation and up to 3.5 times fewer tokens. ([fixed steps for COBOL](../../sources/papers/2605.09894.md))
 - Exact software should act where exact software exists. An agent that stated the facts and let a planning program carry out the plan rose from 58.5 to 74.5 of 100. The same program offered as advice did not help. ([solver in control](../../sources/papers/2612.23805.md))
 - Sorting requests by kind and giving each kind its own design beat any one design in a test from customer messages. ([customer service routes](../../sources/papers/2612.30753.md))
 - Code is the better place for rules. In one travel service, 80% of fixes to the agent's behaviour changed only code, and 2% only the instructions. ([travel agent](../../sources/papers/2612.40356.md))
@@ -100,3 +101,4 @@ Choose something else when:
 - [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](../../sources/papers/2507.19457.md), grade A
 - [Optimizing generative AI by backpropagating language model feedback](../../sources/papers/doi.org-10.1038-s41586-025-08661-4-c226e2.md), grade A
 - [In-Context Prompting Obsoletes Agent Orchestration for Procedural Tasks](../../sources/papers/2604.27891.md), grade B
+- [Deterministic vs. LLM-Controlled Orchestration for COBOL-to-Python Modernization](../../sources/papers/2605.09894.md), grade B

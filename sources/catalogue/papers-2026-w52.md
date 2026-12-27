@@ -343,6 +343,7 @@
 | arxiv:2612.40017 | Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents | 2026-12-23 | https://arxiv.org/abs/2612.40017 | evaluation | medium | catalogued |
 | arxiv:2612.40020 | MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory | 2026-12-23 | https://arxiv.org/abs/2612.40020 | memory | medium | catalogued |
 | arxiv:2612.40035 | Robust Calibration of Interactive Verification Systems for LLM Agents | 2026-12-23 | https://arxiv.org/abs/2612.40035 | reasoning-and-planning | medium | catalogued |
+| arxiv:2612.40054 | Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance | 2026-12-23 | https://arxiv.org/abs/2612.40054 | practice-coding, evaluation, practice-languages | high | noted |
 | arxiv:2612.40061 | Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning | 2026-12-23 | https://arxiv.org/abs/2612.40061 |  |  | skipped |
 | arxiv:2612.40338 | A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes | 2026-12-23 | https://arxiv.org/abs/2612.40338 | industry-public-sector, industry-legal, multi-agent-systems | high | noted |
 | arxiv:2612.40568 | An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability | 2026-12-23 | https://arxiv.org/abs/2612.40568 | frameworks-and-platforms | medium | catalogued |

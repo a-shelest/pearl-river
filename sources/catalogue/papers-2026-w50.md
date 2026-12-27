@@ -477,7 +477,7 @@
 | arxiv:2612.20074 | Self-Shot In-Context Learning for Robot-Use Agents | 2026-12-12 | https://arxiv.org/abs/2612.20074 |  |  | skipped |
 | arxiv:2612.20095 | PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents | 2026-12-12 | https://arxiv.org/abs/2612.20095 | tools-and-protocols, evaluation, models-for-agents | medium | catalogued |
 | arxiv:2612.20113 | DxSkill: How Feedback Shapes Clinical Agents' Learning from Experience | 2026-12-12 | https://arxiv.org/abs/2612.20113 | industry-health-and-life-sciences, memory, models-for-agents | low | catalogued |
-| arxiv:2612.20146 | SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks | 2026-12-12 | https://arxiv.org/abs/2612.20146 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2612.20146 | SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks | 2026-12-12 | https://arxiv.org/abs/2612.20146 | agentic-software-development, evaluation | high | noted |
 | arxiv:2612.20169 | Kustodian: Discovering Cloud Telemetry Semantics for Agentic Querying | 2026-12-12 | https://arxiv.org/abs/2612.20169 | industry-scientific-research, retrieval-and-rag | low | catalogued |
 | arxiv:2612.20172 | Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications | 2026-12-12 | https://arxiv.org/abs/2612.20172 | human-oversight | medium | catalogued |
 | arxiv:2612.20191 | When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal | 2026-12-12 | https://arxiv.org/abs/2612.20191 | safety-and-security, human-oversight | high | noted |

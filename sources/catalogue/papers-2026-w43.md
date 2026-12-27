@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2610.25916 | Secure Agentic Coding through Counterexample-Grounded Feedback | 2026-10-19 | https://arxiv.org/abs/2610.25916 | practice, safety-and-security | high | noted |
 | arxiv:2610.27032 | M-Plan: Comprehensive Planning For LLM Agents with Memory Arrangement | 2026-10-19 | https://arxiv.org/abs/2610.27032 | memory, reasoning-and-planning | medium | catalogued |
+| arxiv:2610.27272 | Certifying Repeatable Entry-Replay Witnesses for COBOL-to-Java Migration | 2026-10-19 | https://arxiv.org/abs/2610.27272 | practice-testing, practice-coding | high | noted |
 | arxiv:2610.27722 | HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots | 2026-10-20 | https://arxiv.org/abs/2610.27722 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2610.28611 | Semantic Observability for Autonomous Systems Diagnostics | 2026-10-20 | https://arxiv.org/abs/2610.28611 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.29695 | Benchmarking Coding Agents for System-Level Performance Optimization | 2026-10-21 | https://arxiv.org/abs/2610.29695 | practice, evaluation, operations-and-cost | high | noted |

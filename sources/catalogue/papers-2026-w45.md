@@ -10,6 +10,7 @@
 | arxiv:2611.03832 | El Agente Fármaco: A Scalable AI Scientist for Drug Discovery | 2026-11-02 | https://arxiv.org/abs/2611.03832 | industry-scientific-research | medium | catalogued |
 | arxiv:2611.04383 | Disposable Implementations: What Is Software Engineering For? | 2026-11-03 | https://arxiv.org/abs/2611.04383 | practice, agentic-software-development | high | noted |
 | arxiv:2611.05094 | A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work | 2026-11-03 | https://arxiv.org/abs/2611.05094 | agentic-software-development, human-oversight, practice | high | noted |
+| arxiv:2611.05457 | Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg | 2026-11-03 | https://arxiv.org/abs/2611.05457 | practice-coding, practice-ci-cd, workflows-and-orchestration | high | noted |
 | arxiv:2611.05551 | VirtualTrialHarness: Coordinating Agentic Operationalization of Virtual Trial Protocols Across Complex Clinical Schemas | 2026-11-03 | https://arxiv.org/abs/2611.05551 | tools-and-protocols, workflows-and-orchestration, multi-agent-systems | medium | catalogued |
 | web:doi.org/10.1145/3822180 | Agentic Much? Adoption of Coding Agents on GitHub | 2026-11-04 | https://doi.org/10.1145/3822180 | agentic-software-development | high | noted |
 | arxiv:2611.08478 | Scientist World: Grow a Research World for AI-Scientists | 2026-11-05 | https://arxiv.org/abs/2611.08478 | industry-scientific-research, retrieval-and-rag | low | catalogued |

@@ -9,3 +9,4 @@
 | arxiv:2504.08417 | Belief States for Cooperative Multi-Agent Reinforcement Learning under Partial Observability | 2025-04-11 | https://arxiv.org/abs/2504.08417 |  |  | skipped |
 | arxiv:2504.08703 | SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents | 2025-04-11 | https://arxiv.org/abs/2504.08703 | evaluation, practice | high | noted |
 | arxiv:2504.09246 | Type-Constrained Code Generation with Language Models | 2025-04-12 | https://arxiv.org/abs/2504.09246 | agentic-software-development | high | noted |
+| arxiv:2504.09691 | Migrating Code At Scale With LLMs At Google | 2025-04-13 | https://arxiv.org/abs/2504.09691 | practice-coding, companies | high | noted |

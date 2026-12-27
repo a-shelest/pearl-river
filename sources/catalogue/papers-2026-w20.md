@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2605.09894 | Deterministic vs. LLM-Controlled Orchestration for COBOL-to-Python Modernization | 2026-05-11 | https://arxiv.org/abs/2605.09894 | workflows-and-orchestration, practice-coding | high | noted |
 | arxiv:2605.10039 | Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables | 2026-05-11 | https://arxiv.org/abs/2605.10039 | agentic-software-development | high | noted |
 | arxiv:2605.11086 | ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks? | 2026-05-11 | https://arxiv.org/abs/2605.11086 | safety-and-security, evaluation, industry-cybersecurity | high | noted |
 | arxiv:2605.11225 | PIVOT: Bridging Planning and Execution in LLM Agents via Trajectory Refinement | 2026-05-11 | https://arxiv.org/abs/2605.11225 | reasoning-and-planning | medium | catalogued |
