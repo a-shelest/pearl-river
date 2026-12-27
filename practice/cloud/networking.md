@@ -5,7 +5,7 @@ applies_to: "New services on AWS, Azure, Google Cloud or Alibaba Cloud. Based on
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 5
 disagreement: "None found"
 ---
 # Networking
@@ -16,13 +16,17 @@ How users reach a service, and how its parts reach each other.
 
 Let the managed container service give you a public address with encryption, and keep databases off the public internet. Add a content network, such as CloudFront or Front Door, when users are far away or files are large. Add your own load balancer, private links or several gateways only for a need you can name.
 
-Confidence is low, because the comparison rests on the suppliers' own guides, and prices were not compared.
+Watch out for NAT gateways. One costs about $33 a month before any traffic, on AWS and on Azure, which can be more than the program itself.
+
+Confidence is low, because the comparison rests on the suppliers' own guides and price lists.
 
 ## What is known
 
 - Azure separates services for the world and for one region, and for web traffic and other traffic. Front Door is for the web across the world, Application Gateway for the web in one region. ([Azure load balancing](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-load-balan-53b3a1.md))
 - Azure Container Apps and AKS bring their own load balancing. ([Azure load balancing](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-load-balan-53b3a1.md))
 - A NAT gateway lets private machines reach the internet. AWS advises one in each zone, so a safe setup has several to pay for. ([NAT gateways](../../sources/articles/docs.aws.amazon.com-vpc-latest-userguide-nat-gateway-basics.html-a683df.md))
+- One NAT gateway on AWS costs $0.045 an hour plus $0.045 for each GB, and one in each of three zones costs three times the hourly price. ([NAT gateway prices](../../sources/articles/aws.amazon.com-vpc-pricing-938800.md))
+- Azure asks the same price for its NAT gateway. ([Azure's price service](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md))
 - Azure Functions on the Flex Consumption plan can reach a private network, so functions no longer force a public database. ([Azure Functions](../../sources/articles/learn.microsoft.com-en-us-azure-azure-functions-functions-scale-e7a3dd.md))
 
 ## Approaches compared
@@ -44,7 +48,7 @@ Starting point: **the address that the container service gives you, with a priva
 |---|---|
 | Users on several continents | CloudFront or Front Door in front |
 | Security rules that forbid public addresses | Private links and a web firewall |
-| Running cost | Check whether you need NAT gateways at all |
+| Running cost | Leave out NAT gateways where a program does not need to call the internet from a private network |
 
 ## Practical examples
 
@@ -52,7 +56,7 @@ Nothing yet.
 
 ## Open questions
 
-- What do NAT gateways and private links cost a small system each month?
+- What do private links cost a small system each month?
 - How do agents get safe access to private networks?
 
 ## Where to look next
@@ -65,3 +69,5 @@ Nothing yet.
 - [Load balancing options on Azure](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-load-balan-53b3a1.md), grade C
 - [NAT gateway basics](../../sources/articles/docs.aws.amazon.com-vpc-latest-userguide-nat-gateway-basics.html-a683df.md), grade C
 - [Azure Functions hosting options](../../sources/articles/learn.microsoft.com-en-us-azure-azure-functions-functions-scale-e7a3dd.md), grade C
+- [Amazon VPC pricing](../../sources/articles/aws.amazon.com-vpc-pricing-938800.md), grade C
+- [Azure Retail Prices REST API](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md), grade C

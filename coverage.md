@@ -28,15 +28,15 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Databases](practice/cloud/databases.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Delivery pipelines](practice/cloud/delivery-pipelines.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
+| [Delivery pipelines](practice/cloud/delivery-pipelines.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Identity and secrets](practice/cloud/identity-and-secrets.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
-| [Messaging and events](practice/cloud/messaging.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
+| [Messaging and events](practice/cloud/messaging.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
 | [AI models and agent hosting](practice/cloud/models-and-agent-hosting.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Monitoring](practice/cloud/monitoring.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
-| [Networking](practice/cloud/networking.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
+| [Networking](practice/cloud/networking.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [What a small system costs](practice/cloud/prices.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
 | [Running code](practice/cloud/running-code.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
-| [File and object storage](practice/cloud/storage.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
+| [File and object storage](practice/cloud/storage.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
 | [Language for building agents](practice/languages/building-agents.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Language for command-line tools](practice/languages/command-line-tools.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Language for data and machine learning](practice/languages/data-and-machine-learning.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
@@ -46,7 +46,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 11 | 2026-12-28 | 2027-03-28 |
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Architecture](practice/process/architecture.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |
-| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 18 | 2026-12-28 | 2027-03-28 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 13 | 2026-12-28 | 2027-03-28 |

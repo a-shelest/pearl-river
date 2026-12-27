@@ -9,6 +9,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Container Service for Kubernetes product introduction](alibabacloud.com-help-en-ack-product-overview-product-introduction-7a4840.md) | 2026-12-28 | C | practice |
 | [What is Function Compute](alibabacloud.com-help-en-functioncompute-fc-product-overview-what-is-function-co-785975.md) | unknown | C | practice |
 | [Alibaba Cloud Model Studio: agent and workflow applications](alibabacloud.com-help-en-model-studio-application-introduction-36ad35.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
+| [Alibaba Cloud OSS storage classes](alibabacloud.com-help-en-oss-user-guide-overview-53-b98bdd.md) | unknown | C | practice |
 | [Building effective agents](anthropic.com-engineering-building-effective-agents-090bba.md) | 2024-12-19 | C | workflows-and-orchestration, foundations, frameworks-and-platforms |
 | [How we built Claude Code auto mode](anthropic.com-engineering-claude-code-auto-mode-6cdaef.md) | 2026-03-25 | C | human-oversight, safety-and-security |
 | [Demystifying evals for AI agents](anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md) | 2026-01-09 | C | evaluation |
@@ -23,14 +24,20 @@ Built by `scripts/run.py`. Do not edit.
 | [Amazon EKS pricing](aws.amazon.com-eks-pricing-6e3ed1.md) | 2026-12-28 | C | practice, operations-and-cost |
 | [AWS Fargate pricing](aws.amazon.com-fargate-pricing-bffc83.md) | unknown | C | practice |
 | [Amazon RDS for PostgreSQL pricing](aws.amazon.com-rds-postgresql-pricing-1cec69.md) | unknown | C | practice |
+| [Amazon S3 pricing](aws.amazon.com-s3-pricing-4b25ec.md) | unknown | C | practice, operations-and-cost |
+| [Amazon SQS pricing](aws.amazon.com-sqs-pricing-bff041.md) | unknown | C | practice, operations-and-cost |
+| [Amazon VPC pricing](aws.amazon.com-vpc-pricing-938800.md) | unknown | C | practice, operations-and-cost |
 | [Azure Container Apps pricing](azure.microsoft.com-en-us-pricing-details-container-apps-8c0b71.md) | unknown | C | practice |
+| [Azure DevOps Services pricing](azure.microsoft.com-en-us-pricing-details-devops-azure-devops-services-d08990.md) | unknown | C | practice, operations-and-cost |
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Largest study of its kind shows AI assistants misrepresent news content 45% of the time](bbc.co.uk-mediacentre-2025-new-ebu-research-ai-assistants-news-content-6309dd.md) | 2025-10-22 | B | industry-media-and-marketing, evaluation |
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
 | [In-house tech expands at C.H. Robinson, with growing system of AI agents and growing shipper impact](chrobinson.com-en-us-about-us-newsroom-news-2026-lean-ai-growing-shipper-impact-80a5ba.md) | 2026-03-01 | C | industry-logistics |
 | [Google Kubernetes Engine pricing](cloud.google.com-kubernetes-engine-pricing-54cbdf.md) | 2026-12-28 | C | practice, operations-and-cost |
+| [Google Pub/Sub pricing](cloud.google.com-pubsub-pricing-a023cb.md) | unknown | C | practice, operations-and-cost |
 | [Cloud Run pricing](cloud.google.com-run-pricing-1e0413.md) | unknown | C | practice |
 | [Cloud SQL pricing](cloud.google.com-sql-pricing-f4576b.md) | unknown | C | practice |
+| [Google Cloud Storage pricing](cloud.google.com-storage-pricing-e48160.md) | unknown | C | practice, operations-and-cost |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
 | [Engineering Durable AI Agents for Production](devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md) | 2026-12-01 | C | workflows-and-orchestration, frameworks-and-platforms |
 | [Evaluating sandbox agents with Harbor on Gemini platform](developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md) | 2026-12-16 | C | evaluation |
@@ -53,6 +60,8 @@ Built by `scripts/run.py`. Do not edit.
 | [Cloud SQL overview](docs.cloud.google.com-sql-docs-introduction-ba3cb5.md) | unknown | C | practice |
 | [OpenID Connect in GitHub Actions](docs.github.com-en-actions-concepts-security-openid-connect-44d818.md) | unknown | C | practice |
 | [Secure use reference for GitHub Actions](docs.github.com-en-actions-reference-security-secure-use-03b05e.md) | unknown | C | practice |
+| [GitHub Actions runner pricing](docs.github.com-en-billing-reference-actions-runner-pricing-977932.md) | unknown | C | practice, operations-and-cost |
+| [GitLab compute minutes](docs.gitlab.com-ci-pipelines-compute_minutes-a36255.md) | unknown | C | practice, operations-and-cost |
 | [LangGraph: Persistence](docs.langchain.com-oss-python-langgraph-durable-execution-841fce.md) | unknown | C | frameworks-and-platforms, memory |
 | [LangGraph overview](docs.langchain.com-oss-python-langgraph-overview-2c25b7.md) | unknown | C | frameworks-and-platforms, workflows-and-orchestration |
 | [Introducing Stagehand](docs.stagehand.dev-7bec97.md) | unknown | C | tools-and-protocols |

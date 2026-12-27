@@ -105,6 +105,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Building AI-based advisory services for smallholder farmers: Technical learnings from the AIEP Initiative](2601.11537.md) | 2025-11-27 | B | industry-agriculture, retrieval-and-rag |
 | [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2601.12307.md) | 2026-01-18 | B | multi-agent-systems, operations-and-cost |
 | [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](2601.13597.md) | 2026-01-20 | B | agentic-software-development, evaluation |
+| [Unpacking Security Scanners for GitHub Actions Workflows](2601.14455.md) | 2026-01-20 | B | practice, safety-and-security |
 | [Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub](2601.15195.md) | 2026-01-21 | B | agentic-software-development |
 | [Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source](2601.16809.md) | 2026-01-23 | B | agentic-software-development, practice |
 | [Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers Use of Coding Agents](2601.20106.md) | 2026-01-27 | B | agentic-software-development, human-oversight |
@@ -154,6 +155,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges](2605.02592.md) | 2026-05-04 | B | frameworks-and-platforms, industry-manufacturing |
 | [Beyond Similarity Search: A Unified Data Layer for Production RAG Systems](2605.03275.md) | 2026-05-05 | C | retrieval-and-rag, safety-and-security, practice |
 | [To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study](2605.06464.md) | 2026-05-07 | B | agentic-software-development, practice |
+| [Demystifying and Detecting Agentic Workflow Injection Vulnerabilities in GitHub Actions](2605.07135.md) | 2026-05-08 | B | practice, safety-and-security |
 | [Coding Agents Don't Know When to Act](2605.07769.md) | 2026-05-08 | B | agentic-software-development, human-oversight, practice |
 | [Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables](2605.10039.md) | 2026-05-11 | B | agentic-software-development |
 | [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](2605.11229.md) | 2026-05-11 | B | safety-and-security, workflows-and-orchestration |
@@ -322,6 +324,7 @@ Built by `scripts/run.py`. Do not edit.
 | [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](2611.05094.md) | 2026-11-03 | B | agentic-software-development, human-oversight, practice |
 | [System Optimizations for Cost-Efficient Agent Harnesses](2611.12122.md) | 2026-11-09 | B | operations-and-cost, frameworks-and-platforms |
 | [JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts](2611.14952.md) | 2026-11-11 | B | agentic-software-development, evaluation, practice |
+| [GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells](2611.14963.md) | 2026-11-11 | B | practice, agentic-software-development |
 | [Spec-Driven PBT: Deriving Semantic Invariants from Code Specifications for Agentic Property-based Testing](2611.15920.md) | 2026-11-11 | B | agentic-software-development, evaluation, practice |
 | [Interpreting Coding Agents Through Their Behavioral Trajectories](2611.17440.md) | 2026-11-12 | B | evaluation, agentic-software-development |
 | [Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents](2611.18098.md) | 2026-11-13 | B | multi-agent-systems, safety-and-security |

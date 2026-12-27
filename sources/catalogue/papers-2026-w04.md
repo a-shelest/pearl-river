@@ -6,6 +6,7 @@
 | arxiv:2601.13597 | AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development | 2026-01-20 | https://arxiv.org/abs/2601.13597 | agentic-software-development, evaluation | high | noted |
 | arxiv:2601.13612 | PINA: Prompt Injection Attack against Navigation Agents | 2026-01-20 | https://arxiv.org/abs/2601.13612 | safety-and-security | low | catalogued |
 | arxiv:2601.13713 | SWE-Tester: Training Open-Source LLMs for Issue Reproduction in Real-World Repositories | 2026-01-20 | https://arxiv.org/abs/2601.13713 | agentic-software-development, models-for-agents | medium | catalogued |
+| arxiv:2601.14455 | Unpacking Security Scanners for GitHub Actions Workflows | 2026-01-20 | https://arxiv.org/abs/2601.14455 | practice, safety-and-security | medium | noted |
 | arxiv:2601.14662 | Query-Efficient Agentic Graph Extraction Attacks on GraphRAG Systems | 2026-01-21 | https://arxiv.org/abs/2601.14662 | retrieval-and-rag, knowledge-graphs, safety-and-security | medium | catalogued |
 | arxiv:2601.15195 | Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub | 2026-01-21 | https://arxiv.org/abs/2601.15195 | agentic-software-development | high | noted |
 | arxiv:2601.15709 | AgentSM: Semantic Memory for Agentic Text-to-SQL | 2026-01-22 | https://arxiv.org/abs/2601.15709 | memory | medium | catalogued |

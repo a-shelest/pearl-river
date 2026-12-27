@@ -5,7 +5,7 @@ applies_to: "Teams that release web software and use coding agents"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 18
 disagreement: "None found"
 ---
 # Build, test and release
@@ -33,6 +33,7 @@ Keep changes small and always be ready to release. Every change goes through the
 - Look at a change again some days after the release. Of changes to running systems that agents called finished, 76% scored under half once restarts, schedules and late data had passed. ([work on running systems](../../sources/papers/2612.37838.md))
 - Google offers automatic repairs when tests fail before a merge. Developers used about one in ten, and 67% were right in a check by hand. ([Google repairs failed tests](../../sources/papers/2610.07289.md))
 - Comments by strangers could take over agents in 4,714 GitHub workflows, for example to steal passwords. ([comments that hijack workflows](../../sources/papers/2605.11229.md))
+- A second scan found 496 workflows that strangers could take over. Only 6.4% of the workflows at risk had a working guard of their own. ([strangers' text in agent workflows](../../sources/papers/2605.07135.md))
 - Changes to the pipeline or its rights are the risky ones. 46.6% of those by agents broke a rule of good practice, and more of the merged ones did. ([agents that change their own limits](../../sources/papers/2611.23251.md))
 
 ## Approaches compared
@@ -91,3 +92,4 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents](../../sources/papers/2512.22387.md), grade B
 - [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B
 - [Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines](../../sources/papers/2611.23251.md), grade B
+- [Demystifying and Detecting Agentic Workflow Injection Vulnerabilities in GitHub Actions](../../sources/papers/2605.07135.md), grade B

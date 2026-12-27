@@ -5,7 +5,7 @@ applies_to: "New services on AWS, Azure, Google Cloud or Alibaba Cloud. Based on
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 6
 disagreement: "None found"
 ---
 # Messaging and events
@@ -18,7 +18,9 @@ When work must not be lost, use a queue: SQS on AWS, Service Bus on Azure, Pub/S
 
 A new system often needs none of this. Begin with a direct call, or a table of tasks in the database, and add a queue when waiting becomes a problem. That last advice is our own.
 
-Confidence is low, because the comparison rests on the suppliers' own guides, and prices were not compared.
+Cost does not decide this for a small system: the first million messages a month cost nothing or a few cents.
+
+Confidence is low, because the comparison rests on the suppliers' own guides and price lists.
 
 ## What is known
 
@@ -26,6 +28,9 @@ Confidence is low, because the comparison rests on the suppliers' own guides, an
 - SNS sends one message to many receivers. EventBridge sends events by rules, and does not promise order. ([AWS messaging](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-sns-or-sqs-or-eventbridge-sns-or-sqs-21f1e5.md))
 - Azure separates Service Bus for messages that matter, Event Grid for news of a change, and Event Hubs for large streams. ([Azure messaging](../../sources/articles/learn.microsoft.com-en-us-azure-service-bus-messaging-compare-messaging-services-392e27.md))
 - Google covers these jobs with one service, Pub/Sub, and also runs Kafka for you. ([Google Pub/Sub](../../sources/articles/docs.cloud.google.com-pubsub-docs-overview-91ee3b.md))
+- The first million requests to SQS each month are free. ([SQS prices](../../sources/articles/aws.amazon.com-sqs-pricing-bff041.md))
+- The first 10 GiB through Pub/Sub each month are free, and then 1 TiB costs $40. ([Pub/Sub prices](../../sources/articles/cloud.google.com-pubsub-pricing-a023cb.md))
+- A million operations in the basic plan of Service Bus cost 5 cents. ([Azure's price service](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md))
 
 ## Approaches compared
 
@@ -68,3 +73,6 @@ Nothing yet.
 - [Amazon SQS, Amazon SNS, or Amazon EventBridge?](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-sns-or-sqs-or-eventbridge-sns-or-sqs-21f1e5.md), grade C
 - [Choose between Azure Event Grid, Event Hubs, and Service Bus](../../sources/articles/learn.microsoft.com-en-us-azure-service-bus-messaging-compare-messaging-services-392e27.md), grade C
 - [What is Pub/Sub?](../../sources/articles/docs.cloud.google.com-pubsub-docs-overview-91ee3b.md), grade C
+- [Amazon SQS pricing](../../sources/articles/aws.amazon.com-sqs-pricing-bff041.md), grade C
+- [Google Pub/Sub pricing](../../sources/articles/cloud.google.com-pubsub-pricing-a023cb.md), grade C
+- [Azure Retail Prices REST API](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md), grade C

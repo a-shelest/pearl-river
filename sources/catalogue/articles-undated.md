@@ -6,14 +6,21 @@
 | web:alibabacloud.com/en/product/function-compute/pricing | Alibaba Cloud Function Compute pricing |  | https://www.alibabacloud.com/en/product/function-compute/pricing | practice | high | noted |
 | web:alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-function-compute | What is Function Compute |  | https://www.alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-function-compute | practice | high | noted |
 | web:alibabacloud.com/help/en/model-studio/application-introduction | Alibaba Cloud Model Studio: agent and workflow applications |  | https://www.alibabacloud.com/help/en/model-studio/application-introduction | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
+| web:alibabacloud.com/help/en/oss/user-guide/overview-53 | Alibaba Cloud OSS storage classes |  | https://www.alibabacloud.com/help/en/oss/user-guide/overview-53 | practice | high | noted |
 | web:artificialintelligenceact.eu/article/14 | EU AI Act, Article 14: Human oversight |  | https://artificialintelligenceact.eu/article/14/ | human-oversight | high | noted |
 | web:aws.amazon.com/bedrock/agentcore/pricing | Amazon Bedrock AgentCore pricing |  | https://aws.amazon.com/bedrock/agentcore/pricing/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
 | web:aws.amazon.com/fargate/pricing | AWS Fargate pricing |  | https://aws.amazon.com/fargate/pricing/ | practice | high | noted |
 | web:aws.amazon.com/rds/postgresql/pricing | Amazon RDS for PostgreSQL pricing |  | https://aws.amazon.com/rds/postgresql/pricing/ | practice | high | noted |
+| web:aws.amazon.com/s3/pricing | Amazon S3 pricing |  | https://aws.amazon.com/s3/pricing/ | practice, operations-and-cost | high | noted |
+| web:aws.amazon.com/sqs/pricing | Amazon SQS pricing |  | https://aws.amazon.com/sqs/pricing/ | practice, operations-and-cost | high | noted |
+| web:aws.amazon.com/vpc/pricing | Amazon VPC pricing |  | https://aws.amazon.com/vpc/pricing/ | practice, operations-and-cost | high | noted |
 | web:azure.microsoft.com/en-us/pricing/details/container-apps | Azure Container Apps pricing |  | https://azure.microsoft.com/en-us/pricing/details/container-apps/ | practice | high | noted |
+| web:azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services | Azure DevOps Services pricing |  | https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/ | practice, operations-and-cost | high | noted |
 | web:azure.microsoft.com/en-us/pricing/details/foundry-agent-service | Foundry Agent Service pricing |  | https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
+| web:cloud.google.com/pubsub/pricing | Google Pub/Sub pricing |  | https://cloud.google.com/pubsub/pricing | practice, operations-and-cost | high | noted |
 | web:cloud.google.com/run/pricing | Cloud Run pricing |  | https://cloud.google.com/run/pricing | practice | high | noted |
 | web:cloud.google.com/sql/pricing | Cloud SQL pricing |  | https://cloud.google.com/sql/pricing | practice | high | noted |
+| web:cloud.google.com/storage/pricing | Google Cloud Storage pricing |  | https://cloud.google.com/storage/pricing | practice, operations-and-cost | high | noted |
 | web:digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | European Commission: AI Act |  | https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | human-oversight | high | noted |
 | web:docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | What is Amazon Bedrock AgentCore? |  | https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
 | web:docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | AWS Fargate or AWS Lambda? |  | https://docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | practice | high | noted |
@@ -27,6 +34,8 @@
 | web:docs.cloud.google.com/sql/docs/introduction | Cloud SQL overview |  | https://docs.cloud.google.com/sql/docs/introduction | practice | high | noted |
 | web:docs.github.com/en/actions/concepts/security/openid-connect | OpenID Connect in GitHub Actions |  | https://docs.github.com/en/actions/concepts/security/openid-connect | practice | high | noted |
 | web:docs.github.com/en/actions/reference/security/secure-use | Secure use reference for GitHub Actions |  | https://docs.github.com/en/actions/reference/security/secure-use | practice | high | noted |
+| web:docs.github.com/en/billing/reference/actions-runner-pricing | GitHub Actions runner pricing |  | https://docs.github.com/en/billing/reference/actions-runner-pricing | practice, operations-and-cost | high | noted |
+| web:docs.gitlab.com/ci/pipelines/compute_minutes | GitLab compute minutes |  | https://docs.gitlab.com/ci/pipelines/compute_minutes/ | practice, operations-and-cost | high | noted |
 | web:docs.langchain.com/oss/python/langgraph/durable-execution | LangGraph: Persistence |  | https://docs.langchain.com/oss/python/langgraph/durable-execution | frameworks-and-platforms, memory | high | noted |
 | web:docs.langchain.com/oss/python/langgraph/overview | LangGraph overview |  | https://docs.langchain.com/oss/python/langgraph/overview | frameworks-and-platforms, workflows-and-orchestration | high | noted |
 | web:docs.stagehand.dev | Introducing Stagehand |  | https://docs.stagehand.dev/ | tools-and-protocols | high | noted |

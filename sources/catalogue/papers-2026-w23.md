@@ -15,6 +15,7 @@
 | arxiv:2606.05670 | Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows | 2026-06-04 | https://arxiv.org/abs/2606.05670 | multi-agent-systems, evaluation, operations-and-cost | high | noted |
 | arxiv:2606.05872 | Entropy-Based Observability for AI Agent Behavior | 2026-06-04 | https://arxiv.org/abs/2606.05872 | operations-and-cost | medium | catalogued |
 | arxiv:2606.06036 | Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents | 2026-06-04 | https://arxiv.org/abs/2606.06036 | memory, retrieval-and-rag | medium | catalogued |
+| arxiv:2606.06662 | AutoPipelineAI: Context-Aware CI/CD Pipeline Generation from Natural Language | 2026-06-04 | https://arxiv.org/abs/2606.06662 | practice, safety-and-security | medium | catalogued |
 | arxiv:2606.06976 | Exploring Agentic Tool-Calling Decisions via Uncertainty-Aligned Reinforcement Learning | 2026-06-05 | https://arxiv.org/abs/2606.06976 | tools-and-protocols, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2606.07697 | TianJi-Environ: An Autonomous AI Scientist for Atmospheric Environmental Research | 2026-06-05 | https://arxiv.org/abs/2606.07697 | industry-scientific-research, retrieval-and-rag | medium | catalogued |
 | arxiv:2606.07999 | Efficient Skill Grounding via Code Refactoring with Small Language Models | 2026-06-06 | https://arxiv.org/abs/2606.07999 | tools-and-protocols, operations-and-cost, models-for-agents | medium | catalogued |

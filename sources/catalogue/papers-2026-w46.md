@@ -9,6 +9,7 @@
 | arxiv:2611.13333 | Do AI Agents need Preventive Care? An Epidemiologic Cohort Design for Agentic AI | 2026-11-09 | https://arxiv.org/abs/2611.13333 | industry-health-and-life-sciences, evaluation | low | catalogued |
 | arxiv:2611.13426 | BioMem: Agentic Memory for Biomedical LLM Agents | 2026-11-10 | https://arxiv.org/abs/2611.13426 | memory | medium | catalogued |
 | arxiv:2611.14952 | JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts | 2026-11-11 | https://arxiv.org/abs/2611.14952 | agentic-software-development, evaluation, practice | high | noted |
+| arxiv:2611.14963 | GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells | 2026-11-11 | https://arxiv.org/abs/2611.14963 | practice, safety-and-security | medium | noted |
 | arxiv:2611.15436 | AgentTorrent: A Dataset of Context and Harness Engineering Artifacts on GitHub | 2026-11-11 | https://arxiv.org/abs/2611.15436 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2611.15680 | SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol | 2026-11-11 | https://arxiv.org/abs/2611.15680 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.15920 | Spec-Driven PBT: Deriving Semantic Invariants from Code Specifications for Agentic Property-based Testing | 2026-11-11 | https://arxiv.org/abs/2611.15920 | agentic-software-development, evaluation, practice | high | noted |

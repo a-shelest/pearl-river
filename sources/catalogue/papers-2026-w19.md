@@ -16,6 +16,7 @@
 | arxiv:2605.06716 | From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms | 2026-05-07 | https://arxiv.org/abs/2605.06716 | memory, foundations | medium | catalogued |
 | arxiv:2605.06957 | Learning and Reusing Policy Decompositions for Hierarchical Generalized Planning with LLM Agents | 2026-05-07 | https://arxiv.org/abs/2605.06957 | reasoning-and-planning | medium | catalogued |
 | arxiv:2605.07112 | Switchcraft: AI Model Router for Agentic Tool Calling | 2026-05-08 | https://arxiv.org/abs/2605.07112 | tools-and-protocols, models-for-agents | medium | catalogued |
+| arxiv:2605.07135 | Demystifying and Detecting Agentic Workflow Injection Vulnerabilities in GitHub Actions | 2026-05-08 | https://arxiv.org/abs/2605.07135 | practice, safety-and-security | medium | noted |
 | arxiv:2605.07251 | Can Agents Price a Reaction? Evaluating LLMs on Chemical Cost Reasoning | 2026-05-08 | https://arxiv.org/abs/2605.07251 | evaluation, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.07414 | OrchJail: Jailbreaking Tool-Calling Text-to-Image Agents by Orchestration-Guided Fuzzing | 2026-05-08 | https://arxiv.org/abs/2605.07414 | tools-and-protocols, workflows-and-orchestration, safety-and-security | medium | catalogued |
 | arxiv:2605.07769 | Coding Agents Don't Know When to Act | 2026-05-08 | https://arxiv.org/abs/2605.07769 | agentic-software-development, human-oversight, practice | high | noted |
