@@ -26,9 +26,11 @@
 | arxiv:2612.38770 | Can Agentic-based Code Generation Convergence serve as a Correctness Signal? | 2026-12-23 | https://arxiv.org/abs/2612.38770 |  |  | catalogued |
 | arxiv:2612.38990 | HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs | 2026-12-23 | https://arxiv.org/abs/2612.38990 |  |  | catalogued |
 | arxiv:2612.39207 | Coding Agents Can Write Code. Can They Delete It? | 2026-12-23 | https://arxiv.org/abs/2612.39207 |  |  | catalogued |
+| arxiv:2612.39780 | What Language Model Agents Can Infer from the Weights of DNA and Protein Models | 2026-12-23 | https://arxiv.org/abs/2612.39780 |  |  | skipped |
 | arxiv:2612.39844 | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | 2026-12-23 | https://arxiv.org/abs/2612.39844 |  |  | catalogued |
 | arxiv:2612.40388 | DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma | 2026-12-24 | https://arxiv.org/abs/2612.40388 |  |  | catalogued |
 | arxiv:2612.40453 | Titrate: Evaluating LLM agents with fewer executions | 2026-12-24 | https://arxiv.org/abs/2612.40453 | evaluation | medium | catalogued |
+| arxiv:2612.40537 | Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions | 2026-12-24 | https://arxiv.org/abs/2612.40537 |  |  | catalogued |
 | arxiv:2612.40708 | Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked | 2026-12-24 | https://arxiv.org/abs/2612.40708 |  |  | catalogued |
 | arxiv:2612.41014 | Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41014 |  |  | catalogued |
 | arxiv:2612.41217 | What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41217 |  |  | catalogued |

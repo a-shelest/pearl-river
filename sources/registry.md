@@ -39,7 +39,7 @@ Where runs look first, and why each source can be trusted. The addresses were tr
 | [LangChain: Blog](https://www.langchain.com/blog) | news | Not reviewed yet |  | never | 0 |
 | [Hugging Face: Blog](https://huggingface.co/blog) | news | Not reviewed yet |  | never | 0 |
 | [Hugging Face: Papers](https://huggingface.co/papers) | research and engineering | Not reviewed yet |  | never | 0 |
-| [arXiv](https://arxiv.org) | papers | Not reviewed yet |  | never | 0 |
+| [arXiv](https://arxiv.org) | papers | Moderators check that a paper is on topic, scholarly in form and not copied. Good for finding new research early, often months before a journal | Not peer review, and arXiv says so. A paper here starts at grade B at best, and most licences do not allow copying the text. Its search interface refuses calls made too quickly | 2026-12-28 | 0 |
 | [OpenAlex](https://openalex.org) | papers | Not reviewed yet |  | never | 0 |
 | [OpenReview](https://openreview.net/) | papers | Not reviewed yet |  | never | 0 |
 | [ACL Anthology](https://aclanthology.org/) | papers | Not reviewed yet |  | never | 0 |
@@ -54,13 +54,13 @@ Where runs look first, and why each source can be trusted. The addresses were tr
 | [Stanford AI Index](https://hai.stanford.edu/ai-index) | industry surveys | Not reviewed yet |  | never | 0 |
 | [DORA](https://dora.dev/) | industry surveys | Yearly research on software delivery since 2014, with its questions and definitions published. Good for how teams work and which practices go with better delivery | Run by Google Cloud, which sells related services. Mostly surveys, so it shows links between things and not causes | 2026-12-28 | 0 |
 | [Superpowers](https://github.com/obra/superpowers) | agent development methods | Not reviewed yet |  | never | 0 |
-| [Spec Kit](https://github.com/github/spec-kit) | agent development methods | Not reviewed yet |  | never | 0 |
-| [Martin Fowler](https://martinfowler.com/) | engineering practice | Not reviewed yet |  | never | 0 |
-| [Thoughtworks Radar](https://www.thoughtworks.com/radar) | engineering practice | Not reviewed yet |  | never | 0 |
+| [Spec Kit](https://github.com/github/spec-kit) | agent development methods | GitHub's own open-source toolkit for writing a specification before the code. Good for how that method is meant to work, step by step | The project page gives no measured results, only links to articles by others. Its many stars show interest, not that it works. Add-ons from the community are listed without being checked | 2026-12-28 | 0 |
+| [Martin Fowler](https://martinfowler.com/) | engineering practice | Signed articles by experienced engineers, mostly from Thoughtworks, with a long series on coding with AI. Good for clear explanations and honest accounts of what went wrong | Experience and opinion, so grade D unless an article measures something. The AI series calls its own impressions possibly incomplete and tentative. Thoughtworks sells consulting | 2026-12-28 | 0 |
+| [Thoughtworks Radar](https://www.thoughtworks.com/radar) | engineering practice | Twice a year about 18 senior technologists rate tools and methods they met in client work, from Adopt to Caution. Good for spotting what teams really use and what to be careful with | The opinion of one consulting firm, so grade D. It says it does not try to cover the whole market, and old entries are not updated | 2026-12-28 | 0 |
 | [Google SRE](https://sre.google/) | engineering practice | Not reviewed yet |  | never | 0 |
 | [Software Engineering Institute](https://www.sei.cmu.edu/) | engineering practice | Not reviewed yet |  | never | 0 |
 | [ACM SIGSOFT](https://www2.sigsoft.org/) | engineering practice | Not reviewed yet |  | never | 0 |
 | [CNCF](https://www.cncf.io/) | cloud, security and governance | Not reviewed yet |  | never | 0 |
 | [OpenSSF](https://openssf.org/) | cloud, security and governance | Not reviewed yet |  | never | 0 |
-| [NIST](https://www.nist.gov/artificial-intelligence) | cloud, security and governance | Not reviewed yet |  | never | 0 |
+| [NIST](https://www.nist.gov/artificial-intelligence) | cloud, security and governance | The US government's measurement and standards institute. Good for shared terms and for its risk framework, which is free and not tied to a vendor | Its guidance is voluntary. The overview page says little about agents. A second version of the risk framework is a draft open for comments until 2027-02-08, so the 2023 version still stands | 2026-12-28 | 0 |
 | [agentic.ai](https://agentic.ai) | leads only | Not reviewed yet | A directory of tools. Helps find things, never counts as evidence | never | 0 |

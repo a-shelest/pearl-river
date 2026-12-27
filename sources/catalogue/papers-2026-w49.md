@@ -13,3 +13,4 @@
 | arxiv:2612.06948 | SoK: Security Benchmarking for Autonomous AI Agents | 2026-12-04 | https://arxiv.org/abs/2612.06948 |  |  | catalogued |
 | arxiv:2612.07307 | GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews | 2026-12-04 | https://arxiv.org/abs/2612.07307 |  |  | catalogued |
 | arxiv:2612.07624 | Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents | 2026-12-04 | https://arxiv.org/abs/2612.07624 |  |  | catalogued |
+| arxiv:2612.08648 | Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails | 2026-12-05 | https://arxiv.org/abs/2612.08648 |  |  | catalogued |
