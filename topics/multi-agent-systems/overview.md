@@ -14,7 +14,7 @@ When several agents beat one, how they divide work, and how they fail.
 
 ## Short answer
 
-Start with one agent. Averaged over many tasks, teams do no better than one agent and cost more. Add agents when three things are true: the work splits into parts that do not depend on each other, one agent is not good enough yet, and something checks the combined result. Keeping permissions apart for safety is another good reason. Do not use debate by default.
+Start with one agent. Averaged over many tasks, teams do no better than one agent and cost more, and with the newest models one well-tuned agent matched or beat every team tested. Add agents when three things are true: the work splits into parts that do not depend on each other, one agent is not good enough yet, and something checks the combined result. Keeping permissions apart for safety is another good reason. Do not use debate by default.
 
 ## What is known
 
@@ -45,8 +45,10 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 | One lead that hands out and checks work | Separate parts that need a common result | Nearly 3 times extra messages |
 | Agents that talk freely, or debate | Little evidence for a use | Early agreement, and 1.4 times the tokens or more |
 | Several tries and a vote | Questions with one right answer | 2 to 4 times the tokens |
+| One strong agent with cheap helpers that only read | Code review, and search in large projects | Helps cost, not quality |
+| Second try only when the first answers differ | Hard problems with one right answer | Needs answers that can be compared |
 
-The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md), [do more agents help](../../sources/papers/2606.05670.md) and [orchestration payoff](../../sources/papers/2608.00685.md).
+The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md), [do more agents help](../../sources/papers/2606.05670.md) [orchestration payoff](../../sources/papers/2608.00685.md), [cheap helpers](../../sources/papers/2612.02273.md) and [teams in physics](../../sources/papers/2612.38051.md).
 
 ## Best choice for each type of job
 
@@ -55,11 +57,13 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 | Most work | One agent with good tools and a check at the end | See the next rows |
 | Work that splits into independent parts | One lead agent that hands out parts and checks the result | Running cost comes first: one agent does the parts in turn |
 | Steps that depend on each other | One agent | Nothing in the evidence so far |
-| Higher accuracy on questions with a checkable answer | Ask several times and vote | One try is already good: the gain is small |
+| Higher accuracy on questions with a checkable answer | Ask twice, and ask more only when the answers differ | One try is already good: the gain is small |
+| Review or search in a large code base | One strong agent that hands reading to cheaper helpers without rights to change | The project is small: one agent |
 
 ## Practical examples
 
-Nothing yet. All sources are controlled tests.
+- A company runs 70 agents in more than 90 steps to find causes of failures, for hundreds of incidents a week. ([learning from closed cases](../../sources/papers/2612.38007.md))
+- NTT DOCOMO and Deutsche Telekom use several agents on live mobile networks. See [telecoms](../../industries/telecoms/overview.md).
 
 ## Open questions
 

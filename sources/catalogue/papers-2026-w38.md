@@ -2,7 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2609.15877 | Using Agentic AI for contextualized and multifaceted code review at Ericsson | 2026-09-14 | https://arxiv.org/abs/2609.15877 | agentic-software-development | medium | catalogued |
+| arxiv:2609.15877 | Using Agentic AI for contextualized and multifaceted code review at Ericsson | 2026-09-14 | https://arxiv.org/abs/2609.15877 | agentic-software-development, industry-telecoms | high | noted |
 | arxiv:2612.08013 | EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery | 2026-09-14 | https://arxiv.org/abs/2612.08013 | retrieval-and-rag, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2609.16599 | Large Language Models in the Loop: A Stability- and Network-Aware Survey in Networked Control, Cyber-Physical, and Multi-Agent Systems | 2026-09-15 | https://arxiv.org/abs/2609.16599 | multi-agent-systems, foundations | medium | catalogued |
 | arxiv:2609.16774 | Explainable Post-Disaster Grid Observability Recovery Using Human-Oversight Agentic LLMs | 2026-09-15 | https://arxiv.org/abs/2609.16774 | operations-and-cost, human-oversight | medium | catalogued |

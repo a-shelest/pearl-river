@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 25
+independent_sources: 29
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -31,6 +31,12 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 ### MCP
 
 - MCP is in wide use: one count found 33,319 repositories. ([MCP study](../../sources/papers/2609.14721.md))
+### Reaching data in a company
+
+- Where the rules for numbers live in an approved interface, an agent that uses that interface handled 90 real cases reliably, by its authors' report. ([questions to approved interfaces](../../sources/papers/2605.21027.md))
+- In a hospital, tools made for each question were nearly perfect on simple tasks. Dates and times were harder. ([hospital records through MCP](../../sources/papers/2509.15957.md))
+- Most public database servers for MCP ask for too many rights: 81.5% of 254. ([rights of database servers](../../sources/papers/2611.35948.md))
+- Typed commands are lighter for one person on one machine, and MCP suits many users with separate rights. This is an opinion and not a measurement. ([commands or MCP](../../sources/papers/2610.30157.md))
 - The version of 28 July 2026 removed sessions, so any copy of a server can answer any request. ([MCP changes](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md))
 - Only 37% of applications that use MCP ask a person before a tool runs. ([MCP applications](../../sources/papers/2607.25635.md))
 - An approval often sticks to a tool's name. More than a quarter of recorded changes to tools let them accept something new under an old approval. ([stale approvals](../../sources/papers/2612.25397.md))
@@ -71,6 +77,8 @@ Choose something else when:
 
 - The agent lacks know-how, not access: write a short skill yourself, and test it on your own tasks.
 - Agents of different organisations must work together: look at A2A. No independent test of it was found, so try it on something small first.
+- The agent must reach company data: use the approved interface with its rules and rights. Give it the database itself only through an account that can only read.
+- A program has no interface: let the agent use the screen, with fixed steps where possible. See [browser and tool access](../../projects/browser-and-tool-access.md).
 - You use somebody else's server: pin its version, read its code, and ask again when a tool changes.
 
 ## Practical examples
@@ -79,7 +87,7 @@ Choose something else when:
 
 ## Open questions
 
-- How well do agents control browsers and desktops, and when is that better than an interface made for programs?
+- How safe are agents that control browsers and desktops in daily use?
 - Does the new version of MCP make servers safer in practice?
 - How many tools can an agent hold before its choices get worse?
 
@@ -117,3 +125,7 @@ Choose something else when:
 - [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](../../sources/papers/2612.37049.md), grade B
 - [A Taxonomy of Runtime Faults in Model Context Protocol Servers](../../sources/papers/2606.05339.md), grade B
 - [When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations](../../sources/papers/2612.10809.md), grade B
+- [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](../../sources/papers/2605.21027.md), grade B
+- [EHR-MCP: Real-world Evaluation of Clinical Information Retrieval by Large Language Models via Model Context Protocol](../../sources/papers/2509.15957.md), grade B
+- [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](../../sources/papers/2611.35948.md), grade B
+- [MCP vs CLI for AI Agents: A Comparative Analysis of Tool Integration Strategies for Autonomous Systems](../../sources/papers/2610.30157.md), grade D

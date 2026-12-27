@@ -5,7 +5,7 @@ applies_to: "New services on AWS, Azure, Google Cloud or Alibaba Cloud. Based on
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 4
 disagreement: "None found"
 ---
 # Databases
@@ -24,6 +24,7 @@ Confidence is low, because the comparison rests on the suppliers' own guides, an
 - Aurora DSQL has nothing to manage and costs nothing for computing when idle, but it lacks extensions such as pgvector, and triggers. ([AWS databases](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-databases-on-aws-how-to-choose-databa-07bd6b.md))
 - Microsoft names Azure Database for PostgreSQL for new applications on open source, and Cosmos DB for low delay across the world. ([Azure databases](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-data-store-3d575a.md))
 - Google runs MySQL, PostgreSQL and SQL Server for you under the name Cloud SQL. ([Google Cloud SQL](../../sources/articles/docs.cloud.google.com-sql-docs-introduction-ba3cb5.md))
+- Of 254 public MCP servers for databases, 81.5% ask for more rights than they need and 18.1% contain a fixed password. ([rights of database servers](../../sources/papers/2611.35948.md))
 
 ## Approaches compared
 
@@ -45,7 +46,7 @@ Starting point: **one managed PostgreSQL**. It is not in [best-fit.md](../../bes
 | Running cost of something seldom used | Aurora DSQL, if you need no extensions |
 | Very many simple lookups | DynamoDB or Cosmos DB |
 | An existing SQL Server | RDS for SQL Server or SQL Database |
-| Agents that write the queries | PostgreSQL still. Whether models write it better than other kinds of SQL was not checked |
+| Agents that ask questions of the data | PostgreSQL still, through an account that can only read. Use an approved interface instead when it holds the rules for the numbers |
 
 ## Practical examples
 
@@ -68,3 +69,4 @@ Nothing yet.
 - [Choosing an AWS database service](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-databases-on-aws-how-to-choose-databa-07bd6b.md), grade C
 - [Choose a data store for your Azure workload](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-data-store-3d575a.md), grade C
 - [Cloud SQL overview](../../sources/articles/docs.cloud.google.com-sql-docs-introduction-ba3cb5.md), grade C
+- [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](../../sources/papers/2611.35948.md), grade B

@@ -5,6 +5,7 @@
 | arxiv:2611.30360 | ArguShield: Enforcing Minimum-Necessary Disclosure in Tool-Calling LLM Agents | 2026-11-23 | https://arxiv.org/abs/2611.30360 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.30405 | Optimistic Online Learning for Coding Agents with Aggregate Feedback | 2026-11-23 | https://arxiv.org/abs/2611.30405 | agentic-software-development, models-for-agents | medium | catalogued |
 | arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | industry-health-and-life-sciences, reasoning-and-planning | high | noted |
+| arxiv:2611.31316 | Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review | 2026-11-23 | https://arxiv.org/abs/2611.31316 | agentic-software-development, evaluation | high | noted |
 | arxiv:2611.31460 | Below the Stopwatch: Checking the Performance Claims of Coding Agents in the Kernel | 2026-11-23 | https://arxiv.org/abs/2611.31460 | agentic-software-development | medium | catalogued |
 | arxiv:2611.32649 | ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds | 2026-11-24 | https://arxiv.org/abs/2611.32649 | evaluation | medium | catalogued |
 | arxiv:2611.32973 | SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers | 2026-11-24 | https://arxiv.org/abs/2611.32973 | evaluation, agentic-software-development | medium | catalogued |
@@ -35,7 +36,7 @@
 | arxiv:2611.35868 | DeltaScience: Benchmarking AI Agents on Real Scientific Problems | 2026-11-26 | https://arxiv.org/abs/2611.35868 | evaluation | medium | catalogued |
 | arxiv:2611.35886 | SudoBench: A Contextual Authorization Benchmark for LLM Agents | 2026-11-26 | https://arxiv.org/abs/2611.35886 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2611.35928 | VideoBanana: Agentic Multi-Turn Conversational Video Editing | 2026-11-26 | https://arxiv.org/abs/2611.35928 |  | low | skipped |
-| arxiv:2611.35948 | MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers | 2026-11-26 | https://arxiv.org/abs/2611.35948 | tools-and-protocols, operations-and-cost | medium | catalogued |
+| arxiv:2611.35948 | MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers | 2026-11-26 | https://arxiv.org/abs/2611.35948 | safety-and-security, tools-and-protocols, practice | high | noted |
 | arxiv:2611.35964 | A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking | 2026-11-26 | https://arxiv.org/abs/2611.35964 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.35995 | CoE-Agent: Co-Evolving Patient-Doctor Agents via Interactive Policy Graph Optimization for Clinical Decision Making | 2026-11-26 | https://arxiv.org/abs/2611.35995 | reasoning-and-planning | medium | catalogued |
 | arxiv:2611.36008 | Experience-Driven Online Learning for Agentic Recommender Systems | 2026-11-26 | https://arxiv.org/abs/2611.36008 | memory, models-for-agents, frameworks-and-platforms | medium | catalogued |

@@ -23,17 +23,9 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:containers-comparison-rest | 4 | Containers page covers AWS and Azure from supplier guides. Missing: Google Cloud, Alibaba Cloud and open source, a real application with numbers, AKS pricing, and an independent comparison of working time | 2026-12-27 |
 | gap:news-before-2026-12-24 | 4 | News run catalogued only the newest 30 arXiv papers, all from 2026-12-24. Older agent papers and the news pages in the registry still need a first pass | 2026-12-27 |
-| gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
 | gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
 | gap:unchecked-registry-sources | 4 | Most rows in sources/registry.md were never checked. The source check of 2026-12-28 did three | 2026-12-27 |
-| question:apis-over-a-database | 4 | APIs over a database: when is agent search through MCP the better choice? | 2026-12-27 |
-| question:documents-written-for-people | 4 | Documents written for people: which format works best for agents, and can people still use it? | 2026-12-27 |
-| question:kubernetes | 4 | Kubernetes: when is it worth its complexity, and when are plain containers or managed services better? | 2026-12-27 |
-| question:manual-code-review | 4 | Manual code review: which reviews can automated checks replace, and which still need a person? | 2026-12-27 |
-| question:project-managers | 4 | Project managers: how much coordination can agents do safely? | 2026-12-27 |
-| question:sprints | 4 | Sprints: do agents need them, and what is the least project management that works? | 2026-12-27 |
 | gap:agent-monitoring-tools | 4 | Operations page does not compare tools that record and watch agent runs | 2026-12-28 |
 | gap:company-pages-depth | 4 | Company pages lack case studies measured by outsiders, and Meta has pointers only | 2026-12-28 |
 | gap:industry-real-use | 4 | Industry pages for finance, legal, manufacturing, public sector, energy, telecoms and retail lack an independent measurement of agents in real use | 2026-12-28 |
 | gap:projects-in-depth | 4 | Notes on the named projects rest on their front pages. Read documentation and independent tests of the default choices first: LangGraph, OpenCode, Cline, Stagehand, Dify, n8n | 2026-12-28 |
-| gap:visual-builders-and-cloud-platforms | 4 | Frameworks page does not compare visual builders (Dify, n8n, Langflow) or the agent platforms of AWS, Microsoft, Google and Alibaba | 2026-12-28 |

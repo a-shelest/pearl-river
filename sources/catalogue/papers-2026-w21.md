@@ -10,6 +10,7 @@
 | arxiv:2605.19194 | MMoA: An AI-Agent framework with recurrence for Memoried Mixure-of-Agent | 2026-05-18 | https://arxiv.org/abs/2605.19194 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2605.19196 | Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents? | 2026-05-18 | https://arxiv.org/abs/2605.19196 | evaluation, industry-scientific-research | high | noted |
 | arxiv:2605.20923 | Causal Past Logic for Runtime Verification of Distributed LLM Agent Workflows | 2026-05-20 | https://arxiv.org/abs/2605.20923 | workflows-and-orchestration, operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2605.21027 | Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs | 2026-05-20 | https://arxiv.org/abs/2605.21027 | tools-and-protocols, practice | high | noted |
 | arxiv:2605.21994 | Ex-GraphRAG: Interpretable Evidence Routing for Graph-Augmented LLMs | 2026-05-21 | https://arxiv.org/abs/2605.21994 | retrieval-and-rag, knowledge-graphs, models-for-agents | medium | catalogued |
 | arxiv:2605.22154 | IdleSpec: Exploiting Idle Time via Speculative Planning for LLM Agents | 2026-05-21 | https://arxiv.org/abs/2605.22154 | reasoning-and-planning | medium | catalogued |
 | arxiv:2605.22566 | GraphFlow: A Graph-Based Workflow Management for Efficient LLM-Agent Serving | 2026-05-21 | https://arxiv.org/abs/2605.22566 | workflows-and-orchestration, operations-and-cost | medium | catalogued |

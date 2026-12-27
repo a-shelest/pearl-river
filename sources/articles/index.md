@@ -63,6 +63,7 @@ Built by `scripts/run.py`. Do not edit.
 | [OATI and California ISO: from AI pilot to production in the control room](oati.com-p-2793-ad08c5.md) | unknown | C | industry-energy |
 | [OpenAI: The Hugging Face incident and the road ahead](openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md) | 2026-08-26 | C | safety-and-security, multi-agent-systems, human-oversight |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
+| [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
 | [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |
 | [Deutsche Telekom: MINDR and the RAN Guardian Agent](telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md) | 2026-02-25 | C | industry-telecoms, human-oversight |

@@ -5,7 +5,7 @@ applies_to: New services in containers on AWS or Azure. Alibaba Cloud, Google Cl
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 4
 disagreement: none found
 ---
 # Containers and Kubernetes
@@ -26,6 +26,7 @@ Confidence is low. AWS and Microsoft say this about their own services, and no i
 - Both clouds now sell a version of Kubernetes that looks after the machines for you: EKS Auto Mode and AKS Automatic. ([AWS guide](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-decision-guides-choosing-aws-containe-2d42db.md), [Azure guide](../../sources/articles/learn.microsoft.com-en-us-azure-container-apps-compare-options-95aea3.md))
 - Kubernetes brings regular upgrades, with about three minor releases a year. ([AWS guide](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-decision-guides-choosing-aws-containe-2d42db.md))
 - Kubernetes is common: 82% of organizations that use containers ran it in production in 2025. A third of users named complexity as a challenge. The survey comes from the foundation that looks after Kubernetes. ([CNCF survey](../../sources/articles/cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md))
+- When agents edit Kubernetes settings as patches, about 1 of 7 changes lands in the wrong place without an error. Let the model name the field and value, and let a program edit the file. ([don't let the model write the file](../../sources/papers/2609.00227.md))
 
 ## Approaches compared
 
@@ -73,3 +74,4 @@ These were not read, apart from search results.
 - [Choosing an AWS container service](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-decision-guides-choosing-aws-containe-2d42db.md), grade C
 - [Comparing Container Apps with other Azure container options](../../sources/articles/learn.microsoft.com-en-us-azure-container-apps-compare-options-95aea3.md), grade C
 - [The CNCF Annual Cloud Native Survey 2025](../../sources/articles/cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md), grade C
+- [Don't Let the Model Write the YAML: Deterministic, Minimal-Diff GitOps Remediation from LLM-Proposed Field Changes](../../sources/papers/2609.00227.md), grade B

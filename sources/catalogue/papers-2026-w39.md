@@ -10,4 +10,5 @@
 | arxiv:2609.30120 | Evaluating Agent Skills for Version-Specific Plugin Migration: A Retrospective Study | 2026-09-24 | https://arxiv.org/abs/2609.30120 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2609.30578 | Reinforcement Learning of Communication in a Mesh of Small Language Models | 2026-09-24 | https://arxiv.org/abs/2609.30578 | models-for-agents | medium | catalogued |
 | arxiv:2609.30657 | Prompt Injection Detection for Email Agents Through Attack Chain Modeling | 2026-09-25 | https://arxiv.org/abs/2609.30657 | safety-and-security | medium | catalogued |
+| arxiv:2609.30863 | Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development | 2026-09-25 | https://arxiv.org/abs/2609.30863 | agentic-software-development, practice | high | noted |
 | arxiv:2609.35875 | Beyond Symmetric Agents: Cognitive Diversity and Multi-Agent Debate in Small Language Models | 2026-09-26 | https://arxiv.org/abs/2609.35875 | multi-agent-systems, models-for-agents | medium | catalogued |
