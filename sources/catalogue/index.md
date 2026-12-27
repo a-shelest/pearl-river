@@ -29,7 +29,7 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w48](articles-2026-w48.md) | 1 |
 | [articles-2026-w49](articles-2026-w49.md) | 2 |
 | [articles-2026-w51](articles-2026-w51.md) | 3 |
-| [articles-undated](articles-undated.md) | 36 |
+| [articles-undated](articles-undated.md) | 43 |
 | [papers-2009-w32](papers-2009-w32.md) | 1 |
 | [papers-2015-w19](papers-2015-w19.md) | 1 |
 | [papers-2016-w20](papers-2016-w20.md) | 1 |

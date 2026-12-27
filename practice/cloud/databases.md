@@ -16,7 +16,7 @@ Which managed database to use for a new application.
 
 Start with one PostgreSQL database that the cloud runs for you: Aurora PostgreSQL or RDS on AWS, Azure Database for PostgreSQL on Azure, Cloud SQL on Google Cloud. It covers normal data, documents in JSON and search by meaning through pgvector, and it is the same product on every cloud. Add a second kind of database only when you can name what PostgreSQL cannot do for you.
 
-Confidence is low, because the comparison rests on the suppliers' own guides, and prices were not compared.
+Confidence is low, because the comparison rests on the suppliers' own guides. Prices for a small system are on [their own page](prices.md).
 
 ## What is known
 

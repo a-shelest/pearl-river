@@ -5,6 +5,7 @@ Built by `scripts/run.py`. Do not edit.
 | page | published | grade | topics |
 |---|---|---|---|
 | [A2A and MCP: Detailed Comparison](a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md) | unknown | C | tools-and-protocols, multi-agent-systems |
+| [Alibaba Cloud Function Compute pricing](alibabacloud.com-en-product-function-compute-pricing-939f8b.md) | unknown | C | practice |
 | [What is Function Compute](alibabacloud.com-help-en-functioncompute-fc-product-overview-what-is-function-co-785975.md) | unknown | C | practice |
 | [Alibaba Cloud Model Studio: agent and workflow applications](alibabacloud.com-help-en-model-studio-application-introduction-36ad35.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
 | [Building effective agents](anthropic.com-engineering-building-effective-agents-090bba.md) | 2024-12-19 | C | workflows-and-orchestration, foundations, frameworks-and-platforms |
@@ -14,8 +15,13 @@ Built by `scripts/run.py`. Do not edit.
 | [Writing effective tools for agents](anthropic.com-engineering-writing-tools-for-agents-5f5724.md) | 2025-09-11 | C | tools-and-protocols |
 | [EU AI Act, Article 14: Human oversight](artificialintelligenceact.eu-article-14-67257f.md) | unknown | C | human-oversight |
 | [Amazon Bedrock AgentCore pricing](aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
+| [AWS Fargate pricing](aws.amazon.com-fargate-pricing-bffc83.md) | unknown | C | practice |
+| [Amazon RDS for PostgreSQL pricing](aws.amazon.com-rds-postgresql-pricing-1cec69.md) | unknown | C | practice |
+| [Azure Container Apps pricing](azure.microsoft.com-en-us-pricing-details-container-apps-8c0b71.md) | unknown | C | practice |
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
+| [Cloud Run pricing](cloud.google.com-run-pricing-1e0413.md) | unknown | C | practice |
+| [Cloud SQL pricing](cloud.google.com-sql-pricing-f4576b.md) | unknown | C | practice |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
 | [European Commission: AI Act](digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md) | unknown | C | human-oversight |
 | [NTT DOCOMO: agentic AI system for network maintenance](docomo.ne.jp-english-info-media_center-pr-2026-0225_01.html-6ca152.md) | 2026-02-25 | C | industry-telecoms, multi-agent-systems |
@@ -64,6 +70,7 @@ Built by `scripts/run.py`. Do not edit.
 | [About Azure Key Vault](learn.microsoft.com-en-us-azure-key-vault-general-overview-179b77.md) | unknown | C | practice |
 | [Choose between Azure Event Grid, Event Hubs, and Service Bus](learn.microsoft.com-en-us-azure-service-bus-messaging-compare-messaging-services-392e27.md) | 2026-06-12 | C | practice |
 | [Workload identity federation concepts](learn.microsoft.com-en-us-entra-workload-id-workload-identity-federation-608f12.md) | unknown | C | practice |
+| [Azure Retail Prices REST API](learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md) | unknown | C | practice |
 | [We are Changing our Developer Productivity Experiment Design](metr.org-blog-2026-02-24-uplift-update-73ea08.md) | 2026-02-24 | B | agentic-software-development, evaluation |
 | [Many SWE-bench-Passing PRs Would Not Be Merged into Main](metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) | 2026-03-10 | B | evaluation, agentic-software-development |
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |

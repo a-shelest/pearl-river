@@ -3,11 +3,17 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | web:a2a-protocol.org/latest/topics/a2a-and-mcp | A2A and MCP: Detailed Comparison |  | https://a2a-protocol.org/latest/topics/a2a-and-mcp/ | tools-and-protocols, multi-agent-systems | high | noted |
+| web:alibabacloud.com/en/product/function-compute/pricing | Alibaba Cloud Function Compute pricing |  | https://www.alibabacloud.com/en/product/function-compute/pricing | practice | high | noted |
 | web:alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-function-compute | What is Function Compute |  | https://www.alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-function-compute | practice | high | noted |
 | web:alibabacloud.com/help/en/model-studio/application-introduction | Alibaba Cloud Model Studio: agent and workflow applications |  | https://www.alibabacloud.com/help/en/model-studio/application-introduction | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
 | web:artificialintelligenceact.eu/article/14 | EU AI Act, Article 14: Human oversight |  | https://artificialintelligenceact.eu/article/14/ | human-oversight | high | noted |
 | web:aws.amazon.com/bedrock/agentcore/pricing | Amazon Bedrock AgentCore pricing |  | https://aws.amazon.com/bedrock/agentcore/pricing/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
+| web:aws.amazon.com/fargate/pricing | AWS Fargate pricing |  | https://aws.amazon.com/fargate/pricing/ | practice | high | noted |
+| web:aws.amazon.com/rds/postgresql/pricing | Amazon RDS for PostgreSQL pricing |  | https://aws.amazon.com/rds/postgresql/pricing/ | practice | high | noted |
+| web:azure.microsoft.com/en-us/pricing/details/container-apps | Azure Container Apps pricing |  | https://azure.microsoft.com/en-us/pricing/details/container-apps/ | practice | high | noted |
 | web:azure.microsoft.com/en-us/pricing/details/foundry-agent-service | Foundry Agent Service pricing |  | https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/ | cloud-models-and-agent-hosting, operations-and-cost | high | noted |
+| web:cloud.google.com/run/pricing | Cloud Run pricing |  | https://cloud.google.com/run/pricing | practice | high | noted |
+| web:cloud.google.com/sql/pricing | Cloud SQL pricing |  | https://cloud.google.com/sql/pricing | practice | high | noted |
 | web:digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | European Commission: AI Act |  | https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai | human-oversight | high | noted |
 | web:docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | What is Amazon Bedrock AgentCore? |  | https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/what-is-bedrock-agentcore.html | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
 | web:docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | AWS Fargate or AWS Lambda? |  | https://docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | practice | high | noted |
@@ -33,6 +39,7 @@
 | web:learn.microsoft.com/en-us/azure/foundry/agents/overview | Agents in Microsoft Foundry |  | https://learn.microsoft.com/en-us/azure/foundry/agents/overview | frameworks-and-platforms, cloud-models-and-agent-hosting | high | noted |
 | web:learn.microsoft.com/en-us/azure/key-vault/general/overview | About Azure Key Vault |  | https://learn.microsoft.com/en-us/azure/key-vault/general/overview | practice | high | noted |
 | web:learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | Workload identity federation concepts |  | https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | practice | high | noted |
+| web:learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices | Azure Retail Prices REST API |  | https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices | practice | high | noted |
 | web:oati.com?p=2793 | OATI and California ISO: from AI pilot to production in the control room |  | https://www.oati.com/?p=2793 | industry-energy | high | noted |
 | web:openai.github.io/openai-agents-python | OpenAI Agents SDK |  | https://openai.github.io/openai-agents-python/ | frameworks-and-platforms | high | noted |
 | web:scrum.org/node/110627 | Empiricism at Machine Speed Part 3: The Agentic Case Study |  | https://www.scrum.org/node/110627 | practice, multi-agent-systems | high | noted |

@@ -16,7 +16,7 @@ Where to run a web application, an API, a scheduled job or a function.
 
 For a web application or API, run one container on a managed service: ECS on Fargate, Container Apps or Cloud Run. The page on [containers](containers-and-kubernetes.md) compares them. For small pieces of work that start on an event, use functions: Lambda, Azure Functions with the Flex Consumption plan, or Cloud Run. Rent a whole machine only when the software demands it.
 
-Confidence is low, because the comparison rests on the suppliers' own guides, and prices were not compared.
+Confidence is low, because the comparison rests on the suppliers' own guides. Prices for a small system are on [their own page](prices.md).
 
 ## What is known
 
@@ -45,7 +45,7 @@ Starting point: **one container on a managed service**. It is not in [best-fit.m
 
 | If this matters most | Change the starting point like this |
 |---|---|
-| Running cost with little traffic | Functions, or a container service that drops to zero |
+| Running cost with little traffic | Functions, or a container service that drops to zero: Container Apps or Cloud Run. See [prices](prices.md) |
 | Steady heavy load | Compare reserved machines, because paying by use costs more when use never stops |
 | Freedom to move | A container, because the image runs anywhere |
 | Something is needed today | App Service or Cloud Run |
@@ -56,7 +56,7 @@ Nothing yet.
 
 ## Open questions
 
-- At what steady load does a container become cheaper than functions?
+- At what steady load does a container become cheaper than functions? The [price page](prices.md) covers only containers.
 - Which of the services for untrusted code suits code written by agents?
 
 ## Where to look next
