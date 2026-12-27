@@ -5,7 +5,7 @@ applies_to: "Chat support for consumers, where an agent handles simple cases and
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 2
+independent_sources: 4
 disagreement: "none found"
 ---
 # Customer service
@@ -21,11 +21,16 @@ Agents make support faster, and customers can like it less. In the best study re
 - In a randomised experiment at Alibaba's Taobao, chats of a suitable kind became 16.8% shorter on average. Ratings fell by 0.41 points. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - People repaired technical failures of the agent well, but not conversations with customers who were already angry. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - Workers gave more attention to the other chats, which became better. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+- A tool that suggests answers let 5,172 support workers solve 15% more issues an hour. New workers gained most, and the best became slightly worse. ([help for support workers](../../sources/papers/2304.11771.md))
+- Sorting requests by kind and giving each kind its own design did best in a test made from the logs of an Indonesian company, with 73% success. ([customer service routes](../../sources/papers/2612.30753.md))
 - An agent that has failed once in a conversation is more likely to fail again. That comes from a study of a game companion and not of customer service. ([deployed AI teammate](../../sources/papers/2612.17122.md))
 
 ## Approaches compared
 
-Nothing yet.
+| Approach | Measured effect | Who gains |
+|---|---|---|
+| The agent suggests, a person answers | 15% more issues solved an hour | New workers most, the best ones little |
+| The agent answers simple chats | 16.8% shorter chats, lower ratings | Cost, and customers in the other chats |
 
 ## Best choice for each type of job
 
@@ -52,3 +57,5 @@ Nothing yet.
 
 - [Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations](../../sources/papers/2605.14830.md), grade B
 - [When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](../../sources/papers/2612.17122.md), grade B
+- [Generative AI at Work](../../sources/papers/2304.11771.md), grade A
+- [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](../../sources/papers/2612.30753.md), grade B

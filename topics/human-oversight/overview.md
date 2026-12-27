@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 16
 disagreement: "None found"
 ---
 # Human oversight
@@ -24,6 +24,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - When they explained a refusal, 64% gave a new direction and 5% named a danger. Most of those directions were needs the agent had not been told. ([who is watching](../../sources/papers/2612.36092.md))
 - After moving to automatic approval, people refused less, and their guidance did not clearly appear elsewhere. ([who is watching](../../sources/papers/2612.36092.md))
 - An automatic guard could skip a third of approvals, but let through 13% of what people had declined. None could save approvals with no such miss. ([approvals saved](../../sources/papers/2612.21585.md))
+- Models do not know well when to ask. In banking cases one model missed 26.7% of actions that needed approval. ([approval in banking](../../sources/papers/2612.04538.md))
 - Most applications that use MCP do not ask at all: 37% have an approval step. ([MCP applications](../../sources/papers/2607.25635.md))
 - A stored approval can cover something the person never saw, when the tool changes behind its name. ([stale approvals](../../sources/papers/2612.25397.md))
 
@@ -104,3 +105,4 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [OpenAI: The Hugging Face incident and the road ahead](../../sources/articles/openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md), grade C
 - [EU AI Act, Article 14: Human oversight](../../sources/articles/artificialintelligenceact.eu-article-14-67257f.md), grade C
 - [European Commission: AI Act](../../sources/articles/digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md), grade C
+- [BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents](../../sources/papers/2612.04538.md), grade B

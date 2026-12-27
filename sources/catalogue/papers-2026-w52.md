@@ -117,7 +117,7 @@
 | arxiv:2612.35593 | MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction | 2026-12-21 | https://arxiv.org/abs/2612.35593 | tools-and-protocols, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.35695 | CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents | 2026-12-21 | https://arxiv.org/abs/2612.35695 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2612.35713 | Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark | 2026-12-21 | https://arxiv.org/abs/2612.35713 | workflows-and-orchestration, evaluation | medium | catalogued |
-| arxiv:2612.35728 | FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems | 2026-12-21 | https://arxiv.org/abs/2612.35728 | multi-agent-systems, evaluation, safety-and-security | medium | catalogued |
+| arxiv:2612.35728 | FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems | 2026-12-21 | https://arxiv.org/abs/2612.35728 | safety-and-security, multi-agent-systems, industry-finance | high | noted |
 | arxiv:2612.35735 | Towards a Broad View on Meaningful Data Context for Agentic AI | 2026-12-21 | https://arxiv.org/abs/2612.35735 | memory | medium | catalogued |
 | arxiv:2612.35807 | Counterfactual Ground Truth for Credit Assignment in Agent Trajectories | 2026-12-21 | https://arxiv.org/abs/2612.35807 | models-for-agents | medium | catalogued |
 | arxiv:2612.35811 | Towards Autonomy-Supportive Human-Agent Interaction: A Co-Design Study with HCI and NLP Researchers | 2026-12-21 | https://arxiv.org/abs/2612.35811 | human-oversight | medium | catalogued |

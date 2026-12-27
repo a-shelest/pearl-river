@@ -5,7 +5,7 @@ applies_to: "Research questions about companies, answered from filings and the w
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 2
+independent_sources: 6
 disagreement: "none found"
 ---
 # Finance
@@ -14,20 +14,32 @@ Where agents have a measured result in finance.
 
 ## Short answer
 
-Do not leave numbers to an agent alone. In a test with 537 questions by finance experts, the best agent of early 2025 was right in fewer than half. Newer models do better, but we have not read an independent measurement of real use at a bank or fund.
+Do not leave numbers to an agent alone. In a test with 537 questions by finance experts, the best agent of early 2025 was right in fewer than half. In simulated banks agents decided correctly and still charged fees twice or paid before approval. So put payments, sums and the need for approval in code, and let the agent collect, explain and propose. We have not read an independent measurement of real use at a bank or fund.
 
 ## What is known
 
 - The best agent of early 2025 got 46.8% of realistic analyst questions right, at 3.79 dollars each. ([Finance Agent Benchmark](../../sources/papers/2508.00828.md))
 - Teams of agents helped most in financial analysis that splits into separate parts: up to 80.8% better than one agent. This was a test and not real work. ([scaling agent systems](../../sources/papers/2512.08296.md))
+- In 558 made-up banking cases the best model knew in only 46.6% of groups when a person must approve. ([approval in banking](../../sources/papers/2612.04538.md))
+- Correct decisions often became wrong payments: fees charged twice, totals split wrongly, or money sent before approval. ([bank work to the end](../../sources/papers/2610.39733.md))
+- A team of finance agents was not safer than one agent. With one model, attacks through hidden instructions rose from 36 to 73%, because agents trusted messages from colleagues. ([teams obey each other](../../sources/papers/2612.35728.md))
+- On financial reports, a tool for calculation raised right answers from 2 to 11 of 32 for a small model. ([second page of evidence](../../sources/papers/2612.33978.md))
 
 ## Approaches compared
 
-Nothing yet.
+| Who decides that a person must approve | Result |
+|---|---|
+| The model | Misses up to a quarter of the cases, or asks too often |
+| Rules in code | Exact for the rules you wrote down, blind to the rest |
 
 ## Best choice for each type of job
 
-The evidence is too thin to name a default. A careful starting point is an agent that collects figures with a link to each source, and a person who checks them.
+| Job | Default | Choose something else when |
+|---|---|---|
+| Questions about reports and figures | An agent that collects figures with a link to each source and calculates with a tool, and a person who checks | The same question returns often: a fixed flow |
+| Moving money | Code that carries out approved requests once, with the agent only preparing them | No test supports more freedom so far |
+
+Both are our judgement from tests with simulated or public data, not from real use.
 
 ## Practical examples
 
@@ -48,3 +60,7 @@ Nothing yet.
 
 - [Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks](../../sources/papers/2508.00828.md), grade B
 - [Towards a Science of Scaling Agent Systems](../../sources/papers/2512.08296.md), grade B
+- [BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents](../../sources/papers/2612.04538.md), grade B
+- [Bank-World: A Benchmark for Evaluating Agents on Banking Workflows](../../sources/papers/2610.39733.md), grade B
+- [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](../../sources/papers/2612.35728.md), grade B
+- [Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports](../../sources/papers/2612.33978.md), grade B

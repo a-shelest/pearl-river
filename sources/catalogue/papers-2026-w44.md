@@ -18,7 +18,7 @@
 | arxiv:2610.37283 | BenchMeUp: Building Software Engineering Benchmarks from Natural-Language Specifications | 2026-10-27 | https://arxiv.org/abs/2610.37283 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2610.37332 | Hidden in Plain Sight: an Empirical Study about The Instruction Stacks of Coding Agents | 2026-10-27 | https://arxiv.org/abs/2610.37332 | agentic-software-development | medium | catalogued |
 | arxiv:2610.37459 | M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents | 2026-10-27 | https://arxiv.org/abs/2610.37459 | evaluation, agentic-software-development | medium | catalogued |
-| arxiv:2610.39733 | Bank-World: A Benchmark for Evaluating Agents on Banking Workflows | 2026-10-29 | https://arxiv.org/abs/2610.39733 | workflows-and-orchestration, evaluation | medium | catalogued |
+| arxiv:2610.39733 | Bank-World: A Benchmark for Evaluating Agents on Banking Workflows | 2026-10-29 | https://arxiv.org/abs/2610.39733 | industry-finance, evaluation | high | noted |
 | arxiv:2610.40256 | When Requirements Interact: Scaling Long-Horizon Coding via Interdependent Specifications | 2026-10-29 | https://arxiv.org/abs/2610.40256 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2610.41307 | Erase the Injected Region: Multimodal Prompt-Injection Defense with On-Policy Self-Distillation | 2026-10-30 | https://arxiv.org/abs/2610.41307 | safety-and-security, models-for-agents | medium | catalogued |
 | arxiv:2610.41437 | A prospective randomized study of patient-centered AI for clinical visit preparation | 2026-10-30 | https://arxiv.org/abs/2610.41437 | human-oversight | high | noted |

@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2611.30360 | ArguShield: Enforcing Minimum-Necessary Disclosure in Tool-Calling LLM Agents | 2026-11-23 | https://arxiv.org/abs/2611.30360 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.30405 | Optimistic Online Learning for Coding Agents with Aggregate Feedback | 2026-11-23 | https://arxiv.org/abs/2611.30405 | agentic-software-development, models-for-agents | medium | catalogued |
-| arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | evaluation, reasoning-and-planning | medium | catalogued |
+| arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | industry-health-and-life-sciences, reasoning-and-planning | high | noted |
 | arxiv:2611.31460 | Below the Stopwatch: Checking the Performance Claims of Coding Agents in the Kernel | 2026-11-23 | https://arxiv.org/abs/2611.31460 | agentic-software-development | medium | catalogued |
 | arxiv:2611.32649 | ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds | 2026-11-24 | https://arxiv.org/abs/2611.32649 | evaluation | medium | catalogued |
 | arxiv:2611.32973 | SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers | 2026-11-24 | https://arxiv.org/abs/2611.32973 | evaluation, agentic-software-development | medium | catalogued |
@@ -105,7 +105,7 @@
 | arxiv:2611.37041 | RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies | 2026-11-27 | https://arxiv.org/abs/2611.37041 | evaluation | low | catalogued |
 | arxiv:2611.37053 | EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance? | 2026-11-27 | https://arxiv.org/abs/2611.37053 |  |  | skipped |
 | arxiv:2611.37071 | DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection | 2026-11-27 | https://arxiv.org/abs/2611.37071 | safety-and-security | medium | catalogued |
-| arxiv:2611.37125 | EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis | 2026-11-27 | https://arxiv.org/abs/2611.37125 | evaluation | medium | catalogued |
+| arxiv:2611.37125 | EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis | 2026-11-27 | https://arxiv.org/abs/2611.37125 | industry-health-and-life-sciences, retrieval-and-rag | high | noted |
 | arxiv:2611.37129 | EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization | 2026-11-27 | https://arxiv.org/abs/2611.37129 | operations-and-cost | medium | catalogued |
 | arxiv:2611.37136 | Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments | 2026-11-27 | https://arxiv.org/abs/2611.37136 | memory, evaluation | medium | catalogued |
 | arxiv:2611.37149 | RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning | 2026-11-27 | https://arxiv.org/abs/2611.37149 | multi-agent-systems, reasoning-and-planning | medium | catalogued |

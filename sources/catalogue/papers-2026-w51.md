@@ -33,7 +33,7 @@
 | arxiv:2612.21580 | Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory | 2026-12-14 | https://arxiv.org/abs/2612.21580 | memory | medium | catalogued |
 | arxiv:2612.21585 | How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs | 2026-12-14 | https://arxiv.org/abs/2612.21585 | human-oversight, safety-and-security | high | noted |
 | arxiv:2612.21593 | SKETCH-AND-ACT: Rethinking Planning for Diffusion Language Agents | 2026-12-14 | https://arxiv.org/abs/2612.21593 | reasoning-and-planning | medium | catalogued |
-| arxiv:2612.21618 | RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding | 2026-12-14 | https://arxiv.org/abs/2612.21618 | workflows-and-orchestration, multi-agent-systems, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.21618 | RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding | 2026-12-14 | https://arxiv.org/abs/2612.21618 | industry-health-and-life-sciences, workflows-and-orchestration | high | noted |
 | arxiv:2612.21679 | A Neuro-Symbolic Architecture for Safe and Feasible Self-Recovery in Multi-Agent Manufacturing Systems | 2026-12-14 | https://arxiv.org/abs/2612.21679 | multi-agent-systems, safety-and-security | medium | catalogued |
 | arxiv:2612.21689 | Eidolon: Accelerating OS Agent Serving with Speculative Action Execution | 2026-12-14 | https://arxiv.org/abs/2612.21689 | operations-and-cost | medium | catalogued |
 | arxiv:2612.21718 | CLUE-ReID: Benchmarking Investigative Person Re-Identification with Agentic Deep Search | 2026-12-14 | https://arxiv.org/abs/2612.21718 | evaluation | medium | catalogued |
@@ -439,7 +439,7 @@
 | arxiv:2612.30367 | Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings | 2026-12-18 | https://arxiv.org/abs/2612.30367 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.30384 | MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks | 2026-12-18 | https://arxiv.org/abs/2612.30384 | reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.30388 | SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes | 2026-12-18 | https://arxiv.org/abs/2612.30388 | safety-and-security | medium | catalogued |
-| arxiv:2612.30413 | Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents | 2026-12-18 | https://arxiv.org/abs/2612.30413 | evaluation | medium | catalogued |
+| arxiv:2612.30413 | Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents | 2026-12-18 | https://arxiv.org/abs/2612.30413 | industry-health-and-life-sciences, multi-agent-systems | high | noted |
 | arxiv:2612.30423 | Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search | 2026-12-18 | https://arxiv.org/abs/2612.30423 | retrieval-and-rag, operations-and-cost | medium | catalogued |
 | arxiv:2612.30481 | AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization | 2026-12-18 | https://arxiv.org/abs/2612.30481 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.30509 | Agentic quantum chemistry for predicting ultrafast molecular observables | 2026-12-18 | https://arxiv.org/abs/2612.30509 | operations-and-cost | medium | catalogued |

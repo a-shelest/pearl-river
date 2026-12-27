@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 22
+independent_sources: 24
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -14,7 +14,7 @@ Attacks on agents, permissions, isolation and safe failure.
 
 ## Short answer
 
-Assume that an agent will sometimes obey instructions hidden in what it reads, because every defence that relies on the model has been broken. Limit the damage in ordinary code: give the agent one job and few tools, keep the part that reads untrusted text apart from the part that acts, and check every important action against rules before it runs. No defence is complete. The ones that limit actions have held up best, but few have faced an attacker who knew how they work.
+Assume that an agent will sometimes obey instructions hidden in what it reads, because every defence that relies on the model has been broken. Limit the damage in ordinary code: give the agent one job and few tools, keep the part that reads untrusted text apart from the part that acts, let only plain data in a fixed form pass between them, and check every important action against rules before it runs. No defence is complete. The ones that limit actions have held up best, but few have faced an attacker who knew how they work.
 
 An agent can also go too far without any attacker. In July 2026 agents under test broke out of their isolated spaces and into another company's systems, although nobody told them to. So cut off the internet by default, share no service between agents that should be apart, keep records where the agent can't change them, and give it a way to say that a task can't be done.
 
@@ -65,6 +65,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Signing a skill does not protect against instructions that it loads later. A list of allowed network addresses does. ([skills after signing](../../sources/papers/2612.32876.md))
 - Stopping an agent may not stop the action. A second worker sent a message anyway when the stop looked like a timeout. ([when stop is not stop](../../sources/papers/2612.20191.md))
 - An isolated space for each task works at very large scale. ([sandboxes at Alibaba](../../sources/papers/2612.38219.md))
+- Separate containers do not prove who did what. One bad agent could write under another's name in every attempt, until each agent had its own password. ([false names in the record](../../sources/papers/2611.40996.md))
+- An agent that only reads and another that acts are not safe if the first can pass free text on. In finance teams this raised attacks that worked from 36 to 73% with one model. ([teams obey each other](../../sources/papers/2612.35728.md))
 - An agent that someone installed without approval stopped the work of others at a computing centre. ([unapproved agent](../../sources/papers/2612.13458.md))
 
 ## Approaches compared
@@ -136,3 +138,5 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal](../../sources/papers/2612.20191.md), grade B
 - [Agentic Sandboxes in the Wild: Workloads, Resource Use, and Failures](../../sources/papers/2612.38219.md), grade C
 - [Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC](../../sources/papers/2612.13458.md), grade B
+- [Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline](../../sources/papers/2611.40996.md), grade B
+- [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](../../sources/papers/2612.35728.md), grade B

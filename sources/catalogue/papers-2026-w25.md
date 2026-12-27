@@ -6,7 +6,7 @@
 | arxiv:2606.18829 | GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents | 2026-06-17 | https://arxiv.org/abs/2606.18829 | memory, evaluation, safety-and-security | medium | catalogued |
 | arxiv:2606.18874 | Making AI Scientists Auditable from Evidence to Claim | 2026-06-17 | https://arxiv.org/abs/2606.18874 | industry-scientific-research, human-oversight | medium | catalogued |
 | arxiv:2606.19235 | CodeSentinel: A Three-Layer Defense Against Indirect Prompt Injection in Code Contexts | 2026-06-17 | https://arxiv.org/abs/2606.19235 | safety-and-security, agentic-software-development | medium | catalogued |
-| arxiv:2606.19602 | Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why | 2026-06-17 | https://arxiv.org/abs/2606.19602 | retrieval-and-rag | medium | catalogued |
+| arxiv:2606.19602 | Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why | 2026-06-17 | https://arxiv.org/abs/2606.19602 | industry-health-and-life-sciences, retrieval-and-rag | high | noted |
 | arxiv:2606.20529 | LedgerAgent: Tracking Observations and Verifying Actions for Tool-Calling Language Agents | 2026-06-18 | https://arxiv.org/abs/2606.20529 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2606.22484 | Governed AI-Assisted Engineering: Graduated Human Oversight for Agentic Code Generation in Regulated Domains | 2026-06-21 | https://arxiv.org/abs/2606.22484 | safety-and-security, human-oversight, agentic-software-development | medium | catalogued |
 | arxiv:2606.22647 | RAVEN: Agentic RAG for Automated Vulnerability Repair | 2026-06-21 | https://arxiv.org/abs/2606.22647 | retrieval-and-rag, safety-and-security | medium | catalogued |

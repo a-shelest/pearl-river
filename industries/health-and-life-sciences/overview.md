@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 15
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -23,6 +23,13 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Taking a history before a visit.** Google's AMIE talked with 100 patients in Boston. No conversation had to be stopped. The right diagnosis was in its list in 90% of cases, but clinicians made more practical plans. There was no comparison group. ([AMIE](../../sources/papers/2603.08448.md))
 - **Preparing for a visit.** In a randomised study of 802 adults by Google, 73.8% felt prepared with a guided agent and 57.0% with a plain chatbot on the same model. ([visit preparation](../../sources/papers/2610.41437.md))
 - **Finding new uses for drugs.** Two systems proposed existing drugs that then worked on cells in the laboratory: Robin for an eye disease, and Google's Co-Scientist for a blood cancer. Neither has been tested on patients for this. The makers wrote both papers. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
+- **Sorting measurements from home.** Against six clinicians an agent found 95.8% of emergencies, more than any single clinician, but raised too much alarm in about 22% of cases. The makers tested it on old records. ([sorting home measurements](../../sources/papers/2603.09052.md))
+- **Getting facts out of records.** At the university hospital in Essen, doctors accepted 96.5% of 7,326 values that an agent took from patient records, each with its source. ([records search in Essen](../../sources/papers/2606.19602.md))
+- **Giving codes to records.** Letting a second agent revise the instructions from real errors raised the score by 6.5 to 9.9 points. ([self-revised coding of diagnoses](../../sources/papers/2612.21618.md))
+- **Asking and ordering.** Exam scores of about 85% fell to 40 to 46% when the agent had to question the patient. All twelve strong models ordered too many tests. ([asking the patient](../../sources/papers/2612.30413.md), [doctors' orders by agents](../../sources/papers/2612.03266.md))
+- **Summing up research.** Agents failed in 2.3% of answers when they found an existing review, and in 29.8% when they did not. They often sound too sure. ([evidence summaries](../../sources/papers/2611.37125.md))
+- **Drug trials.** Strong agents analyse trial data well. Over a whole program of decisions, simple fixed rules still did better. ([drug trial decisions](../../sources/papers/2611.30916.md))
+- **The evidence as a whole.** A review of 557 studies found mostly public tests, simulations and old records. Of 8,532 registered trials of AI, 184 test systems that act partly by themselves. ([review of medical agents](../../sources/papers/2607.25489.md), [registered trials of AI](../../sources/papers/2607.22607.md))
 
 ## Approaches compared
 
@@ -41,6 +48,7 @@ The evidence for each row is under What is known.
 | Job | Default | Choose something else when |
 |---|---|---|
 | Clinical work with patients | An agent that prepares or warns, with a clinician who decides | Nothing in the evidence so far supports leaving out the clinician |
+| Finding facts in long patient records | An agent that shows the source beside each value, checked by an expert | Every single value must be found: we have no measure of what it misses |
 | Early drug research | An agent that proposes, and a laboratory that tests every round | No laboratory is available: treat the output as a reading list |
 
 ## Practical examples
@@ -51,7 +59,7 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 
 - Does any agent improve how patients do, and not only the quality of the work?
 - How safe are agents that act alone, for example in booking or triage?
-- Not covered yet: hospital documentation, medical coding, insurance, and clinical trial operations.
+- Not covered yet: writing notes during a visit, and insurance.
 
 ## Where to look next
 
@@ -67,3 +75,12 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [A prospective randomized study of patient-centered AI for clinical visit preparation](../../sources/papers/2610.41437.md), grade C
 - [Robin: A multi-agent system for automating scientific discovery](../../sources/papers/2505.13400.md), grade C
 - [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade C
+- [From Days to Minutes: An Autonomous AI Agent Achieves Reliable Clinical Triage in Remote Patient Monitoring](../../sources/papers/2603.09052.md), grade C
+- [Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why](../../sources/papers/2606.19602.md), grade B
+- [RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding](../../sources/papers/2612.21618.md), grade B
+- [Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents](../../sources/papers/2612.30413.md), grade B
+- [DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous Inquiry to Verified Order Execution](../../sources/papers/2612.03266.md), grade B
+- [EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis](../../sources/papers/2611.37125.md), grade B
+- [TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions](../../sources/papers/2611.30916.md), grade B
+- [Agentic AI in medicine: architectures, applications, evaluation, and challenges for clinical translation](../../sources/papers/2607.25489.md), grade B
+- [The Clinical Trial Pipeline Reveals the Next Wave of Artificial Intelligence in Healthcare: A Multidimensional Analysis of 8,532 Registered Studies](../../sources/papers/2607.22607.md), grade B

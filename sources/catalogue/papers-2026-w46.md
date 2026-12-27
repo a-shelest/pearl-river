@@ -14,7 +14,7 @@
 | arxiv:2611.16289 | Eliciting and Mitigating Specification Satisficing in Coding Agents | 2026-11-12 | https://arxiv.org/abs/2611.16289 | agentic-software-development | medium | catalogued |
 | arxiv:2611.16315 | Shared Item-Level Error Limits the Aggregation of Small Language Models in Fermi Estimation | 2026-11-12 | https://arxiv.org/abs/2611.16315 | models-for-agents | medium | catalogued |
 | arxiv:2611.17880 | Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents | 2026-11-13 | https://arxiv.org/abs/2611.17880 | safety-and-security, operations-and-cost, reasoning-and-planning | medium | catalogued |
-| arxiv:2611.18098 | Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents | 2026-11-13 | https://arxiv.org/abs/2611.18098 | safety-and-security, evaluation | medium | catalogued |
+| arxiv:2611.18098 | Do Machines Learn Deviance From Their Peers? A Randomized Test of Differential Association With AI Agents | 2026-11-13 | https://arxiv.org/abs/2611.18098 | multi-agent-systems, safety-and-security | high | noted |
 | arxiv:2611.18517 | OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking | 2026-11-13 | https://arxiv.org/abs/2611.18517 |  |  | skipped |
 | arxiv:2611.18939 | Level Up! AI-Driven Challenges and Adaptations to Code Review Practices | 2026-11-13 | https://arxiv.org/abs/2611.18939 | agentic-software-development | medium | catalogued |
 | arxiv:2611.19029 | SurveyWeave: An Agentic Framework for Automated Survey Generation | 2026-11-14 | https://arxiv.org/abs/2611.19029 | foundations, frameworks-and-platforms | medium | catalogued |

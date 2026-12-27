@@ -41,6 +41,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2021-w24](papers-2021-w24.md) | 1 |
 | [papers-2021-w39](papers-2021-w39.md) | 1 |
 | [papers-2022-w13](papers-2022-w13.md) | 1 |
+| [papers-2023-w16](papers-2023-w16.md) | 1 |
 | [papers-2023-w22](papers-2023-w22.md) | 1 |
 | [papers-2023-w25](papers-2023-w25.md) | 1 |
 | [papers-2023-w40](papers-2023-w40.md) | 1 |

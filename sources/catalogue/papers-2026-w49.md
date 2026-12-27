@@ -45,7 +45,7 @@
 | arxiv:2611.40947 | TAR: Tool-Attributed Regularization for Search-Efficient Multimodal Agents | 2026-11-30 | https://arxiv.org/abs/2611.40947 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2611.40952 | Progress-Aware On-Policy Distillation for Multimodal Agents | 2026-11-30 | https://arxiv.org/abs/2611.40952 | models-for-agents | medium | catalogued |
 | arxiv:2611.40988 | Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent | 2026-11-30 | https://arxiv.org/abs/2611.40988 | reasoning-and-planning | medium | catalogued |
-| arxiv:2611.40996 | Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline | 2026-11-30 | https://arxiv.org/abs/2611.40996 | workflows-and-orchestration, multi-agent-systems, safety-and-security | medium | catalogued |
+| arxiv:2611.40996 | Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline | 2026-11-30 | https://arxiv.org/abs/2611.40996 | safety-and-security, multi-agent-systems | high | noted |
 | arxiv:2611.41012 | UNMAKE: Language-Agent Planning over Structured World States for Adaptive Dual-arm Robotic Disassembly | 2026-11-30 | https://arxiv.org/abs/2611.41012 |  |  | skipped |
 | arxiv:2611.41026 | Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Failure | 2026-11-30 | https://arxiv.org/abs/2611.41026 | multi-agent-systems, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2611.41041 | Value-Driven Agentic ISAC: From User Intent to Autonomous Service Provisioning | 2026-11-30 | https://arxiv.org/abs/2611.41041 | human-oversight | medium | catalogued |
@@ -257,7 +257,7 @@
 | arxiv:2612.03215 | Visa Agentic Commerce Benchmark | 2026-12-02 | https://arxiv.org/abs/2612.03215 | evaluation | medium | catalogued |
 | arxiv:2612.03233 | Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement | 2026-12-02 | https://arxiv.org/abs/2612.03233 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.03253 | WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents | 2026-12-02 | https://arxiv.org/abs/2612.03253 | operations-and-cost, agentic-software-development, frameworks-and-platforms | medium | catalogued |
-| arxiv:2612.03266 | DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous Inquiry to Verified Order Execution | 2026-12-02 | https://arxiv.org/abs/2612.03266 | reasoning-and-planning | medium | catalogued |
+| arxiv:2612.03266 | DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous Inquiry to Verified Order Execution | 2026-12-02 | https://arxiv.org/abs/2612.03266 | industry-health-and-life-sciences, evaluation | high | noted |
 | arxiv:2612.03272 | Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions | 2026-12-02 | https://arxiv.org/abs/2612.03272 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.03276 | EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents | 2026-12-02 | https://arxiv.org/abs/2612.03276 |  |  | skipped |
 | arxiv:2612.03298 | ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems | 2026-12-02 | https://arxiv.org/abs/2612.03298 | workflows-and-orchestration, multi-agent-systems | medium | catalogued |
@@ -310,7 +310,7 @@
 | arxiv:2612.04464 | ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments | 2026-12-02 | https://arxiv.org/abs/2612.04464 | evaluation | medium | catalogued |
 | arxiv:2612.04470 | TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises | 2026-12-02 | https://arxiv.org/abs/2612.04470 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.04531 | ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning | 2026-12-02 | https://arxiv.org/abs/2612.04531 |  |  | skipped |
-| arxiv:2612.04538 | BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents | 2026-12-02 | https://arxiv.org/abs/2612.04538 | evaluation, human-oversight | medium | catalogued |
+| arxiv:2612.04538 | BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents | 2026-12-02 | https://arxiv.org/abs/2612.04538 | industry-finance, human-oversight | high | noted |
 | arxiv:2612.04546 | Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents | 2026-12-02 | https://arxiv.org/abs/2612.04546 | multi-agent-systems, safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2612.04570 | Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error | 2026-12-02 | https://arxiv.org/abs/2612.04570 | multi-agent-systems, reasoning-and-planning, evaluation | high | noted |
 | arxiv:2612.04571 | TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents | 2026-12-02 | https://arxiv.org/abs/2612.04571 | tools-and-protocols | medium | catalogued |
