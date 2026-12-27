@@ -1,6 +1,6 @@
 ---
-run: "2026-12-28-0355-snapshot-burst-27a4"
-until: "2026-12-27T21:40:43Z"
+run: none
+until: none
 ---
 # Writer lock
 

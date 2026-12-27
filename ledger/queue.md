@@ -12,6 +12,10 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
+| gap:effects-on-jobs | 1 | No page on what agents do to jobs. Start with NBER working paper 33777 (Denmark, no effect above 2%), CESifo 12752 (Norway), arXiv 2507.08244 (USA until June 2026) and doi 10.1287/orsc.2023.18441 (freelancers) | 2026-12-28 |
+| gap:introducing-agents | 1 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
+| gap:law-and-agents | 1 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
+| gap:subjects-without-page | 1 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
 | gap:guided-process-or-direct-request | 3 | No independent test compares a guided process such as Spec Kit with one direct request that has the same content | 2026-12-28 |
