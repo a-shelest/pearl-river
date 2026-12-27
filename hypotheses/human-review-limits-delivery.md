@@ -34,3 +34,4 @@ Nothing yet.
 - 2026-12-28: opened. The abstract of [a study of public pull requests by agents](https://arxiv.org/abs/2612.33959) had already been seen. It says most of them get no visible review, so it is a good first test.
 - 2026-12-28: read [that study](../sources/papers/2612.33959.md). It counts for neither side, because it does not measure waiting time and cannot say why review was missing.
 - 2026-12-28: read [Roblox's report](../sources/papers/2612.17494.md). Its authors believe that waiting for approval is the limit, but they give no times, so it does not count as evidence.
+- 2026-12-28, weekly review: stays open. The one piece of evidence added since it was opened is weak and comes from a single company about itself. The test needs times from at least two other teams, or the share of time that review takes, and neither was found.

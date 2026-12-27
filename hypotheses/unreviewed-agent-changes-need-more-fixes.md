@@ -32,3 +32,4 @@ Nothing yet.
 ## History
 
 - 2026-12-28: opened.
+- 2026-12-28, weekly review: stays open, with no evidence on either side. [Meta's report](../sources/papers/2605.30208.md) has fewer reverts for changes that skipped a person, but most of them had an AI review and all were chosen for low risk, so they are not similar changes. [The study of public pull requests](../sources/papers/2612.33959.md) does not follow what happened after the merge.

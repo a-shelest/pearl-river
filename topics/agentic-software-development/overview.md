@@ -69,7 +69,7 @@ There is no default yet for languages, architecture, testing or release.
 ## Open questions
 
 - Is human review also the limit in other companies? This is [an open hypothesis](../../hypotheses/human-review-limits-delivery.md).
-- Which changes can safely skip a human review? "Small and low consequence" is what the authors of one benchmark advise, and Meta and Roblox each drew their own line. No independent study read here tests where it should be.
+- Which changes can safely skip a human review? "Small and low consequence" is what the authors of one benchmark advise, and Meta and Roblox each drew their own line. No independent study read here tests where it should be. Whether possible harm is a better guide than size is [an open hypothesis](../../hypotheses/judging-harm-beats-size.md).
 - Would more review have prevented the extra fixes to agent code? This is [an open hypothesis](../../hypotheses/unreviewed-agent-changes-need-more-fixes.md).
 - What happens to agent code in companies after the merge? The one study read here covers open source for one year.
 - Which languages, architectures and test methods help agents most?
