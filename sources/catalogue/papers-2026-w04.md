@@ -11,6 +11,7 @@
 | arxiv:2601.14470 | Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering | 2026-01-20 | https://arxiv.org/abs/2601.14470 | operations-and-cost, multi-agent-systems, agentic-software-development | high | noted |
 | arxiv:2601.14662 | Query-Efficient Agentic Graph Extraction Attacks on GraphRAG Systems | 2026-01-21 | https://arxiv.org/abs/2601.14662 | retrieval-and-rag, knowledge-graphs, safety-and-security | medium | catalogued |
 | arxiv:2601.15195 | Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub | 2026-01-21 | https://arxiv.org/abs/2601.15195 | agentic-software-development | high | noted |
+| web:doi.org/10.1001/jamapsychiatry.2025.4303 | Psychiatric Documentation and Management in Primary Care With Artificial Intelligence Scribe Use | 2026-01-21 | https://doi.org/10.1001/jamapsychiatry.2025.4303 | industry-health | high | noted |
 | arxiv:2601.15709 | AgentSM: Semantic Memory for Agentic Text-to-SQL | 2026-01-22 | https://arxiv.org/abs/2601.15709 | memory | medium | catalogued |
 | arxiv:2601.16280 | When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems | 2026-01-22 | https://arxiv.org/abs/2601.16280 | tools-and-protocols, multi-agent-systems, evaluation | medium | catalogued |
 | arxiv:2601.16746 | SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents | 2026-01-23 | https://arxiv.org/abs/2601.16746 | operations-and-cost, agentic-software-development | high | noted |

@@ -24,3 +24,4 @@
 | web:doi.org/10.5281/zenodo.21300359 | An Empirical Comparison of Agentic AI Frameworks Across Six Language Models | 2026-07-10 | https://doi.org/10.5281/zenodo.21300359 | frameworks-and-platforms, operations-and-cost | high | noted |
 | arxiv:2607.10463 | GRASP: GRanularity-Aware Search Policy for Agentic RAG | 2026-07-11 | https://arxiv.org/abs/2607.10463 | retrieval-and-rag | medium | catalogued |
 | arxiv:2607.10736 | Robo-Reporters: Evaluating Autonomous AI Agents as Algorithmic Gatekeepers in Computational Journalism | 2026-07-12 | https://arxiv.org/abs/2607.10736 | industry-media-and-marketing, multi-agent-systems, frameworks-and-platforms | high | noted |
+| arxiv:2607.10856 | How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study | 2026-07-12 | https://arxiv.org/abs/2607.10856 | practice-process, agentic-software-development | high | noted |

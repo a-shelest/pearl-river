@@ -1,11 +1,11 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Software written with coding agents, and the pipeline that builds it"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 21
 disagreement: "Two studies seem to differ on invented packages. See What is known"
 ---
 # Security in the development process
@@ -30,6 +30,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 - Repairs of weaknesses look better than they are. Usual tests count 1.83 times too many as solved, because many only stop the crash. ([repairs that only hide the crash](../../sources/papers/2609.04075.md))
 - For missing checks of rights, a test that shows the unwanted access helped more than a better model. ([repairing missing access checks](../../sources/papers/2610.34290.md))
 - AI tools added about 1.5 times as many security problems as they removed, in real projects. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
+- Name the security rules that must hold. In one banking application this lowered faults by 73%, by the inventors' own count. In an independent test the named rules were kept far better, while a general scanner saw no clear change. ([security rules in the specification](../../sources/papers/2602.02584.md), [a short frame of rules before the task](../../sources/papers/2609.23270.md))
 - Setup code that is valid is often not safe, and two scanners gave very different results. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
 - Scanners and types miss faults between files, such as a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
 
@@ -108,3 +109,5 @@ Nothing yet.
 - [SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md), grade A
 - [Human-Written vs. AI-Generated Code: A Large-Scale Study of Defects, Vulnerabilities, and Complexity](../../sources/papers/doi.org-10.1109-issre66568.2025.00035-4b2cf9.md), grade A
 - [Secure Agentic Coding through Counterexample-Grounded Feedback](../../sources/papers/2610.25916.md), grade B
+- [Constitutional Spec-Driven Development: Enforcing Security by Construction in AI-Assisted Code Generation](../../sources/papers/2602.02584.md), grade C
+- [Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks](../../sources/papers/2609.23270.md), grade B

@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 55
+independent_sources: 57
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -29,6 +29,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - About 22 to 29% of 128,018 projects on GitHub showed traces of coding agents in February 2026. ([how many projects use agents](../../sources/papers/doi.org-10.1145-3822180-5e1aac.md))
 - Studies disagree about speed because tasks, age of the code and experience differ. ([faster and less reliable](../../sources/papers/2605.01160.md))
 - Engineers now direct agents and answer for code they did not write, often without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
+- As code became cheap, the work moved to requirements, agreement, review and testing agents, say people who build such tools. ([how teams build coding agents](../../sources/papers/2607.10856.md))
 - TikTok's platform for coding agents grew from 430 to 1,336 weekly users in 12 weeks. Its dashboards looked better than the records of single pieces of work. ([one platform for coding agents](../../sources/papers/2612.27705.md))
 - The best known trial is out of date. In early 2025 experienced open-source developers were 19% slower with AI. In the repeat from August 2025, ten of them were 18% faster and 47 new ones 4% faster, but both ranges include no effect. METR thinks the real gain is higher, because developers held back the tasks where AI helps most. ([METR update](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md))
 - The largest trials found a gain, for code completion and not for agents: 4,867 developers in three companies finished about 26% more tasks, with a wide margin of error. ([4,867 developers with code completion](../../sources/papers/doi.org-10.1287-mnsc.2025.00535-4ffaab.md))
@@ -46,6 +47,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Studies of public projects can point either way, depending on how the data are cut. ([what decides the effect on review](../../sources/papers/2607.07980.md))
 - A small model trained on your own project can find most changes that will need much review at the moment they are opened. ([which changes need much review](../../sources/papers/2601.00753.md))
 - A merge in public does not show that somebody checked. 73.4% of 325,523 public pull requests by agents had no visible review or comment from anyone but the author. For people's changes it was nearly the same. ([public pull requests](../../sources/papers/2612.33959.md))
+- Refusals of changes by agents became rarer over time. 84.2% of the refused ones were closed without a comment in the code. ([why changes by agents are refused](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md))
 - Of 567 changes made with Claude Code in 157 public projects, 83.8% were accepted, and people revised about half of those first. ([Claude Code in 157 projects](../../sources/papers/doi.org-10.1145-3798166-cb6848.md))
 - Two large companies let chosen low-risk changes merge without a person. At Meta these changes spent 35% less time in review at the median, and were reverted at a third of the usual rate. They were picked for being low risk, so this does not show what skipping review does to other changes. ([Meta](../../sources/papers/2605.30208.md), [Roblox](../../sources/papers/2612.17494.md))
 - Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
@@ -213,3 +215,5 @@ Only the abstracts of these papers were read.
 - [Teaching Large Language Models to Self-Debug](../../sources/papers/2304.05128.md), grade A
 - [The Impact of AI on Developer Productivity: Evidence from GitHub Copilot](../../sources/papers/2302.06590.md), grade C
 - [From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX](../../sources/papers/2612.27705.md), grade C
+- [How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](../../sources/papers/2607.10856.md), grade B
+- [Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md), grade A

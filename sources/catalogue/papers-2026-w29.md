@@ -12,3 +12,4 @@
 | web:doi.org/10.1609/iaseai.v2i1.43059 | Agent Benchmarks Fail Public Sector Requirements | 2026-07-15 | https://doi.org/10.1609/iaseai.v2i1.43059 | evaluation | high | noted |
 | arxiv:2607.14456 | Beyond Generalist LLMs: Specialist Agentic Systems for Structured Code Workflow Execution | 2026-07-16 | https://arxiv.org/abs/2607.14456 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2607.17012 | Schema-Bound LLM Control of Scientific Instrumentation through Model Context Protocol Skills | 2026-07-19 | https://arxiv.org/abs/2607.17012 | tools-and-protocols | medium | catalogued |
+| web:doi.org/10.1145/3805712.3808592 | WebMall - A Multi-Shop Benchmark for Evaluating Web Agents | 2026-07-19 | https://doi.org/10.1145/3805712.3808592 | industry-retail, evaluation | high | noted |

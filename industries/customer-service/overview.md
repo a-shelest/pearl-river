@@ -1,11 +1,11 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Chat support for consumers, where an agent handles simple cases and people the rest"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 12
 disagreement: "none found"
 ---
 # Customer service
@@ -28,6 +28,8 @@ Agents make support faster, and customers can like it less. In the best study re
 - Suggestions also worked for chat staff at a company that delivers meals. They helped least with repeated complaints that came from faults in the company itself. ([suggestions for chat staff](../../sources/papers/doi.org-10.1287-mnsc.2022.03920-86f272.md))
 - A second trial, at Alibaba, found the same pattern: faster answers and better ratings, most for the weakest staff, and worse results for the best. ([assistant for support staff](../../sources/papers/2603.29888.md))
 - Voice agents that interviewed 70,000 applicants for jobs led to 12% more offers and longer stays, while people made each decision. ([interviews by voice agents](../../sources/papers/2607.28222.md))
+- On weekends and holidays, AI made sales calls for a Chinese seller of insurance. It closed only 65% as many sales as people, and still raised income, because nobody else was there. ([sales calls on weekends](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md))
+- In two trials AI that called about late payments collected 49 to 94% more than people when its tone fitted, and less when its script was wrong. The borrowers were not told that it was an AI. ([calls about late payments](../../sources/papers/doi.org-10.1287-msom.2024.1459-edc3fc.md))
 - Sorting requests by kind and giving each kind its own design did best in a test made from the logs of an Indonesian company, with 73% success. ([customer service routes](../../sources/papers/2612.30753.md))
 - An agent that has failed once in a conversation is more likely to fail again. That comes from a study of a game companion and not of customer service. ([deployed AI teammate](../../sources/papers/2612.17122.md))
 
@@ -43,6 +45,7 @@ Agents make support faster, and customers can like it less. In the best study re
 | Job | Default | Choose something else when |
 |---|---|---|
 | Consumer chat support | An agent for simple cases, with an early handover to a person | Customer satisfaction comes first: let the agent suggest and a person answer. Running cost comes first: accept lower ratings knowingly |
+| Calls and chats when no people are available | An agent, also when it is worse than people | Each contact is worth much: call back in working hours |
 
 ## Practical examples
 
@@ -52,7 +55,7 @@ Agents make support faster, and customers can like it less. In the best study re
 
 - Do ratings recover as customers and agents improve?
 - Which signs show best that it is time to hand over?
-- How do voice agents compare with chat?
+- How do voice agents compare with chat? On sales calls AI closed 65% as many sales as people, but no study compared it with chat.
 
 ## Where to look next
 
@@ -71,3 +74,5 @@ Agents make support faster, and customers can like it less. In the best study re
 - [Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale](../../sources/papers/2609.30137.md), grade C
 - [Predefined vs. LLM-Based Responses in Conversational AI: A Study of Customer Service Dialogues in the Wild](../../sources/papers/doi.org-10.1080-10447318.2026.2774635-958865.md), grade A
 - [Engaging Customers with AI in Online Chats: Evidence from a Randomized Field Experiment](../../sources/papers/doi.org-10.1287-mnsc.2022.03920-86f272.md), grade A
+- [Generative AI as backup production under labor constraints: System-level gains despite inferior task performance](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md), grade A
+- [Artificial Intelligence, Emotional Labor, and Service Operations](../../sources/papers/doi.org-10.1287-msom.2024.1459-edc3fc.md), grade A

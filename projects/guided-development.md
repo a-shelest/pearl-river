@@ -5,8 +5,8 @@ applies_to: "Projects that lead a coding agent through specification, plan, buil
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
-disagreement: "Practitioners differ on whether a specification is worth keeping after the change"
+independent_sources: 11
+disagreement: "Sellers claim fewer bugs, and a study of 119 public projects found none. Practitioners differ on whether a specification is worth keeping after the change"
 ---
 # Guided development processes compared
 
@@ -16,7 +16,7 @@ Open projects that give a coding agent a process, such as Spec Kit, OpenSpec, BM
 
 Use one for larger new features, and a direct request for small changes. Start with **OpenSpec** when the code already exists, or **Superpowers** when one developer wants a process that starts by itself. Take Spec Kit when a company wants to adapt the steps, and BMAD when several people must decide much before coding.
 
-Confidence is medium that writing down the wish first helps with larger work. It is low for the choice between the tools, because nobody has measured the finished software of these four side by side.
+Confidence is medium that writing down the wish first helps an agent with larger work. Do not choose these tools to get fewer bugs: in a large study of public projects that claim did not hold. It is low for the choice between the tools, because nobody has measured the finished software of these four side by side.
 
 ## What is known
 
@@ -25,6 +25,8 @@ Confidence is medium that writing down the wish first helps with larger work. It
 - OpenSpec and Spec Kit account for 85% of use in a sample of public projects. ([specifications in practice](../sources/papers/2608.25202.md))
 - By the documents alone BMAD covers the most of the process, and OpenSpec and Get Shit Done the least. The tools that work with many agents check least. ([six process tools compared](../sources/papers/2606.04967.md))
 - Specifications go out of date. In projects with OpenSpec, three models found that about 10% of the examples whose test was edited later no longer agreed with that test. By hand 61% of these reports were right. ([specifications that go stale](../sources/papers/2612.40537.md))
+- The claim that written specifications lead to fewer bugs did not hold in 100,247 changes of 119 public projects. ([do specifications prevent bugs](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
+- Short exact rules did help: violations of the named rules fell from 148 to 23 over five models. ([a short frame of rules before the task](../sources/papers/2609.23270.md))
 - A strict process kept the agent to its files, but the agent that led the work judged its own checks too kindly. ([gated process on nine features](../sources/papers/2611.05094.md))
 - Projects with the best specifications spent 11.8% of commits on bug fixes, and those with the worst 20.4%. The better ones also had more contributors, so this does not prove a cause. ([what good specifications contain](../sources/papers/2610.07534.md))
 - Naming the requirement beside each piece of code let a program find most invented parts. Spec Kit and OpenSpec have no such check. ([marking code with requirements](../sources/papers/2606.30689.md))
@@ -86,3 +88,5 @@ With any of them, do three things that the tools leave to you: name an owner for
 - [obra/superpowers](../sources/repos/obra--superpowers.md), grade C
 - [EveryInc/compound-engineering-plugin](../sources/repos/everyinc--compound-engineering-plugin.md), grade C
 - [awslabs/aidlc-workflows](../sources/repos/awslabs--aidlc-workflows.md), grade C
+- [Does Spec-Driven Development Reduce Defects? An Empirical Test of Industry Claims Across 119 Open-Source Repositories](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md), grade B
+- [Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks](../sources/papers/2609.23270.md), grade B

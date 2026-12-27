@@ -1,12 +1,12 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Teams and single developers who let agents write code, in new and existing projects"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 27
-disagreement: "none found"
+independent_sources: 31
+disagreement: "Tests with agents favour a full text at the start. A large study of public projects found no fewer bugs with specifications"
 ---
 # Requirements, planning and dividing work
 
@@ -14,7 +14,7 @@ What to write down before an agent starts, and how much planning still helps.
 
 ## Short answer
 
-Before a larger new feature, write the whole specification down, and keep it short: what is wanted, why, and how you will know it is done. Agents do better with the full text at the start than with wishes that arrive bit by bit, and what nobody wrote down is where they fail most. When plans change, write the current state out again in full. For small changes a clear request is enough. Put project rules in one short instruction file that a person writes. When a prototype costs less than estimating it, build the prototype. Whether agents make sprints unnecessary is not proven: one team dropped them and did well, by its own account.
+Before a larger new feature, write the whole specification down, and keep it short: what is wanted, why, and how you will know it is done. Agents do better with the full text at the start than with wishes that arrive bit by bit, and what nobody wrote down is where they fail most. Name the exact rules that must hold, because only what you name gets better. A specification alone does not lower the number of bugs. When plans change, write the current state out again in full. For small changes a clear request is enough. Put project rules in one short instruction file that a person writes. When a prototype costs less than estimating it, build the prototype. Whether agents make sprints unnecessary is not proven: one team dropped them and did well, by its own account.
 
 ## What is known
 
@@ -25,7 +25,10 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - Among 114 open projects with specifications, the third with the best texts spent 11.8% of commits on bug fixes and the worst third 20.4%. The better ones also had more contributors. ([what good specifications contain](../../sources/papers/2610.07534.md))
 - Security rules written for the application lowered failed tests of a server from 50 to 36 of 221. ([security in specifications](../../sources/papers/2606.00167.md))
 - Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
-- No study read here measured whether projects with specifications turn out better than projects without. ([specifications in practice](../../sources/papers/2608.25202.md))
+- The largest comparison found no fewer bugs. In 100,247 changes of 119 open projects, work by the same person with a specification was redone more often, by 5 points. Specifications were written for harder tasks, which explains part of it. ([do specifications prevent bugs](../../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
+- Naming the exact rules works. With a frame of 267 words about money, time, retries and rights, violations of the named rules fell from 148 to 23 over five models. Nothing else got clearly better. ([a short frame of rules before the task](../../sources/papers/2609.23270.md))
+- Teams that build coding agents keep specifications under version control and define tests of the agent early. ([how teams build coding agents](../../sources/papers/2607.10856.md))
+- When maintainers explain why they refuse a change by an agent, it is mostly because it does not do what was asked. ([why changes by agents are refused](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md))
 - A full description at the start gave a result closer to the target than the same content bit by bit, on 30 of 40 builds. A file with the decisions so far closed most of the gap for one agent. ([full text at the start or bit by bit](../../sources/papers/2603.17104.md))
 - First requests left out something needed in 56% of 100 real sessions. Eight models lost 53 to 67 points when they had to find the rest in the code, and planning mode did not help. ([requests that leave things out](../../sources/papers/2610.17757.md))
 - Missing a requirement that nobody wrote down was the largest cause of failure in 163 repairs and features, in 24.5 to 46.0% of cases. ([where agents lose the requirement](../../sources/papers/2608.09072.md))
@@ -74,7 +77,9 @@ Before a larger new feature, write the whole specification down, and keep it sho
 | A small change or repair | A direct request with a failing test | A wrong change would do much harm: write down what must not change |
 | Rules for the project | One short file by a person, with only what the agent can't find out | Several tools need their own file: let each point to the one file |
 
-Confidence is medium for a full text at the start, which several tests support, and low for how detailed or formal it should be.
+Confidence is medium for a full text at the start, which several tests support, and low for how detailed or formal it should be. Do not expect fewer bugs from the specification itself.
+
+Changed on 2026-12-28: this page said that nobody had measured whether specifications make software better. A study of 100,247 changes has now looked, and found no gain in public projects. Short exact rules did help in a separate test.
 
 ## Practical examples
 
@@ -119,3 +124,7 @@ Confidence is medium for a full text at the start, which several tests support, 
 - [Specification-Driven Development Benchmark: Security Knowledge Transition](../../sources/papers/2606.00167.md), grade B
 - [LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md), grade A
 - [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](../../sources/papers/2612.29338.md), grade C
+- [Does Spec-Driven Development Reduce Defects? An Empirical Test of Industry Claims Across 119 Open-Source Repositories](../../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md), grade B
+- [Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks](../../sources/papers/2609.23270.md), grade B
+- [How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](../../sources/papers/2607.10856.md), grade B
+- [Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md), grade A

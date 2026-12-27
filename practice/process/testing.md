@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Code written by agents and checked with automated tests"
 tested: no

@@ -15,3 +15,4 @@
 | arxiv:2609.21859 | TrialAtlas: Multi-Agent Research Organization for Clinical Trial Design and Optimization | 2026-09-18 | https://arxiv.org/abs/2609.21859 | multi-agent-systems | medium | catalogued |
 | arxiv:2609.22476 | A Governance-Aware Large Language Model Orchestrated Agentic Digital Twin for Transmission System Operator Control Room Decision Support | 2026-09-18 | https://arxiv.org/abs/2609.22476 | industry-energy, safety-and-security, human-oversight | high | noted |
 | arxiv:2609.23056 | Bridging Static and Agentic RAG for Taiwanese Historical Question Answering | 2026-09-19 | https://arxiv.org/abs/2609.23056 | retrieval-and-rag | medium | catalogued |
+| arxiv:2609.23270 | Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks | 2026-09-20 | https://arxiv.org/abs/2609.23270 | practice-requirements, practice-coding | high | noted |

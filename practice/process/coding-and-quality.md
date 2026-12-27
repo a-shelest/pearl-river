@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Code by agents in public projects, checked with automatic tools"
 tested: no

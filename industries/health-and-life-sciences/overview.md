@@ -1,11 +1,11 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Agents and assistants built on language models, in primary care, visit preparation and early drug research"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 40
+independent_sources: 44
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -46,6 +46,8 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Fitness watches.** An agent that calculates with code answered 84% of number questions about personal data correctly. ([questions to a fitness watch](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md))
 - **Checking summaries.** A model scored summaries of records nearly as experts did, in 22 seconds each. ([judging medical summaries](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md))
 - **Notes of consultations.** Of 12,999 sentences by a model 1.47% held something made up, and 3.45% of the content was missing. ([mistakes in notes of consultations](../../sources/papers/doi.org-10.1038-s41746-025-01670-7-0c1ffd.md))
+- **Programs that write notes during a visit.** Three trials agree that they lower the exhaustion of clinicians. The gain in time is small and depends on the product: 9.5% and none for two products, about 20 minutes a day for a third. ([two scribes in a trial](../../sources/papers/doi.org-10.1056-aioa2501000-dc5414.md), [a scribe over 24 weeks](../../sources/papers/doi.org-10.1056-aioa2500945-563104.md), [two scribes compared](../../sources/papers/doi.org-10.1093-jamia-ocag018-5bb614.md))
+- **Fuller notes are not more care.** Notes by AI held more signs of mental illness, and physicians acted on them less often. ([what scribes change in care](../../sources/papers/doi.org-10.1001-jamapsychiatry.2025.4303-f4ff67.md))
 - **Summing up research.** Agents failed in 2.3% of answers when they found an existing review, and in 29.8% when they did not. They often sound too sure. ([evidence summaries](../../sources/papers/2611.37125.md))
 - **Reading tissue images.** Agents said "nothing found" after seeing 1.6% of the tissue. Software that decides what must be looked at raised accuracy from 49 to 64%. ([second signature in pathology](../../sources/papers/2612.37636.md))
 - **Drug trials.** Strong agents analyse trial data well. Over a whole program of decisions, simple fixed rules still did better. ([drug trial decisions](../../sources/papers/2611.30916.md))
@@ -73,6 +75,7 @@ The evidence for each row is under What is known.
 |---|---|---|
 | Taking the history before a visit | A chatbot that asks the patient and writes a report for the physician | The patient may be an emergency: a person asks first |
 | Clinical work with patients | An agent that prepares or warns, with a clinician who decides | Nothing in the evidence so far supports leaving out the clinician |
+| Writing notes during a visit | A program that listens and drafts, with the clinician who corrects. Try two products, because they differ | You mainly want to save time: the gain is small |
 | Finding facts in long patient records | An agent that shows the source beside each value, checked by an expert | Every single value must be found: we have no measure of what it misses |
 | Early drug research | An agent that proposes, and a laboratory that tests every round | No laboratory is available: treat the output as a reading list |
 
@@ -84,7 +87,8 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 
 - Does any agent improve how patients do, and not only the quality of the work?
 - How safe are agents that act alone, for example in booking or triage?
-- Not covered yet: writing notes during a visit, and insurance.
+- Do programs that write notes during a visit change how patients do?
+- Not covered yet: insurance.
 
 ## Where to look next
 
@@ -134,3 +138,7 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation](../../sources/papers/doi.org-10.1038-s41746-025-01670-7-0c1ffd.md), grade A
 - [Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review](../../sources/papers/doi.org-10.1001-jama.2024.21700-7cfc39.md), grade A
 - [The Last Mile of Coding Agents for Long-Document Tasks: An Empirical Study on Clinical Trial Protocol Digitization](../../sources/papers/2610.18507.md), grade B
+- [Ambient AI Scribes in Clinical Practice: A Randomized Trial](../../sources/papers/doi.org-10.1056-aioa2501000-dc5414.md), grade A
+- [A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being](../../sources/papers/doi.org-10.1056-aioa2500945-563104.md), grade A
+- [Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies’ impact on physician burnout](../../sources/papers/doi.org-10.1093-jamia-ocag018-5bb614.md), grade A
+- [Psychiatric Documentation and Management in Primary Care With Artificial Intelligence Scribe Use](../../sources/papers/doi.org-10.1001-jamapsychiatry.2025.4303-f4ff67.md), grade A

@@ -5,7 +5,7 @@ applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 21
 disagreement: "none found"
 ---
 # Finance
@@ -29,6 +29,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - A large British bank uses one agent to gather the facts of a complaint. Experts found it as good as or better than earlier work by people in 90% of 187 cases, and the usual time fell from 30 minutes to 23 seconds, before the check by a person. ([complaints at a British bank](../../sources/papers/doi.org-10.18653-2026.emnlp-industry.227-3c02de.md))
 - Marks from simulated customers moved together with marks from real ones at the same bank, over four versions. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
 - Messages timed by an agent in a tax app led to 21% fewer people unsubscribing. People filed earlier, and not more often. ([messages timed by an agent](../../sources/papers/2512.17462.md))
+- AI that called about late payments collected 49 to 94% more than people with a fitting tone, and less with a wrong one. ([calls about late payments](../../sources/papers/doi.org-10.1287-msom.2024.1459-edc3fc.md)) A Chinese seller of insurance raised its income with AI calls at times when no people were available. ([sales calls on weekends](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md))
 - Teams of agents helped most in financial analysis that splits into separate parts: up to 80.8% better than one agent. This was a test and not real work. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - In 558 made-up banking cases the best model knew in only 46.6% of groups when a person must approve. ([approval in banking](../../sources/papers/2612.04538.md))
 - Correct decisions often became wrong payments: fees charged twice, totals split wrongly, or money sent before approval. ([bank work to the end](../../sources/papers/2610.39733.md))
@@ -91,3 +92,5 @@ Nothing yet.
 - [AI-Trader: Benchmarking Autonomous Agents in Real-Time Financial Markets](../../sources/papers/2512.10971.md), grade B
 - [APEX Benchmarks: AI Productivity Index Leaderboards](../../sources/articles/mercor.com-apex-dbfcb7.md), grade B
 - [FinanceBench: A New Benchmark for Financial Question Answering](../../sources/papers/2311.11944.md), grade B
+- [Artificial Intelligence, Emotional Labor, and Service Operations](../../sources/papers/doi.org-10.1287-msom.2024.1459-edc3fc.md), grade A
+- [Generative AI as backup production under labor constraints: System-level gains despite inferior task performance](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md), grade A

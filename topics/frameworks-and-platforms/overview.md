@@ -5,7 +5,7 @@ applies_to: "Code libraries for building your own agent, in 2026. Visual builder
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 16
 disagreement: "Sources differ on whether to use a framework at all. See What is known"
 ---
 # Frameworks and platforms
@@ -27,6 +27,7 @@ Write the first version as plain code that calls the model directly. The core is
 - Most reported bugs give a wrong result, not a crash. ([bug reports](../../sources/papers/2602.21806.md))
 - An answer in the right form can still be wrong. With one model three frameworks did better than the plain library at fixed forms, so test this part. ([six ways to get structured answers](../../sources/papers/2611.27106.md))
 - The part that connects to models has the most bugs, and all five frameworks studied fail in similar ways. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
+- None of six widely used frameworks fully stops when it says so. While one step waits for approval, another can act. ([stop does not always stop](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md))
 - In a finished product such as Claude Code the loop is simple. Most of the code handles permissions, context and recovery. ([inside Claude Code](../../sources/papers/2604.14228.md))
 - A general coding agent did as well as or better than agents built for one purpose on 17 of 20 tests outside coding, with the same model. ([coding agent for other work](../../sources/papers/2612.33016.md))
 - For the strongest models a very small harness is enough: one shell, a history that the model may edit, and a meter for cost. It beat three makers' harnesses, but lost with cheaper models. ([Freehand](../../sources/papers/2612.02442.md))
@@ -88,3 +89,4 @@ Nothing yet. Notes on single projects will be linked from [projects](../../proje
 - [Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations](../../sources/papers/2611.27106.md), grade B
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses](../../sources/papers/2612.02442.md), grade B
 - [HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?](../../sources/papers/2609.01437.md), grade B
+- [Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md), grade A

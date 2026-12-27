@@ -17,6 +17,7 @@
 | arxiv:2605.06635 | Cited but Not Verified: Parsing and Evaluating Source Attribution in LLM Deep Research Agents | 2026-05-07 | https://arxiv.org/abs/2605.06635 | retrieval-and-rag, evaluation | high | noted |
 | arxiv:2605.06716 | From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms | 2026-05-07 | https://arxiv.org/abs/2605.06716 | memory, foundations | medium | catalogued |
 | arxiv:2605.06957 | Learning and Reusing Policy Decompositions for Hierarchical Generalized Planning with LLM Agents | 2026-05-07 | https://arxiv.org/abs/2605.06957 | reasoning-and-planning | medium | catalogued |
+| web:doi.org/10.1287/msom.2024.1459 | Artificial Intelligence, Emotional Labor, and Service Operations | 2026-05-07 | https://doi.org/10.1287/msom.2024.1459 | industry-finance, industry-service | high | noted |
 | arxiv:2605.07112 | Switchcraft: AI Model Router for Agentic Tool Calling | 2026-05-08 | https://arxiv.org/abs/2605.07112 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2605.07135 | Demystifying and Detecting Agentic Workflow Injection Vulnerabilities in GitHub Actions | 2026-05-08 | https://arxiv.org/abs/2605.07135 | practice, safety-and-security | medium | noted |
 | arxiv:2605.07251 | Can Agents Price a Reaction? Evaluating LLMs on Chemical Cost Reasoning | 2026-05-08 | https://arxiv.org/abs/2605.07251 | evaluation, operations-and-cost, reasoning-and-planning | medium | catalogued |

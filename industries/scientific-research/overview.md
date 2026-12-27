@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 34
+independent_sources: 35
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -30,6 +30,7 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - A model that proposes programs, with an exact checker, found new results for open problems in mathematics. ([FunSearch](../../sources/papers/doi.org-10.1038-s41586-023-06924-6-876400.md))
 - Over 100 researchers judged ideas by a model more novel than those of experts, and slightly less practicable. The model judged ideas badly. ([research ideas by models and people](../../sources/papers/2409.04109.md))
 - Feedback by a person at each stage raised the quality of reports by agents clearly. ([Agent Laboratory](../../sources/papers/2501.04227.md))
+- Coding agents could repeat most results of studies in social science from their data and code. The wording of the request could push them towards a wanted result. ([repeating studies in social science](../../sources/papers/2606.11447.md))
 - Experts had agents write a complete chemistry program in a few months. It ran faster than other open programs in the authors' own tests. ([chemistry program by agents](../../sources/papers/2612.15591.md))
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
@@ -126,3 +127,4 @@ Confidence is low for each single row, which rests on one to three studies.
 - [Agent Laboratory: Using LLM Agents as Research Assistants](../../sources/papers/2501.04227.md), grade A
 - [The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search](../../sources/papers/2504.08066.md), grade B
 - [Mathematical discoveries from program search with large language models](../../sources/papers/doi.org-10.1038-s41586-023-06924-6-876400.md), grade A
+- [AI Coding Agents Can Reproduce Social Science Findings](../../sources/papers/2606.11447.md), grade B

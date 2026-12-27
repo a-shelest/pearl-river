@@ -5,8 +5,8 @@ applies_to: "Choosing between fixed steps and a free agent. Links between severa
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 22
-disagreement: "None found. The studies differ on how much an agent adds, because the tasks differ"
+independent_sources: 23
+disagreement: "Most studies favour fixed steps in code. One found the whole procedure in the prompt better for simulated conversations"
 ---
 # Workflows and orchestration
 
@@ -14,7 +14,7 @@ How to arrange the steps of a job: fixed in code, chosen by a model, or a mix.
 
 ## Short answer
 
-Fix the steps in code wherever you know them, and let the model decide only where you do not. This mix is what most teams in real use run today. Let code handle everything that must be right, such as totals, limits and permissions. Give any open part a limit on steps and cost. When an agent keeps doing the same job, turn its successful runs into a fixed [workflow](../../glossary.md#workflow).
+Fix the steps in code wherever you know them, and let the model decide only where you do not. One exception: for conversations with a strong model, try the whole procedure in the prompt first. This mix is what most teams in real use run today. Let code handle everything that must be right, such as totals, limits and permissions. Give any open part a limit on steps and cost. When an agent keeps doing the same job, turn its successful runs into a fixed [workflow](../../glossary.md#workflow).
 
 ## What is known
 
@@ -26,6 +26,7 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 - Exact software should act where exact software exists. An agent that stated the facts and let a planning program carry out the plan rose from 58.5 to 74.5 of 100. The same program offered as advice did not help. ([solver in control](../../sources/papers/2612.23805.md))
 - Sorting requests by kind and giving each kind its own design beat any one design in a test from customer messages. ([customer service routes](../../sources/papers/2612.30753.md))
 - Code is the better place for rules. In one travel service, 80% of fixes to the agent's behaviour changed only code, and 2% only the instructions. ([travel agent](../../sources/papers/2612.40356.md))
+- One study disagrees for conversations with a fixed procedure. The same strong model failed less with the whole procedure in its prompt than with a program that led it step by step: 11.5, 0.5 and 5% against 24, 9 and 17%. The customers were simulated. ([the whole procedure in the prompt](../../sources/papers/2604.27891.md))
 - Loops that check and redo work help for a few rounds and then hurt. With a weak checker they make good answers worse. ([checking loops](../../sources/papers/2612.35337.md))
 - Writing a plan does not make an agent follow it. Only 22% to 45% of runs kept the structure of their plan unless code enforced it. ([declared plans](../../sources/papers/2609.38108.md))
 - Planning once, checking by rules and thinking again only at surprises was as good as thinking at every step in a live assistant, for about 40% less money. ([plan once, think at surprises](../../sources/papers/2612.06883.md))
@@ -54,6 +55,7 @@ Choose something else when:
 
 - A single call already does the job: stop there.
 - The steps differ from case to case and cannot be listed: use one agent with a limit on steps and cost, and a person at the risky points.
+- The job is a conversation with a fixed procedure and you have a strong model: compare with the whole procedure in the prompt.
 - An agent already does the job well and often: turn its runs into a workflow.
 - Work runs for hours or waits for people: use a tool that saves its progress. See [frameworks](../frameworks-and-platforms/overview.md).
 
@@ -97,3 +99,4 @@ Choose something else when:
 - [Automatic Prompt Optimization with "Gradient Descent" and Beam Search](../../sources/papers/2305.03495.md), grade A
 - [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](../../sources/papers/2507.19457.md), grade A
 - [Optimizing generative AI by backpropagating language model feedback](../../sources/papers/doi.org-10.1038-s41586-025-08661-4-c226e2.md), grade A
+- [In-Context Prompting Obsoletes Agent Orchestration for Procedural Tasks](../../sources/papers/2604.27891.md), grade B

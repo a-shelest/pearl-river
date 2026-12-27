@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 39
+independent_sources: 40
 disagreement: "None found"
 ---
 # Operations and cost
@@ -48,6 +48,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Counting tokens misleads. Without the discount for stored text the comparison had the wrong sign for three of six models, and one setting made the same work 3.4 times cheaper. ([six cost mistakes](../../sources/papers/2612.15434.md))
 - Loading about 100 tool descriptions adds some 20,000 tokens to every call. Let the agent search for tools when there are many. ([rebuilding an agent safely](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md))
 - Check a cost limit before each call. A check afterwards let six requests at once spend 21 times the limit. ([auditing test platforms](../../sources/papers/2612.29465.md))
+- 63 confirmed cases show agents that spent more than allowed, some thousands of dollars in one loop. A counter of four lines is enough for one agent. With several, hand on a part of the budget and not a copy. ([63 bills out of control](../../sources/papers/2606.04056.md))
 - Trimming old steps one by one left 30% of the text to compute again, against 4.8% without trimming. ([lost cache](../../sources/papers/2612.11419.md))
 - Failed steps left in the history lower success later on. ([cost of failure](../../sources/papers/2611.35727.md))
 - After a crash, a stored conversation with all tool results lets the agent go on as if nothing had happened. ([after a crash](../../sources/papers/2612.00477.md))
@@ -141,3 +142,4 @@ Choose something else when:
 - [Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering](../../sources/papers/2601.14470.md), grade B
 - [LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models](../../sources/papers/2310.05736.md), grade A
 - [Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](../../sources/papers/2612.31632.md), grade B
+- [Token Budgets: An Empirical Catalog of 63 LLM-Agent Budget-Overrun Incidents, with an Affine-Typed Rust Mitigation as a Case Study](../../sources/papers/2606.04056.md), grade B

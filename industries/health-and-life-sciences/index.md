@@ -4,4 +4,4 @@ Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | reviewed |
 |---|---|---|---|
-| [Health and life sciences](overview.md) | Partial | medium | 2026-12-28 |
+| [Health and life sciences](overview.md) | Answered | medium | 2026-12-28 |
