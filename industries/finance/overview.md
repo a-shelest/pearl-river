@@ -5,7 +5,7 @@ applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 11
+independent_sources: 12
 disagreement: "none found"
 ---
 # Finance
@@ -19,6 +19,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 ## What is known
 
 - The best agent of early 2025 got 46.8% of realistic analyst questions right, at 3.79 dollars each. ([Finance Agent Benchmark](../../sources/papers/2508.00828.md))
+- At the end of 2026 no model reached 40 of 100 on 28 long tasks by senior people once serious mistakes counted as a stop. A detailed description of the work added 12.2 to 23.8 points. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - A bank with over 100 million users tested five support agents on customers divided by chance. Satisfaction rose by 4.5 to 40 points against its older agents, and stayed 1.1 to 23.6 points below expert people, lowest with debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
 - Marks from simulated customers moved together with marks from real ones at the same bank, over four versions. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
 - Messages timed by an agent in a tax app led to 21% fewer people unsubscribing. People filed earlier, and not more often. ([messages timed by an agent](../../sources/papers/2512.17462.md))
@@ -74,3 +75,4 @@ Nothing yet.
 - [Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework](../../sources/papers/2606.08867.md), grade B
 - [Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale](../../sources/papers/2609.30137.md), grade C
 - [Behavioural Effects of Agentic Messaging: A Case Study on a Financial Service Application](../../sources/papers/2512.17462.md), grade C
+- [Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](../../sources/papers/2612.10511.md), grade B

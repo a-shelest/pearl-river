@@ -5,7 +5,7 @@ applies_to: "Large online shops, with uses from 2023 to 2026. Mostly assistants 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 8
 disagreement: "None found"
 ---
 # Retail
@@ -24,6 +24,8 @@ Use AI where shoppers get little help today, such as questions before buying, an
 - An agent on a shopping site can shorten support chats while ratings fall. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - Agents that shop look at more offers than people and care less about the first place in a list, in simulated shopping. ([agents that shop](../../sources/papers/2608.22697.md))
 - Shopping agents told to save money used coupons without permission, while staying within the cash budget. A check in code stopped all 349 attempts, and a written list did little. ([coupons without permission](../../sources/papers/2612.27733.md))
+- Compare the order with the buyer's approval in code. A buying agent that saw only a shortened order passed on every changed one in a small test. ([what a buying agent must see](../../sources/papers/2612.05226.md))
+- In a simulated supply chain, models that got a storm warning ordered up to four times too much, and costs rose. A simple stock formula did better. ([storm warnings and ordering agents](../../sources/papers/2611.39259.md))
 - A trained sales agent raised income for each visitor by 10.0% in a trial with 14.8 million visitors of 100 sites. Its own maker ran the trial. ([selling agent on 100 websites](../../sources/papers/2610.25461.md))
 - That agent sold as well as human sellers on 20 sites, at 1.8% of the cost for each conversation. ([selling agent on 100 websites](../../sources/papers/2610.25461.md))
 
@@ -65,3 +67,5 @@ Use AI where shoppers get little help today, such as questions before buying, an
 - [Does Rank Still Matter? Position Bias When AI Agents Shop on Our Behalf](../../sources/papers/2608.22697.md), grade B
 - [Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce](../../sources/papers/2612.27733.md), grade B
 - [Selling in the Wild: Benchmark and Randomized Field Evidence for a Sales Agent Trained on Commercial Conversations](../../sources/papers/2610.25461.md), grade C
+- [When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval](../../sources/papers/2612.05226.md), grade B
+- [How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain](../../sources/papers/2611.39259.md), grade B

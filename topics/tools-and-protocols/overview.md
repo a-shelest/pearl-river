@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 38
+independent_sources: 41
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -26,6 +26,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Having a tool is not the same as using it well. In 2025 the best model finished 44% of tasks with real MCP servers. ([MCP-Universe](../../sources/papers/2508.14704.md))
 - Real example answers help more than descriptions. Trying each tool once beforehand raised success from 42 to 50% for 9% more tokens. ([trying tools first](../../sources/papers/2611.36974.md))
 - Tools with similar names lower success by up to 24 points. A clear error makes agents ask again, while an empty answer often makes them invent. ([one setting at a time](../../sources/papers/2612.06911.md))
+- Search for tools often misses one of several that a job needs. With all of them the agent succeeded in 21 of 21 tries, without in 2 of 39. Load the tools of one job as a group. ([finding all the tools for a job](../../sources/papers/2610.41905.md))
 - Small models repeat wrong calls or give up too soon. Put retries in code. ([small models after a failure](../../sources/papers/2612.08648.md))
 - Commands made for a model, to open, search and edit files, clearly raised results on repairing code. ([SWE-agent](../../sources/papers/2405.15793.md))
 - An agent that writes a short program as its action can join several tools at once. It succeeded up to 20 points more often than with single calls. ([acting through code](../../sources/papers/2402.01030.md))
@@ -56,6 +57,8 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - A skill that names the place to change raised success from 31 to 89% for a small model. When the task already named it, the skill did nothing. ([parts of a skill](../../sources/papers/2612.12725.md))
 - Simple rewriting made better skills than three complicated methods. The newest models solved the same tasks best without a skill. ([simple rewriting of skills](../../sources/papers/2612.08318.md))
 - In a library of 112 skills an agent seldom opened the right ones. Choose them for the agent before it starts. ([skills lost in a library](../../sources/papers/2612.10543.md))
+- Choice stays good up to a certain number of skills and then falls quickly, mostly because of skills that sound alike. ([one agent with many skills](../../sources/papers/2601.04748.md))
+- 53% of reused skills are never changed after they are copied. Note where a copy came from. ([how skills are copied and kept](../../sources/papers/2607.00911.md))
 - On 87 tasks agents opened an available skill in only 43.4% of cases. An order to read it first added 18.4 points. Only one of four models gained clearly from skills without that order. ([is the skill read at all?](../../sources/papers/2612.01715.md))
 - Written steps in a skill did most of the work: 33 of 39 rescued tasks used no code from it. Half of the runs that read a skill still failed, mostly through a wrong or missing result. ([is the skill read at all?](../../sources/papers/2612.01715.md))
 - A published skill for auditing spreadsheets brought no gain in 36 runs. ([a vendor skill without gain](../../sources/papers/2612.27668.md))
@@ -150,3 +153,6 @@ Choose something else when:
 - [Executable Code Actions Elicit Better LLM Agents](../../sources/papers/2402.01030.md), grade A
 - [Gorilla: Large Language Model Connected with Massive APIs](../../sources/papers/2305.15334.md), grade B
 - [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../sources/papers/2612.21445.md), grade C
+- [Completeness and Cost of Retrieval Structures for Multi-Tool Requests in LLM Agents](../../sources/papers/2610.41905.md), grade B
+- [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](../../sources/papers/2601.04748.md), grade B
+- [From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained](../../sources/papers/2607.00911.md), grade B

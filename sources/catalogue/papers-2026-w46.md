@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2611.11861 | Scaling Adaptive Prompt Injection Attacks with Agent Swarms | 2026-11-09 | https://arxiv.org/abs/2611.11861 | multi-agent-systems, safety-and-security | medium | catalogued |
 | arxiv:2611.12068 | MIRIX-2.0: Multi-Agent Memory System | 2026-11-09 | https://arxiv.org/abs/2611.12068 | memory, multi-agent-systems | medium | catalogued |
-| arxiv:2611.12122 | System Optimizations for Cost-Efficient Agent Harnesses | 2026-11-09 | https://arxiv.org/abs/2611.12122 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2611.12122 | System Optimizations for Cost-Efficient Agent Harnesses | 2026-11-09 | https://arxiv.org/abs/2611.12122 | operations-and-cost, frameworks-and-platforms | high | noted |
 | arxiv:2611.12856 | WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems | 2026-11-09 | https://arxiv.org/abs/2611.12856 | workflows-and-orchestration, multi-agent-systems, evaluation | medium | catalogued |
 | arxiv:2611.13333 | Do AI Agents need Preventive Care? An Epidemiologic Cohort Design for Agentic AI | 2026-11-09 | https://arxiv.org/abs/2611.13333 | industry-health-and-life-sciences, evaluation | low | catalogued |
 | arxiv:2611.13426 | BioMem: Agentic Memory for Biomedical LLM Agents | 2026-11-10 | https://arxiv.org/abs/2611.13426 | memory | medium | catalogued |

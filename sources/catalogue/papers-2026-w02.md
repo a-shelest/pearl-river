@@ -5,5 +5,5 @@
 | arxiv:2601.02643 | AWARE-US: Preference-Aware Infeasibility Resolution in Tool-Calling Agents | 2026-01-06 | https://arxiv.org/abs/2601.02643 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2601.11595 | Enhancing Model Context Protocol (MCP) with Context-Aware Server Collaboration | 2026-01-06 | https://arxiv.org/abs/2601.11595 | tools-and-protocols | medium | catalogued |
 | arxiv:2601.04126 | InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training | 2026-01-07 | https://arxiv.org/abs/2601.04126 | tools-and-protocols, models-for-agents | medium | catalogued |
-| arxiv:2601.04748 | When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail | 2026-01-08 | https://arxiv.org/abs/2601.04748 | tools-and-protocols, multi-agent-systems | medium | catalogued |
+| arxiv:2601.04748 | When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail | 2026-01-08 | https://arxiv.org/abs/2601.04748 | multi-agent-systems, tools-and-protocols | high | noted |
 | arxiv:2601.04795 | Defense Against Indirect Prompt Injection via Tool Result Parsing | 2026-01-08 | https://arxiv.org/abs/2601.04795 | tools-and-protocols, safety-and-security | medium | catalogued |

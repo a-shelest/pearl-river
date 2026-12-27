@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 32
+independent_sources: 36
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -43,6 +43,9 @@ This page covers output, review and merging, and gives [one way of working from 
 - Two large companies let chosen low-risk changes merge without a person. At Meta these changes spent 35% less time in review at the median, and were reverted at a third of the usual rate. They were picked for being low risk, so this does not show what skipping review does to other changes. ([Meta](../../sources/papers/2605.30208.md), [Roblox](../../sources/papers/2612.17494.md))
 - Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
 - People and review agents miss different things. Agents were better at severe bugs, people at maintainability. Agents did worst on large or mixed changes, on bug fixes, and on bugs that need knowledge from outside the change. ([review agents](../../sources/papers/2610.13668.md))
+- On known bugs the results differ widely by test: about a third found in 584 changes, and 32.5 to 78.1% of the security holes in 265 real commits. ([code review agents on known bugs](../../sources/papers/2611.02566.md), [security review of real commits](../../sources/papers/2610.33509.md))
+- Bad changes that solve a real issue get through: 16 review setups blocked 25.0% of them on average. ([reviewers that miss planted holes](../../sources/papers/2612.05271.md))
+- Reviewers judge a change by its scope, its reason, its testing and an owner after the merge, not by whether an agent wrote it. ([what reviewers want from agent changes](../../sources/papers/2610.11179.md))
 - Developers acted on 33 to 52% of 22,000 comments by review agents. ([comments that lead to action](../../sources/papers/2612.24188.md))
 - In public projects 45% of changes that only an agent reviewed were merged, against 68% of those that only people reviewed. ([review by agents only](../../sources/papers/2604.03196.md))
 - Showing the reviewing agent a short summary of how the change was made raises what it finds by 4 to 7 points. ([reviewing with the agent's steps](../../sources/papers/2611.31316.md))
@@ -170,3 +173,7 @@ Only the abstracts of these papers were read.
 - [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](../../sources/papers/2605.01160.md), grade B
 - [Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source](../../sources/papers/2601.16809.md), grade B
 - [To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study](../../sources/papers/2605.06464.md), grade B
+- [CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents](../../sources/papers/2611.02566.md), grade B
+- [Can Agentic Code Review Catch Vulnerabilities Before They Are Merged?](../../sources/papers/2610.33509.md), grade B
+- [VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?](../../sources/papers/2612.05271.md), grade B
+- [Who Pays the Review Cost? Triage, Fairness, and Accountability in AI-authored Pull Requests](../../sources/papers/2610.11179.md), grade B

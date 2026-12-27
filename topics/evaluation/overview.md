@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 39
+independent_sources: 41
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -67,6 +67,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Desktop computers: the best model finished 12.24% and people over 72.36% in 2024. ([OSWorld](../../sources/papers/2404.07972.md))
 - Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
 - Usable office work at the end of 2026: the best of ten systems scored 58.2 of 100 on 120 tasks. ([office work test](../../sources/papers/2611.41685.md))
+- Finance work: with a short request the best eight models averaged 49.8 of 100, and 27.6 when serious mistakes counted as a stop. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
+- Repeating AI research: 23.9% of 423 runs met the rules. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
 - Cloud and running systems: the best passed 61% of attempts on a copy of AWS, and 31% where the system kept running and the ticket was incomplete. ([agents on cloud tasks](../../sources/papers/2612.35297.md), [work on running systems](../../sources/papers/2612.37838.md))
 - Defence against planted instructions: 97 tasks with 629 attacks. ([AgentDojo](../../sources/papers/2406.13352.md))
 - Many settings at once: long reasoning, decisions and following instructions were the weak points. ([AgentBench](../../sources/papers/2308.03688.md))
@@ -156,3 +158,5 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work](../../sources/papers/2611.41685.md), grade B
 - [CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks](../../sources/papers/2612.35297.md), grade B
 - [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B
+- [Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](../../sources/papers/2612.10511.md), grade B
+- [ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](../../sources/papers/2612.03381.md), grade B

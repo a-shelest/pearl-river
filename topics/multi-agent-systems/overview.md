@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 26
+independent_sources: 29
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -20,6 +20,8 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 
 - Over 260 combinations of design, model and task, teams did 0.3% worse than one agent on average. The range was very wide: up to 80.8% better on financial analysis that splits well, and up to 70% worse on planning where each step needs the last. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - With the newest models one tuned agent matched or beat every team, at up to a third of the cost and time. Teams won only with older or weaker models. ([tuned single agent](../../sources/papers/2612.28759.md))
+- An earlier study saw the advantage of teams shrink as models got better. ([one agent or many as models improve](../../sources/papers/2505.18286.md))
+- On five software tasks teams used 6.36 times the energy of one plain call for little gain. ([energy use of agent teams](../../sources/papers/2610.03010.md))
 - The steps of a team help, and the separate agents mostly do not. The same steps in one context did as well or better, except in open searches through documents. ([tuned single agent](../../sources/papers/2612.28759.md))
 - One agent that drafts, checks for unproven points and searches again rose from 78.0 to 85.3% in document research, for 2.5 times the cost. ([tuned single agent](../../sources/papers/2612.28759.md))
 - Agents that work at the same time finished their slowest cases 12 to 32% sooner, at 1.2 to 1.6 times the cost. ([tuned single agent](../../sources/papers/2612.28759.md))
@@ -41,6 +43,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Teams fail for three kinds of reason: poor design, agents misunderstanding each other, and weak checks. Repeated steps, ignored requirements and not noticing the end are common. ([why teams fail](../../sources/papers/2503.13657.md))
 - Teams without a central check spread mistakes more. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - Tasks change when agents pass them on, and repairing the changes made the last agent more often right. The most frequent change was often not the most harmful. ([lost between agents](../../sources/papers/2612.21020.md))
+- Strict conditions suffer most. After several summaries 97.2% of the stops had lost their force. Pass them on as separate fields that code checks. ([rules lost in handoffs](../../sources/papers/2608.24569.md))
 - Agents that share something use it up. Fifty agents with one shared limit finished 20% of urgent work in time. One clear written rule raised that to 100%, and charging money did nothing. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
 - Without an owner, eight agents did one shared request exactly once in 20% of cases. Naming an owner, or letting the first claim win, raised it to 100%. An absent owner without a stand-in stops the work. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
 - Agents pile up rules. They added one in more than 1 of 5 sessions and removed one in about 1 of 100, and a rule that people had withdrawn kept spreading. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
@@ -120,3 +123,6 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Evidence from scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md), grade C
 - [The political economy of multi-agent governance](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md), grade C
 - [When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?](../../sources/papers/2510.20963.md), grade B
+- [Single-agent or Multi-agent Systems? Why Not Both?](../../sources/papers/2505.18286.md), grade B
+- [Engineering Sustainable Agents: A Systematic Comparison of Agentic LLMs for Developer Workflows](../../sources/papers/2610.03010.md), grade B
+- [When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs](../../sources/papers/2608.24569.md), grade B

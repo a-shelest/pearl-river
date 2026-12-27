@@ -5,7 +5,7 @@ applies_to: "Code by agents in public projects, checked with automatic tools"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 15
 disagreement: "none found"
 ---
 # Coding and code quality
@@ -25,6 +25,8 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - One expert kept a very large build under control by turning each repeated failure into a permanent check. The checks and tests became larger than the product. ([cheap code, costly judgment](../../sources/papers/2607.01087.md))
 - With strong models, simple software around the model is enough: a command line, a plan and simple rules for dropping old output. ([harness design](../../sources/papers/2609.20804.md))
 - Agents do not stop by themselves when asked to improve code, and may rewrite it many times over. Name one problem and a point to stop. ([endless tidying](../../sources/papers/2610.36346.md))
+- Agents rarely say that nothing needs to change. They changed code in 35 to 65% of cases where the problem had already been fixed. ([agents that act when nothing is needed](../../sources/papers/2605.07769.md))
+- They also believe what they are told. Codex and a DeepSeek harness acted on 96 to 100% of false claims about the code, though the proof was mostly on their screen. One instruction to check the claim first repaired this. ([agents that believe false claims](../../sources/papers/2612.01056.md))
 - About 11% of the code in solved tasks was not needed, and most of that changed what the program does. Changes by people were no better. ([edits nobody needed](../../sources/papers/2611.34875.md))
 - Two thirds of wrong patches came from a false belief about the code or the task, and correcting it led to a repair in 89% of cases. Look for the wrong assumption before you ask for another try. ([wrong beliefs behind wrong patches](../../sources/papers/2610.32338.md))
 - Of 30 merged speed improvements by agents, 18 kept their promise when tested again. Only 11% came with a speed test. ([speed fixes tested again](../../sources/papers/2609.37985.md), [speed claims without numbers](../../sources/papers/2610.03969.md))
@@ -78,3 +80,5 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 - [How Do Coding Agents Optimize Software and Report Performance Validation? A Large-Scale Empirical Study of Open-Source Pull Requests](../../sources/papers/2610.03969.md), grade B
 - [Do AI Coding Agents Log Like Humans? An Empirical Study](../../sources/papers/2604.09409.md), grade B
 - [From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents](../../sources/papers/2610.32338.md), grade B
+- [Coding Agents Don't Know When to Act](../../sources/papers/2605.07769.md), grade B
+- [Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code](../../sources/papers/2612.01056.md), grade B

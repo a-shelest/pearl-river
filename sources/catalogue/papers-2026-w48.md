@@ -124,7 +124,7 @@
 | arxiv:2611.37462 | Scalable Multi-Agent Gas Source Localization via Continuous-Discrete Stochastic Optimal Control | 2026-11-27 | https://arxiv.org/abs/2611.37462 | multi-agent-systems | medium | catalogued |
 | arxiv:2611.37474 | JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search | 2026-11-27 | https://arxiv.org/abs/2611.37474 | evaluation, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2611.37484 | Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications | 2026-11-27 | https://arxiv.org/abs/2611.37484 | frameworks-and-platforms | medium | catalogued |
-| arxiv:2611.37500 | From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents | 2026-11-27 | https://arxiv.org/abs/2611.37500 | safety-and-security | medium | catalogued |
+| arxiv:2611.37500 | From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents | 2026-11-27 | https://arxiv.org/abs/2611.37500 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2611.37509 | How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents | 2026-11-27 | https://arxiv.org/abs/2611.37509 | evaluation | low | catalogued |
 | arxiv:2611.37528 | Coding Agents Are Zero-Shot Coordinators | 2026-11-27 | https://arxiv.org/abs/2611.37528 | multi-agent-systems, agentic-software-development | medium | catalogued |
 | arxiv:2611.37601 | Situated Memory for Future Agent Decisions: Roles, Value, and Feedback | 2026-11-27 | https://arxiv.org/abs/2611.37601 | memory, reasoning-and-planning | medium | catalogued |
@@ -214,7 +214,7 @@
 | arxiv:2611.39242 | BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning | 2026-11-29 | https://arxiv.org/abs/2611.39242 | memory, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.39243 | Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job? | 2026-11-29 | https://arxiv.org/abs/2611.39243 | foundations | low | catalogued |
 | arxiv:2611.39251 | STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World | 2026-11-29 | https://arxiv.org/abs/2611.39251 |  |  | skipped |
-| arxiv:2611.39259 | How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain | 2026-11-29 | https://arxiv.org/abs/2611.39259 | tools-and-protocols | medium | catalogued |
+| arxiv:2611.39259 | How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain | 2026-11-29 | https://arxiv.org/abs/2611.39259 | industry-supply-chain-and-logistics, evaluation, reasoning-and-planning | high | noted |
 | arxiv:2611.39305 | When Transparency Backfires: Corruption in Cooperative Multi-Agent Systems | 2026-11-29 | https://arxiv.org/abs/2611.39305 | multi-agent-systems | medium | catalogued |
 | arxiv:2611.39308 | EvoPath: An LLM-Agent Flow for False-Path Identification in Transistor-Level SRAM Timing Sign-Off | 2026-11-29 | https://arxiv.org/abs/2611.39308 |  | low | skipped |
 | arxiv:2611.39340 | PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents | 2026-11-29 | https://arxiv.org/abs/2611.39340 | industry-scientific-research | low | catalogued |

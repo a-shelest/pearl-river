@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 16
+independent_sources: 17
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -29,6 +29,7 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
 - An early system wrote whole papers for under 15 dollars each. Only its makers' own program judged them. ([the AI Scientist](../../sources/papers/2408.06292.md))
 - An outside test of that system found that 5 of 12 experiments failed, that known ideas were called new, and that some numbers were invented. ([outside test of the AI Scientist](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md))
+- At the end of 2026 agents could repeat published AI experiments properly in 23.9% of 423 runs. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
 - Of 24 systems that do research by themselves, none showed an outside check of its results. ([checking AI scientists](../../sources/papers/2608.05179.md))
 - On real data four coding agents did the analysis well but mostly left out controls and tests of robustness. ([agents that look for findings](../../sources/papers/2609.05079.md))
 - In mathematics a plain agent with a proof checker solved all 12 problems of a hard contest for 1.28 dollars each. ([proofs with a plain agent](../../sources/papers/2610.17331.md))
@@ -92,3 +93,4 @@ Confidence is low for each single row, which rests on one to three studies.
 - [Paper2Lean: Agentic Autoformalization of Mathematical Research Papers at Scale](../../sources/papers/2611.26272.md), grade B
 - [Take caution in using LLMs as human surrogates](../../sources/papers/doi.org-10.1073-pnas.2501660122-c3f448.md), grade A
 - [From Prompts to Protocols: An AI Agent for Laboratory Automation](../../sources/papers/2605.16552.md), grade B
+- [ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](../../sources/papers/2612.03381.md), grade B

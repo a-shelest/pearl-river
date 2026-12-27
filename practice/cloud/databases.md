@@ -5,7 +5,7 @@ applies_to: "New services on AWS, Azure, Google Cloud or Alibaba Cloud. Based on
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 7
 disagreement: "None found"
 ---
 # Databases
@@ -27,6 +27,8 @@ Confidence is medium for one PostgreSQL that also holds the vectors, which two t
 - For 50,000 documents one PostgreSQL with pgvector was 74 to 92% faster on filtered questions than a separate vector database beside it, and needed far less code. ([one database for documents and rights](../../sources/papers/2605.03275.md))
 - PostgreSQL sometimes picks a rough search when an exact one is as fast. Milvus found the right items more evenly. Put an index on the fields you filter by. ([search with filters in three databases](../../sources/papers/2602.11443.md))
 - Of 254 public MCP servers for databases, 81.5% ask for more rights than they need and 18.1% contain a fixed password. ([rights of database servers](../../sources/papers/2611.35948.md))
+- When agents write to a database that others use too, put the last check in code directly before the change is stored. It stopped every unsafe write by a single agent, in under 10 milliseconds. ([agents on a shared database](../../sources/papers/2612.01881.md))
+- None of seven models handled another person's repair of the same record at the same moment. Use locks and version numbers. ([agents on a shared database](../../sources/papers/2612.01881.md))
 
 ## Approaches compared
 
@@ -75,3 +77,4 @@ Nothing yet.
 - [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](../../sources/papers/2611.35948.md), grade B
 - [Beyond Similarity Search: A Unified Data Layer for Production RAG Systems](../../sources/papers/2605.03275.md), grade C
 - [Filtered Approximate Nearest Neighbor Search in Vector Databases: System Design and Performance Analysis](../../sources/papers/2602.11443.md), grade B
+- [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](../../sources/papers/2612.01881.md), grade B

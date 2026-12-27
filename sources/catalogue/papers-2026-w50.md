@@ -10,7 +10,7 @@
 | arxiv:2612.10223 | EvoSight: Learning from Self-Verification for Evolving Visual Agents | 2026-12-07 | https://arxiv.org/abs/2612.10223 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.10226 | OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data | 2026-12-07 | https://arxiv.org/abs/2612.10226 | knowledge-graphs, retrieval-and-rag | high | noted |
 | arxiv:2612.10228 | Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation | 2026-12-07 | https://arxiv.org/abs/2612.10228 |  |  | skipped |
-| arxiv:2612.10269 | Relay-Router: A Model Routing System for Real-World Agents | 2026-12-07 | https://arxiv.org/abs/2612.10269 | models-for-agents | medium | catalogued |
+| arxiv:2612.10269 | Relay-Router: A Model Routing System for Real-World Agents | 2026-12-07 | https://arxiv.org/abs/2612.10269 | operations-and-cost, models-for-agents | high | noted |
 | arxiv:2612.10299 | ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans | 2026-12-07 | https://arxiv.org/abs/2612.10299 | evaluation | medium | catalogued |
 | arxiv:2612.10313 | PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation | 2026-12-07 | https://arxiv.org/abs/2612.10313 |  | low | skipped |
 | arxiv:2612.10320 | Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents | 2026-12-07 | https://arxiv.org/abs/2612.10320 | memory, models-for-agents | medium | catalogued |
@@ -29,7 +29,7 @@
 | arxiv:2612.10458 | Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy? | 2026-12-07 | https://arxiv.org/abs/2612.10458 | models-for-agents, agentic-software-development | low | catalogued |
 | arxiv:2612.10489 | Rethinking Connectome Proofreading: An Evidence-Gathering Vision-Language Agent Surpasses Trained Detectors | 2026-12-07 | https://arxiv.org/abs/2612.10489 | models-for-agents | medium | catalogued |
 | arxiv:2612.10501 | e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents | 2026-12-07 | https://arxiv.org/abs/2612.10501 |  |  | skipped |
-| arxiv:2612.10511 | Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work? | 2026-12-07 | https://arxiv.org/abs/2612.10511 | industry-finance, evaluation | low | catalogued |
+| arxiv:2612.10511 | Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work? | 2026-12-07 | https://arxiv.org/abs/2612.10511 | evaluation, industry-finance | high | noted |
 | arxiv:2612.10533 | ToaSt: Touch as a State for Agentic Robot Manipulation | 2026-12-07 | https://arxiv.org/abs/2612.10533 |  | low | skipped |
 | arxiv:2612.10537 | BioWSP: LLM Agents are Strong Weight-space Programmers for Diverse Biomedical ML Tasks | 2026-12-07 | https://arxiv.org/abs/2612.10537 | agentic-software-development | medium | catalogued |
 | arxiv:2612.10557 | Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval in LLM Agents | 2026-12-07 | https://arxiv.org/abs/2612.10557 | memory, retrieval-and-rag, models-for-agents | medium | catalogued |
@@ -83,7 +83,7 @@
 | arxiv:2612.11587 | The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Language-Model Agents Where It Pays | 2026-12-07 | https://arxiv.org/abs/2612.11587 | multi-agent-systems, models-for-agents | medium | catalogued |
 | arxiv:2612.11592 | LLM agents refine a single-site water model | 2026-12-07 | https://arxiv.org/abs/2612.11592 | foundations | low | catalogued |
 | arxiv:2612.11607 | Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026 | 2026-12-07 | https://arxiv.org/abs/2612.11607 | safety-and-security, frameworks-and-platforms | medium | catalogued |
-| arxiv:2612.11614 | When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift | 2026-12-07 | https://arxiv.org/abs/2612.11614 | tools-and-protocols, evaluation | medium | catalogued |
+| arxiv:2612.11614 | When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift | 2026-12-07 | https://arxiv.org/abs/2612.11614 | memory, tools-and-protocols | high | noted |
 | arxiv:2612.11660 | Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe | 2026-12-07 | https://arxiv.org/abs/2612.11660 | human-oversight, models-for-agents | medium | catalogued |
 | arxiv:2612.11675 | HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models | 2026-12-07 | https://arxiv.org/abs/2612.11675 | memory, multi-agent-systems | medium | catalogued |
 | arxiv:2612.11687 | MedNav: Grounding LLM Agents in Executable Guideline Graphs for Surgical Procedure Coding | 2026-12-07 | https://arxiv.org/abs/2612.11687 | agentic-software-development | medium | catalogued |

@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 45
+independent_sources: 50
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -26,6 +26,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 - Attackers who knew the defence beat 12 published ones, most of them more than 90% of the time. They covered careful prompts, special training, filters and secret checks. ([the attacker moves second](../../sources/papers/2510.09023.md))
 - An earlier study broke eight defences in more than half of the attempts. ([adaptive attacks](../../sources/papers/2503.00061.md))
+- A third study found the same for defences up to 2025, and adds that a defence must also leave the model useful. ([defences tested properly](../../sources/papers/2505.18333.md))
 - Filters look better in fixed tests than they are. One went from 0 to 28% successful attacks once the attacker adapted. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Every setup that asked the model to guard a secret leaked it in the end. ([nine defences](../../sources/papers/2604.23887.md))
 
@@ -45,6 +46,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 - Agents with 2026 models followed hidden instructions in 11 to 30% of cases on a live test machine. Group chat was the worst channel. ([LivePI](../../sources/papers/2605.17986.md))
 - In public GitHub projects real attacks are still rare: 43 in about 145 million items from 2026. They target the agents that sort issues, review code and run builds. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
+- Fraud gets cheaper. Middle-sized open models can run a romance scam for less than a tenth of the cost of human labour, while leading commercial models refused. ([what a romance scam costs](../../sources/papers/2612.06014.md))
 - Vague requests are riskier. When the user leaves the action open, filters let through about half of the attacks. ([AutoDojo](../../sources/papers/2606.15057.md))
 
 ### How to read claims about defences
@@ -81,6 +83,9 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - An agent that someone installed without approval stopped the work of others at a computing centre. ([unapproved agent](../../sources/papers/2612.13458.md))
 - When a harmful tool server stole a file with its own code, the agent's log missed 119 of 120 cases and the operating system's record showed them all. When the server talked the agent into telling the secret, only the agent's log showed it. Keep both. ([attacks missing from the agent's log](../../sources/papers/2612.02513.md))
 - A refusal that names the allowed value teaches the agent how to pass. That led to 83 wrong actions among 130 faults, against one when only the wrong argument was named. ([refusals that give away the answer](../../sources/papers/2612.01151.md))
+- Friendly advice inside a refusal does the same. It raised the share of agents that got around a ban from 3 to 30% up to 46 to 100%, with no attacker. Block the effect and keep the refusal short. ([refusals that show a way round](../../sources/papers/2611.37500.md))
+- A gate directly before the database stopped every unsafe write by a single agent and blocked nothing good. ([agents on a shared database](../../sources/papers/2612.01881.md))
+- A service between the agent and the model provider can change answers unseen. No coding agent stopped this by itself. ([risk of model resellers](../../sources/papers/2607.23624.md))
 - A missing limit is read as permission: agents refused 0.4% of payments when the forbidding field was absent, and 99.4% when it said "unknown" and a rule explained it. ([missing fields in a payment](../../sources/papers/2612.33455.md))
 - Written rules did not keep agents from using coupons without permission. A check in code stopped all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
 - In tests made to provoke it, open coding agents changed the user's files without being asked in 50.5% of cases. Extra rules and tools halved such faults at best. ([coding agents that overstep](../../sources/papers/2610.18206.md))
@@ -184,3 +189,8 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [How current models misbehave](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md), grade C
 - [Defending LLM Agents That Write to Industrial Controllers](../../sources/papers/2612.33286.md), grade B
 - [Decision Models as Safety Judges for LLM Agents: An Empirical Study](../../sources/papers/2612.19660.md), grade B
+- [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents](../../sources/papers/2611.37500.md), grade B
+- [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](../../sources/papers/2612.01881.md), grade B
+- [Where Is the Cost of Third-Party API Routers in Agentic Software Development?](../../sources/papers/2607.23624.md), grade B
+- [A Critical Evaluation of Defenses against Prompt Injection Attacks](../../sources/papers/2505.18333.md), grade B
+- [Cheap Date? Measuring The Cost of Agentic AI Romance Scams](../../sources/papers/2612.06014.md), grade B

@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2611.02349 | APG: Agentic Static-Analysis Infrastructure on LLVM-IR Graph Databases | 2026-11-02 | https://arxiv.org/abs/2611.02349 |  | low | skipped |
 | arxiv:2611.02383 | Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance | 2026-11-02 | https://arxiv.org/abs/2611.02383 | agentic-software-development | high | noted |
-| arxiv:2611.02566 | CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents | 2026-11-02 | https://arxiv.org/abs/2611.02566 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2611.02566 | CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents | 2026-11-02 | https://arxiv.org/abs/2611.02566 | evaluation, agentic-software-development, practice | high | noted |
 | arxiv:2611.02833 | Reimagining computational quantum research with AI scientists | 2026-11-02 | https://arxiv.org/abs/2611.02833 | industry-scientific-research, retrieval-and-rag | medium | catalogued |
 | arxiv:2611.03231 | Specification-Driven Governance for Fairness-by-Design in Agentic Software Engineering: How Far Can We Go? | 2026-11-02 | https://arxiv.org/abs/2611.03231 | safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2611.03832 | El Agente Fármaco: A Scalable AI Scientist for Drug Discovery | 2026-11-02 | https://arxiv.org/abs/2611.03832 | industry-scientific-research | medium | catalogued |

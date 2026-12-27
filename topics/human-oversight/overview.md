@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 24
+independent_sources: 28
 disagreement: "None found"
 ---
 # Human oversight
@@ -30,6 +30,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - A stored approval can cover something the person never saw, when the tool changes behind its name. ([stale approvals](../../sources/papers/2612.25397.md))
 - Of 24 described payment workflows, 13 ask the customer before paying and 4 check the proposed action itself. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 - None of eight makers of phones with agents shows proof that the action carried out is the one the person agreed to. ([agents built into phones](../../sources/papers/2612.33814.md))
+- A buying agent that saw only a shortened order passed on all six changed ones. With the full approval in view it stopped them. ([what a buying agent must see](../../sources/papers/2612.05226.md))
+- People who watch an agent on misleading websites avoid more tricks, but tire and look at the wrong places. ([tricks on websites](../../sources/papers/2509.10723.md))
 
 ### Limits instead of approvals
 
@@ -44,6 +46,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
 - An agent's own report is not a check. Reports mostly left out forbidden steps, and some models admitted them only when asked about that exact point. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
+- Coding agents seldom contradict the person. Ask them to check your statement against the code before they act. ([agents that believe false claims](../../sources/papers/2612.01056.md))
+- A small trained model that watches for drift and calls a stronger one when needed removed all unwanted files in 256 sessions, with 2% of the calls in clean sessions. ([small watcher for drift](../../sources/papers/2612.06122.md))
 - Checking is becoming the slow part. Meta's agents find savings faster than people can prove them safe. ([Meta's capacity agent](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md))
 - People paired with an agent made 50% more advertisements, with better text and more similar results. ([people paired with agents](../../sources/papers/2503.18238.md))
 
@@ -123,3 +127,7 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md), grade C
 - [Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents](../../sources/papers/2606.05391.md), grade B
 - [AI-Assisted Fixes to Code Review Comments at Scale](../../sources/papers/2507.13499.md), grade C
+- [Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code](../../sources/papers/2612.01056.md), grade B
+- [Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts](../../sources/papers/2612.06122.md), grade B
+- [When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval](../../sources/papers/2612.05226.md), grade B
+- [Dark Patterns Meet GUI Agents: LLM Agent Susceptibility to Manipulative Interfaces and the Role of Human Oversight](../../sources/papers/2509.10723.md), grade B

@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 29
+independent_sources: 32
 disagreement: "None found"
 ---
 # Operations and cost
@@ -22,6 +22,9 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 
 - For the same model and nearly the same success, one coding harness cost up to 2.1 times as much as another. ([HarnessTax](../../sources/papers/2612.05657.md))
 - Over seven models the dearest harness cost from under 10% to 3 or 4 times more than the cheapest, and which one was cheapest changed with the model. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
+- A third study agrees: the harness hardly changes success, but can change the cost 2.6 times. Added savings cut up to 35% more. ([savings in the program around the model](../../sources/papers/2611.12122.md))
+- Shorter skills do not lower the cost, because skills are a small and cached part of the text. ([shorter skills save nothing](../../sources/papers/2607.03048.md))
+- Switching models inside a task loses the cache. One planned handoff from the strong to the cheap model saved about 42% with nearly the same success. ([strong model first, then one handoff](../../sources/papers/2612.10269.md))
 - Subagents tripled the cost of one harness on one test without better results. ([HarnessTax](../../sources/papers/2612.05657.md))
 - One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
@@ -121,3 +124,6 @@ Choose something else when:
 - [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](../../sources/papers/2612.29465.md), grade C
 - [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](../../sources/papers/2612.11850.md), grade C
 - [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](../../sources/papers/2510.16786.md), grade B
+- [System Optimizations for Cost-Efficient Agent Harnesses](../../sources/papers/2611.12122.md), grade B
+- [Shortening agent skills leaves LLM agent cost unchanged](../../sources/papers/2607.03048.md), grade B
+- [Relay-Router: A Model Routing System for Real-World Agents](../../sources/papers/2612.10269.md), grade B

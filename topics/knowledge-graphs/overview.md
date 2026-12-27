@@ -5,7 +5,7 @@ applies_to: "Graphs built from text to help an agent answer questions. Graph dat
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 8
 disagreement: "One study finds the standard graph method worse than plain search, others find graphs better on multi-step questions. See What is known"
 ---
 # Knowledge graphs
@@ -26,6 +26,7 @@ Do not start with a graph. Plain search with an agent that may search again answ
 - A method that joins texts by the names in them at question time, in an ordinary database, beat graph methods on three public tests. ([graph at question time](../../sources/papers/2606.15971.md))
 - Building costs more. The strongest graph method in one study used 1.5 to 2.75 times as many tokens for its index as a simpler entity index. ([UnWeaver](../../sources/papers/2603.29875.md))
 - The same study found the standard graph method worse than plain vector search from start to finish. ([UnWeaver](../../sources/papers/2603.29875.md))
+- With fairer questions and judging, the gains of three graph methods were much smaller than first reported. ([graph search with fair questions](../../sources/papers/2506.06331.md))
 - The standard graph method was made for questions about a whole collection, such as its main themes. There its makers found fuller answers than with plain search. ([GraphRAG](../../sources/papers/2404.16130.md))
 - Combining both methods gave up to 6.4% over the better one alone on one test set. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 
@@ -68,3 +69,4 @@ Nothing yet.
 - [VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies](../../sources/papers/2612.09365.md), grade B
 - [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B
 - [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](../../sources/papers/2404.16130.md), grade B
+- [How Significant Are the Real Performance Gains? An Unbiased Evaluation Framework for GraphRAG](../../sources/papers/2506.06331.md), grade B
