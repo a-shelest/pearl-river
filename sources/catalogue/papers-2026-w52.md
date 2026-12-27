@@ -231,7 +231,7 @@
 | arxiv:2612.38007 | Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production | 2026-12-22 | https://arxiv.org/abs/2612.38007 | workflows-and-orchestration, multi-agent-systems, evaluation | medium | catalogued |
 | arxiv:2612.38017 | Small Language Models as Autonomous Operational Agents | 2026-12-22 | https://arxiv.org/abs/2612.38017 | models-for-agents | medium | catalogued |
 | arxiv:2612.38031 | Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios | 2026-12-22 | https://arxiv.org/abs/2612.38031 | models-for-agents, agentic-software-development | medium | catalogued |
-| arxiv:2612.38033 | Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents | 2026-12-22 | https://arxiv.org/abs/2612.38033 | tools-and-protocols | medium | catalogued |
+| arxiv:2612.38033 | Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents | 2026-12-22 | https://arxiv.org/abs/2612.38033 | tools-and-protocols, browser-and-tool-access | high | noted |
 | arxiv:2612.38047 | Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry | 2026-12-22 | https://arxiv.org/abs/2612.38047 | operations-and-cost | medium | catalogued |
 | arxiv:2612.38051 | Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics | 2026-12-22 | https://arxiv.org/abs/2612.38051 | multi-agent-systems, evaluation | medium | catalogued |
 | arxiv:2612.38052 | BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics | 2026-12-22 | https://arxiv.org/abs/2612.38052 | workflows-and-orchestration | medium | catalogued |
@@ -327,7 +327,7 @@
 | arxiv:2612.39727 | A harness for evaluating coding agents that build surrogate models | 2026-12-23 | https://arxiv.org/abs/2612.39727 | workflows-and-orchestration, evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2612.39734 | Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation | 2026-12-23 | https://arxiv.org/abs/2612.39734 | workflows-and-orchestration, evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2612.39739 | The Harness: One Agent Harness for Anything that Acts | 2026-12-23 | https://arxiv.org/abs/2612.39739 | workflows-and-orchestration | medium | catalogued |
-| arxiv:2612.39754 | Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict | 2026-12-23 | https://arxiv.org/abs/2612.39754 | tools-and-protocols, evaluation, safety-and-security | medium | catalogued |
+| arxiv:2612.39754 | Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict | 2026-12-23 | https://arxiv.org/abs/2612.39754 | safety-and-security, human-oversight, browser-and-tool-access | high | noted |
 | arxiv:2612.39766 | WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? | 2026-12-23 | https://arxiv.org/abs/2612.39766 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2612.39769 | Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work | 2026-12-23 | https://arxiv.org/abs/2612.39769 | human-oversight | medium | catalogued |
 | arxiv:2612.39780 | What Language Model Agents Can Infer from the Weights of DNA and Protein Models | 2026-12-23 | https://arxiv.org/abs/2612.39780 |  |  | skipped |

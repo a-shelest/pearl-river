@@ -135,7 +135,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w11](papers-2026-w11.md) | 8 |
 | [papers-2026-w12](papers-2026-w12.md) | 7 |
 | [papers-2026-w13](papers-2026-w13.md) | 5 |
-| [papers-2026-w14](papers-2026-w14.md) | 12 |
+| [papers-2026-w14](papers-2026-w14.md) | 13 |
 | [papers-2026-w15](papers-2026-w15.md) | 12 |
 | [papers-2026-w16](papers-2026-w16.md) | 7 |
 | [papers-2026-w17](papers-2026-w17.md) | 11 |
@@ -148,7 +148,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w24](papers-2026-w24.md) | 12 |
 | [papers-2026-w25](papers-2026-w25.md) | 8 |
 | [papers-2026-w26](papers-2026-w26.md) | 10 |
-| [papers-2026-w27](papers-2026-w27.md) | 11 |
+| [papers-2026-w27](papers-2026-w27.md) | 12 |
 | [papers-2026-w28](papers-2026-w28.md) | 15 |
 | [papers-2026-w29](papers-2026-w29.md) | 7 |
 | [papers-2026-w30](papers-2026-w30.md) | 9 |

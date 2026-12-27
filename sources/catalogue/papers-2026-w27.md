@@ -7,6 +7,7 @@
 | arxiv:2606.30639 | Self-Evolving World Models for LLM Agent Planning | 2026-06-29 | https://arxiv.org/abs/2606.30639 | reasoning-and-planning | medium | catalogued |
 | arxiv:2606.30783 | Security--Fidelity Tradeoffs: The Hidden Cost of Prompt Injection Defense | 2026-06-29 | https://arxiv.org/abs/2606.30783 | safety-and-security, evaluation | high | noted |
 | arxiv:2607.02577 | Benchmarking the Benchmarks: A Validity Audit of Tool-Calling Evaluation | 2026-06-30 | https://arxiv.org/abs/2607.02577 | tools-and-protocols, evaluation | medium | catalogued |
+| arxiv:2603.27517 | A Security Analysis of the OpenClaw AI Agent Framework | 2026-07-01 | https://arxiv.org/abs/2603.27517 | safety-and-security, personal-assistants | high | noted |
 | arxiv:2607.00911 | From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained | 2026-07-01 | https://arxiv.org/abs/2607.00911 | tools-and-protocols, agentic-software-development | medium | catalogued |
 | arxiv:2607.01087 | Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering | 2026-07-01 | https://arxiv.org/abs/2607.01087 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2607.01904 | AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise 2x Mandate | 2026-07-02 | https://arxiv.org/abs/2607.01904 | agentic-software-development | high | read |

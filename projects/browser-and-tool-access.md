@@ -1,0 +1,68 @@
+---
+status: Partial
+confidence: medium
+applies_to: "Letting an agent use websites and other applications"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 7
+disagreement: "None found"
+---
+# Browser and tool access compared
+
+Three projects that let agents act in browsers and other applications.
+
+## Short answer
+
+Use a service's interface for programs whenever it has one. Use a browser only where it does not. If you know the steps, mix fixed steps and model steps with Stagehand. If you do not, Browser Use lets the model find its way. Never give a browsing agent an account that matters: attackers got past every protection tested.
+
+## What is known
+
+- Browser agents can work with old business programs. The commercial models tested finished 78.5% of tasks, and the open ones 43.9%. ([old business software](../sources/papers/2612.33378.md))
+- Tasks that need more screens fail more often. ([old business software](../sources/papers/2612.33378.md))
+- Giving the model only the visible or usable part of a page halved its size with no loss. Stagehand does something similar. ([page filtering](../sources/papers/2612.38033.md), [stagehand](../sources/repos/browserbase--stagehand.md))
+- Attackers who know the protection succeed about 92% of the time. ([attacks on web agents](../sources/papers/2611.29268.md))
+- Models do more than the user needs, such as booking twice, and still do so in about a third of cases when told not to. ([harm to others](../sources/papers/2612.39754.md))
+- Composio handles signing in to more than 1,000 applications, through its own service. ([composio](../sources/repos/composiohq--composio.md))
+
+## Approaches compared
+
+| Project | Best for | Licence | Watch out for |
+|---|---|---|---|
+| [stagehand](../sources/repos/browserbase--stagehand.md) | Known steps on changing pages | MIT | Its best speed needs the company's cloud |
+| [browser-use](../sources/repos/browser-use--browser-use.md) | Tasks where the way is not known | MIT | Releases often break things, so fix the version |
+| [composio](../sources/repos/composiohq--composio.md) | Signing in to many applications for many users | MIT for the library | Accounts pass through the company's service |
+
+## Best choice for each type of job
+
+Default for a website without an interface for programs: **Stagehand, with as many fixed steps as possible**. Low confidence: the two were not compared by anyone independent.
+
+Choose something else when:
+
+- The site offers an interface for programs or an MCP server: use that.
+- The path is different each time: Browser Use, with a limit on steps.
+- The agent needs many applications of many users: Composio, or build the sign-in yourself if data may not pass through others.
+
+## Practical examples
+
+Nothing yet.
+
+## Open questions
+
+- How do browser agents compare with interfaces for programs in cost and success on the same task?
+- What do websites' own rules allow agents to do?
+
+## Where to look next
+
+- [WASP](https://arxiv.org/abs/2504.18575) tests how web agents react to hidden instructions.
+- [Internal APIs are all you need](https://arxiv.org/abs/2604.00694) argues against using a browser at all.
+
+## Sources
+
+- [W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents](../sources/papers/2612.33378.md), grade B
+- [Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](../sources/papers/2612.38033.md), grade B
+- [browserbase/stagehand](../sources/repos/browserbase--stagehand.md), grade C
+- [Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection](../sources/papers/2611.29268.md), grade B
+- [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](../sources/papers/2612.39754.md), grade B
+- [ComposioHQ/composio](../sources/repos/composiohq--composio.md), grade C
+- [browser-use/browser-use](../sources/repos/browser-use--browser-use.md), grade C

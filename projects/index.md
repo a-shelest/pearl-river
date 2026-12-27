@@ -2,4 +2,11 @@
 
 Built by `scripts/run.py`. Do not edit.
 
-Nothing here yet.
+| page | status | confidence | reviewed |
+|---|---|---|---|
+| [Agent frameworks compared](agent-frameworks.md) | Partial | medium | 2026-12-28 |
+| [Browser and tool access compared](browser-and-tool-access.md) | Partial | medium | 2026-12-28 |
+| [Coding agents compared](coding-agents.md) | Partial | medium | 2026-12-28 |
+| [Memory and document tools compared](memory-documents-and-retrieval.md) | Partial | medium | 2026-12-28 |
+| [Personal assistants compared](personal-assistants.md) | Partial | medium | 2026-12-28 |
+| [Visual builders compared](visual-workflow-builders.md) | Partial | low | 2026-12-28 |

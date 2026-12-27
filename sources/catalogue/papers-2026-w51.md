@@ -576,7 +576,7 @@
 | arxiv:2612.33345 | Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents | 2026-12-20 | https://arxiv.org/abs/2612.33345 | agentic-software-development | medium | catalogued |
 | arxiv:2612.33355 | Same Stale Fact, Different Carrier: Where Outdated Repository Context Misleads Coding Agents | 2026-12-20 | https://arxiv.org/abs/2612.33355 | agentic-software-development | medium | catalogued |
 | arxiv:2612.33372 | FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks | 2026-12-20 | https://arxiv.org/abs/2612.33372 | evaluation, agentic-software-development | medium | catalogued |
-| arxiv:2612.33378 | W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents | 2026-12-20 | https://arxiv.org/abs/2612.33378 | tools-and-protocols, evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2612.33378 | W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents | 2026-12-20 | https://arxiv.org/abs/2612.33378 | tools-and-protocols, browser-and-tool-access, evaluation | high | noted |
 | arxiv:2612.33401 | Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment | 2026-12-20 | https://arxiv.org/abs/2612.33401 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33402 | ActView: Policy-Controlled Evidence Exposure for Knowledge Graph Agents | 2026-12-20 | https://arxiv.org/abs/2612.33402 | knowledge-graphs | medium | catalogued |
 | arxiv:2612.33416 | Escaping the All-Fail Dead Zone: On-Policy Self-Distillation for Agentic Abstention | 2026-12-20 | https://arxiv.org/abs/2612.33416 | models-for-agents | medium | catalogued |

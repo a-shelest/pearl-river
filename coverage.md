@@ -5,7 +5,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 7 |
-| Partial | 21 |
+| Partial | 27 |
 | Pointers only | 3 |
 | Not started | 0 |
 
@@ -31,6 +31,12 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Testing](practice/process/testing.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
+| [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 15 | 2026-12-28 | 2027-03-28 |
+| [Browser and tool access compared](projects/browser-and-tool-access.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
+| [Coding agents compared](projects/coding-agents.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
+| [Memory and document tools compared](projects/memory-documents-and-retrieval.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
+| [Personal assistants compared](projects/personal-assistants.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
+| [Visual builders compared](projects/visual-workflow-builders.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
 | [Customer service](industries/customer-service/overview.md) | Partial | medium | 2 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Partial | medium | 2 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Pointers only | low | 0 | 2026-12-28 | 2027-03-28 |

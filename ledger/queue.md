@@ -32,42 +32,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
 | gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
 | gap:unchecked-registry-sources | 4 | Most rows in sources/registry.md were never checked. The source check of 2026-12-28 did three | 2026-12-27 |
-| github:aaif-goose/goose | 4 | Study aaif-goose/goose (personal assistants) and write what it teaches | 2026-12-27 |
-| github:agno-agi/agno | 4 | Study agno-agi/agno (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:aider-ai/aider | 4 | Study Aider-AI/aider (coding agents) and write what it teaches | 2026-12-27 |
-| github:anomalyco/opencode | 4 | Study anomalyco/opencode (coding agents) and write what it teaches | 2026-12-27 |
-| github:anthropics/claude-code | 4 | Study anthropics/claude-code (coding agents) and write what it teaches | 2026-12-27 |
-| github:browser-use/browser-use | 4 | Study browser-use/browser-use (browser and tool access) and write what it teaches | 2026-12-27 |
-| github:browserbase/stagehand | 4 | Study browserbase/stagehand (browser and tool access) and write what it teaches | 2026-12-27 |
-| github:bytedance/deer-flow | 4 | Study bytedance/deer-flow (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:camel-ai/camel | 4 | Study camel-ai/camel (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:cline/cline | 4 | Study cline/cline (coding agents) and write what it teaches | 2026-12-27 |
-| github:composiohq/composio | 4 | Study ComposioHQ/composio (browser and tool access) and write what it teaches | 2026-12-27 |
-| github:continuedev/continue | 4 | Study continuedev/continue (coding agents) and write what it teaches | 2026-12-27 |
-| github:coze-dev/coze-studio | 4 | Study coze-dev/coze-studio (visual workflow builders) and write what it teaches | 2026-12-27 |
-| github:crewaiinc/crewai | 4 | Study crewAIInc/crewAI (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:earendil-works/pi | 4 | Study earendil-works/pi (coding agents) and write what it teaches | 2026-12-27 |
-| github:elizaos/eliza | 4 | Study elizaOS/eliza (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:foundationagents/metagpt | 4 | Study FoundationAgents/MetaGPT (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:google/adk-python | 4 | Study google/adk-python (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:kilo-org/kilocode | 4 | Study Kilo-Org/kilocode (coding agents) and write what it teaches | 2026-12-27 |
-| github:langchain-ai/langchain | 4 | Study langchain-ai/langchain (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:langchain-ai/langgraph | 4 | Study langchain-ai/langgraph (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:langgenius/dify | 4 | Study langgenius/dify (visual workflow builders) and write what it teaches | 2026-12-27 |
-| github:mem0ai/mem0 | 4 | Study mem0ai/mem0 (memory, documents and retrieval) and write what it teaches | 2026-12-27 |
-| github:microsoft/agent-framework | 4 | Study microsoft/agent-framework (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:mintplex-labs/anything-llm | 4 | Study Mintplex-Labs/anything-llm (memory, documents and retrieval) and write what it teaches | 2026-12-27 |
-| github:n8n-io/n8n | 4 | Study n8n-io/n8n (visual workflow builders) and write what it teaches | 2026-12-27 |
-| github:nousresearch/hermes-agent | 4 | Study NousResearch/hermes-agent (personal assistants) and write what it teaches | 2026-12-27 |
-| github:open-webui/open-webui | 4 | Study open-webui/open-webui (memory, documents and retrieval) and write what it teaches | 2026-12-27 |
-| github:openai/codex | 4 | Study openai/codex (coding agents) and write what it teaches | 2026-12-27 |
-| github:openclaw/openclaw | 4 | Study openclaw/openclaw (personal assistants) and write what it teaches | 2026-12-27 |
-| github:openhands/openhands | 4 | Study OpenHands/OpenHands (coding agents) and write what it teaches | 2026-12-27 |
-| github:openinterpreter/openinterpreter | 4 | Study openinterpreter/openinterpreter (personal assistants) and write what it teaches | 2026-12-27 |
-| github:run-llama/llama_index | 4 | Study run-llama/llama_index (memory, documents and retrieval) and write what it teaches | 2026-12-27 |
-| github:screenpipe/screenpipe | 4 | Study screenpipe/screenpipe (personal assistants) and write what it teaches | 2026-12-27 |
-| github:significant-gravitas/autogpt | 4 | Study Significant-Gravitas/AutoGPT (agent frameworks and multi-agent) and write what it teaches | 2026-12-27 |
-| github:the-pr-agent/pr-agent | 4 | Study The-PR-Agent/pr-agent (coding agents) and write what it teaches | 2026-12-27 |
 | industry:software | 4 | Software: real uses of agents with a measurable result. Folder: industries/software/ | 2026-12-27 |
 | practice:cloud-databases | 4 | Cloud services by job: databases | 2026-12-27 |
 | practice:cloud-delivery-pipelines | 4 | Cloud services by job: delivery pipelines | 2026-12-27 |
@@ -106,5 +70,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:browser-and-desktop-control | 4 | Tools page does not cover agents that control browsers and desktops | 2026-12-28 |
 | gap:industry-real-use | 4 | Industry pages for finance, legal, manufacturing, public sector, energy, telecoms and retail lack an independent measurement of agents in real use | 2026-12-28 |
 | gap:oversight-law | 4 | Human oversight page does not cover what laws such as the EU AI Act ask for | 2026-12-28 |
+| gap:projects-in-depth | 4 | Notes on the named projects rest on their front pages. Read documentation and independent tests of the default choices first: LangGraph, OpenCode, Cline, Stagehand, Dify, n8n | 2026-12-28 |
 | gap:safety-beyond-injection | 4 | Safety page covers hidden instructions only. Missing: poisoned tools and skills, isolation, permissions in practice, agents acting against their owner, attacks across agents. Start with arXiv 2603.18063 and 2612.06023 | 2026-12-28 |
 | gap:visual-builders-and-cloud-platforms | 4 | Frameworks page does not compare visual builders (Dify, n8n, Langflow) or the agent platforms of AWS, Microsoft, Google and Alibaba | 2026-12-28 |
