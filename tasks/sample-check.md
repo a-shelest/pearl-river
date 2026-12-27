@@ -11,9 +11,9 @@ Decide each day whether there is enough evidence to design a small sample projec
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task sample-check --minutes 30 --items 1 --only sample`
+2. `python3 scripts/run.py start --task sample-check --minutes 30 --items 1 --only sample`. It normally offers no items. The gaps of the samples are in [the queue](../ledger/queue.md) as `gap:sample-`, where gap research works on them.
 3. See which pages changed since the last sample check. Each run file in [the run list](../ledger/index.md) names them. If none of them matters to a sample, go to step 8.
-4. Check each candidate against "Ready to experiment" and record a verdict with links for each point:
+4. Check each candidate that does not wait for another sample against "Ready to experiment" and record a verdict with links for each point:
    - at least two credible options are known, each backed by a source that is not its vendor;
    - the question is stated, with what each result would mean;
    - everything that is not compared is fixed to a sensible default;
@@ -31,4 +31,4 @@ Verdicts in the readiness page, gaps, and at most one new design.
 
 ## When to stop
 
-When every candidate has a verdict. Never build anything in this task, and never mark a design as validated. Only a person does that. Ask once for each design, not every day.
+When every candidate has a verdict, even if it is "waits for sample 1". Never build anything in this task, and never mark a design as validated. Only a person does that. Ask once for each design, not every day.

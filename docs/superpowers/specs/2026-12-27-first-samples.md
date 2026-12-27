@@ -30,6 +30,22 @@ Results apply to the agent and model used. Three builds are enough to spot a cle
 | 8 | **Cloud setup** | Which way of describing infrastructure works best for agents on AWS and Azure, and later Alibaba Cloud and Google Cloud? | Two infrastructure tools, checked without deploying |
 | 9 | **Platform** | Is Kubernetes worth its complexity for this kind of app? | Plain containers, and Kubernetes, with the same release, failure and scaling tests |
 
+## What each result would mean
+
+An option is clearly better when it is ahead in all three builds. If none is, the simpler or cheaper option becomes the default.
+
+| # | What we would advise |
+|---|---|
+| 1 | If the guided process wins: requirements, a plan and small tasks for a new app. If one direct request wins: that, with the guided process kept for larger work |
+| 2 | The language that passes the most hidden tests after the five changes becomes the default for a web app. If another one costs much less, it is named for work where usage matters most |
+| 3 | If one large change wins: that, for a first build. If small changes win: in parallel when they merge without more faults, otherwise in sequence |
+| 4 | Tests only, plus each further check that catches planted defects which the cheaper ones miss |
+| 5 | If the single application wins: start with it. If small services win: use them, and say from what size |
+| 6 | The storage that answers best. MCP only if agents do better with it than with an API |
+| 7 | If restart and rollback do as well: only those. If the agent repairs more without new faults: the agent proposes, and a person approves |
+| 8 | For each cloud, the tool with the fewest failed checks |
+| 9 | Plain containers, unless Kubernetes is clearly better in the release, failure or scaling test. Then Kubernetes for apps that need that |
+
 Sample 1 comes first because it creates the reference app, CI/CD, release and logging setup that the others reuse. Sample 9 was added when Kubernetes became an option to test **(proposed)**.
 
 ## Known limits
