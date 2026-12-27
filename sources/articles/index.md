@@ -39,6 +39,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Largest study of its kind shows AI assistants misrepresent news content 45% of the time](bbc.co.uk-mediacentre-2025-new-ebu-research-ai-assistants-news-content-6309dd.md) | 2025-10-22 | B | industry-media-and-marketing, evaluation |
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
 | [In-house tech expands at C.H. Robinson, with growing system of AI agents and growing shipper impact](chrobinson.com-en-us-about-us-newsroom-news-2026-lean-ai-growing-shipper-impact-80a5ba.md) | 2026-03-01 | C | industry-logistics |
+| [Gemini at Work 2026: Introducing Gemini agent](cloud.google.com-blog-products-ai-machine-learning-welcome-to-gemini-at-work-202-f695b4.md) | 2026-10-08 | C | companies, industry-finance, industry-manufacturing |
 | [Google Kubernetes Engine pricing](cloud.google.com-kubernetes-engine-pricing-54cbdf.md) | 2026-12-28 | C | practice, operations-and-cost |
 | [Google Cloud Observability pricing](cloud.google.com-products-observability-pricing-290200.md) | unknown | C | practice, cloud |
 | [Google Pub/Sub pricing](cloud.google.com-pubsub-pricing-a023cb.md) | unknown | C | practice, operations-and-cost |
@@ -123,7 +124,14 @@ Built by `scripts/run.py`. Do not edit.
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |
 | [Next.js evals](nextjs.org-evals-a350c7.md) | 2026-12-28 | C | practice-languages, models-for-agents, evaluation |
 | [OATI and California ISO: from AI pilot to production in the control room](oati.com-p-2793-ad08c5.md) | unknown | C | industry-energy |
+| [Qodo reviews code 1.5x as fast with 50% fewer tokens](openai.com-business-customer-stories-qodo-acd1c1.md) | 2026-12-18 | C | agentic-software-development, models-for-agents |
+| [BBVA puts AI at the core of banking with OpenAI](openai.com-index-bbva-65f23a.md) | 2026-06-11 | C | industry-finance |
+| [BNY builds AI for everyone, everywhere with OpenAI](openai.com-index-bny-11a454.md) | 2025-12-12 | C | industry-finance, industry-legal |
+| [Cisco and OpenAI redefine enterprise engineering with Codex](openai.com-index-cisco-07542f.md) | 2026-05-27 | C | agentic-software-development, practice-coding, companies |
+| [Gradient Labs gives every bank customer an AI account manager](openai.com-index-gradient-labs-57e861.md) | 2026-04-01 | C | industry-finance, industry-customer-service |
+| [How agents are transforming work](openai.com-index-how-agents-are-transforming-work-939f17.md) | 2026-06-25 | C | agentic-software-development, companies |
 | [OpenAI: The Hugging Face incident and the road ahead](openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md) | 2026-08-26 | C | safety-and-security, multi-agent-systems, human-oversight |
+| [OpenAI contract data agent](openai.com-index-openai-contract-data-agent-8b6346.md) | 2025-09-29 | C | industry-finance, practice-documents |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
 | [OpenCode: Permissions](opencode.ai-docs-permissions-62e2b4.md) | unknown | C | safety-and-security, agentic-software-development |
 | [Claude Platform release notes](platform.claude.com-docs-en-release-notes-overview-38b691.md) | 2026-12-22 | C | models-for-agents, frameworks-and-platforms, tools-and-protocols |

@@ -5,7 +5,7 @@ applies_to: "Documents in software projects that both people and agents use"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 8
 disagreement: "None found"
 ---
 # Documents for people and agents
@@ -17,6 +17,7 @@ How to write and keep documents so that agents can use them and people still can
 Keep one set of plain Markdown files beside the code. Put the few things an agent must know into one short instruction file that points to the rest. Remove what is out of date, because agents believe it and a warning does not stop them. Turn facts that can be counted into automatic checks. A special copy for agents, such as llms.txt, has no proven use.
 
 ## What is known
+- For contracts, one company lets an agent fill a table overnight and mark unusual terms with the reason and source. People confirm. ([contracts read overnight at OpenAI](../../sources/articles/openai.com-index-openai-contract-data-agent-8b6346.md))
 
 ### What agents read
 
@@ -75,3 +76,4 @@ The first two rows are partly our judgement.
 - [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../../sources/papers/2612.40537.md), grade B
 - [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade B
 - [Who is scientific code for? Maintaining human-readable landmarks in agent-written code](../../sources/papers/2607.25975.md), grade D
+- [OpenAI contract data agent](../../sources/articles/openai.com-index-openai-contract-data-agent-8b6346.md), grade C

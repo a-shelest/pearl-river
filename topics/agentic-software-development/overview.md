@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 58
+independent_sources: 59
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -68,6 +68,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
 - For a small feature this may not matter. In an experiment with 151 people, others changed code written with AI help as quickly and as well as code written without it. ([code that others must change later](../../sources/papers/doi.org-10.1007-s10664-026-10889-1-be31f5.md))
 - Two other studies of public projects disagree. Lines by agents were not changed sooner than lines by people in 215 projects, and agent files were changed less often in 100 projects. The answer depends on the agent, the time and how lines are counted. ([how long agent code lives](../../sources/papers/2601.16809.md), [who maintains agent files](../../sources/papers/2605.06464.md))
+- The product matters: reverted changes ranged from 6.1 to 14.5% between agents, with 11.5% for people. Each agent had different work, so this is no ranking. ([agents compared after the merge](../../sources/papers/2609.17598.md))
 - Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
 - In almost 18,000 real sessions 59% of the code by agents was kept, and people corrected or stopped the agent in half of all turns. ([what happens to agents' code](../../sources/papers/2604.20779.md))
 - When agents extend their own programs again and again, the structure gets worse in 77% of runs. Asking for quality improves the start and does not stop the decay. ([code that gets worse](../../sources/papers/2603.24755.md))
@@ -219,3 +220,4 @@ Only the abstracts of these papers were read.
 - [How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](../../sources/papers/2607.10856.md), grade B
 - [Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md), grade A
 - [Plausible Is Not Enough: Trust and Evidence in AI-Authored Pull Request Review](../../sources/papers/2610.21144.md), grade B
+- [Not All Agents Are Equal: Code Quality and Post-Merge Maintenance Across Five Autonomous Coding Agents in the Wild](../../sources/papers/2609.17598.md), grade B

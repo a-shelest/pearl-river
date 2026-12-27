@@ -5,7 +5,7 @@ applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 21
+independent_sources: 25
 disagreement: "none found"
 ---
 # Finance
@@ -36,6 +36,9 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - A team of finance agents was not safer than one agent. With one model, attacks through hidden instructions rose from 36 to 73%, because agents trusted messages from colleagues. ([teams obey each other](../../sources/papers/2612.35728.md))
 - On financial reports, a tool for calculation raised right answers from 2 to 11 of 32 for a small model. ([second page of evidence](../../sources/papers/2612.33978.md))
 - Payments need a check in code: agents took a missing limit as permission in nearly every case. A field marked "unknown" with a written rule stopped 99.4%. ([missing fields in a payment](../../sources/papers/2612.33455.md))
+- Banks tell mostly of help for staff. At BBVA in Peru a question takes about 1 minute in place of 7.5, and BNY cut the legal review of a supplier agreement from four hours to one. The seller tells both stories, without a count of mistakes. ([assistants at BBVA](../../sources/articles/openai.com-index-bbva-65f23a.md), [assistants at BNY](../../sources/articles/openai.com-index-bny-11a454.md))
+- Bradesco reports 5 minutes in place of an hour for reading a document, also through the seller. ([Google's customers in 2026](../../sources/articles/cloud.google.com-blog-products-ai-machine-learning-welcome-to-gemini-at-work-202-f695b4.md))
+- One seller of support agents for banks starts with simulated customers, then a small share of the real ones. ([support agents for banks](../../sources/articles/openai.com-index-gradient-labs-57e861.md))
 - For insurance claims a design where a model reads, fixed rules decide and a person signs was right in 90.0% of 150 invented claims. The order and the checks mattered more than the model. ([insurance claims for animals](../../sources/papers/doi.org-10.3390-fi18090465-c67706.md))
 - In 24 described payment workflows the customer approves first in 13, and automatic checks of the action are rare. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 
@@ -62,7 +65,7 @@ Nothing yet.
 
 ## Open questions
 
-- Where do banks use agents with a measured result, and who measured it?
+- Has anybody outside the banks and their suppliers measured the results that they report?
 - How accurate are the models of late 2026 on the same questions?
 
 ## Where to look next
@@ -94,3 +97,7 @@ Nothing yet.
 - [FinanceBench: A New Benchmark for Financial Question Answering](../../sources/papers/2311.11944.md), grade B
 - [Artificial Intelligence, Emotional Labor, and Service Operations](../../sources/papers/doi.org-10.1287-msom.2024.1459-edc3fc.md), grade A
 - [Generative AI as backup production under labor constraints: System-level gains despite inferior task performance](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md), grade A
+- [BBVA puts AI at the core of banking with OpenAI](../../sources/articles/openai.com-index-bbva-65f23a.md), grade C
+- [BNY builds AI for everyone, everywhere with OpenAI](../../sources/articles/openai.com-index-bny-11a454.md), grade C
+- [Gemini at Work 2026: Introducing Gemini agent](../../sources/articles/cloud.google.com-blog-products-ai-machine-learning-welcome-to-gemini-at-work-202-f695b4.md), grade C
+- [Gradient Labs gives every bank customer an AI account manager](../../sources/articles/openai.com-index-gradient-labs-57e861.md), grade C

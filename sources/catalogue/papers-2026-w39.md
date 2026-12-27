@@ -15,6 +15,7 @@
 | arxiv:2611.23251 | Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines | 2026-09-24 | https://arxiv.org/abs/2611.23251 | practice, safety-and-security, human-oversight | high | noted |
 | arxiv:2609.30657 | Prompt Injection Detection for Email Agents Through Attack Chain Modeling | 2026-09-25 | https://arxiv.org/abs/2609.30657 | safety-and-security | medium | catalogued |
 | arxiv:2609.30863 | Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development | 2026-09-25 | https://arxiv.org/abs/2609.30863 | agentic-software-development, practice | high | noted |
+| arxiv:2609.32414 | How AI Changes DevOps Performance: A Mechanism-Based Simulation | 2026-09-26 | https://arxiv.org/abs/2609.32414 | practice-ci-cd, agentic-software-development | high | noted |
 | arxiv:2609.32516 | REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers | 2026-09-26 | https://arxiv.org/abs/2609.32516 | industry-cybersecurity, memory | high | noted |
 | arxiv:2609.32528 | Fail Loudly: An Auditable Runtime for Agentic Data Analysis | 2026-09-26 | https://arxiv.org/abs/2609.32528 | industry-data, practice-languages | high | noted |
 | arxiv:2609.32915 | AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents | 2026-09-26 | https://arxiv.org/abs/2609.32915 | safety-and-security, tools-and-protocols | high | noted |

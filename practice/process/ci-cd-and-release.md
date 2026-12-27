@@ -5,7 +5,7 @@ applies_to: "Teams that release web software and use coding agents"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 22
 disagreement: "None found"
 ---
 # Build, test and release
@@ -33,6 +33,8 @@ Keep changes small and always be ready to release. Every change goes through the
 - Tie each approval to one exact version. In one small company a new commit makes the old approval lapse. ([five loops side by side](../../sources/papers/2611.18571.md))
 - Build on a clean machine. Only 68.3% of 300 small projects by agents started with the packages that the agent had named. ([does the project start?](../../sources/papers/2512.22387.md))
 - Look at a change again some days after the release. Of changes to running systems that agents called finished, 76% scored under half once restarts, schedules and late data had passed. ([work on running systems](../../sources/papers/2612.37838.md))
+- In 37,623 public changes, those by one agent were reverted about half as often as those by people, 6.1 against 11.5%, and those by another more often, 14.5%. So count reverted changes for your own agent. ([agents compared after the merge](../../sources/papers/2609.17598.md))
+- In a simulation agents that repair the pipeline by themselves could hide defects. About 50 teams are needed to see an effect on stability. ([simulated teams with agents](../../sources/papers/2609.32414.md))
 - Google offers automatic repairs when tests fail before a merge. Developers used about one in ten, and 67% were right in a check by hand. ([Google repairs failed tests](../../sources/papers/2610.07289.md))
 - Comments by strangers could take over agents in 4,714 GitHub workflows, for example to steal passwords. ([comments that hijack workflows](../../sources/papers/2605.11229.md))
 - A second scan found 496 workflows that strangers could take over. Only 6.4% of the workflows at risk had a working guard of their own. ([strangers' text in agent workflows](../../sources/papers/2605.07135.md))
@@ -66,7 +68,7 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 
 ## Open questions
 
-- Do teams with agents have more failures after release? No study with a good comparison was read.
+- Do teams with agents have more failures after release? Reverted changes differ by product, and no study of real failures in companies was read.
 - What size of change can a person still review well? One large study points to about ten files.
 - How many tries should an agent get before a person steps in?
 
@@ -97,3 +99,5 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [Demystifying and Detecting Agentic Workflow Injection Vulnerabilities in GitHub Actions](../../sources/papers/2605.07135.md), grade B
 - [Loop Engineering: Version-Bound, Evidence-Gated Coordination for Production Coding Agents](../../sources/papers/2611.18571.md), grade B
 - [Does Order Matter? An Empirical Investigation into the Impact of File Ordering on Code Review Effectiveness](../../sources/papers/2609.22610.md), grade B
+- [Not All Agents Are Equal: Code Quality and Post-Merge Maintenance Across Five Autonomous Coding Agents in the Wild](../../sources/papers/2609.17598.md), grade B
+- [How AI Changes DevOps Performance: A Mechanism-Based Simulation](../../sources/papers/2609.32414.md), grade B
