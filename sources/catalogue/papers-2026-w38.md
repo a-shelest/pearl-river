@@ -1,0 +1,5 @@
+# Catalogue: papers-2026-w38
+
+| id | title | date | url | topics | importance | status |
+|---|---|---|---|---|---|---|
+| arxiv:2609.19419 | Agentic AI for Density-Functional Development: Revisiting r2SCAN | 2026-09-16 | https://arxiv.org/abs/2609.19419 |  |  | skipped |

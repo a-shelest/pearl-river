@@ -11,7 +11,7 @@ Where runs look first, and why each source can be trusted. The addresses were tr
 | [Anthropic: News](https://www.anthropic.com/news) | news | Not reviewed yet |  | never | 0 |
 | [Anthropic: Articles](https://claude.com/blog) | news | Not reviewed yet |  | never | 0 |
 | [Anthropic: Research](https://www.anthropic.com/research) | research and engineering | Not reviewed yet |  | never | 0 |
-| [Anthropic: Engineering](https://www.anthropic.com/engineering) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Anthropic: Engineering](https://www.anthropic.com/engineering) | research and engineering | First-hand accounts by the people who build Claude and Claude Code. Good for how those products work and which designs they tried | A company writing about its own products, so grade C for how well they work. Not an independent test | 2026-12-28 | 0 |
 | [Anthropic: Customers](https://claude.com/customers) | case studies | Not reviewed yet |  | never | 0 |
 | [Anthropic: Claude Academy](https://academy.claude.com) | learning and examples | Not reviewed yet |  | never | 0 |
 | [Anthropic: Claude Code docs](https://code.claude.com/docs/llms.txt) | learning and examples | Not reviewed yet |  | never | 0 |
@@ -48,11 +48,11 @@ Where runs look first, and why each source can be trusted. The addresses were tr
 | [MCP](https://modelcontextprotocol.io/specification) | standards and security | Not reviewed yet |  | never | 0 |
 | [A2A](https://a2a-protocol.org/latest/) | standards and security | Not reviewed yet |  | never | 0 |
 | [OWASP GenAI](https://genai.owasp.org/) | standards and security | Not reviewed yet |  | never | 0 |
-| [SWE-bench](https://www.swebench.com/) | independent tests | Not reviewed yet |  | never | 0 |
-| [Terminal-Bench](https://www.tbench.ai/) | independent tests | Not reviewed yet |  | never | 0 |
-| [METR](https://metr.org/) | independent tests | Not reviewed yet |  | never | 0 |
+| [SWE-bench](https://www.swebench.com/) | independent tests | Run by the academic team that built the test, and it publishes the code to repeat it. Good for what each version contains and for comparing models in one shared setup (the bash-only view) | It shows whether a change passes the tests, not whether a maintainer would merge it. OpenAI stopped using the Verified set in February 2026 because of faulty tests and leaked answers. OpenAI helped build that set, and AI companies support the project | 2026-12-28 | 0 |
+| [Terminal-Bench](https://www.tbench.ai/) | independent tests | Hosted by Stanford, Harbor and the Laude Institute. Shows the 95% error range, cost and tokens beside each score. Good for agents that work in a terminal | The scores load in a browser, so a run that only reads the page text sees none. Scores belong to one version (4.1 on this date). Who checks submitted results was not found | 2026-12-28 | 0 |
+| [METR](https://metr.org/) | independent tests | Nonprofit funded by donations that publishes its methods, error ranges and conflict of interest policy. Good for measured studies of what agents can do and how benchmark scores compare with real work | Its notes get less review than its research posts, and it says so. AI companies give it access and tokens. Samples are often small, and results are about the models of that time | 2026-12-28 | 0 |
 | [Stanford AI Index](https://hai.stanford.edu/ai-index) | industry surveys | Not reviewed yet |  | never | 0 |
-| [DORA](https://dora.dev/) | industry surveys | Not reviewed yet |  | never | 0 |
+| [DORA](https://dora.dev/) | industry surveys | Yearly research on software delivery since 2014, with its questions and definitions published. Good for how teams work and which practices go with better delivery | Run by Google Cloud, which sells related services. Mostly surveys, so it shows links between things and not causes | 2026-12-28 | 0 |
 | [Superpowers](https://github.com/obra/superpowers) | agent development methods | Not reviewed yet |  | never | 0 |
 | [Spec Kit](https://github.com/github/spec-kit) | agent development methods | Not reviewed yet |  | never | 0 |
 | [Martin Fowler](https://martinfowler.com/) | engineering practice | Not reviewed yet |  | never | 0 |
