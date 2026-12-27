@@ -20,6 +20,5 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:review-share-agent-teams | 3 | Hypothesis human-review-limits-delivery: time by step (coding, waiting, review, release) for teams where agents write most changes, from a source without a product to sell | 2026-12-28 |
 | gap:containers-comparison-rest | 4 | Containers page covers AWS and Azure from supplier guides. Missing: Google Cloud, Alibaba Cloud and open source, a real application with numbers, AKS pricing, and an independent comparison of working time | 2026-12-27 |
 | gap:news-before-2026-12-24 | 4 | News run catalogued only the newest 30 arXiv papers, all from 2026-12-24. Older agent papers and the news pages in the registry still need a first pass | 2026-12-27 |
-| gap:unchecked-registry-sources | 4 | Most rows in sources/registry.md were never checked. The source check of 2026-12-28 did three | 2026-12-27 |
 | gap:industry-independent-measurement | 4 | Energy, legal, telecoms, manufacturing and public services still have no independent measurement of an agent in real use | 2026-12-28 |
 | gap:alibaba-cloud-prices | 5 | Prices of containers and databases on Alibaba Cloud for a small system | 2026-12-28 |
