@@ -23,6 +23,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | company:meta | 4 | Meta: news, direction, case studies, examples and learning pages. Page: companies/meta.md | 2026-12-27 |
 | company:microsoft-and-github | 4 | Microsoft and GitHub: news, direction, case studies, examples and learning pages. Page: companies/microsoft-and-github.md | 2026-12-27 |
 | company:openai | 4 | OpenAI: news, direction, case studies, examples and learning pages. Page: companies/openai.md | 2026-12-27 |
+| gap:containers-comparison-rest | 4 | Containers page covers AWS and Azure from supplier guides. Missing: Google Cloud, Alibaba Cloud and open source, a real application with numbers, AKS pricing, and an independent comparison of working time | 2026-12-27 |
 | gap:evaluation-beyond-code | 4 | Evaluation page covers coding agents and grader faults only. Missing: agents for research, customer service and other work, models as judges, and how many runs are enough | 2026-12-27 |
 | gap:news-before-2026-12-24 | 4 | News run catalogued only the newest 30 arXiv papers, all from 2026-12-24. Older agent papers and the news pages in the registry still need a first pass | 2026-12-27 |
 | gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
@@ -76,7 +77,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | industry:scientific-research | 4 | Scientific research: real uses of agents with a measurable result. Folder: industries/scientific-research/ | 2026-12-27 |
 | industry:software | 4 | Software: real uses of agents with a measurable result. Folder: industries/software/ | 2026-12-27 |
 | industry:telecoms | 4 | Telecoms: real uses of agents with a measurable result. Folder: industries/telecoms/ | 2026-12-27 |
-| practice:cloud-containers-and-kubernetes | 4 | Cloud services by job: containers and Kubernetes | 2026-12-27 |
 | practice:cloud-databases | 4 | Cloud services by job: databases | 2026-12-27 |
 | practice:cloud-delivery-pipelines | 4 | Cloud services by job: delivery pipelines | 2026-12-27 |
 | practice:cloud-identity-and-secrets | 4 | Cloud services by job: identity and secrets | 2026-12-27 |

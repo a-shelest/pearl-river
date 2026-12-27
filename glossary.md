@@ -53,6 +53,11 @@ Source: [note](sources/papers/2610.16067.md). More: [evaluation](topics/evaluati
 The system suggests an action and waits until a person approves it. With a human on the loop, it acts unless a person stops it. Many writers use the first term loosely for any human involvement. Label: common.
 Source: [note](sources/papers/2609.11018.md). More: [foundations](topics/foundations/overview.md).
 
+### Kubernetes
+
+Open source software that runs containers, which are packaged programs, across many machines. It restarts, scales and updates them. Also called: K8s. EKS is the version run by AWS, and AKS the one run by Azure. Label: common.
+Source: [note](sources/articles/docs.aws.amazon.com-decision-guides-latest-decision-guides-choosing-aws-containe-2d42db.md). More: [containers and Kubernetes](practice/cloud/containers-and-kubernetes.md).
+
 ### Pull request
 
 A proposed change to a project's code that others can review before it is merged, which means made part of the main version. Also called: PR, merge request. Label: common.
