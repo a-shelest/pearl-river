@@ -2,4 +2,16 @@
 
 Built by `scripts/run.py`. Do not edit.
 
-Nothing here yet.
+| folder | pages |
+|---|---|
+| [customer-service](customer-service/index.md) | 1 |
+| [education](education/index.md) | 1 |
+| [energy](energy/index.md) | 1 |
+| [finance](finance/index.md) | 1 |
+| [health-and-life-sciences](health-and-life-sciences/index.md) | 1 |
+| [legal](legal/index.md) | 1 |
+| [manufacturing](manufacturing/index.md) | 1 |
+| [public-sector](public-sector/index.md) | 1 |
+| [retail](retail/index.md) | 1 |
+| [scientific-research](scientific-research/index.md) | 1 |
+| [telecoms](telecoms/index.md) | 1 |

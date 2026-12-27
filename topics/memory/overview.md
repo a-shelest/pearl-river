@@ -18,18 +18,18 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 
 ## What is known
 
-**Kinds of memory**
+### Kinds of memory
 
 - Memory is sorted by where it is kept (inside the model or in an outside store), by what it holds, and by whom it is about (the user, or the agent's own experience). What it holds can be working memory (the current task), episodic (what happened), semantic (facts) or procedural (how to do something). ([survey](../../sources/papers/2602.06052.md))
 
-**What helps**
+### What helps
 
 - Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
 - Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
 
-**What harms**
+### What harms
 
 - Dropping old messages is costly. Success fell from 56.7 to 22.0% in one simulated task, and saving only the plan did not repair it. ([plans fade fast](../../sources/papers/2606.22953.md))
 - A wrong record can cost more than no memory. Read first and with no test afterwards, it cut the number of solved functions by 44% and 78% for two small models. ([memory in the last place](../../sources/papers/2612.41406.md))

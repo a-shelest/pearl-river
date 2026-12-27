@@ -2,14 +2,16 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2608.23564 | SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration? | 2026-08-24 | https://arxiv.org/abs/2608.23564 |  |  | catalogued |
 | arxiv:2608.24214 | MetaRAG: Belief-Action Aligned Policy Optimization for Agentic RAG | 2026-08-25 | https://arxiv.org/abs/2608.24214 | retrieval-and-rag, models-for-agents | medium | catalogued |
 | arxiv:2608.24314 | Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight | 2026-08-25 | https://arxiv.org/abs/2608.24314 | evaluation, operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2608.24569 | When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs | 2026-08-25 | https://arxiv.org/abs/2608.24569 | workflows-and-orchestration, models-for-agents | medium | catalogued |
 | arxiv:2608.24954 | AFDBench: A Reasoning-First AI Scientist for NationalWeather Service Forecast Discussions | 2026-08-25 | https://arxiv.org/abs/2608.24954 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2608.24977 | Retrieved But Not Reliable: A Survey on Attacks, and Defenses in Retrieval-Augmented Generation | 2026-08-25 | https://arxiv.org/abs/2608.24977 | retrieval-and-rag, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2608.25039 | LifePlanner: Evaluating LLM Agents for Geo-spatial Planning with Social Media Data | 2026-08-25 | https://arxiv.org/abs/2608.25039 | evaluation, reasoning-and-planning | medium | catalogued |
-| arxiv:2608.25202 | Spec-Driven Development as Prescribed and as Practiced | 2026-08-25 | https://arxiv.org/abs/2608.25202 | agentic-software-development | high | catalogued |
+| arxiv:2608.25202 | Spec-Driven Development as Prescribed and as Practiced | 2026-08-25 | https://arxiv.org/abs/2608.25202 | agentic-software-development | high | noted |
 | arxiv:2608.26199 | Benchmarking AI Agents for Hardware Design Automation via MCP Tool Calling | 2026-08-25 | https://arxiv.org/abs/2608.26199 | tools-and-protocols, evaluation | medium | catalogued |
+| arxiv:2608.25241 | A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption | 2026-08-26 | https://arxiv.org/abs/2608.25241 | agentic-software-development | high | noted |
 | arxiv:2608.25523 | TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving | 2026-08-26 | https://arxiv.org/abs/2608.25523 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2608.25992 | ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs | 2026-08-26 | https://arxiv.org/abs/2608.25992 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2608.26226 | LLM Agents for Time-Series: A Survey | 2026-08-26 | https://arxiv.org/abs/2608.26226 | foundations | medium | catalogued |

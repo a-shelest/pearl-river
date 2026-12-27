@@ -207,7 +207,7 @@
 | arxiv:2612.02084 | Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation | 2026-12-01 | https://arxiv.org/abs/2612.02084 | human-oversight | medium | catalogued |
 | arxiv:2612.02273 | Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study | 2026-12-01 | https://arxiv.org/abs/2612.02273 | multi-agent-systems, operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2612.02298 | WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents | 2026-12-01 | https://arxiv.org/abs/2612.02298 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.02313 | When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents | 2026-12-01 | https://arxiv.org/abs/2612.02313 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2612.02313 | When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents | 2026-12-01 | https://arxiv.org/abs/2612.02313 | agentic-software-development, reasoning-and-planning | high | noted |
 | arxiv:2612.02318 | AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection | 2026-12-01 | https://arxiv.org/abs/2612.02318 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2612.02332 | Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games | 2026-12-01 | https://arxiv.org/abs/2612.02332 |  |  | catalogued |
 | arxiv:2612.02340 | Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification | 2026-12-01 | https://arxiv.org/abs/2612.02340 | evaluation, safety-and-security | medium | catalogued |

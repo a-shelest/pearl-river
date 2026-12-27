@@ -220,6 +220,7 @@
 | arxiv:2612.14480 | Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation | 2026-12-09 | https://arxiv.org/abs/2612.14480 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.14537 | Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification | 2026-12-09 | https://arxiv.org/abs/2612.14537 | retrieval-and-rag, evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.14598 | VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents | 2026-12-09 | https://arxiv.org/abs/2612.14598 | reasoning-and-planning | medium | catalogued |
+| arxiv:2612.14604 | Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System | 2026-12-09 | https://arxiv.org/abs/2612.14604 | agentic-software-development, operations-and-cost | high | noted |
 | arxiv:2612.14626 | Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents | 2026-12-09 | https://arxiv.org/abs/2612.14626 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2612.14628 | Which Rules Govern Which Actions: Specification Modeling of Agent Skills | 2026-12-09 | https://arxiv.org/abs/2612.14628 | tools-and-protocols, safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2612.14636 | Scaling Trajectory Evolution for Long-Horizon Search Agents | 2026-12-09 | https://arxiv.org/abs/2612.14636 | retrieval-and-rag, reasoning-and-planning | medium | catalogued |
@@ -273,7 +274,7 @@
 | arxiv:2612.15479 | RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring | 2026-12-09 | https://arxiv.org/abs/2612.15479 | evaluation | low | catalogued |
 | arxiv:2612.15487 | AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim | 2026-12-09 | https://arxiv.org/abs/2612.15487 |  |  | catalogued |
 | arxiv:2612.15489 | Learning to Write Contextualized Visual Memories for Personal AI Agents | 2026-12-09 | https://arxiv.org/abs/2612.15489 | memory | medium | catalogued |
-| arxiv:2612.15607 | Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market | 2026-12-09 | https://arxiv.org/abs/2612.15607 | agentic-software-development | medium | catalogued |
+| arxiv:2612.15607 | Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market | 2026-12-09 | https://arxiv.org/abs/2612.15607 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2612.15688 | AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems | 2026-12-09 | https://arxiv.org/abs/2612.15688 | multi-agent-systems, agentic-software-development | medium | catalogued |
 | arxiv:2612.15709 | Loom: Workflow-Aware Network Scheduling for Agentic LLM Pipelines | 2026-12-09 | https://arxiv.org/abs/2612.15709 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2612.15715 | What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security | 2026-12-09 | https://arxiv.org/abs/2612.15715 | memory, tools-and-protocols, safety-and-security | medium | catalogued |

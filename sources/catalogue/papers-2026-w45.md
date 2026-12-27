@@ -3,11 +3,12 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2611.02349 | APG: Agentic Static-Analysis Infrastructure on LLVM-IR Graph Databases | 2026-11-02 | https://arxiv.org/abs/2611.02349 |  |  | catalogued |
-| arxiv:2611.02383 | Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance | 2026-11-02 | https://arxiv.org/abs/2611.02383 |  |  | catalogued |
+| arxiv:2611.02383 | Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance | 2026-11-02 | https://arxiv.org/abs/2611.02383 | agentic-software-development | high | noted |
 | arxiv:2611.02566 | CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents | 2026-11-02 | https://arxiv.org/abs/2611.02566 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2611.02833 | Reimagining computational quantum research with AI scientists | 2026-11-02 | https://arxiv.org/abs/2611.02833 |  |  | catalogued |
 | arxiv:2611.03231 | Specification-Driven Governance for Fairness-by-Design in Agentic Software Engineering: How Far Can We Go? | 2026-11-02 | https://arxiv.org/abs/2611.03231 | safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2611.03832 | El Agente Fármaco: A Scalable AI Scientist for Drug Discovery | 2026-11-02 | https://arxiv.org/abs/2611.03832 |  |  | catalogued |
+| arxiv:2611.04383 | Disposable Implementations: What Is Software Engineering For? | 2026-11-03 | https://arxiv.org/abs/2611.04383 |  |  | catalogued |
 | arxiv:2611.05094 | A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work | 2026-11-03 | https://arxiv.org/abs/2611.05094 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2611.05551 | VirtualTrialHarness: Coordinating Agentic Operationalization of Virtual Trial Protocols Across Complex Clinical Schemas | 2026-11-03 | https://arxiv.org/abs/2611.05551 | tools-and-protocols, workflows-and-orchestration, multi-agent-systems | medium | catalogued |
 | arxiv:2611.08478 | Scientist World: Grow a Research World for AI-Scientists | 2026-11-05 | https://arxiv.org/abs/2611.08478 |  |  | catalogued |

@@ -18,14 +18,14 @@ Assume that an agent will sometimes obey instructions hidden in what it reads, b
 
 ## What is known
 
-**Defences that were tested and broken**
+### Defences that were tested and broken
 
 - Attackers who knew the defence beat 12 published ones, most of them more than 90% of the time. They covered careful prompts, special training, filters and secret checks. ([the attacker moves second](../../sources/papers/2510.09023.md))
 - An earlier study broke eight defences in more than half of the attempts. ([adaptive attacks](../../sources/papers/2503.00061.md))
 - Filters look better in fixed tests than they are. One went from 0 to 28% successful attacks once the attacker adapted. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Every setup that asked the model to guard a secret leaked it in the end. ([nine defences](../../sources/papers/2604.23887.md))
 
-**Defences that were tested and held up better**
+### Defences that were tested and held up better
 
 - Fixing the steps from the trusted request, and checking where data may go, was the most effective of ten defences. It also cost the most normal usefulness. ([CaMeL](../../sources/papers/2503.18813.md), [AutoDojo](../../sources/papers/2606.15057.md))
 - Checking each tool call against rules stopped every attack in a test on a live machine, on one model. ([LivePI](../../sources/papers/2605.17986.md))
@@ -33,17 +33,17 @@ Assume that an agent will sometimes obey instructions hidden in what it reads, b
 - Splitting a reading agent from an acting agent cut 649 known attacks to 2. Nobody attacked the split design itself. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - A fixed check in code on what leaves the system leaked nothing in 15,000 attempts. ([nine defences](../../sources/papers/2604.23887.md))
 
-**Recommended, but not measured**
+### Recommended, but not measured
 
 - Six design patterns share one rule: after an agent has read untrusted content, it must not be able to trigger an action that matters. ([design patterns](../../sources/papers/2506.08837.md))
 
-**How big the problem is**
+### How big the problem is
 
 - Agents with 2026 models followed hidden instructions in 11 to 30% of cases on a live test machine. Group chat was the worst channel. ([LivePI](../../sources/papers/2605.17986.md))
 - In public GitHub projects real attacks are still rare: 43 in about 145 million items from 2026. They target the agents that sort issues, review code and run builds. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
 - Vague requests are riskier. When the user leaves the action open, filters let through about half of the attacks. ([AutoDojo](../../sources/papers/2606.15057.md))
 
-**How to read claims about defences**
+### How to read claims about defences
 
 - Most papers test only fixed attacks, and only about a quarter report repeated runs. ([audit of 217 papers](../../sources/papers/2612.00254.md))
 - Resisting an instruction by dropping the text can ruin the task. The safest setups lost or changed text in more than a quarter of cases. ([security and fidelity](../../sources/papers/2606.30783.md))

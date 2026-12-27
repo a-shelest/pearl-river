@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2611.30360 | ArguShield: Enforcing Minimum-Necessary Disclosure in Tool-Calling LLM Agents | 2026-11-23 | https://arxiv.org/abs/2611.30360 | tools-and-protocols | medium | catalogued |
+| arxiv:2611.30405 | Optimistic Online Learning for Coding Agents with Aggregate Feedback | 2026-11-23 | https://arxiv.org/abs/2611.30405 |  |  | catalogued |
 | arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.31460 | Below the Stopwatch: Checking the Performance Claims of Coding Agents in the Kernel | 2026-11-23 | https://arxiv.org/abs/2611.31460 | agentic-software-development | medium | catalogued |
 | arxiv:2611.32649 | ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds | 2026-11-24 | https://arxiv.org/abs/2611.32649 | evaluation | medium | catalogued |

@@ -14,5 +14,6 @@
 | arxiv:2605.15710 | SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory | 2026-05-15 | https://arxiv.org/abs/2605.15710 | memory, evaluation | medium | catalogued |
 | arxiv:2605.16561 | Compile-time Security Analysis and Optimization of Sensitive String Producers | 2026-05-15 | https://arxiv.org/abs/2605.16561 |  |  | catalogued |
 | arxiv:2605.16637 | HexAGenT: Efficient Agentic LLM Serving via Workflow- and Heterogeneity-Aware Scheduling | 2026-05-15 | https://arxiv.org/abs/2605.16637 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2605.17242 | From Runnable to Shippable: Multi-Agent Test-Driven Development for Generating Full-Stack Web Applications from Requirements | 2026-05-17 | https://arxiv.org/abs/2605.17242 | agentic-software-development, evaluation | high | noted |
 | arxiv:2605.17548 | Rethinking Code Review in the Age of AI: A Vision for Agentic Code Review | 2026-05-17 | https://arxiv.org/abs/2605.17548 | agentic-software-development | medium | catalogued |
 | arxiv:2605.17634 | AI Agents May Always Fall for Prompt Injections | 2026-05-17 | https://arxiv.org/abs/2605.17634 | safety-and-security | medium | catalogued |

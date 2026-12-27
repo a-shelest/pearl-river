@@ -6,9 +6,11 @@
 | arxiv:2610.34872 | Adaptive Retrieval, Selective Answers: Evaluating Conformal Factuality in Agentic RAG | 2026-10-26 | https://arxiv.org/abs/2610.34872 | retrieval-and-rag, evaluation | medium | catalogued |
 | arxiv:2610.34933 | What Will Replace Pull Requests? Rethinking Software Collaboration for AI Agents | 2026-10-26 | https://arxiv.org/abs/2610.34933 | agentic-software-development | medium | catalogued |
 | arxiv:2610.34938 | How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation | 2026-10-26 | https://arxiv.org/abs/2610.34938 | workflows-and-orchestration, reasoning-and-planning, agentic-software-development | medium | catalogued |
-| arxiv:2610.35297 | Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and Human-Authored Pull Requests | 2026-10-26 | https://arxiv.org/abs/2610.35297 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2610.35297 | Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and Human-Authored Pull Requests | 2026-10-26 | https://arxiv.org/abs/2610.35297 | agentic-software-development | high | noted |
 | arxiv:2610.36100 | CohortFlow: A Steerable Clinical Cohort Curation Agent with Localized Semantic Correction | 2026-10-26 | https://arxiv.org/abs/2610.36100 |  |  | catalogued |
+| arxiv:2610.36188 | Skill Dreaming: Evolving Repository Skills through Pull Request Streams | 2026-10-26 | https://arxiv.org/abs/2610.36188 |  |  | catalogued |
 | arxiv:2610.36335 | OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning | 2026-10-26 | https://arxiv.org/abs/2610.36335 | retrieval-and-rag, knowledge-graphs, reasoning-and-planning | medium | catalogued |
+| arxiv:2610.36346 | Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents | 2026-10-26 | https://arxiv.org/abs/2610.36346 |  |  | catalogued |
 | arxiv:2610.36484 | CogArena: Benchmarking Multimodal Agents on Interactive Behavioral Experiments | 2026-10-27 | https://arxiv.org/abs/2610.36484 | evaluation | medium | catalogued |
 | arxiv:2610.36511 | Do AI Scientists Know What's New? | 2026-10-27 | https://arxiv.org/abs/2610.36511 |  |  | catalogued |
 | arxiv:2610.36553 | NextEval: An Agent-Based Solver and Benchmark for Derivative-Free Optimization | 2026-10-27 | https://arxiv.org/abs/2610.36553 | evaluation | medium | catalogued |
@@ -27,3 +29,4 @@
 | arxiv:2611.01446 | I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents | 2026-11-01 | https://arxiv.org/abs/2611.01446 | tools-and-protocols, agentic-software-development | medium | catalogued |
 | arxiv:2611.01953 | Step-Zero Attack: Agent Safety Before Observability | 2026-11-01 | https://arxiv.org/abs/2611.01953 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2611.01976 | Beyond Prompt Injection: The Tool Update Gap in LLM Agent Security | 2026-11-01 | https://arxiv.org/abs/2611.01976 | tools-and-protocols, safety-and-security | medium | catalogued |
+| arxiv:2611.02285 | Modern Software Engineering with Verification Agents: A Spec-First Architecture for Autonomous Synthesis, Verification IRs, and Organizational Scale | 2026-11-01 | https://arxiv.org/abs/2611.02285 |  |  | catalogued |
