@@ -15,6 +15,7 @@
 | arxiv:2605.15109 | Why Neighborhoods Matter: Traversal Context and Provenance in Agentic GraphRAG | 2026-05-14 | https://arxiv.org/abs/2605.15109 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2605.15238 | Trellis: Bringing Compiler-Guided Repair into Agentic Code Generation | 2026-05-14 | https://arxiv.org/abs/2605.15238 | agentic-software-development, tools-and-protocols | high | noted |
 | arxiv:2605.15710 | SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory | 2026-05-15 | https://arxiv.org/abs/2605.15710 | memory, evaluation | medium | catalogued |
+| arxiv:2605.16552 | From Prompts to Protocols: An AI Agent for Laboratory Automation | 2026-05-15 | https://arxiv.org/abs/2605.16552 | industry-scientific-research | high | noted |
 | arxiv:2605.16561 | Compile-time Security Analysis and Optimization of Sensitive String Producers | 2026-05-15 | https://arxiv.org/abs/2605.16561 | safety-and-security | medium | catalogued |
 | arxiv:2605.16637 | HexAGenT: Efficient Agentic LLM Serving via Workflow- and Heterogeneity-Aware Scheduling | 2026-05-15 | https://arxiv.org/abs/2605.16637 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2605.17242 | From Runnable to Shippable: Multi-Agent Test-Driven Development for Generating Full-Stack Web Applications from Requirements | 2026-05-17 | https://arxiv.org/abs/2605.17242 | agentic-software-development, evaluation | high | noted |

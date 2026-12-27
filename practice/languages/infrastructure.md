@@ -5,7 +5,7 @@ applies_to: "Code that sets up cloud services"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 4
 disagreement: "None found"
 ---
 # Language for infrastructure
@@ -22,6 +22,7 @@ Terraform, or its open twin OpenTofu, because it works for every cloud and agent
 - Changes by agents were about four times larger. Those that named the agent were 8.4 points less likely to be merged. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
 - With detailed instructions on security, the best model passed one scanner in 92.5% of cases and another in only 23.1%. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
 - Amazon lets agents write the rules that approve safe changes to its warehouse networks. Two engineers approve each rule. ([network rules](../../sources/papers/2612.20439.md))
+- Agents miss things in a live cloud. With the usual tools they stopped by choice in 70 to 100% of unfinished runs, before they had found every resource. Showing the cloud as folders, with a check before each change, helped every model. ([cloud as files](../../sources/papers/2612.23711.md))
 
 ## Approaches compared
 
@@ -63,3 +64,4 @@ Nothing yet.
 - [Do AI Coding Agents Write Infrastructure as Code Like Humans? An Empirical Study of GitHub Pull Requests](../../sources/papers/2610.34613.md), grade B
 - [Security-First Evaluation of Text-to-Terraform: Benchmarking LLMs and SLMs for Secure IaC Generation](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md), grade A
 - [Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System](../../sources/papers/2612.20439.md), grade C
+- [CloudFS: An Agent-Native Interface for Cloud Infrastructure Management](../../sources/papers/2612.23711.md), grade B

@@ -52,7 +52,7 @@ No default is named on a company page. Google ADK is the choice for teams on Jav
 
 - [google/adk-python](../sources/repos/google--adk-python.md), grade C
 - [Gemini platform overview](../sources/articles/docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md), grade C
-- [Towards an AI co-scientist](../sources/papers/2502.18864.md), grade C
+- [Towards an AI co-scientist](../sources/papers/2502.18864.md), grade A
 - [Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale](../sources/papers/2610.07289.md), grade C
 - [Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation](../sources/papers/2608.17177.md), grade C
 - [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](../sources/papers/2612.28759.md), grade B

@@ -7,6 +7,7 @@
 | arxiv:2608.17018 | ORCA: Observability-Grounded Program Repair for Microservice Incidents | 2026-08-17 | https://arxiv.org/abs/2608.17018 | operations-and-cost, agentic-software-development | medium | catalogued |
 | arxiv:2608.17177 | Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation | 2026-08-17 | https://arxiv.org/abs/2608.17177 | agentic-software-development, evaluation, practice | high | noted |
 | arxiv:2608.18171 | Looped Language Models Improve Compositional Tool Calling | 2026-08-17 | https://arxiv.org/abs/2608.18171 | tools-and-protocols | medium | catalogued |
+| arxiv:2608.17433 | Task-Aware Harness Provisioning for LLM Agents in Mission-Critical Infrastructure Operations | 2026-08-18 | https://arxiv.org/abs/2608.17433 | industry-energy, operations-and-cost | high | noted |
 | arxiv:2608.18312 | Artifact-centered Claim-aware Observability for Autonomous Scientific Agents | 2026-08-18 | https://arxiv.org/abs/2608.18312 | operations-and-cost | medium | catalogued |
 | arxiv:2608.19511 | Symposium: Trust via Auditable Records for Communities of AI Scientist Agents | 2026-08-20 | https://arxiv.org/abs/2608.19511 | safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2608.19838 | Specification-delta-driven data governance: an empirical study of the «spec-delta» as the unit of change in lakehouse data platforms | 2026-08-20 | https://arxiv.org/abs/2608.19838 |  |  | skipped |

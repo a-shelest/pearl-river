@@ -15,7 +15,7 @@
 | arxiv:2612.21429 | LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction | 2026-12-14 | https://arxiv.org/abs/2612.21429 | memory, evaluation | medium | catalogued |
 | arxiv:2612.21432 | Subtext: Condensing and Serving Knowledge for Data Agents at Tencent WeData | 2026-12-14 | https://arxiv.org/abs/2612.21432 | operations-and-cost | medium | catalogued |
 | arxiv:2612.21440 | WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them | 2026-12-14 | https://arxiv.org/abs/2612.21440 | reasoning-and-planning | medium | catalogued |
-| arxiv:2612.21445 | Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp | 2026-12-14 | https://arxiv.org/abs/2612.21445 | operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2612.21445 | Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp | 2026-12-14 | https://arxiv.org/abs/2612.21445 | operations-and-cost, practice, human-oversight, tools-and-protocols | high | noted |
 | arxiv:2612.21446 | Agentic-DocVQA: From Tool Use to Reliable and Evidence-Grounded DocVQA | 2026-12-14 | https://arxiv.org/abs/2612.21446 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2612.21454 | Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue | 2026-12-14 | https://arxiv.org/abs/2612.21454 |  | low | skipped |
 | arxiv:2612.21466 | MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery | 2026-12-14 | https://arxiv.org/abs/2612.21466 |  |  | skipped |
@@ -128,7 +128,7 @@
 | arxiv:2612.23655 | Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision | 2026-12-15 | https://arxiv.org/abs/2612.23655 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.23685 | When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces | 2026-12-15 | https://arxiv.org/abs/2612.23685 | operations-and-cost, safety-and-security | high | noted |
 | arxiv:2612.23709 | FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory | 2026-12-15 | https://arxiv.org/abs/2612.23709 | multi-agent-systems, reasoning-and-planning, foundations | medium | catalogued |
-| arxiv:2612.23711 | CloudFS: An Agent-Native Interface for Cloud Infrastructure Management | 2026-12-15 | https://arxiv.org/abs/2612.23711 | operations-and-cost | medium | catalogued |
+| arxiv:2612.23711 | CloudFS: An Agent-Native Interface for Cloud Infrastructure Management | 2026-12-15 | https://arxiv.org/abs/2612.23711 | practice, tools-and-protocols | high | noted |
 | arxiv:2612.23724 | VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents | 2026-12-15 | https://arxiv.org/abs/2612.23724 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.23740 | Controlling False Discoveries via Auditing Scientific Agents | 2026-12-15 | https://arxiv.org/abs/2612.23740 | industry-scientific-research, human-oversight | low | catalogued |
 | arxiv:2612.23753 | CRMVoiceBench: Evaluating Dynamic Voice Agents for Stateful CRM Workflows | 2026-12-15 | https://arxiv.org/abs/2612.23753 | workflows-and-orchestration, evaluation | medium | catalogued |

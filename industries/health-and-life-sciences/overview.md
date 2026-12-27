@@ -80,7 +80,7 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [A prospective clinical feasibility study of a conversational diagnostic AI in an ambulatory primary care clinic](../../sources/papers/2603.08448.md), grade C
 - [A prospective randomized study of patient-centered AI for clinical visit preparation](../../sources/papers/2610.41437.md), grade C
 - [Robin: A multi-agent system for automating scientific discovery](../../sources/papers/2505.13400.md), grade C
-- [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade C
+- [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade A
 - [From Days to Minutes: An Autonomous AI Agent Achieves Reliable Clinical Triage in Remote Patient Monitoring](../../sources/papers/2603.09052.md), grade C
 - [Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why](../../sources/papers/2606.19602.md), grade B
 - [RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding](../../sources/papers/2612.21618.md), grade B

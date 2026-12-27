@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2610.07289 | Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale | 2026-10-05 | https://arxiv.org/abs/2610.07289 | agentic-software-development, operations-and-cost, industry-software | high | noted |
+| web:doi.org/10.1016/j.nexus.2026.100870 | Trustworthy large language models (LLMs) for power-system operations: From Grid Copilots to verifiable decision support | 2026-10-05 | https://doi.org/10.1016/j.nexus.2026.100870 | industry-energy | high | noted |
 | arxiv:2610.07534 | The EPIC Framework for Spec-Driven Development | 2026-10-06 | https://arxiv.org/abs/2610.07534 | agentic-software-development, practice | high | noted |
 | arxiv:2610.07557 | CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers? | 2026-10-06 | https://arxiv.org/abs/2610.07557 | foundations | low | catalogued |
 | arxiv:2610.08082 | POLAR: Ontology-Guided Risk Prevention for Tool-Calling LLM Agents | 2026-10-06 | https://arxiv.org/abs/2610.08082 | knowledge-graphs, tools-and-protocols | medium | catalogued |

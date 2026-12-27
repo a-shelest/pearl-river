@@ -5,7 +5,7 @@ applies_to: "New services on AWS, Azure, Google Cloud or Alibaba Cloud. Based on
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 5
 disagreement: "None found"
 ---
 # Monitoring
@@ -23,6 +23,8 @@ Confidence is low, because the comparison rests on the suppliers' own guides, an
 - CloudWatch is the main service on AWS, with X-Ray and Application Signals to follow requests. AWS also runs Prometheus and Grafana for you. ([AWS monitoring](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-monitoring-on-aws-how-to-choose-monit-10c76d.md))
 - Both clouds accept OpenTelemetry. AWS has its own build of it. ([AWS monitoring](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-monitoring-on-aws-how-to-choose-monit-10c76d.md), [Azure Monitor](../../sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md))
 - Azure Monitor has views for agents, with tokens, delay, errors and quality. ([Azure Monitor](../../sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md))
+- An agent at WhatsApp looks into each alarm as it fires. It named the exact cause for 41%, was roughly right for 65% and misled for 4%. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
+- Records can count tokens almost three times, when several layers report the same call. Compare them with the bill. ([auditing test platforms](../../sources/papers/2612.29465.md))
 - In a supplier's survey, only 12% were very confident that they would quickly notice an agent getting worse. ([LangChain survey](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
 
 ## Approaches compared
@@ -66,3 +68,5 @@ Nothing yet.
 - [Choosing an AWS monitoring and observability service](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-monitoring-on-aws-how-to-choose-monit-10c76d.md), grade C
 - [Azure Monitor overview](../../sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md), grade C
 - [2027 State of Agent Engineering](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md), grade C
+- [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../sources/papers/2612.21445.md), grade C
+- [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](../../sources/papers/2612.29465.md), grade C

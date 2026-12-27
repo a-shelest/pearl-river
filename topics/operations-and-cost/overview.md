@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 23
+independent_sources: 27
 disagreement: "None found"
 ---
 # Operations and cost
@@ -35,6 +35,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Clearing old results after every step cost 2.35 times the best possible in one recorded session. One rare, large sweep came within 1%. ([clearing context](../../sources/papers/2612.28038.md))
 - Counting tokens misleads. Without the discount for stored text the comparison had the wrong sign for three of six models, and one setting made the same work 3.4 times cheaper. ([six cost mistakes](../../sources/papers/2612.15434.md))
 - Loading about 100 tool descriptions adds some 20,000 tokens to every call. Let the agent search for tools when there are many. ([rebuilding an agent safely](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md))
+- Check a cost limit before each call. A check afterwards let six requests at once spend 21 times the limit. ([auditing test platforms](../../sources/papers/2612.29465.md))
 - Trimming old steps one by one left 30% of the text to compute again, against 4.8% without trimming. ([lost cache](../../sources/papers/2612.11419.md))
 - Failed steps left in the history lower success later on. ([cost of failure](../../sources/papers/2611.35727.md))
 - After a crash, a stored conversation with all tool results lets the agent go on as if nothing had happened. ([after a crash](../../sources/papers/2612.00477.md))
@@ -45,6 +46,9 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - A framework's own record of a run can be wrong or incomplete, so keep your own log of tool calls. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
 - An agent that searches for the cause of a failure does better with a map of which service depends on which. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
 - With all measures, logs and code, the best agent named the right cause in 25.3% of realistic incidents. Let a person confirm it. ([finding causes on call](../../sources/papers/2607.28545.md))
+- Start the agent with the alarm. At WhatsApp an analysis that people had to ask for was rarely used, and one that starts by itself is read on a third of opened alarms. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
+- Tie each kind of alarm to the few sources that explain it. Giving the model every signal made it worse. ([Kuaishou's operations agent](../../sources/papers/2604.26805.md))
+- Check a surprising result with a second, different tool. That raised found faults from 27 to 50% when tools gave wrong answers. ([tools that lie](../../sources/papers/2603.02345.md))
 - The agent's own record misses attacks that the operating system's record shows. The tools are in [tools to monitor agents](../../projects/agent-monitoring.md). ([attacks missing from the agent's log](../../sources/papers/2612.02513.md))
 - Reliability is the problem that teams with agents in real use name first. ([agents in production](../../sources/papers/2512.04123.md))
 
@@ -109,3 +113,7 @@ Choose something else when:
 - [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](../../sources/papers/2612.02513.md), grade B
 - [What Does a Harness Buy? Tokens, Mostly](../../sources/papers/2610.04433.md), grade A
 - [How we rebuilt LangSmith Chat into a persistent agent](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md), grade C
+- [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../sources/papers/2612.21445.md), grade C
+- [Bian Que: An Agentic Framework with Flexible Skill Arrangement for Online System Operations](../../sources/papers/2604.26805.md), grade C
+- [RIVA: Leveraging LLM Agents for Reliable Configuration Drift Detection](../../sources/papers/2603.02345.md), grade B
+- [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](../../sources/papers/2612.29465.md), grade C

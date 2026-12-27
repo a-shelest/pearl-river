@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 37
+independent_sources: 38
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -41,6 +41,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - In a hospital, tools made for each question were nearly perfect on simple tasks. Dates and times were harder. ([hospital records through MCP](../../sources/papers/2509.15957.md))
 - Most public database servers for MCP ask for too many rights: 81.5% of 254. ([rights of database servers](../../sources/papers/2611.35948.md))
 - Typed commands are lighter for one person on one machine, and MCP suits many users with separate rights. This is an opinion and not a measurement. ([commands or MCP](../../sources/papers/2610.30157.md))
+- WhatsApp started with MCP servers for its operations agent and moved to the command-line tools that its engineers already use. One set of tools and safeguards then serves both. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
 - The version of 28 July 2026 removed sessions, so any copy of a server can answer any request. ([MCP changes](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md))
 - Only 37% of applications that use MCP ask a person before a tool runs. ([MCP applications](../../sources/papers/2607.25635.md))
 - An approval often sticks to a tool's name. More than a quarter of recorded changes to tools let them accept something new under an old approval. ([stale approvals](../../sources/papers/2612.25397.md))
@@ -148,3 +149,4 @@ Choose something else when:
 - [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade B
 - [Executable Code Actions Elicit Better LLM Agents](../../sources/papers/2402.01030.md), grade A
 - [Gorilla: Large Language Model Connected with Massive APIs](../../sources/papers/2305.15334.md), grade B
+- [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../sources/papers/2612.21445.md), grade C

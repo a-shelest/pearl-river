@@ -1,12 +1,12 @@
 ---
-status: Partial
-confidence: low
+status: Answered
+confidence: medium
 applies_to: "Agents that propose experiments, run laboratory instruments or analyse data"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
-disagreement: "none found"
+independent_sources: 16
+disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
 
@@ -14,7 +14,9 @@ Where agents have a measured result in scientific research.
 
 ## Short answer
 
-Let the agent propose and let the experiment decide. Agents have found useful ideas in biology and have run real instruments, but a peer-reviewed test found that leading models struggled with basic laboratory tasks and sometimes did things nobody asked for. Limit what they can do with fixed rules in code.
+Let the agent propose and let something outside it decide: an experiment, a proof checker or a second data set. Agents have found useful ideas in biology, solved hard contest problems in mathematics and run real instruments. They do not add controls by themselves, some call old ideas new, and leading models of 2025 struggled with basic laboratory tasks. Do not trust a finished paper by an agent until someone has repeated it.
+
+Confidence is medium for this way of working, which peer-reviewed studies support from both sides. It is low for how much time agents save.
 
 ## What is known
 
@@ -26,19 +28,35 @@ Let the agent propose and let the experiment decide. Agents have found useful id
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
 - An early system wrote whole papers for under 15 dollars each. Only its makers' own program judged them. ([the AI Scientist](../../sources/papers/2408.06292.md))
+- An outside test of that system found that 5 of 12 experiments failed, that known ideas were called new, and that some numbers were invented. ([outside test of the AI Scientist](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md))
+- Of 24 systems that do research by themselves, none showed an outside check of its results. ([checking AI scientists](../../sources/papers/2608.05179.md))
+- On real data four coding agents did the analysis well but mostly left out controls and tests of robustness. ([agents that look for findings](../../sources/papers/2609.05079.md))
+- In mathematics a plain agent with a proof checker solved all 12 problems of a hard contest for 1.28 dollars each. ([proofs with a plain agent](../../sources/papers/2610.17331.md))
+- Passing the proof checker is not enough. People had to correct what some statements meant in proofs made from 20 papers. ([papers to checked proofs](../../sources/papers/2611.26272.md))
+- Models are poor stand-ins for people in studies. In one well-known game nearly all setups failed to answer as people do. ([models in place of people](../../sources/papers/doi.org-10.1073-pnas.2501660122-c3f448.md))
+- An agent wrote working plans for simulated automatic laboratories at the first try in 97% of cases. ([setting up laboratory runs](../../sources/papers/2605.16552.md))
 
 ## Approaches compared
 
-Nothing yet.
+| What decides | Field | Result so far |
+|---|---|---|
+| A laboratory test | Biology, materials | Some ideas confirmed in cells, and instruments run safely behind fixed rules |
+| A proof checker | Mathematics | Strong results, if a person reads what is being proved |
+| Real data with a fixed question | Data analysis | Sound work, weak on controls |
+| The agent's own judgement | Whole papers | Failed an outside test |
+
+The table sums up the lines above.
 
 ## Best choice for each type of job
 
 | Job | Default | Choose something else when |
 |---|---|---|
 | Finding ideas to test | An agent that searches the literature and ranks ideas, with a scientist who picks | The laboratory test is expensive: have experts rank the ideas first |
+| Proving a statement in mathematics | A plain coding agent with a proof checker, and a person who reads the statement | The statement is hard to write down for the checker: work on paper first |
+| Analysing data | An agent that must add controls and try to disprove its own claim | The result decides something important: a second person repeats it |
 | Running instruments | An agent with a list of allowed commands and a fixed rule for stopping | The instrument has a programming interface and the steps are known: write a normal program |
 
-Confidence is low. Each row rests on one or two systems described by their makers.
+Confidence is low for each single row, which rests on one to three studies.
 
 ## Practical examples
 
@@ -48,7 +66,7 @@ Confidence is low. Each row rests on one or two systems described by their maker
 
 - Do agents find better ideas than scientists do in the same time?
 - How often are the ideas really new?
-- Not covered yet: mathematics, physics, chemistry and social science.
+- Covered only thinly: physics, chemistry and social science.
 
 ## Where to look next
 
@@ -59,7 +77,7 @@ Confidence is low. Each row rests on one or two systems described by their maker
 ## Sources
 
 - [Robin: A multi-agent system for automating scientific discovery](../../sources/papers/2505.13400.md), grade C
-- [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade C
+- [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade A
 - [Evaluating large language model agents for automation of atomic force microscopy](../../sources/papers/doi.org-10.1038-s41467-025-64105-7-16e5b2.md), grade A
 - [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](../../sources/papers/2612.11787.md), grade B
 - [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](../../sources/papers/2612.40791.md), grade B
@@ -67,3 +85,10 @@ Confidence is low. Each row rests on one or two systems described by their maker
 - [AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload](../../sources/papers/2612.22614.md), grade B
 - [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](../../sources/papers/2612.38051.md), grade B
 - [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](../../sources/papers/2408.06292.md), grade C
+- [Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md), grade A
+- [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](../../sources/papers/2608.05179.md), grade B
+- [TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents](../../sources/papers/2609.05079.md), grade B
+- [Do Theorem Provers Need Theorem-Proving Agents? mini-Lean-agent: A Coding-Agent Baseline for Lean](../../sources/papers/2610.17331.md), grade B
+- [Paper2Lean: Agentic Autoformalization of Mathematical Research Papers at Scale](../../sources/papers/2611.26272.md), grade B
+- [Take caution in using LLMs as human surrogates](../../sources/papers/doi.org-10.1073-pnas.2501660122-c3f448.md), grade A
+- [From Prompts to Protocols: An AI Agent for Laboratory Automation](../../sources/papers/2605.16552.md), grade B

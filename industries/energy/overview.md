@@ -5,7 +5,7 @@ applies_to: "Power grids and homes, up to the end of 2026. Mostly tests on digit
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 6
 disagreement: "None found"
 ---
 # Energy
@@ -20,6 +20,8 @@ Let an agent read, check and prepare, and let approved tools and people act. One
 
 - At the operator of California's grid, agents check more than 500 requests each night in under eight minutes, and operators decide. This is the supplier's claim, without a measure of quality. ([outage review in California](../../sources/articles/oati.com-p-2793-ad08c5.md))
 - On a digital copy of the Greek grid, rules outside the model held in all 1,416 runs. Without them the same model carried out all 45 actions that needed approval. ([rules for a control room](../../sources/papers/2609.22476.md))
+- A review of 199 works finds that agents can run the usual calculations, and that no complete test in real operation exists. ([review of helpers for power grids](../../sources/papers/doi.org-10.1016-j.nexus.2026.100870-3a96e8.md))
+- Less information helped an agent for liquid cooling, 71.5 against 65.2% right, but not one for power grids. ([giving agents less to see](../../sources/papers/2608.17433.md))
 - Many home agents that follow the same price can create a new peak. Choosing by chance among similar hours lowered the peak by 13 to 31% in a simulation. ([homes that all charge at once](../../sources/papers/2612.37185.md))
 - For questions about transformers, planning first raised quality and took longer. MCP added waiting time without better results. ([test for transformer care](../../sources/papers/2612.00963.md))
 
@@ -59,3 +61,5 @@ This rests on one test and one supplier's report, so confidence is low.
 - [A Governance-Aware Large Language Model Orchestrated Agentic Digital Twin for Transmission System Operator Control Room Decision Support](../../sources/papers/2609.22476.md), grade B
 - [Guardrails against herding and oscillation of large language model home energy agents in IoT demand response](../../sources/papers/2612.37185.md), grade B
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](../../sources/papers/2612.00963.md), grade B
+- [Trustworthy large language models (LLMs) for power-system operations: From Grid Copilots to verifiable decision support](../../sources/papers/doi.org-10.1016-j.nexus.2026.100870-3a96e8.md), grade A
+- [Task-Aware Harness Provisioning for LLM Agents in Mission-Critical Infrastructure Operations](../../sources/papers/2608.17433.md), grade B

@@ -24,6 +24,7 @@
 | arxiv:2610.38521 | Security Impact of Coding Agent's Memory Files | 2026-10-28 | https://arxiv.org/abs/2610.38521 | safety-and-security, memory, agentic-software-development | high | noted |
 | arxiv:2610.39733 | Bank-World: A Benchmark for Evaluating Agents on Banking Workflows | 2026-10-29 | https://arxiv.org/abs/2610.39733 | industry-finance, evaluation | high | noted |
 | arxiv:2610.40256 | When Requirements Interact: Scaling Long-Horizon Coding via Interdependent Specifications | 2026-10-29 | https://arxiv.org/abs/2610.40256 | reasoning-and-planning, agentic-software-development | medium | catalogued |
+| arxiv:2612.29465 | VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control | 2026-10-29 | https://arxiv.org/abs/2612.29465 | evaluation, operations-and-cost | high | noted |
 | web:services.google.com/fh/files/misc/learnlm_oct26.pdf | Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms | 2026-10-29 | https://services.google.com/fh/files/misc/learnlm_oct26.pdf | industry-education | high | noted |
 | arxiv:2610.41307 | Erase the Injected Region: Multimodal Prompt-Injection Defense with On-Policy Self-Distillation | 2026-10-30 | https://arxiv.org/abs/2610.41307 | safety-and-security, models-for-agents | medium | catalogued |
 | arxiv:2610.41437 | A prospective randomized study of patient-centered AI for clinical visit preparation | 2026-10-30 | https://arxiv.org/abs/2610.41437 | human-oversight | high | noted |
