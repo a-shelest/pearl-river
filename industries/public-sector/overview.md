@@ -5,7 +5,7 @@ applies_to: "Government offices, mostly British, with assistants from 2024 and 2
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 5
 disagreement: "None found"
 ---
 # Public sector
@@ -14,12 +14,13 @@ What governments have measured when they tried AI at work.
 
 ## Short answer
 
-Expect small savings of time from assistants in office work, and measure them properly, because the numbers so far are the users' own estimates. We found no measured result of an agent that acts in a public service. Test on your own process, since no published test fits public services.
+Expect small savings of time from assistants in office work, and measure them properly, because the numbers so far are the users' own estimates. We found no measured result of an agent that acts in a public service. Check how often a helper is right before staff use it, because they follow wrong advice. Test on your own process, since no published test fits public services.
 
 ## What is known
 
 - In a trial with 3,549 people at a British ministry, users estimated that they saved 19 minutes a day. ([British ministry with Copilot](../../sources/articles/gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md))
 - British government programmers estimated 56 minutes a day, but only 15.8% of suggested lines were accepted. ([British programmers' trial](../../sources/articles/gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md))
+- In an experiment caseworkers gained 27 points with a chatbot that is nearly always right. Wrong advice cut their right answers by two thirds on questions that are easy without it. ([caseworkers with a chatbot](../../sources/papers/2603.11213.md))
 - Of the tests in more than 1,300 papers, none met all the needs of public services. ([tests and the public sector](../../sources/papers/doi.org-10.1609-iaseai.v2i1.43059-90bae5.md))
 - Agents can find mistakes in public rules. In seven building codes, engineers judged 82% of 292 reported contradictions as real. ([mistakes in building codes](../../sources/papers/2612.40338.md))
 
@@ -59,3 +60,4 @@ Expect small savings of time from assistants in office work, and measure them pr
 - [UK Government Digital Service: AI coding assistant trial](../../sources/articles/gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md), grade B
 - [Agent Benchmarks Fail Public Sector Requirements](../../sources/papers/doi.org-10.1609-iaseai.v2i1.43059-90bae5.md), grade A
 - [A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes](../../sources/papers/2612.40338.md), grade B
+- [LLMs in social services: How does chatbot accuracy affect human accuracy?](../../sources/papers/2603.11213.md), grade B

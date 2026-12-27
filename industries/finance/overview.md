@@ -1,11 +1,11 @@
 ---
 status: Partial
 confidence: low
-applies_to: "Research questions about companies, answered from filings and the web"
+applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 11
 disagreement: "none found"
 ---
 # Finance
@@ -14,11 +14,14 @@ Where agents have a measured result in finance.
 
 ## Short answer
 
-Do not leave numbers to an agent alone. In a test with 537 questions by finance experts, the best agent of early 2025 was right in fewer than half. In simulated banks agents decided correctly and still charged fees twice or paid before approval. So put payments, sums and the need for approval in code, and let the agent collect, explain and propose. We have not read an independent measurement of real use at a bank or fund.
+Do not leave numbers to an agent alone. In a test with 537 questions by finance experts, the best agent of early 2025 was right in fewer than half. In simulated banks agents decided correctly and still charged fees twice or paid before approval. So put payments, sums and the need for approval in code, and let the agent collect, explain and propose. Talking to customers works better: one large bank measured agents that please customers nearly as much as expert people do in simple matters. It reported on itself, and nobody independent has.
 
 ## What is known
 
 - The best agent of early 2025 got 46.8% of realistic analyst questions right, at 3.79 dollars each. ([Finance Agent Benchmark](../../sources/papers/2508.00828.md))
+- A bank with over 100 million users tested five support agents on customers divided by chance. Satisfaction rose by 4.5 to 40 points against its older agents, and stayed 1.1 to 23.6 points below expert people, lowest with debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
+- Marks from simulated customers moved together with marks from real ones at the same bank, over four versions. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
+- Messages timed by an agent in a tax app led to 21% fewer people unsubscribing. People filed earlier, and not more often. ([messages timed by an agent](../../sources/papers/2512.17462.md))
 - Teams of agents helped most in financial analysis that splits into separate parts: up to 80.8% better than one agent. This was a test and not real work. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - In 558 made-up banking cases the best model knew in only 46.6% of groups when a person must approve. ([approval in banking](../../sources/papers/2612.04538.md))
 - Correct decisions often became wrong payments: fees charged twice, totals split wrongly, or money sent before approval. ([bank work to the end](../../sources/papers/2610.39733.md))
@@ -68,3 +71,6 @@ Nothing yet.
 - [Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports](../../sources/papers/2612.33978.md), grade B
 - [Absence Is Not Permission: Completeness Failures in Financial AI Agents](../../sources/papers/2612.33455.md), grade B
 - [Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents](../../sources/papers/2612.30153.md), grade B
+- [Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework](../../sources/papers/2606.08867.md), grade B
+- [Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale](../../sources/papers/2609.30137.md), grade C
+- [Behavioural Effects of Agentic Messaging: A Case Study on a Financial Service Application](../../sources/papers/2512.17462.md), grade C

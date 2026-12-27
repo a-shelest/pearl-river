@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2604.06209 | TelcoAgent-Bench: A Multilingual Benchmark for Telecom AI Agents | 2026-03-16 | https://arxiv.org/abs/2604.06209 | evaluation, industry-telecoms | high | noted |
 | arxiv:2604.16348 | Beyond the Townhall: Spatial Anchoring and LLM Agents for Scalable Participatory Urban Planning | 2026-03-16 | https://arxiv.org/abs/2604.16348 | reasoning-and-planning | medium | catalogued |
 | arxiv:2603.16104 | Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective | 2026-03-17 | https://arxiv.org/abs/2603.16104 | workflows-and-orchestration, operations-and-cost, foundations | medium | catalogued |
 | arxiv:2603.17104 | When the Specification Emerges: Benchmarking Faithfulness Loss in Long-Horizon Coding Agents | 2026-03-17 | https://arxiv.org/abs/2603.17104 | agentic-software-development, practice | high | noted |

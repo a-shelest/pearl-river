@@ -5,7 +5,7 @@ applies_to: "Mobile and fixed networks, up to the end of 2026. The results in re
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 5
 disagreement: "None found"
 ---
 # Telecoms
@@ -14,13 +14,15 @@ Which operators use agents on a live network, and with what result.
 
 ## Short answer
 
-Start with agents that find the cause of a fault and suggest a repair. Large operators already use this and report much shorter times, but nobody independent has checked the numbers. Let agents act alone only with a short list of known, limited actions that can be undone, and let the network confirm the result.
+Start with agents that find the cause of a fault and suggest a repair. Large operators already use this and report much shorter times, but nobody independent has checked the numbers, and in public tests agents are weak at finding causes. Ask for the evidence. Let agents act alone only with a short list of known, limited actions that can be undone, and let the network confirm the result.
 
 ## What is known
 
 - Deutsche Telekom's agents have prepared its German mobile network for large events since November 2025. They started more than 100 repairs by themselves in the first month. ([Deutsche Telekom's agents](../../sources/articles/telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md))
 - NTT DOCOMO has used agents since February 2026 to find faults among alarms from more than a million devices. It reports less than half the time to respond to complex faults. People act on the advice. ([DOCOMO's agents](../../sources/articles/docomo.ne.jp-english-info-media_center-pr-2026-0225_01.html-6ca152.md))
 - On a test network, saving a point to return to and undoing bad changes made unsafe runs fewer. Still, 25 to 29% of the agents' reports of success were wrong. ([undo in mobile networks](../../sources/papers/2612.11301.md))
+- In a public test agents did badly on the cause of faults, and often gave a right answer without the evidence. More computing did not help. ([fault finding in phone networks](../../sources/papers/2608.12002.md))
+- Agents understood network problems and still did not keep the ordered steps of a repair. ([steps in phone network repairs](../../sources/papers/2604.06209.md))
 
 ## Approaches compared
 
@@ -58,3 +60,5 @@ Both numbers come from the companies and measure different things, so they can't
 - [Deutsche Telekom: MINDR and the RAN Guardian Agent](../../sources/articles/telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md), grade C
 - [NTT DOCOMO: agentic AI system for network maintenance](../../sources/articles/docomo.ne.jp-english-info-media_center-pr-2026-0225_01.html-6ca152.md), grade C
 - [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](../../sources/papers/2612.11301.md), grade B
+- [CTBench: Evaluating Troubleshooting Capabilities of AI Agents in Realistic Telecom Network Operations](../../sources/papers/2608.12002.md), grade B
+- [TelcoAgent-Bench: A Multilingual Benchmark for Telecom AI Agents](../../sources/papers/2604.06209.md), grade B

@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| web:doi.org/10.1038/s41591-025-04176-7 | An LLM chatbot to facilitate primary-to-specialist care transitions: a randomized controlled trial | 2026-01-19 | https://doi.org/10.1038/s41591-025-04176-7 | human-oversight, industry-health-and-life-sciences | high | noted |
 | arxiv:2601.13597 | AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development | 2026-01-20 | https://arxiv.org/abs/2601.13597 | agentic-software-development, evaluation | high | noted |
 | arxiv:2601.13612 | PINA: Prompt Injection Attack against Navigation Agents | 2026-01-20 | https://arxiv.org/abs/2601.13612 | safety-and-security | low | catalogued |
 | arxiv:2601.13713 | SWE-Tester: Training Open-Source LLMs for Issue Reproduction in Real-World Repositories | 2026-01-20 | https://arxiv.org/abs/2601.13713 | agentic-software-development, models-for-agents | medium | catalogued |

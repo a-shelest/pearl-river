@@ -70,15 +70,15 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Meta](companies/meta.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Microsoft and GitHub](companies/microsoft-and-github.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [OpenAI](companies/openai.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
-| [Customer service](industries/customer-service/overview.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
+| [Customer service](industries/customer-service/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Partial | high | 6 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
-| [Finance](industries/finance/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
-| [Health and life sciences](industries/health-and-life-sciences/overview.md) | Partial | medium | 16 | 2026-12-28 | 2027-03-28 |
+| [Finance](industries/finance/overview.md) | Partial | low | 11 | 2026-12-28 | 2027-03-28 |
+| [Health and life sciences](industries/health-and-life-sciences/overview.md) | Partial | medium | 19 | 2026-12-28 | 2027-03-28 |
 | [Legal](industries/legal/overview.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
-| [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
-| [Public sector](industries/public-sector/overview.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
+| [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
+| [Public sector](industries/public-sector/overview.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Retail](industries/retail/overview.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Scientific research](industries/scientific-research/overview.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [Software and IT](industries/software/overview.md) | Partial | medium | 11 | 2026-12-28 | 2027-03-28 |
-| [Telecoms](industries/telecoms/overview.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
+| [Telecoms](industries/telecoms/overview.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |

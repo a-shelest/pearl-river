@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 16
+independent_sources: 19
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -14,12 +14,15 @@ Where agents have a measured result in health and life sciences.
 
 ## Short answer
 
-Use agents to prepare work that a clinician or scientist then decides on: taking a history before a visit, warning about possible mistakes, or proposing laboratory experiments. These uses have been measured. Better work quality has been shown several times. Healthier patients have not: the only large randomised trial read here found no clear effect. No source read so far supports an agent that treats patients alone.
+Use agents to prepare work that a clinician or scientist then decides on: taking a history before a visit, warning about possible mistakes, or proposing laboratory experiments. These uses have been measured. Shorter visits and better work have been shown several times, also in randomised trials. Healthier patients have not: the one large trial that measured it found no clear effect. No source read so far supports an agent that treats patients alone.
 
 ## What is known
 
 - **Warning clinicians in Kenya.** In a randomised trial with 9,691 patients, treatment failed for 2.2% with the tool and 2.0% without it. It was safe, and any benefit is probably small. Universities and the clinics ran it. ([trial in Nature Medicine](../../sources/papers/doi.org-10.1038-s41591-026-04503-6-5ae0c4.md))
 - **The same tool, measured by its makers.** OpenAI and the clinic group had reported 16% fewer diagnostic errors and 13% fewer treatment errors in 39,849 visits. ([Penda and OpenAI](../../sources/papers/2507.16947.md))
+- **Taking the history before a specialist.** In a randomised trial with 2,069 patients, a chatbot shortened the talk with the physician by 28.7%, and both sides rated the visit better. It needed no staff beside it. ([chatbot before the specialist](../../sources/papers/doi.org-10.1038-s41591-025-04176-7-4c8f5b.md))
+- **Preparing the whole stay.** In a randomised use with 8,240 patients on a bone ward, patients for each bed rose from 11.90 to 13.06 in eight months. Physicians decided everything. The makers ran it. ([agent on a bone ward in Shanghai](../../sources/papers/2607.12527.md))
+- **Harm from advice.** Blindly following advice from 24 systems could do severe harm in up to 24.6% of written cases, mostly through something left out. Physicians with AI did better than without, but dropped good advice. ([harm from medical advice](../../sources/papers/2512.01241.md))
 - **Taking a history before a visit.** Google's AMIE talked with 100 patients in Boston. No conversation had to be stopped. The right diagnosis was in its list in 90% of cases, but clinicians made more practical plans. There was no comparison group. ([AMIE](../../sources/papers/2603.08448.md))
 - **Preparing for a visit.** In a randomised study of 802 adults by Google, 73.8% felt prepared with a guided agent and 57.0% with a plain chatbot on the same model. ([visit preparation](../../sources/papers/2610.41437.md))
 - **Finding new uses for drugs.** Two systems proposed existing drugs that then worked on cells in the laboratory: Robin for an eye disease, and Google's Co-Scientist for a blood cancer. Neither has been tested on patients for this. The makers wrote both papers. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
@@ -38,6 +41,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 |---|---|---|---|
 | Warnings during a visit | Independent and clinic researchers | No clear effect on patients | Randomised, peer reviewed |
 | Warnings during a visit | The makers | 13 to 16% fewer errors | Not randomised by patient |
+| History taking before a visit | Two Chinese health centres | Talk with the physician 28.7% shorter | Randomised, peer reviewed |
 | History taking before a visit | Google and a hospital | Safe in 100 patients | No comparison group |
 | Visit preparation | Google | More people feel prepared | Randomised, but measures feelings |
 | New uses for drugs | The makers | Effects in cells | Early laboratory work |
@@ -48,6 +52,7 @@ The evidence for each row is under What is known.
 
 | Job | Default | Choose something else when |
 |---|---|---|
+| Taking the history before a visit | A chatbot that asks the patient and writes a report for the physician | The patient may be an emergency: a person asks first |
 | Clinical work with patients | An agent that prepares or warns, with a clinician who decides | Nothing in the evidence so far supports leaving out the clinician |
 | Finding facts in long patient records | An agent that shows the source beside each value, checked by an expert | Every single value must be found: we have no measure of what it misses |
 | Early drug research | An agent that proposes, and a laboratory that tests every round | No laboratory is available: treat the output as a reading list |
@@ -86,3 +91,6 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [Agentic AI in medicine: architectures, applications, evaluation, and challenges for clinical translation](../../sources/papers/2607.25489.md), grade B
 - [The Clinical Trial Pipeline Reveals the Next Wave of Artificial Intelligence in Healthcare: A Multidimensional Analysis of 8,532 Registered Studies](../../sources/papers/2607.22607.md), grade B
 - [Trust, but Countersign: Building the Laboratory Around Pathology Agents](../../sources/papers/2612.37636.md), grade B
+- [An LLM chatbot to facilitate primary-to-specialist care transitions: a randomized controlled trial](../../sources/papers/doi.org-10.1038-s41591-025-04176-7-4c8f5b.md), grade A
+- [Evidence-Grounded AI for Musculoskeletal Care](../../sources/papers/2607.12527.md), grade C
+- [First, do NOHARM: a medical safety benchmark and randomized study of physician and AI teaming on clinical consultations](../../sources/papers/2512.01241.md), grade B

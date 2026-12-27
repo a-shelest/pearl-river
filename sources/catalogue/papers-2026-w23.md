@@ -18,3 +18,4 @@
 | arxiv:2606.07697 | TianJi-Environ: An Autonomous AI Scientist for Atmospheric Environmental Research | 2026-06-05 | https://arxiv.org/abs/2606.07697 | industry-scientific-research, retrieval-and-rag | medium | catalogued |
 | arxiv:2606.07999 | Efficient Skill Grounding via Code Refactoring with Small Language Models | 2026-06-06 | https://arxiv.org/abs/2606.07999 | tools-and-protocols, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2609.04208 | AI Writes Code, Humans Pay the Debt. An Empirical Study on the Sustainability and Evolution of Agent-Generated Code | 2026-06-06 | https://arxiv.org/abs/2609.04208 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2606.08867 | Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework | 2026-06-07 | https://arxiv.org/abs/2606.08867 | evaluation, operations-and-cost, industry-finance, industry-customer-service | high | noted |

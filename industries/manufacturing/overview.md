@@ -5,7 +5,7 @@ applies_to: "Agents that read monitoring data to support maintenance and quality
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 5
+independent_sources: 7
 disagreement: "none found"
 ---
 # Manufacturing
@@ -14,11 +14,13 @@ Where agents have a measured result in manufacturing.
 
 ## Short answer
 
-An agent can answer maintenance questions from an existing monitoring system, if you use a model with a reasoning mode and check how it used its tools. This was shown in a test on one production process, not in a running factory.
+An agent can answer maintenance questions from an existing monitoring system, if you use a model with a reasoning mode and check how it used its tools. Let ordinary code turn the sensor data into facts first. IBM reports use of such a helper on about 1,500 machines, but no independent result from a running factory was found.
 
 ## What is known
 
 - Models with a reasoning mode answered 99% of the questions about a welding line correctly, and two older ones without it 53%. ([manufacturing decision support](../../sources/papers/2611.41691.md))
+- Of 88 published systems with agents in industry, 9.1% showed signs of real use. 75% were prototypes or early trials. ([how far agents in industry are](../../sources/papers/2605.02592.md))
+- IBM's maintenance helper ran on about 1,500 machines at 14 sites. Turning raw sensor data into facts with ordinary code cut unsupported claims from 21.4 to 0.3%. It only advises. ([IBM's maintenance helper](../../sources/papers/aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md))
 - All failures came from how the agent used its tools, such as leaving out some of the data. ([manufacturing decision support](../../sources/papers/2611.41691.md))
 - Agents that name the exact machine, sensor and period for each question reached 93.6% right answers in a public test. One agent with such a map beat teams without it. ([names for machines and times](../../sources/papers/2612.18004.md))
 - On made-up faults in chip production, an agent plus a check with fixed statistics named the right machine in 95.6%. ([faults in chip making](../../sources/papers/2612.19555.md))
@@ -54,3 +56,5 @@ The evidence is too thin to name a default.
 - [Ontology-Driven Agents for Industrial Asset Operations](../../sources/papers/2612.18004.md), grade B
 - [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](../../sources/papers/2612.19555.md), grade B
 - [Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift](../../sources/papers/2612.23805.md), grade B
+- [Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges](../../sources/papers/2605.02592.md), grade B
+- [Evidence-Driven Reasoning for Industrial Maintenance Using Heterogeneous Data](../../sources/papers/aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md), grade C

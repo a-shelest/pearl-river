@@ -5,7 +5,7 @@ applies_to: "Chat support for consumers, where an agent handles simple cases and
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 8
 disagreement: "none found"
 ---
 # Customer service
@@ -14,13 +14,15 @@ Where agents have a measured result in customer service.
 
 ## Short answer
 
-Agents make support faster, and customers can like it less. In the best study read so far, chats handled with an agent were 16.8% shorter, repeat contacts hardly changed, and ratings fell. Give the agent only suitable cases, hand over to a person before the customer is upset, and watch ratings as well as speed.
+Agents make support faster, and customers can like it less. In the best study read so far, chats handled with an agent were 16.8% shorter, repeat contacts hardly changed, and ratings fell. Give the agent only suitable cases, hand over to a person before the customer is upset, and watch ratings as well as speed. Let simulated customers test each new version before real ones do.
 
 ## What is known
 
 - In a randomised experiment at Alibaba's Taobao, chats of a suitable kind became 16.8% shorter on average. Ratings fell by 0.41 points. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - People repaired technical failures of the agent well, but not conversations with customers who were already angry. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - Workers gave more attention to the other chats, which became better. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+- At a large bank, five agents pleased customers more than their older versions did, and still less than expert people: by 1.1 points for cards and 23.6 for debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
+- Testing on simulated customers first foretold how versions did with real ones. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
 - A tool that suggests answers let 5,172 support workers solve 15% more issues an hour. New workers gained most, and the best became slightly worse. ([help for support workers](../../sources/papers/2304.11771.md))
 - A second trial, at Alibaba, found the same pattern: faster answers and better ratings, most for the weakest staff, and worse results for the best. ([assistant for support staff](../../sources/papers/2603.29888.md))
 - Voice agents that interviewed 70,000 applicants for jobs led to 12% more offers and longer stays, while people made each decision. ([interviews by voice agents](../../sources/papers/2607.28222.md))
@@ -63,3 +65,5 @@ Agents make support faster, and customers can like it less. In the best study re
 - [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](../../sources/papers/2612.30753.md), grade B
 - [Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations](../../sources/papers/2603.29888.md), grade B
 - [Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews](../../sources/papers/2607.28222.md), grade B
+- [Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework](../../sources/papers/2606.08867.md), grade B
+- [Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale](../../sources/papers/2609.30137.md), grade C

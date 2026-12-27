@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2512.01241 | First, do NOHARM: a medical safety benchmark and randomized study of physician and AI teaming on clinical consultations | 2025-12-01 | https://arxiv.org/abs/2512.01241 | evaluation, safety-and-security, human-oversight, industry-health-and-life-sciences | high | noted |
 | arxiv:2512.01939 | An Empirical Study of Agent Developer Practices in AI Agent Frameworks | 2025-12-01 | https://arxiv.org/abs/2512.01939 | frameworks-and-platforms | high | noted |
 | arxiv:2512.02230 | Benchmarking LLM Agents for Wealth-Management Workflows | 2025-12-01 | https://arxiv.org/abs/2512.02230 | workflows-and-orchestration, evaluation | medium | catalogued |
 | arxiv:2512.03262 | Is Vibe Coding Safe? Benchmarking Vulnerability of Agent-Generated Code in Real-World Tasks | 2025-12-02 | https://arxiv.org/abs/2512.03262 | practice, safety-and-security | high | noted |

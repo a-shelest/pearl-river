@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2605.02363 | When Correct Isn't Usable: Improving Structured Output Reliability in Small Language Models | 2026-05-04 | https://arxiv.org/abs/2605.02363 | operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2605.02584 | Beyond State Machines: Executing Network Procedures with Agentic Tool-Calling Sequences | 2026-05-04 | https://arxiv.org/abs/2605.02584 | tools-and-protocols | medium | catalogued |
+| arxiv:2605.02592 | Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges | 2026-05-04 | https://arxiv.org/abs/2605.02592 | frameworks-and-platforms, industry-manufacturing | high | noted |
 | arxiv:2605.03099 | A Multi-Survey Machine-Readable Corpus of Milky Way Globular Cluster Parameters for Retrieval-Augmented Generation Applications | 2026-05-04 | https://arxiv.org/abs/2605.03099 | retrieval-and-rag, foundations | medium | catalogued |
 | arxiv:2605.03312 | MemFlow: Intent-Driven Memory Orchestration for Small Language Model Agents | 2026-05-05 | https://arxiv.org/abs/2605.03312 | memory, workflows-and-orchestration, models-for-agents | medium | catalogued |
 | arxiv:2605.03378 | ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection | 2026-05-05 | https://arxiv.org/abs/2605.03378 | safety-and-security | medium | catalogued |
