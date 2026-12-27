@@ -1,6 +1,6 @@
 ---
-run: "2026-12-28-0057-gap-research-1c12"
-until: "2026-12-27T15:28:03Z"
+run: "2026-12-28-0130-trends-d3f7"
+until: "2026-12-27T16:00:41Z"
 ---
 # Writer lock
 
