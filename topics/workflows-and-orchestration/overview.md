@@ -5,7 +5,7 @@ applies_to: "Choosing between fixed steps and a free agent. Links between severa
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 12
 disagreement: "None found. The studies differ on how much an agent adds, because the tasks differ"
 ---
 # Workflows and orchestration
@@ -22,6 +22,9 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 - More freedom can finish more work, at a price. In IKEA's voice service the agent raised the share of calls finished without a handover by 148%, but people called back 20% more often and each conversation cost about 1.8 times as much. ([IKEA](../../sources/papers/2612.30628.md))
 - An agent in charge of searching documents cost up to 3.6 times as much as a fixed pipeline, and was not better in every test. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
 - Repeated jobs do not need an agent each time. Workflows made from an agent's own runs solved every test case at 98 times lower cost, and paid for themselves after 31 to 50 runs. ([compiled workflows](../../sources/papers/2611.36322.md))
+- A plan by a strong model with steps filled in by small ones cost 49 to 74% less than one agent doing everything, with no clear difference in quality on new cases. ([skeleton first](../../sources/papers/2611.40322.md), [knowledge in tools or in code](../../sources/papers/2612.02555.md))
+- Exact software should act where exact software exists. An agent that stated the facts and let a planning program carry out the plan rose from 58.5 to 74.5 of 100. The same program offered as advice did not help. ([solver in control](../../sources/papers/2612.23805.md))
+- Sorting requests by kind and giving each kind its own design beat any one design in a test from customer messages. ([customer service routes](../../sources/papers/2612.30753.md))
 - Code is the better place for rules. In one travel service, 80% of fixes to the agent's behaviour changed only code, and 2% only the instructions. ([travel agent](../../sources/papers/2612.40356.md))
 - Loops that check and redo work help for a few rounds and then hurt. With a weak checker they make good answers worse. ([checking loops](../../sources/papers/2612.35337.md))
 - Writing a plan does not make an agent follow it. Only 22% to 45% of runs kept the structure of their plan unless code enforced it. ([declared plans](../../sources/papers/2609.38108.md))
@@ -72,3 +75,7 @@ Choose something else when:
 - [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](../../sources/papers/2612.35337.md), grade C
 - [Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution](../../sources/papers/2609.38108.md), grade B
 - [Building effective agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md), grade C
+- [Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines](../../sources/papers/2611.40322.md), grade B
+- [Horizontal Models, Vertical Systems: A Position on Where Domain Knowledge Belongs in Enterprise Agents](../../sources/papers/2612.02555.md), grade B
+- [Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift](../../sources/papers/2612.23805.md), grade B
+- [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](../../sources/papers/2612.30753.md), grade B

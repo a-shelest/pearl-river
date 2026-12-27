@@ -20,7 +20,7 @@
 | arxiv:2612.33959 | Characterizing Human-Agent Dynamics in Agent-authored Pull Requests | 2026-12-21 | https://arxiv.org/abs/2612.33959 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2612.33962 | MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning | 2026-12-21 | https://arxiv.org/abs/2612.33962 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33970 | EmoSafe: Specification-Driven Automated Testing of Socio-Emotional Safety in Embodied Agents | 2026-12-21 | https://arxiv.org/abs/2612.33970 |  |  | skipped |
-| arxiv:2612.33978 | Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports | 2026-12-21 | https://arxiv.org/abs/2612.33978 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |
+| arxiv:2612.33978 | Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports | 2026-12-21 | https://arxiv.org/abs/2612.33978 | agentic-search-and-retrieval, industry-finance | high | noted |
 | arxiv:2612.33988 | Rollout Reuse and Allocation in Two-Stage LLM Agent Evaluation | 2026-12-21 | https://arxiv.org/abs/2612.33988 | evaluation | medium | catalogued |
 | arxiv:2612.33998 | Where Thought Meets the World: Anatomy of Embodied Agent Harnesses | 2026-12-21 | https://arxiv.org/abs/2612.33998 |  |  | skipped |
 | arxiv:2612.33999 | Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents | 2026-12-21 | https://arxiv.org/abs/2612.33999 | memory | medium | catalogued |
@@ -228,7 +228,7 @@
 | arxiv:2612.37911 | SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing | 2026-12-22 | https://arxiv.org/abs/2612.37911 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.37939 | One Session or Many? Comparing How LLM Agents Search Code for Specification Violations | 2026-12-22 | https://arxiv.org/abs/2612.37939 | agentic-software-development | medium | catalogued |
 | arxiv:2612.37946 | Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems | 2026-12-22 | https://arxiv.org/abs/2612.37946 | multi-agent-systems | medium | catalogued |
-| arxiv:2612.38007 | Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production | 2026-12-22 | https://arxiv.org/abs/2612.38007 | workflows-and-orchestration, multi-agent-systems, evaluation | medium | catalogued |
+| arxiv:2612.38007 | Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production | 2026-12-22 | https://arxiv.org/abs/2612.38007 | evaluation, operations-and-cost, multi-agent-systems | high | noted |
 | arxiv:2612.38017 | Small Language Models as Autonomous Operational Agents | 2026-12-22 | https://arxiv.org/abs/2612.38017 | models-for-agents | medium | catalogued |
 | arxiv:2612.38031 | Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios | 2026-12-22 | https://arxiv.org/abs/2612.38031 | models-for-agents, agentic-software-development | medium | catalogued |
 | arxiv:2612.38033 | Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents | 2026-12-22 | https://arxiv.org/abs/2612.38033 | tools-and-protocols, browser-and-tool-access | high | noted |
@@ -408,7 +408,7 @@
 | arxiv:2612.41040 | Manicraft: Agentic Manipulation of Articulated Objects | 2026-12-24 | https://arxiv.org/abs/2612.41040 |  |  | skipped |
 | arxiv:2612.41074 | ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents | 2026-12-24 | https://arxiv.org/abs/2612.41074 |  |  | skipped |
 | arxiv:2612.41075 | Decomposing the Residue of Deletion Requests in Agent Memory | 2026-12-24 | https://arxiv.org/abs/2612.41075 | memory | medium | catalogued |
-| arxiv:2612.41096 | The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding | 2026-12-24 | https://arxiv.org/abs/2612.41096 | agentic-software-development, human-oversight | high | catalogued |
+| arxiv:2612.41096 | The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding | 2026-12-24 | https://arxiv.org/abs/2612.41096 | human-oversight, agentic-software-development | high | noted |
 | arxiv:2612.41181 | When Should Robot-Use Agents Forget? | 2026-12-24 | https://arxiv.org/abs/2612.41181 | memory | low | catalogued |
 | arxiv:2612.41207 | Evolving Agent Expertise from Conversational Feedback | 2026-12-24 | https://arxiv.org/abs/2612.41207 | memory, human-oversight | low | catalogued |
 | arxiv:2612.41217 | What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents | 2026-12-24 | https://arxiv.org/abs/2612.41217 | safety-and-security |  | catalogued |

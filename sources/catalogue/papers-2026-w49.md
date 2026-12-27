@@ -6,7 +6,7 @@
 | arxiv:2611.40255 | MATCHA: Bridging the Gap between Sample and Wall-Clock Efficiency in Model-Based Multi-Agent Reinforcement Learning | 2026-11-30 | https://arxiv.org/abs/2611.40255 |  |  | skipped |
 | arxiv:2611.40294 | ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems | 2026-11-30 | https://arxiv.org/abs/2611.40294 | retrieval-and-rag, workflows-and-orchestration, safety-and-security | medium | catalogued |
 | arxiv:2611.40296 | OpenAgenet: Architecture, Protocols, Governance, and Conformance for an Internet of Agents Infrastructure | 2026-11-30 | https://arxiv.org/abs/2611.40296 | tools-and-protocols, safety-and-security, operations-and-cost | medium | catalogued |
-| arxiv:2611.40322 | Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines | 2026-11-30 | https://arxiv.org/abs/2611.40322 | workflows-and-orchestration, reasoning-and-planning | medium | catalogued |
+| arxiv:2611.40322 | Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines | 2026-11-30 | https://arxiv.org/abs/2611.40322 | workflows-and-orchestration, operations-and-cost | high | noted |
 | arxiv:2611.40323 | When Does Query Expansion Help Agent Memory? A Multi-Seed Study of Selective Expansion and Gate Reliability | 2026-11-30 | https://arxiv.org/abs/2611.40323 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2611.40353 | SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction | 2026-11-30 | https://arxiv.org/abs/2611.40353 | reasoning-and-planning, models-for-agents, agentic-software-development | medium | catalogued |
 | arxiv:2611.40358 | AI Agent Observability in Finance: A Survey of LLM Trading Agents | 2026-11-30 | https://arxiv.org/abs/2611.40358 | operations-and-cost, foundations | medium | catalogued |
@@ -116,7 +116,7 @@
 | arxiv:2612.00510 | Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study | 2026-11-30 | https://arxiv.org/abs/2612.00510 | reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.00538 | Contract-enabled Communication for Safe Multi-Agent Reinforcement Learning | 2026-11-30 | https://arxiv.org/abs/2612.00538 |  |  | skipped |
 | arxiv:2612.00565 | Policy-Constrained Causal Repair for Tool-Using Agents | 2026-11-30 | https://arxiv.org/abs/2612.00565 | tools-and-protocols, models-for-agents | medium | catalogued |
-| arxiv:2612.02506 | MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing | 2026-11-30 | https://arxiv.org/abs/2612.02506 | evaluation, agentic-software-development | high | catalogued |
+| arxiv:2612.02506 | MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing | 2026-11-30 | https://arxiv.org/abs/2612.02506 | evaluation, agentic-software-development | high | noted |
 | arxiv:2612.02507 | The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents | 2026-11-30 | https://arxiv.org/abs/2612.02507 | retrieval-and-rag | medium | catalogued |
 | arxiv:2612.02512 | Cultural sorting of mobile agents into bound domains | 2026-11-30 | https://arxiv.org/abs/2612.02512 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.02513 | Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries | 2026-11-30 | https://arxiv.org/abs/2612.02513 | tools-and-protocols, safety-and-security, human-oversight | medium | catalogued |
@@ -223,7 +223,7 @@
 | arxiv:2612.02524 | Safe Continuation in LLM Agents: Runtime and Tool-Contract Boundaries | 2026-12-01 | https://arxiv.org/abs/2612.02524 | tools-and-protocols, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2612.02531 | Forensic Answerability: When Do AI Agent Records Support a Claim? | 2026-12-01 | https://arxiv.org/abs/2612.02531 | human-oversight, evaluation | medium | catalogued |
 | arxiv:2612.02549 | Onchain Labs: A Smart Account Primitive for Human and AI Agent Research Teams | 2026-12-01 | https://arxiv.org/abs/2612.02549 | human-oversight | medium | catalogued |
-| arxiv:2612.02555 | Horizontal Models, Vertical Systems: A Position on Where Domain Knowledge Belongs in Enterprise Agents | 2026-12-01 | https://arxiv.org/abs/2612.02555 | frameworks-and-platforms | medium | catalogued |
+| arxiv:2612.02555 | Horizontal Models, Vertical Systems: A Position on Where Domain Knowledge Belongs in Enterprise Agents | 2026-12-01 | https://arxiv.org/abs/2612.02555 | workflows-and-orchestration, operations-and-cost, models-for-agents | high | noted |
 | arxiv:2612.02599 | ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments | 2026-12-01 | https://arxiv.org/abs/2612.02599 |  | low | skipped |
 | arxiv:2612.02638 | AI Agents Enable Mass Profiling | 2026-12-01 | https://arxiv.org/abs/2612.02638 | safety-and-security | medium | catalogued |
 | arxiv:2612.02654 | A Staged Framework for National-Scale Supplier Selection in Freight Agent-Based Models | 2026-12-01 | https://arxiv.org/abs/2612.02654 |  |  | skipped |
@@ -355,7 +355,7 @@
 | arxiv:2612.05071 | Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems | 2026-12-03 | https://arxiv.org/abs/2612.05071 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.05086 | Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky | 2026-12-03 | https://arxiv.org/abs/2612.05086 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.05121 | MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures | 2026-12-03 | https://arxiv.org/abs/2612.05121 | retrieval-and-rag, models-for-agents | medium | catalogued |
-| arxiv:2612.05127 | How to Create a Benchmark: Best Practices in the Agentic Era | 2026-12-03 | https://arxiv.org/abs/2612.05127 | evaluation | high | catalogued |
+| arxiv:2612.05127 | How to Create a Benchmark: Best Practices in the Agentic Era | 2026-12-03 | https://arxiv.org/abs/2612.05127 | evaluation | high | noted |
 | arxiv:2612.05148 | CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning | 2026-12-03 | https://arxiv.org/abs/2612.05148 | retrieval-and-rag, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.05163 | From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training | 2026-12-03 | https://arxiv.org/abs/2612.05163 | models-for-agents | low | catalogued |
 | arxiv:2612.05164 | GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games | 2026-12-03 | https://arxiv.org/abs/2612.05164 | evaluation, reasoning-and-planning | medium | catalogued |

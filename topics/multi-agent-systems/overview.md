@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 11
+independent_sources: 12
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -19,6 +19,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 ## What is known
 
 - Over 260 combinations of design, model and task, teams did 0.3% worse than one agent on average. The range was very wide: up to 80.8% better on financial analysis that splits well, and up to 70% worse on planning where each step needs the last. ([scaling agent systems](../../sources/papers/2512.08296.md))
+- With the newest models one tuned agent matched or beat every team, at up to a third of the cost and time. Teams won only with older or weaker models. ([tuned single agent](../../sources/papers/2612.28759.md))
 - Five of six team designs lost to one agent over ten tests. The sixth gained 3 points for 1.27 times the tokens. ([do more agents help](../../sources/papers/2606.05670.md))
 - When all agents use the same model, one agent playing all the roles did as well at a lower cost. ([strong single agent](../../sources/papers/2601.12307.md))
 - Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
@@ -80,3 +81,4 @@ Nothing yet. All sources are controlled tests.
 - [Lost Between Agents: How Do Task Instructions Drift Across LLM Agents?](../../sources/papers/2612.21020.md), grade B
 - [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md), grade B
 - [Can Misalignment Spiral out of Control in AI Agent Teams?](../../sources/papers/2612.31309.md), grade B
+- [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](../../sources/papers/2612.28759.md), grade B

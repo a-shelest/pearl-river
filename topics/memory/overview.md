@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 9
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -27,6 +27,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
+- Lessons that were tested several times before the agent kept them raised results by 4.8 to 10 points. Tested once, they could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
 
 ### What harms
@@ -87,3 +88,4 @@ These were not read, only their titles or abstracts.
 - [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](../../sources/papers/2612.41406.md), grade C
 - [Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents](../../sources/papers/2610.18052.md), grade B
 - [HEAMS: Holistic Evaluation of Agent Memory Systems](../../sources/papers/2611.20144.md), grade B
+- [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](../../sources/papers/2612.32088.md), grade B

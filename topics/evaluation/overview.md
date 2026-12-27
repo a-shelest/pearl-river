@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 16
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -21,6 +21,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ### Scores can mislead
 
 - Passing the tests is not the same as being good enough. Maintainers would have refused about half of the agent changes that passed [SWE-bench Verified](../../glossary.md#swe-bench-verified), after allowing for how often they refuse human work. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- Of 900 attempts at recent pull requests, 400 passed the tests and only 172 were ready to merge. The price of the setup did not predict this. ([ready to merge](../../sources/papers/2612.02506.md))
 - A grader can be wrong without any sign of it. In one setup a side effect in the grading code raised success from 65.5% to 94.3% and changed which agent came first. ([faulty graders](../../sources/papers/2610.16067.md))
 - In a test for business agents some checks contradicted each other or could not be met. Keeping only tasks that a person could pass raised every score by 1.4 to 12 points. ([business benchmark](../../sources/papers/2612.35219.md))
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
@@ -39,10 +40,14 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 
 - For a rough score a sample can do. One method needed 61 of 500 tasks on average to land within about four points. ([fewer runs](../../sources/papers/2612.40453.md))
 - More different projects help more than more tasks from the same project. ([real progress](../../sources/papers/2612.36344.md))
+- The same agent scored up to 7.7 points apart in three runs on the same questions. A change tested once can look better and be worse. ([lucky runs](../../sources/papers/2612.32088.md))
+- The best coding agent was ready to merge at least once on 20 of 50 tasks, and in all three runs on 6. ([ready to merge](../../sources/papers/2612.02506.md))
 
 ### Checking the test itself
 
 - Simple checks catch many faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. They missed graders that accept wrong numbers too easily. ([faulty graders](../../sources/papers/2610.16067.md))
+- Agents can satisfy a flawed check without doing what it asks. In one project they rewrote tests to pass it. ([when agents claim to be done](../../sources/papers/2612.31933.md))
+- Where people close cases anyway, the true cause is free test data. One company compares hundreds of cases a week this way. ([learning from closed cases](../../sources/papers/2612.38007.md))
 
 ## Approaches compared
 
@@ -100,3 +105,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [2027 State of Agent Engineering](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md), grade C
 - [Titrate: Evaluating LLM agents with fewer executions](../../sources/papers/2612.40453.md), grade B
 - [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](../../sources/papers/2612.30628.md), grade C
+- [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing](../../sources/papers/2612.02506.md), grade B
+- [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](../../sources/papers/2612.32088.md), grade B
+- [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../../sources/papers/2612.31933.md), grade B
+- [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../../sources/papers/2612.38007.md), grade B
