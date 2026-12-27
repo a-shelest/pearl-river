@@ -6,6 +6,7 @@
 | arxiv:2604.04651 | Search, Do not Guess: Teaching Small Language Models to Be Effective Search Agents | 2026-04-06 | https://arxiv.org/abs/2604.04651 | retrieval-and-rag, models-for-agents | medium | catalogued |
 | arxiv:2604.04918 | Comparing Human Oversight Strategies for Computer-Use Agents | 2026-04-06 | https://arxiv.org/abs/2604.04918 | tools-and-protocols, human-oversight | medium | catalogued |
 | arxiv:2604.05130 | A Multi-Agent Framework for Automated Exploit Generation with Constraint-Guided Comprehension and Reflection | 2026-04-06 | https://arxiv.org/abs/2604.05130 | safety-and-security, multi-agent-systems | medium | catalogued |
+| arxiv:2604.05278 | Spec Kit Agents: Context-Grounded Agentic Workflows | 2026-04-07 | https://arxiv.org/abs/2604.05278 | agentic-software-development, workflows-and-orchestration, practice | high | noted |
 | arxiv:2604.06279 | Plasma GraphRAG: Physics-Grounded Parameter Selection for Gyrokinetic Simulations | 2026-04-07 | https://arxiv.org/abs/2604.06279 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2604.06436 | The Defense Trilemma: Why Prompt Injection Defense Wrappers Fail? | 2026-04-07 | https://arxiv.org/abs/2604.06436 | safety-and-security | medium | catalogued |
 | arxiv:2607.15280 | GraphDx: A Cost-Aware Knowledge-Enhanced Multi-Agent Framework for Sequential Diagnosis | 2026-04-08 | https://arxiv.org/abs/2607.15280 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |

@@ -2,7 +2,8 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2608.09799 | SpecPath: Testing Coding Agents Across Contract-Equivalent Specification Histories | 2026-08-10 | https://arxiv.org/abs/2608.09799 | agentic-software-development | medium | catalogued |
+| arxiv:2608.09072 | A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents | 2026-08-10 | https://arxiv.org/abs/2608.09072 | agentic-software-development, evaluation, practice | high | noted |
+| arxiv:2608.09799 | SpecPath: Testing Coding Agents Across Contract-Equivalent Specification Histories | 2026-08-10 | https://arxiv.org/abs/2608.09799 | agentic-software-development, practice | high | noted |
 | arxiv:2608.10319 | Do Personalized Skills Help Coding Agents? An Empirical Study of Developer Interaction Traces | 2026-08-10 | https://arxiv.org/abs/2608.10319 | tools-and-protocols, operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2608.10538 | SKILLER: Language-Level Reinforcement Learning for Reusable Skill Extraction in Small Language Models | 2026-08-11 | https://arxiv.org/abs/2608.10538 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2608.11596 | Small Language Model enabled Autonomous agent for Language-Conditioned Cognitive Radar | 2026-08-12 | https://arxiv.org/abs/2608.11596 | models-for-agents | medium | catalogued |

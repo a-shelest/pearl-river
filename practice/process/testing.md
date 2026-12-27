@@ -5,7 +5,7 @@ applies_to: "Code written by agents and checked with automated tests"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 9
 disagreement: "none found"
 ---
 # Testing
@@ -20,6 +20,8 @@ Write the acceptance tests from the requirements first, and let the agent work u
 
 - Tests first, from the requirements, improved new web applications by 15.5 to 23.7 points with a strong model. ([tests first for web applications](../../sources/papers/2605.17242.md))
 - A weak tester gives misleading feedback, and nearly half of the features were given up. ([tests first for web applications](../../sources/papers/2605.17242.md))
+- An agent that first wrote down what the code must keep found 9.8 points more real bugs at Google. A missing condition was a missing test. ([contracts before tests](../../sources/papers/2608.17177.md))
+- Tests from the specification and tests from the code find different bugs: nearly 60% of 169 bugs were found by only one of them. ([tests from the specification](../../sources/papers/2611.15920.md))
 - A failing test helps an agent more than a score or a general comment. On hard problems, separate new attempts beat every kind of feedback. ([when feedback helps](../../sources/papers/2612.02313.md))
 - Tests by agents check more special cases than tests by people, with checks about equally strong. More of them can change their result from run to run. ([quality of agent tests](../../sources/papers/2607.12068.md))
 - Agents add tests more often than people and update old ones less often. The new tests cover more of the changed lines in only about a third of changes. ([agent tests in Java](../../sources/papers/2610.35297.md))
@@ -68,3 +70,5 @@ Confidence is medium for new features, where one controlled study fits with work
 - [Many SWE-bench-Passing PRs Would Not Be Merged into Main](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md), grade B
 - [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](../../sources/papers/2612.14604.md), grade C
 - [Are Coding Agents Generating Over-Mocked Tests? An Empirical Study](../../sources/papers/2602.00409.md), grade B
+- [Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation](../../sources/papers/2608.17177.md), grade C
+- [Spec-Driven PBT: Deriving Semantic Invariants from Code Specifications for Agentic Property-based Testing](../../sources/papers/2611.15920.md), grade B

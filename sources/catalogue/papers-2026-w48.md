@@ -46,7 +46,7 @@
 | arxiv:2611.36134 | PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution | 2026-11-26 | https://arxiv.org/abs/2611.36134 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.36142 | Learning When Skills Work: Boundary-Aware Composition for LLM Agents | 2026-11-26 | https://arxiv.org/abs/2611.36142 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.36182 | Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework | 2026-11-26 | https://arxiv.org/abs/2611.36182 | reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
-| arxiv:2611.36197 | Waypoint: Collaborative Planning and Authorising with Coding Agents | 2026-11-26 | https://arxiv.org/abs/2611.36197 | reasoning-and-planning, agentic-software-development | medium | catalogued |
+| arxiv:2611.36197 | Waypoint: Collaborative Planning and Authorising with Coding Agents | 2026-11-26 | https://arxiv.org/abs/2611.36197 | agentic-software-development, human-oversight, practice | high | noted |
 | arxiv:2611.36217 | AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations | 2026-11-26 | https://arxiv.org/abs/2611.36217 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2611.36220 | ARCH3D: Agentic Reconstruction of hierarCHical 3D building models | 2026-11-26 | https://arxiv.org/abs/2611.36220 |  | low | skipped |
 | arxiv:2611.36259 | BALANCER: Balanced Agentic Learning via Adaptive dyNamic Context ExtRaction for Hard Word Sense Disambiguation | 2026-11-26 | https://arxiv.org/abs/2611.36259 | memory, models-for-agents | medium | catalogued |

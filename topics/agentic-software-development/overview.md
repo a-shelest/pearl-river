@@ -1,7 +1,7 @@
 ---
-status: Partial
-confidence: low
-applies_to: Teams whose agents open changes that people review before merging. Languages, databases, architecture, CI/CD and release are not covered yet
+status: Answered
+confidence: medium
+applies_to: Teams that let agents write code which people review. Languages, architecture, testing and release have their own pages, and this one joins them
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
@@ -14,25 +14,31 @@ How methods, languages, databases, architecture, quality gates, merging, CI/CD, 
 
 ## Short answer
 
-Plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
+Write down what you want in full, let one agent build it in small changes with tests, and plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
 
-This page covers output, review and merging. Other parts have their own pages: [requirements and planning](../../practice/process/requirements-and-planning.md), [testing](../../practice/process/testing.md), [coding and quality](../../practice/process/coding-and-quality.md) and [the language for a web API](../../practice/languages/web-apis.md). Databases, architecture and release are not covered yet.
+This page covers output, review and merging, and gives [one way of working from start to release](#best-choice-for-each-type-of-job). Each part of it has its own page with the evidence.
 
 ## What is known
+
+### How much faster
 
 - Agents can raise output, slowly. [Pull requests](../../glossary.md#pull-request) for each developer rose 2.09 times in ten months at one company. The part linked to each developer's own AI use was about 1.46 times, and stricter methods give less. ([enterprise study](../../sources/papers/2607.01904.md))
 - In public projects the number of people for each pull request fell by about 4 to 10% after agents arrived. The evidence is suggestive. ([fewer people for each change](../../sources/papers/2606.26289.md))
 - The gain followed use, not the announcement. Heavy users gained about 3 times and light users nothing, though productive people may also simply use AI more. ([enterprise study](../../sources/papers/2607.01904.md))
 - Newer code gained more: 44% in projects started since 2022, against a statistically unclear 12% in older ones. ([enterprise study](../../sources/papers/2607.01904.md))
+- Studies disagree about speed because tasks, age of the code and experience differ. ([faster and less reliable](../../sources/papers/2605.01160.md))
+- Engineers now direct agents and answer for code they did not write, often without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
+- The best known trial is out of date. In early 2025 experienced open-source developers were 19% slower with AI. In the repeat from August 2025, ten of them were 18% faster and 47 new ones 4% faster, but both ranges include no effect. METR thinks the real gain is higher, because developers held back the tasks where AI helps most. ([METR update](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md))
+- In that trial people still believed that they had been 20% faster. The feeling of speed is not evidence. ([slower with AI in 2025](../../sources/papers/2507.09089.md))
+- In public projects the extra speed can fade while the loss of quality stays: warnings rose by about 18% and complexity by about 39%. ([impact of coding agents](../../sources/papers/2601.13597.md))
+- Studies disagree on speed. The enterprise paper lists trials with 21 to 56% faster work on separate tasks, and one with experienced open-source developers who were 19% slower. Its authors suggest that short studies and older code explain part of the difference. ([enterprise study](../../sources/papers/2607.01904.md))
+
+### What limits a team: review
+
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
 - Changes by agents mostly wait for somebody to start: 17.6 hours against 3.4 for others. Once started, they are read faster although they are larger, which is a warning sign. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
 - Studies of public projects can point either way, depending on how the data are cut. ([what decides the effect on review](../../sources/papers/2607.07980.md))
 - A small model trained on your own project can find most changes that will need much review at the moment they are opened. ([which changes need much review](../../sources/papers/2601.00753.md))
-- Studies disagree about speed because tasks, age of the code and experience differ. ([faster and less reliable](../../sources/papers/2605.01160.md))
-- No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. The next study followed single lines for longer and did find a difference. ([enterprise study](../../sources/papers/2607.01904.md))
-- Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
-- Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
-- Projects that merged more changes without any review had more upkeep of agent code. This is a link and not proof of a cause. ([after the merge](../../sources/papers/2607.09902.md))
 - A merge in public does not show that somebody checked. 73.4% of 325,523 public pull requests by agents had no visible review or comment from anyone but the author. For people's changes it was nearly the same. ([public pull requests](../../sources/papers/2612.33959.md))
 - Two large companies let chosen low-risk changes merge without a person. At Meta these changes spent 35% less time in review at the median, and were reverted at a third of the usual rate. They were picked for being low risk, so this does not show what skipping review does to other changes. ([Meta](../../sources/papers/2605.30208.md), [Roblox](../../sources/papers/2612.17494.md))
 - Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
@@ -41,22 +47,30 @@ This page covers output, review and merging. Other parts have their own pages: [
 - In public projects 45% of changes that only an agent reviewed were merged, against 68% of those that only people reviewed. ([review by agents only](../../sources/papers/2604.03196.md))
 - Showing the reviewing agent a short summary of how the change was made raises what it finds by 4 to 7 points. ([reviewing with the agent's steps](../../sources/papers/2611.31316.md))
 - A review agent that knows the project was right in 96% of its reports at Ericsson, as judged by its own developers. ([review at Ericsson](../../sources/papers/2609.15877.md))
+
+### Quality after the merge
+
+- No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. The next study followed single lines for longer and did find a difference. ([enterprise study](../../sources/papers/2607.01904.md))
+- Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
+- Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
+- Projects that merged more changes without any review had more upkeep of agent code. This is a link and not proof of a cause. ([after the merge](../../sources/papers/2607.09902.md))
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
-- A fixed process of finding the place, repairing and checking beat the free open source agents of 2024 on one test, for 0.70 dollars a problem. ([Agentless](../../sources/papers/2407.01489.md))
-- An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
+
+### Telling agents what to do
+
 - When wishes change along the way, only 15.4% of failed stages were repaired within two corrections. ([requests that change](../../sources/papers/2610.35488.md))
 - Unclear requests on servers and pipelines make agents guess. 55.8 to 67.8% of runs went past a limit. Name the exact target. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
 - Agents break some of the conditions that developers set. The best setup kept all of them in 19.0% of tasks. ([keeping to conditions](../../sources/papers/2610.16859.md))
 - Agents read documentation in one or two requests, so let one page answer a question by itself. ([how agents read documentation](../../sources/papers/2604.02544.md))
-- About 30% of real runs at one company went wrong. A second program that watches and gives a hint repaired most of the simple cases. ([putting agents back on track](../../sources/papers/2602.17037.md))
-- For very rare languages, strong agents write a Python program that produces the code. Without that way out they did much worse. ([unfamiliar languages](../../sources/papers/2606.10933.md))
 - Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. ([when agents claim to be done](../../sources/papers/2612.31933.md))
 - In one large change without human review, checking the plan and the code 31 times against each other corrected 201 mistakes. It is a single case. ([specification first, no review](../../sources/papers/2608.12440.md))
-- Engineers now direct agents and answer for code they did not write, often without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
-- The best known trial is out of date. In early 2025 experienced open-source developers were 19% slower with AI. In the repeat from August 2025, ten of them were 18% faster and 47 new ones 4% faster, but both ranges include no effect. METR thinks the real gain is higher, because developers held back the tasks where AI helps most. ([METR update](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md))
-- In that trial people still believed that they had been 20% faster. The feeling of speed is not evidence. ([slower with AI in 2025](../../sources/papers/2507.09089.md))
-- In public projects the extra speed can fade while the loss of quality stays: warnings rose by about 18% and complexity by about 39%. ([impact of coding agents](../../sources/papers/2601.13597.md))
-- Studies disagree on speed. The enterprise paper lists trials with 21 to 56% faster work on separate tasks, and one with experienced open-source developers who were 19% slower. Its authors suggest that short studies and older code explain part of the difference. ([enterprise study](../../sources/papers/2607.01904.md))
+
+### How the agents themselves work
+
+- A fixed process of finding the place, repairing and checking beat the free open source agents of 2024 on one test, for 0.70 dollars a problem. ([Agentless](../../sources/papers/2407.01489.md))
+- An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
+- About 30% of real runs at one company went wrong. A second program that watches and gives a hint repaired most of the simple cases. ([putting agents back on track](../../sources/papers/2602.17037.md))
+- For very rare languages, strong agents write a Python program that produces the code. Without that way out they did much worse. ([unfamiliar languages](../../sources/papers/2606.10933.md))
 
 ## Approaches compared
 
@@ -69,7 +83,25 @@ This page covers output, review and merging. Other parts have their own pages: [
 
 ## Best choice for each type of job
 
-**Reviewing changes written by agents.** Default: one agent reviews every change, and a person approves everything except small, single-purpose changes that would do little harm if wrong. To judge the harm, ask how far a fault would spread, how serious it would be, and how easily it can be undone. Confidence is low, because this follows from what people and agents each miss and from two companies' reports on their own systems, not from a comparison of teams. ([Roblox](../../sources/papers/2612.17494.md), [Meta](../../sources/papers/2605.30208.md), [review agents](../../sources/papers/2610.13668.md), [after the merge](../../sources/papers/2607.09902.md))
+### From the wish to the release
+
+Each default comes from its own page. Nobody has tested them together, so confidence in the whole is lower than in the parts.
+
+| Step | Default | Confidence |
+|---|---|---|
+| [Requirements](../../practice/process/requirements-and-planning.md) | The full specification before the agent starts, short, with a check for each point | Medium |
+| [Architecture](../../practice/process/architecture.md) | One program with strict modules, and rules that the build enforces | Medium |
+| [Language for a web service](../../practice/languages/web-apis.md) | Python with a type checker, or TypeScript if you also write the browser part | Low |
+| [Database](../../practice/cloud/databases.md) | One managed PostgreSQL | Low |
+| [Tests](../../practice/process/testing.md) | Acceptance tests from the requirements first | Medium for new features |
+| [Quality of code](../../practice/process/coding-and-quality.md) | A code checker on every change that refuses new problems | Medium |
+| Review | See the next section | Low |
+| [Checks and release](../../practice/process/ci-cd-and-release.md) | Small changes, the same checks for all, two or three repairs by the agent, and a person who presses release | Medium |
+| [Security](../../practice/process/security.md) | A scanner, a search for secrets and a check of packages on every change, and a person for the risky parts | Medium that asking the agent is not enough, low for this mix |
+
+### Reviewing changes written by agents
+
+Default: one agent reviews every change, and a person approves everything except small, single-purpose changes that would do little harm if wrong. To judge the harm, ask how far a fault would spread, how serious it would be, and how easily it can be undone. Confidence is low, because this follows from what people and agents each miss and from two companies' reports on their own systems, not from a comparison of teams. ([Roblox](../../sources/papers/2612.17494.md), [Meta](../../sources/papers/2605.30208.md), [review agents](../../sources/papers/2610.13668.md), [after the merge](../../sources/papers/2607.09902.md))
 
 | If this matters most | Change the default like this |
 |---|---|
@@ -77,8 +109,6 @@ This page covers output, review and merging. Other parts have their own pages: [
 | Delivery speed | Make changes smaller first, so that more of them count as low risk. Then let a very small share merge without a person, and widen it only while reverts stay low ([Meta](../../sources/papers/2605.30208.md)) |
 | Running cost | Use a small model for simple changes. One found 78% as many bugs as the best model for 21% of the cost ([review agents](../../sources/papers/2610.13668.md)) |
 | Large private code | Expect the agent to miss more. Give it notes on the project, and test it on your own past bugs |
-
-There is no default yet for databases, architecture or release.
 
 - 2026-12-28: this section used to say the evidence was too thin for any default. Two more studies, on review agents and on code after the merge, now support a cautious one for review.
 
@@ -95,7 +125,8 @@ There is no default yet for databases, architecture or release.
 - Which changes can safely skip a human review? "Small and low consequence" is what the authors of one benchmark advise, and Meta and Roblox each drew their own line. No independent study read here tests where it should be. Whether possible harm is a better guide than size is [an open hypothesis](../../hypotheses/judging-harm-beats-size.md).
 - Would more review have prevented the extra fixes to agent code? This is [an open hypothesis](../../hypotheses/unreviewed-agent-changes-need-more-fixes.md).
 - What happens to agent code in companies after the merge? The one study read here covers open source for one year.
-- Which architectures help agents most?
+- Which architectures help agents most? See [architecture](../../practice/process/architecture.md).
+- Do these defaults work together? A sample has to show it.
 
 ## Where to look next
 

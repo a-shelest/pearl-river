@@ -1,11 +1,11 @@
 ---
 status: Partial
-confidence: low
+confidence: medium
 applies_to: "Teams and single developers who let agents write code, in new and existing projects"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 14
+independent_sources: 22
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -14,7 +14,7 @@ What to write down before an agent starts, and how much planning still helps.
 
 ## Short answer
 
-Before a larger new feature, write a short specification: what is wanted, why, and how you will know it is done. For small changes a clear request is enough. Put project rules in one short instruction file that a person writes. When a prototype costs less than estimating it, build the prototype. Whether agents make sprints unnecessary is not proven: one team dropped them and did well, by its own account.
+Before a larger new feature, write the whole specification down, and keep it short: what is wanted, why, and how you will know it is done. Agents do better with the full text at the start than with wishes that arrive bit by bit, and what nobody wrote down is where they fail most. When plans change, write the current state out again in full. For small changes a clear request is enough. Put project rules in one short instruction file that a person writes. When a prototype costs less than estimating it, build the prototype. Whether agents make sprints unnecessary is not proven: one team dropped them and did well, by its own account.
 
 ## What is known
 
@@ -24,6 +24,12 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 - Most specification files are saved once and never updated, so they describe a change and not the system. ([specifications in practice](../../sources/papers/2608.25202.md))
 - Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
 - No study read here measured whether projects with specifications turn out better than projects without. ([specifications in practice](../../sources/papers/2608.25202.md))
+- A full description at the start gave a result closer to the target than the same content bit by bit, on 30 of 40 builds. A file with the decisions so far closed most of the gap for one agent. ([full text at the start or bit by bit](../../sources/papers/2603.17104.md))
+- First requests left out something needed in 56% of 100 real sessions. Eight models lost 53 to 67 points when they had to find the rest in the code, and planning mode did not help. ([requests that leave things out](../../sources/papers/2610.17757.md))
+- Missing a requirement that nobody wrote down was the largest cause of failure in 163 repairs and features, in 24.5 to 46.0% of cases. ([where agents lose the requirement](../../sources/papers/2608.09072.md))
+- The same final requirements reached through changes of mind failed in 35 of 100 cases that worked with the direct text. ([changed minds confuse agents](../../sources/papers/2608.09799.md))
+- Checking each step of a guided process against the code raised quality by only 0.15 on a scale of 1 to 5. ([Spec Kit with checks against the code](../../sources/papers/2604.05278.md))
+- A question is worth asking when the answer changes what the program does. An agent with that rule chose better questions. ([asking only useful questions](../../sources/papers/2610.01769.md))
 - For strong models the form of a design hardly matters. Weaker models do much better with exact interfaces, such as OpenAPI or typed contracts. ([ways to write down a design](../../sources/papers/2608.21747.md))
 
 ### Instruction files for agents
@@ -40,6 +46,8 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 - A team building an insurance platform dropped sprints and estimates for a steady flow of work. It finished about twelve months before its original plan. It measured this itself. ([insurance platform](../../sources/papers/2612.15607.md))
 - One engineer with agents did a project planned for four in half the time. Knowledge of the company was the limit. ([one-person team](../../sources/papers/2605.18461.md))
 - Small changes get accepted. Rejected changes by agents were larger and touched more files, or nobody had asked for them. ([failed pull requests](../../sources/papers/2601.15195.md))
+- Developers comment more on behaviour and on checks when the plan is an editable file with parts, and not text in a chat. ([plans that can be edited](../../sources/papers/2611.36197.md))
+- Developers spent a third of the observed time writing requests and checking answers. ([a day of developers with agents](../../sources/papers/2610.33588.md))
 - For strong models, a written plan inside the agent saves cost and hardly changes the result. For weaker models it helps to get it right. ([harness design](../../sources/papers/2609.20804.md))
 - A bare user story in place of a full description cost 29.7% more tokens in a test with one model, and up to 115% more on some tasks. ([cost of short requests](../../sources/papers/2608.25399.md))
 - One cheap trial run forecast the cost of other settings of the same task within 36%. That is a better start than story points, which nobody has tested for agents in what we read. ([cost of short requests](../../sources/papers/2608.25399.md))
@@ -57,11 +65,11 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 
 | Job | Default | Choose something else when |
 |---|---|---|
-| A larger new feature | A short specification with a way to check each point | The wish is unclear: build a throwaway prototype first |
+| A larger new feature | A short, complete specification with a way to check each point. Let the agent list what it assumes first | The wish is unclear: build a throwaway prototype first |
 | A small change or repair | A direct request with a failing test | A wrong change would do much harm: write down what must not change |
 | Rules for the project | One short file by a person, with only what the agent can't find out | Several tools need their own file: let each point to the one file |
 
-Confidence is low. The advice joins studies of parts and has not been tested as a whole.
+Confidence is medium for a full text at the start, which several tests support, and low for how detailed or formal it should be.
 
 ## Practical examples
 
@@ -69,7 +77,7 @@ Confidence is low. The advice joins studies of parts and has not been tested as 
 
 ## Open questions
 
-- Does a guided process give better results than one direct request, for the same task and cost? No independent comparison was found.
+- Does a guided process with fixed steps give better results than one direct request with the same content? No independent comparison was found. The nearest study found a small gain from checks within such a process.
 - How should agent work be sized and forecast?
 - What is the least project management that works for more than one team?
 
@@ -94,3 +102,11 @@ Confidence is low. The advice joins studies of parts and has not been tested as 
 - [Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](../../sources/papers/2612.34047.md), grade B
 - [Architecture as Capability Equalizer for Coding Agents](../../sources/papers/2608.21747.md), grade B
 - [Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables](../../sources/papers/2605.10039.md), grade B
+- [When the Specification Emerges: Benchmarking Faithfulness Loss in Long-Horizon Coding Agents](../../sources/papers/2603.17104.md), grade B
+- [Instructions Are Evidence, Not Objectives: Measuring Outcome Alignment of Agents](../../sources/papers/2610.17757.md), grade B
+- [A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents](../../sources/papers/2608.09072.md), grade B
+- [SpecPath: Testing Coding Agents Across Contract-Equivalent Specification Histories](../../sources/papers/2608.09799.md), grade B
+- [Spec Kit Agents: Context-Grounded Agentic Workflows](../../sources/papers/2604.05278.md), grade B
+- [CONTRA: Discovering and Qualifying Behavior-Changing Questions for Selective Clarification in LLM Code Generation](../../sources/papers/2610.01769.md), grade B
+- [Waypoint: Collaborative Planning and Authorising with Coding Agents](../../sources/papers/2611.36197.md), grade B
+- [Developers as Managers of AI Agents: A Workplace Shadowing Study](../../sources/papers/2610.33588.md), grade B

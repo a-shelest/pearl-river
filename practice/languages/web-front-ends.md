@@ -5,7 +5,7 @@ applies_to: "Websites and web applications in the browser that agents mostly wri
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 5
 disagreement: "None found"
 ---
 # Language for web front ends
@@ -23,6 +23,7 @@ Confidence is low. React as a default is our own judgement, and no comparison of
 - JavaScript is the most used language in a survey of 30,903 people, with 62.0%. TypeScript has 43.8%. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
 - Code by models can pass type checks and tests and still break, for example with a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
 - Turning a picture of a page into code is harder for React, Vue and Angular than for plain HTML, because the project must also compile. ([page from a picture](../../sources/papers/2611.01383.md))
+- Applications met 87.69% of the task scores on average, but only 51.52% passed all their main tasks. ([front ends that must work as a whole](../../sources/papers/2611.14952.md))
 - None of 90 websites made by agents was fully usable for people with disabilities. Skills for this helped but did not remove all faults. ([websites not for everyone](../../sources/papers/2611.29822.md))
 
 ## Approaches compared
@@ -65,3 +66,4 @@ Nothing yet.
 - [The Patchwork Problem in LLM-Generated Code](../../sources/papers/2607.08981.md), grade B
 - [Toward Executable Multi-framework Front-end Code Generation with Self-Correction](../../sources/papers/2611.01383.md), grade B
 - [Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills](../../sources/papers/2611.29822.md), grade B
+- [JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts](../../sources/papers/2611.14952.md), grade B

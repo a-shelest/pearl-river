@@ -14,14 +14,13 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 |---|---|---|---|
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:sample-1-defaults | 3 | Sample 1 needs default choices for language, database and architecture, and tools with a checked licence | 2026-12-27 |
-| gap:sample-1-process | 3 | Sample 1 needs an independent source that compares a guided process with one direct request. Start with arXiv 2608.25202 | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
 | gap:csharp-and-front-end-frameworks | 3 | No test results for agents writing C#, and none that compare front-end frameworks | 2026-12-28 |
+| gap:guided-process-or-direct-request | 3 | No independent test compares a guided process such as Spec Kit with one direct request that has the same content | 2026-12-28 |
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:review-share-agent-teams | 3 | Hypothesis human-review-limits-delivery: time by step (coding, waiting, review, release) for teams where agents write most changes, from a source without a product to sell | 2026-12-28 |
 | gap:containers-comparison-rest | 4 | Containers page covers AWS and Azure from supplier guides. Missing: Google Cloud, Alibaba Cloud and open source, a real application with numbers, AKS pricing, and an independent comparison of working time | 2026-12-27 |
 | gap:news-before-2026-12-24 | 4 | News run catalogued only the newest 30 arXiv papers, all from 2026-12-24. Older agent papers and the news pages in the registry still need a first pass | 2026-12-27 |
-| gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
 | gap:unchecked-registry-sources | 4 | Most rows in sources/registry.md were never checked. The source check of 2026-12-28 did three | 2026-12-27 |
 | gap:industry-real-use | 4 | Industry pages for finance, legal, manufacturing, public sector, energy, telecoms and retail lack an independent measurement of agents in real use | 2026-12-28 |
 | gap:projects-in-depth | 4 | Notes on the named projects rest on their front pages. Read documentation and independent tests of the default choices first: LangGraph, OpenCode, Cline, Stagehand, Dify, n8n | 2026-12-28 |

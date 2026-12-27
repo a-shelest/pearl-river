@@ -10,6 +10,6 @@ Built by `scripts/run.py`. Do not edit.
 | [Documents for people and agents](documents.md) | Partial | medium | 2026-12-28 |
 | [Monitoring and gardening](monitoring-and-gardening.md) | Partial | low | 2026-12-28 |
 | [Project management](project-management.md) | Partial | low | 2026-12-28 |
-| [Requirements, planning and dividing work](requirements-and-planning.md) | Partial | low | 2026-12-28 |
+| [Requirements, planning and dividing work](requirements-and-planning.md) | Partial | medium | 2026-12-28 |
 | [Security in the development process](security.md) | Partial | medium | 2026-12-28 |
 | [Testing](testing.md) | Partial | medium | 2026-12-28 |

@@ -19,6 +19,7 @@
 | arxiv:2609.40143 | From DNA Design to DNA Slimming: Auditable Agentic Discovery of a Deletion-Only Designer | 2026-09-30 | https://arxiv.org/abs/2609.40143 |  |  | skipped |
 | arxiv:2610.00954 | Beyond Leaderboards: Tokenomics of Agentic Small Language Model Ensembles | 2026-10-01 | https://arxiv.org/abs/2610.00954 | evaluation, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2610.00980 | Can AI Scientists Coordinate at Runtime? | 2026-10-01 | https://arxiv.org/abs/2610.00980 | multi-agent-systems, operations-and-cost | medium | catalogued |
+| arxiv:2610.01769 | CONTRA: Discovering and Qualifying Behavior-Changing Questions for Selective Clarification in LLM Code Generation | 2026-10-01 | https://arxiv.org/abs/2610.01769 | agentic-software-development, human-oversight, practice | high | noted |
 | arxiv:2610.01819 | ProbeAudit: Evaluating the Reliability of Experiment Selection in AI Scientists | 2026-10-01 | https://arxiv.org/abs/2610.01819 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.02858 | Harness-Aware Distillation for Small Language Model Agents | 2026-10-02 | https://arxiv.org/abs/2610.02858 | workflows-and-orchestration, models-for-agents | medium | catalogued |
 | arxiv:2610.02952 | GTDD: Generative Test-Driven Development for AI Coding Agents with Adversarial Testing | 2026-10-02 | https://arxiv.org/abs/2610.02952 | agentic-software-development, evaluation | medium | catalogued |

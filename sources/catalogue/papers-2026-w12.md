@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2604.16348 | Beyond the Townhall: Spatial Anchoring and LLM Agents for Scalable Participatory Urban Planning | 2026-03-16 | https://arxiv.org/abs/2604.16348 | reasoning-and-planning | medium | catalogued |
 | arxiv:2603.16104 | Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective | 2026-03-17 | https://arxiv.org/abs/2603.16104 | workflows-and-orchestration, operations-and-cost, foundations | medium | catalogued |
-| arxiv:2603.17104 | When the Specification Emerges: Benchmarking Faithfulness Loss in Long-Horizon Coding Agents | 2026-03-17 | https://arxiv.org/abs/2603.17104 | evaluation, reasoning-and-planning, agentic-software-development | medium | catalogued |
+| arxiv:2603.17104 | When the Specification Emerges: Benchmarking Faithfulness Loss in Long-Horizon Coding Agents | 2026-03-17 | https://arxiv.org/abs/2603.17104 | agentic-software-development, practice | high | noted |
 | arxiv:2603.17399 | Bootstrapping Coding Agents: The Specification Is the Program | 2026-03-18 | https://arxiv.org/abs/2603.17399 | agentic-software-development | medium | catalogued |
 | arxiv:2603.18063 | MCP-38: A Comprehensive Threat Taxonomy for Model Context Protocol Systems (v1.0) | 2026-03-18 | https://arxiv.org/abs/2603.18063 | tools-and-protocols, safety-and-security, foundations | medium | catalogued |
 | arxiv:2603.18377 | PlanTwin: Privacy-Preserving Planning Abstractions for Cloud-Assisted LLM Agents | 2026-03-19 | https://arxiv.org/abs/2603.18377 | safety-and-security, operations-and-cost, reasoning-and-planning | medium | catalogued |
