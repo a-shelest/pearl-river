@@ -5,7 +5,7 @@ applies_to: "How agents plan and act over many steps. How models are trained to 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 12
 disagreement: "Enforcing a plan helped a lot in one study, while giving a plan rarely changed success in another. See What is known"
 ---
 # Reasoning and planning
@@ -21,6 +21,10 @@ Plan once at the start and again when something important changes, not before ev
 ### Planning
 
 - Planning before every step cost more and did worse on long tasks than planning when needed. Never planning was also worse. ([plan or act](../../sources/papers/2509.03581.md))
+- After one problem, repairing the broken part keeps more of the agreed plan. After several at once, planning again works best. ([plan again or repair](../../sources/papers/2609.19654.md))
+- Where the rules are mostly known, a normal planning program with the model only for surprises cost a tenth or less in several tests. ([planner first, model for surprises](../../sources/papers/2612.20708.md))
+- Thinking briefly at every step hurts. Choosing the length for each step saved up to 52.7% of the tokens for thinking. ([thinking only when needed](../../sources/papers/2603.07915.md))
+- Agents are poor at finding the cheapest way. GPT-5 found it in fewer than 75% of the hardest tasks. ([cheapest plan](../../sources/papers/2511.02734.md))
 - Agents drift from their own plans. Only 22% to 45% of runs kept the plan's structure on three tests. When code enforced it, success rose from 0.48 to 0.92 in a game, but only from 0.36 to 0.44 on real bug fixes. ([declared plans](../../sources/papers/2609.38108.md))
 - A given plan steers an agent strongly, but in another study it rarely changed whether the task succeeded, and it raised the tokens used. ([default trap](../../sources/papers/2609.36829.md))
 - The order of a list works like a hidden instruction. Turning it round changed the agent's first choice by 63 to 98 points. ([default trap](../../sources/papers/2609.36829.md))
@@ -30,6 +34,8 @@ Plan once at the start and again when something important changes, not before ev
 - Stated reasons are not a reliable record. Four open models described the right plan in most cases but acted on it in 24% to 45% of the cases where it mattered. ([plans and reasons](../../sources/papers/2612.24075.md))
 - Failed steps left in the history make later steps worse, beyond the effect of a longer text. ([cost of failure](../../sources/papers/2611.35727.md))
 - Asking an agent to check its work helps for a few rounds only. ([checking loops](../../sources/papers/2612.35337.md))
+- A clear verdict with its size stops more wrong answers than a bare score. ([how to show a verdict](../../sources/papers/2612.19424.md))
+- On planning puzzles debate added nothing, while repairs checked by a program solved all cases. ([repair beats debate](../../sources/papers/2612.19414.md))
 
 ## Approaches compared
 
@@ -38,11 +44,13 @@ Plan once at the start and again when something important changes, not before ev
 | Act step by step without a plan | Short tasks | Loses the thread on long ones | [plan or act](../../sources/papers/2509.03581.md) |
 | Plan before every step | Nothing found | Costly, and worse on long tasks | [plan or act](../../sources/papers/2509.03581.md) |
 | Plan at the start, then again on change | Long tasks | The agent may drift | [plan or act](../../sources/papers/2509.03581.md), [declared plans](../../sources/papers/2609.38108.md) |
+| Repair only the broken part | One change to an agreed plan | Falls behind when several things change | [plan again or repair](../../sources/papers/2609.19654.md) |
+| Planning program, model for surprises | Tasks whose rules are mostly known | Somebody must write the rules | [planner first, model for surprises](../../sources/papers/2612.20708.md) |
 | Plan enforced by code | A known order of steps | Less flexible | [declared plans](../../sources/papers/2609.38108.md) |
 
 ## Best choice for each type of job
 
-Default for a long task: **one plan at the start that a person can read and change, and a new plan when a step fails or the facts change**.
+Default for a long task: **one plan at the start that a person can read and change, and a repair of the broken part when one thing changes. Plan everything again when several things change at once**.
 
 Choose something else when:
 
@@ -59,7 +67,7 @@ The evidence is a handful of preprints from 2025 and 2026, some of them on games
 ## Open questions
 
 - How often should a strong model of 2026 plan again on real work?
-- Does letting a model think longer pay off in agents, and for which steps?
+- For which steps does longer thinking pay off, without a trained helper that decides?
 - Can an agent notice that it is on a wrong path early enough to save cost?
 
 ## Where to look next
@@ -75,3 +83,9 @@ The evidence is a handful of preprints from 2025 and 2026, some of them on games
 - [Measurable planning signals rarely govern action in chain-of-thought language agents](../../sources/papers/2612.24075.md), grade B
 - [The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents](../../sources/papers/2611.35727.md), grade B
 - [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](../../sources/papers/2612.35337.md), grade C
+- [Replan, Repair, or Edit? A Unified Empirical Evaluation of Travel Agents for Itinerary Revision under Resource Disruptions](../../sources/papers/2609.19654.md), grade B
+- [Treating Reasoning as a Cost in Open-World Agentic Planning](../../sources/papers/2612.20708.md), grade B
+- [Ares: Adaptive Reasoning Effort Selection for Efficient LLM Agents](../../sources/papers/2603.07915.md), grade B
+- [CostBench: Evaluating Multi-Turn Cost-Optimal Planning and Adaptation in Dynamic Environments for LLM Tool-Use Agents](../../sources/papers/2511.02734.md), grade B
+- [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](../../sources/papers/2612.19424.md), grade B
+- [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](../../sources/papers/2612.19414.md), grade B

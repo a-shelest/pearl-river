@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 15
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -27,6 +27,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
+- Over long streams of work, stores for memory lowered cost but did not reliably raise success. Runs differed a lot. ([learning over long work](../../sources/papers/2612.10884.md))
 - Lessons that were tested several times before the agent kept them raised results by 4.8 to 10 points. Tested once, they could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
 
@@ -39,6 +40,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - Stored notes can turn into permission by mistake. Keep permissions outside memory. ([memory is not permission](../../sources/papers/2612.40629.md))
 - No method of shortening keeps everything. None kept more than about two thirds of facts spread through prose, so keep the original too. ([what summaries keep](../../sources/papers/2612.22551.md))
 - Forgetting on request mostly fails. No tested system carried out more than 1.5% of the requests completely in one test. In another, the best erased 47% of the facts. ([Bemula](../../sources/papers/2610.18052.md), [HEAMS](../../sources/papers/2611.20144.md))
+- ChatGPT and Claude showed information that they were asked to forget or ignore in 39 to 65% of cases. ([asking a memory to forget](../../sources/papers/2612.16892.md))
 - Good recall can go with poor privacy. One system gave helpful answers on 95% of the privacy tasks and leaked private facts on 72%. ([HEAMS](../../sources/papers/2611.20144.md))
 - A poisoned record steers later answers. Rules about what may be stored cut the share of poisoned answers from 60 to 15% in one system. ([HEAMS](../../sources/papers/2611.20144.md))
 
@@ -97,3 +99,5 @@ These were not read, only their titles or abstracts.
 - [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](../../sources/papers/2612.38409.md), grade B
 - [Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory](../../sources/papers/2612.40629.md), grade B
 - [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](../../sources/papers/2612.22551.md), grade B
+- [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](../../sources/papers/2612.10884.md), grade B
+- [MemCtrl: Do users have control over their agent's memory?](../../sources/papers/2612.16892.md), grade B

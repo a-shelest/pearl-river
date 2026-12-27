@@ -229,7 +229,7 @@
 | arxiv:2612.37939 | One Session or Many? Comparing How LLM Agents Search Code for Specification Violations | 2026-12-22 | https://arxiv.org/abs/2612.37939 | agentic-software-development | medium | catalogued |
 | arxiv:2612.37946 | Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems | 2026-12-22 | https://arxiv.org/abs/2612.37946 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.38007 | Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production | 2026-12-22 | https://arxiv.org/abs/2612.38007 | evaluation, operations-and-cost, multi-agent-systems | high | noted |
-| arxiv:2612.38017 | Small Language Models as Autonomous Operational Agents | 2026-12-22 | https://arxiv.org/abs/2612.38017 | models-for-agents | medium | catalogued |
+| arxiv:2612.38017 | Small Language Models as Autonomous Operational Agents | 2026-12-22 | https://arxiv.org/abs/2612.38017 | models-for-agents, operations-and-cost | high | noted |
 | arxiv:2612.38031 | Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios | 2026-12-22 | https://arxiv.org/abs/2612.38031 | models-for-agents, agentic-software-development | medium | catalogued |
 | arxiv:2612.38033 | Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents | 2026-12-22 | https://arxiv.org/abs/2612.38033 | tools-and-protocols, browser-and-tool-access | high | noted |
 | arxiv:2612.38047 | Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry | 2026-12-22 | https://arxiv.org/abs/2612.38047 | operations-and-cost | medium | catalogued |

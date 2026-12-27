@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2603.07915 | Ares: Adaptive Reasoning Effort Selection for Efficient LLM Agents | 2026-03-09 | https://arxiv.org/abs/2603.07915 | reasoning-and-planning, operations-and-cost, models-for-agents | high | noted |
 | arxiv:2603.08448 | A prospective clinical feasibility study of a conversational diagnostic AI in an ambulatory primary care clinic | 2026-03-09 | https://arxiv.org/abs/2603.08448 | human-oversight | high | noted |
 | arxiv:2603.08520 | SCAFFOLD-CEGIS: Preventing Latent Security Degradation in LLM-Driven Iterative Code Refinement | 2026-03-09 | https://arxiv.org/abs/2603.08520 | agentic-software-development, safety-and-security | medium | catalogued |
 | arxiv:2603.08806 | Test-Driven AI Agent Definition (TDAD): Compiling Tool-Using Agents from Behavioral Specifications | 2026-03-09 | https://arxiv.org/abs/2603.08806 | tools-and-protocols, agentic-software-development, foundations | medium | catalogued |

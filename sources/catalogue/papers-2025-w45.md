@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2511.02734 | CostBench: Evaluating Multi-Turn Cost-Optimal Planning and Adaptation in Dynamic Environments for LLM Tool-Use Agents | 2025-11-04 | https://arxiv.org/abs/2511.02734 | reasoning-and-planning, operations-and-cost | high | noted |
 | arxiv:2511.02824 | Kosmos: An AI Scientist for Autonomous Discovery | 2025-11-04 | https://arxiv.org/abs/2511.02824 | industry-scientific-research | medium | catalogued |
 | arxiv:2511.02919 | Cache Mechanism for Agent RAG Systems | 2025-11-04 | https://arxiv.org/abs/2511.02919 | retrieval-and-rag, operations-and-cost | medium | catalogued |
 | arxiv:2511.03706 | LLM-enhanced Air Quality Monitoring Interface via Model Context Protocol | 2025-11-05 | https://arxiv.org/abs/2511.03706 | tools-and-protocols, operations-and-cost | medium | catalogued |

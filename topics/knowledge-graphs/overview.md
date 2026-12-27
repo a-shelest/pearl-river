@@ -5,7 +5,7 @@ applies_to: "Graphs built from text to help an agent answer questions. Graph dat
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 6
 disagreement: "One study finds the standard graph method worse than plain search, others find graphs better on multi-step questions. See What is known"
 ---
 # Knowledge graphs
@@ -14,13 +14,16 @@ When storing facts as linked items helps an agent, and when it does not.
 
 ## Short answer
 
-Do not start with a graph. Plain search with an agent that may search again answers most questions for much less work. A graph earns its place when questions join several facts, the collection is stable, and many questions share the cost of building it. Keep the original text searchable beside the graph, because graphs built by a model leave facts out.
+Do not start with a graph. Plain search with an agent that may search again answers most questions for much less work. A graph earns its place when questions join several facts, the collection is stable, and many questions share the cost of building it. Keep the original text searchable beside the graph, because graphs built by a model leave facts out. For company databases, a short map of what the data means, checked by an expert, helps more than any graph a model builds alone.
 
 ## What is known
 
 - Graphs help most on questions that need several steps of reasoning, and least on questions about one detail. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - An agent that searches in rounds closes much of the gap between plain search and graphs. What remains is on multi-step questions, where graphs also give steadier results. ([RAGSearch](../../sources/papers/2604.09666.md))
 - Graphs built by a model are incomplete. In two public test sets only about 65% of the items in the answers were in the graph. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
+- Maps of company data that people had checked raised right answers by 8.2 to 13.2 points. Maps made by models alone gave no clear gain and sometimes did harm. ([maps of company data](../../sources/papers/2612.10226.md))
+- When each fact carries an exact quote, a changed document reopens only the facts it touches. This was shown on made-up documents. ([quotes behind each fact](../../sources/papers/2612.09365.md))
+- A method that joins texts by the names in them at question time, in an ordinary database, beat graph methods on three public tests. ([graph at question time](../../sources/papers/2606.15971.md))
 - Building costs more. The strongest graph method in one study used 1.5 to 2.75 times as many tokens for its index as a simpler entity index. ([UnWeaver](../../sources/papers/2603.29875.md))
 - The same study found the standard graph method worse than plain vector search from start to finish. ([UnWeaver](../../sources/papers/2603.29875.md))
 - Combining both methods gave up to 6.4% over the better one alone on one test set. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
@@ -30,6 +33,8 @@ Do not start with a graph. Plain search with an agent that may search again answ
 | Approach | Good for | Weak point | Evidence |
 |---|---|---|---|
 | No graph, agent searches in rounds | Most questions | More tokens for each question | [RAGSearch](../../sources/papers/2604.09666.md) |
+| Names stored beside each text, joined at question time | Multi-step questions without building a graph | Shown by its makers on public tests | [graph at question time](../../sources/papers/2606.15971.md) |
+| Map of company data, checked by people | Questions about figures in databases | Needs experts' time | [maps of company data](../../sources/papers/2612.10226.md) |
 | Entity index, no links | Finding all text about one thing | One study, by its authors | [UnWeaver](../../sources/papers/2603.29875.md) |
 | Full graph beside the text | Multi-step questions, overviews | Cost to build, missing facts | [RAG or GraphRAG](../../sources/papers/2502.11371.md), [RAGSearch](../../sources/papers/2604.09666.md) |
 
@@ -37,7 +42,7 @@ Do not start with a graph. Plain search with an agent that may search again answ
 
 Default: **no graph**. Use plain search, as described in [retrieval](../retrieval-and-rag/overview.md).
 
-Choose a graph beside the text when questions often join three or more facts, the facts change slowly, and someone will check what the graph holds. If you already have a trusted graph, such as a product or parts catalogue, use it as a tool. That last point is our reasoning. The studies here tested graphs built from text by a model, not ones kept by people.
+Choose a graph beside the text when questions often join three or more facts, the facts change slowly, and someone will check what the graph holds. If you already have a trusted graph, such as a product or parts catalogue, use it as a tool. A map of what your data means, checked by people, is worth having even without a graph: it raised right answers by 8 to 13 points in one study. ([maps of company data](../../sources/papers/2612.10226.md))
 
 ## Practical examples
 
@@ -47,7 +52,6 @@ Nothing yet.
 
 - Which graph database suits agents, and does a separate one beat a table in the database you have?
 - How much work is it to keep a graph correct as documents change?
-- Do graphs kept by people help agents more than graphs built by a model?
 
 ## Where to look next
 
@@ -59,3 +63,6 @@ Nothing yet.
 - [RAG vs. GraphRAG: A Systematic Evaluation and Key Insights](../../sources/papers/2502.11371.md), grade B
 - [Do We Still Need GraphRAG? Benchmarking RAG and GraphRAG for Agentic Search Systems](../../sources/papers/2604.09666.md), grade B
 - [UnWeaving the knots of GraphRAG -- turns out VectorRAG is almost enough](../../sources/papers/2603.29875.md), grade B
+- [OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data](../../sources/papers/2612.10226.md), grade B
+- [VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies](../../sources/papers/2612.09365.md), grade B
+- [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B

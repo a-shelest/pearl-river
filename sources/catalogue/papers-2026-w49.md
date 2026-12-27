@@ -110,7 +110,7 @@
 | arxiv:2612.00427 | Faster than the West: agentic engineering of a portable fast Fourier transform | 2026-11-30 | https://arxiv.org/abs/2612.00427 |  | low | skipped |
 | arxiv:2612.00455 | Scaling Collaborative and Self-Organizing Agents (CSOAs) for a Wargame Construct | 2026-11-30 | https://arxiv.org/abs/2612.00455 |  | low | skipped |
 | arxiv:2612.00471 | TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning | 2026-11-30 | https://arxiv.org/abs/2612.00471 |  |  | skipped |
-| arxiv:2612.00477 | Measuring Session State Recovery for Crashed LLM Agents | 2026-11-30 | https://arxiv.org/abs/2612.00477 | evaluation | medium | catalogued |
+| arxiv:2612.00477 | Measuring Session State Recovery for Crashed LLM Agents | 2026-11-30 | https://arxiv.org/abs/2612.00477 | operations-and-cost, frameworks-and-platforms | high | noted |
 | arxiv:2612.00485 | Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts | 2026-11-30 | https://arxiv.org/abs/2612.00485 | tools-and-protocols, agentic-software-development | medium | catalogued |
 | arxiv:2612.00500 | Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks | 2026-11-30 | https://arxiv.org/abs/2612.00500 | operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.00510 | Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study | 2026-11-30 | https://arxiv.org/abs/2612.00510 | reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
@@ -332,7 +332,7 @@
 | arxiv:2612.04738 | Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents | 2026-12-02 | https://arxiv.org/abs/2612.04738 | agentic-software-development | low | catalogued |
 | arxiv:2612.06370 | WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World | 2026-12-02 | https://arxiv.org/abs/2612.06370 | evaluation | medium | catalogued |
 | arxiv:2612.08155 | CS:WM: A Coactive Code World Model for Multi-Agent Environments | 2026-12-02 | https://arxiv.org/abs/2612.08155 | multi-agent-systems, reasoning-and-planning, agentic-software-development | medium | catalogued |
-| arxiv:2612.10543 | gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research | 2026-12-02 | https://arxiv.org/abs/2612.10543 | tools-and-protocols, operations-and-cost, models-for-agents | medium | catalogued |
+| arxiv:2612.10543 | gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research | 2026-12-02 | https://arxiv.org/abs/2612.10543 | tools-and-protocols, models-for-agents, industry-scientific-research | high | noted |
 | arxiv:2612.10544 | Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction | 2026-12-02 | https://arxiv.org/abs/2612.10544 | tools-and-protocols | medium | catalogued |
 | arxiv:2612.19114 | Domain as a service in self-evolving ocean acoustic agents: Application and practice | 2026-12-02 | https://arxiv.org/abs/2612.19114 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.04801 | NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration | 2026-12-03 | https://arxiv.org/abs/2612.04801 | multi-agent-systems, frameworks-and-platforms | medium | catalogued |
@@ -352,7 +352,7 @@
 | arxiv:2612.05022 | Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning | 2026-12-03 | https://arxiv.org/abs/2612.05022 | models-for-agents | low | catalogued |
 | arxiv:2612.05041 | MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness | 2026-12-03 | https://arxiv.org/abs/2612.05041 | evaluation | medium | catalogued |
 | arxiv:2612.05065 | EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning | 2026-12-03 | https://arxiv.org/abs/2612.05065 | reasoning-and-planning | medium | catalogued |
-| arxiv:2612.05071 | Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems | 2026-12-03 | https://arxiv.org/abs/2612.05071 | multi-agent-systems | medium | catalogued |
+| arxiv:2612.05071 | Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems | 2026-12-03 | https://arxiv.org/abs/2612.05071 | multi-agent-systems, frameworks-and-platforms, safety-and-security | high | noted |
 | arxiv:2612.05086 | Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky | 2026-12-03 | https://arxiv.org/abs/2612.05086 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.05121 | MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures | 2026-12-03 | https://arxiv.org/abs/2612.05121 | retrieval-and-rag, models-for-agents | medium | catalogued |
 | arxiv:2612.05127 | How to Create a Benchmark: Best Practices in the Agentic Era | 2026-12-03 | https://arxiv.org/abs/2612.05127 | evaluation | high | noted |
@@ -581,7 +581,7 @@
 | arxiv:2612.09345 | Heterogeneous Multi-Agent Reinforcement Learning for SIM-assisted Joint Wave-Digital Beamforming Design | 2026-12-06 | https://arxiv.org/abs/2612.09345 |  |  | skipped |
 | arxiv:2612.09352 | B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating | 2026-12-06 | https://arxiv.org/abs/2612.09352 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2612.09361 | Learned Hindsight Credit Assignment for Long-Horizon LLM Agents | 2026-12-06 | https://arxiv.org/abs/2612.09361 | reasoning-and-planning, models-for-agents | medium | catalogued |
-| arxiv:2612.09365 | VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies | 2026-12-06 | https://arxiv.org/abs/2612.09365 | knowledge-graphs, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.09365 | VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies | 2026-12-06 | https://arxiv.org/abs/2612.09365 | knowledge-graphs, human-oversight | high | noted |
 | arxiv:2612.09388 | Do LLM Agents Know When They Will Fail? Probing Trajectory-Level Outcome Signals in Interactive Decision-Making | 2026-12-06 | https://arxiv.org/abs/2612.09388 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.09394 | Self-Improving Agentic Data Generation | 2026-12-06 | https://arxiv.org/abs/2612.09394 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.09395 | TradeCraft: What Decision Processes Set Profitable Trading Agents Apart? | 2026-12-06 | https://arxiv.org/abs/2612.09395 | reasoning-and-planning | medium | catalogued |

@@ -174,7 +174,7 @@
 | arxiv:2612.24873 | Memory Enables Continual Improvement of Biomedical AI Agents | 2026-12-15 | https://arxiv.org/abs/2612.24873 | memory | medium | catalogued |
 | arxiv:2612.24915 | AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout | 2026-12-15 | https://arxiv.org/abs/2612.24915 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.24939 | RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation | 2026-12-15 | https://arxiv.org/abs/2612.24939 | safety-and-security, agentic-software-development | low | catalogued |
-| arxiv:2612.24947 | Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation | 2026-12-15 | https://arxiv.org/abs/2612.24947 | safety-and-security | medium | catalogued |
+| arxiv:2612.24947 | Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation | 2026-12-15 | https://arxiv.org/abs/2612.24947 | safety-and-security, multi-agent-systems | high | noted |
 | arxiv:2612.24958 | BoRSI: Brain-Oriented Recursive Self-Improvement for Agents | 2026-12-15 | https://arxiv.org/abs/2612.24958 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.24974 | ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models | 2026-12-15 | https://arxiv.org/abs/2612.24974 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.25028 | Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in Roundabout Scenarios | 2026-12-15 | https://arxiv.org/abs/2612.25028 |  |  | skipped |
@@ -313,7 +313,7 @@
 | arxiv:2612.27764 | Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations | 2026-12-17 | https://arxiv.org/abs/2612.27764 | industry-health-and-life-sciences, reasoning-and-planning | low | catalogued |
 | arxiv:2612.27806 | Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems | 2026-12-17 | https://arxiv.org/abs/2612.27806 | evaluation, operations-and-cost, agentic-software-development | medium | catalogued |
 | arxiv:2612.27860 | Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents | 2026-12-17 | https://arxiv.org/abs/2612.27860 |  |  | skipped |
-| arxiv:2612.27877 | CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks | 2026-12-17 | https://arxiv.org/abs/2612.27877 | evaluation, safety-and-security, agentic-software-development | medium | catalogued |
+| arxiv:2612.27877 | CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks | 2026-12-17 | https://arxiv.org/abs/2612.27877 | safety-and-security, human-oversight | high | noted |
 | arxiv:2612.27881 | AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding | 2026-12-17 | https://arxiv.org/abs/2612.27881 | memory, multi-agent-systems | low | catalogued |
 | arxiv:2612.27884 | NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents | 2026-12-17 | https://arxiv.org/abs/2612.27884 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.27944 | ATHENA: A Task-agnostic Harness for Embodied Navigation Agents | 2026-12-17 | https://arxiv.org/abs/2612.27944 |  |  | skipped |
@@ -425,7 +425,7 @@
 | arxiv:2612.30161 | GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration | 2026-12-18 | https://arxiv.org/abs/2612.30161 | multi-agent-systems | medium | catalogued |
 | arxiv:2612.30162 | BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation? | 2026-12-18 | https://arxiv.org/abs/2612.30162 | evaluation | medium | catalogued |
 | arxiv:2612.30173 | AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles | 2026-12-18 | https://arxiv.org/abs/2612.30173 | human-oversight | low | catalogued |
-| arxiv:2612.30197 | Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs | 2026-12-18 | https://arxiv.org/abs/2612.30197 | tools-and-protocols, safety-and-security, operations-and-cost | medium | catalogued |
+| arxiv:2612.30197 | Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs | 2026-12-18 | https://arxiv.org/abs/2612.30197 | safety-and-security, human-oversight | high | noted |
 | arxiv:2612.30215 | WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents | 2026-12-18 | https://arxiv.org/abs/2612.30215 |  |  | skipped |
 | arxiv:2612.30218 | Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness | 2026-12-18 | https://arxiv.org/abs/2612.30218 | memory, workflows-and-orchestration | low | catalogued |
 | arxiv:2612.30219 | Post-Synthesis Clock-Constraint Repair Using an LLM Agent | 2026-12-18 | https://arxiv.org/abs/2612.30219 | models-for-agents | medium | catalogued |
@@ -491,7 +491,7 @@
 | arxiv:2612.31537 | Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures | 2026-12-18 | https://arxiv.org/abs/2612.31537 | multi-agent-systems, safety-and-security | medium | catalogued |
 | arxiv:2612.31562 | Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios | 2026-12-18 | https://arxiv.org/abs/2612.31562 | evaluation | medium | catalogued |
 | arxiv:2612.31617 | Large-Scale Impact of Agentic Interaction on Language and Group Formation: An Empirical Study of Moltbook | 2026-12-18 | https://arxiv.org/abs/2612.31617 | multi-agent-systems | medium | catalogued |
-| arxiv:2612.31619 | Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents | 2026-12-18 | https://arxiv.org/abs/2612.31619 | multi-agent-systems, models-for-agents | medium | catalogued |
+| arxiv:2612.31619 | Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents | 2026-12-18 | https://arxiv.org/abs/2612.31619 | multi-agent-systems, models-for-agents | high | noted |
 | arxiv:2612.31632 | Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing | 2026-12-18 | https://arxiv.org/abs/2612.31632 | operations-and-cost | high | noted |
 | arxiv:2612.31645 | AgentCore RL Toolkit: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents | 2026-12-18 | https://arxiv.org/abs/2612.31645 | reasoning-and-planning, models-for-agents, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.31697 | Posterior-Rooted Scenario Generation for HMDP-MPC Decision-Making under Latent-Agent Uncertainty | 2026-12-18 | https://arxiv.org/abs/2612.31697 | reasoning-and-planning | medium | catalogued |

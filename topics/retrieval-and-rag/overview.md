@@ -5,7 +5,7 @@ applies_to: "Finding facts in your own documents to answer questions. Memory of 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 10
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
 # Retrieval and RAG
@@ -27,6 +27,8 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - Plain search does better on questions about one fact. Graphs do better on questions that need several steps. On one test set, each solved about one question in eight that the other missed. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - One study finds plain vector search better than the standard graph method and close to the best ones, at a fraction of the cost. ([UnWeaver](../../sources/papers/2603.29875.md))
 - Splitting text by meaning did not beat splitting it by size on long academic texts. ([chunking](../../sources/papers/2607.01852.md))
+- Checking rights only by instruction or filter leaks secret documents. The search must see only what everyone in the conversation may see. ([rights in shared search](../../sources/papers/2509.14608.md))
+- Names of things stored beside each text, in an ordinary database, helped most on questions with several steps. ([graph at question time](../../sources/papers/2606.15971.md))
 - The same holds for memory of conversations: search over the raw text is a strong default. See [memory](../memory/overview.md). ([memory comparison](../../sources/papers/2608.15008.md))
 
 ## Approaches compared
@@ -77,3 +79,5 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents](../../sources/papers/2608.15008.md), grade B
 - [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](../../sources/papers/2612.14537.md), grade B
 - [A Good Hunch: Search Agents Write Part of the Answer Before They See a Result](../../sources/papers/2612.40000.md), grade B
+- [Enterprise AI Must Enforce Participant-Aware Access Control](../../sources/papers/2509.14608.md), grade D
+- [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B

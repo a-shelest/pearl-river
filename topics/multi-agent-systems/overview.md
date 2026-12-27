@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 19
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -21,6 +21,8 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Over 260 combinations of design, model and task, teams did 0.3% worse than one agent on average. The range was very wide: up to 80.8% better on financial analysis that splits well, and up to 70% worse on planning where each step needs the last. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - With the newest models one tuned agent matched or beat every team, at up to a third of the cost and time. Teams won only with older or weaker models. ([tuned single agent](../../sources/papers/2612.28759.md))
 - Five of six team designs lost to one agent over ten tests. The sixth gained 3 points for 1.27 times the tokens. ([do more agents help](../../sources/papers/2606.05670.md))
+- Many systems are simpler than they sound. Of 443 open projects 67.3% are fixed workflows or have one agent. ([really several agents?](../../sources/papers/2612.05071.md))
+- An exception: 128 agents on a small open model beat one strong agent on one large task that has tests. ([teams of small models](../../sources/papers/2612.31619.md))
 - When all agents use the same model, one agent playing all the roles did as well at a lower cost. ([strong single agent](../../sources/papers/2601.12307.md))
 - Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
 - One agent reviewed code about as well as a team of specialised reviewers. ([single agent for review](../../sources/papers/2611.23283.md))
@@ -96,3 +98,5 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study](../../sources/papers/2612.02273.md), grade B
 - [What Survives Preregistered Testing in Multi-Agent Handoffs?](../../sources/papers/2612.04274.md), grade B
 - [More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows](../../sources/papers/2612.24280.md), grade B
+- [Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems](../../sources/papers/2612.05071.md), grade B
+- [Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents](../../sources/papers/2612.31619.md), grade B
