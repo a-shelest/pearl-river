@@ -9,6 +9,6 @@
 | web:doi.org/10.1038/s41467-025-64105-7 | Evaluating large language model agents for automation of atomic force microscopy | 2025-10-14 | https://doi.org/10.1038/s41467-025-64105-7 | tools-and-protocols, evaluation, multi-agent-systems | high | noted |
 | arxiv:2510.13467 | NetMCP: Network-Aware Model Context Protocol Platform for LLM Capability Extension | 2025-10-15 | https://arxiv.org/abs/2510.13467 | tools-and-protocols, frameworks-and-platforms | medium | catalogued |
 | arxiv:2510.14537 | JSPLIT: A Taxonomy-based Solution for Prompt Bloating in Model Context Protocol | 2025-10-16 | https://arxiv.org/abs/2510.14537 | tools-and-protocols, foundations | medium | catalogued |
-| arxiv:2510.14808 | Agentic NL2SQL to Reduce Computational Costs | 2025-10-16 | https://arxiv.org/abs/2510.14808 | operations-and-cost | medium | catalogued |
+| arxiv:2510.14808 | Agentic NL2SQL to Reduce Computational Costs | 2025-10-16 | https://arxiv.org/abs/2510.14808 | retrieval-and-rag, operations-and-cost | high | noted |
 | arxiv:2510.15253 | Scaling Beyond Context: A Survey of Multimodal Retrieval-Augmented Generation for Document Understanding | 2025-10-17 | https://arxiv.org/abs/2510.15253 | retrieval-and-rag, foundations | medium | catalogued |
 | arxiv:2510.16786 | More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents | 2025-10-19 | https://arxiv.org/abs/2510.16786 | operations-and-cost, agentic-software-development | high | noted |

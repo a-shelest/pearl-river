@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 41
+independent_sources: 42
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -72,6 +72,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
 - Agents that see old screens click where a button used to be. Send only the current screen for the click. ([clicking on the past](../../sources/papers/2612.33907.md))
 - Typed commands beat the screen where they exist. On phones the best agent reached 55.7% with both. ([commands on the phone](../../sources/papers/2612.37049.md))
+- On a computer in use, the best agent did what the user meant in 59.9% of tasks. Stating what is open or unsaved helped far more than rules for choosing between commands and clicks. ([shell or screen](../../sources/papers/2612.04217.md))
 - Agents that act on websites do more than people need, and even the best model broke the operator's rules in about one of three difficult requests. ([too much help](../../sources/papers/2612.39754.md))
 - A safer design lets the model propose, while a program outside it decides and keeps the passwords. ([safe computer use](../../sources/papers/2612.29645.md))
 
@@ -156,3 +157,4 @@ Choose something else when:
 - [Completeness and Cost of Retrieval Structures for Multi-Tool Requests in LLM Agents](../../sources/papers/2610.41905.md), grade B
 - [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](../../sources/papers/2601.04748.md), grade B
 - [From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained](../../sources/papers/2607.00911.md), grade B
+- [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](../../sources/papers/2612.04217.md), grade B

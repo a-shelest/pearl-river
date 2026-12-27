@@ -5,7 +5,7 @@ applies_to: "Power grids and homes, up to the end of 2026. Mostly tests on digit
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 10
 disagreement: "None found"
 ---
 # Energy
@@ -14,7 +14,7 @@ Where agents help to run power systems, and what has been measured.
 
 ## Short answer
 
-Let an agent read, check and prepare, and let approved tools and people act. One grid operator uses agents every night to review requests to switch off equipment, according to the supplier. Everything else found so far is a test on a digital copy. Those tests show clearly that the limits must be in code outside the model.
+Let an agent read, check and prepare, and let approved tools and people act. One grid operator uses agents every night to review requests to switch off equipment, according to the supplier. Nearly everything else found so far is a test on a digital copy or in a laboratory. Those tests show clearly that the limits must be in code outside the model.
 
 ## What is known
 
@@ -24,6 +24,10 @@ Let an agent read, check and prepare, and let approved tools and people act. One
 - Less information helped an agent for liquid cooling, 71.5 against 65.2% right, but not one for power grids. ([giving agents less to see](../../sources/papers/2608.17433.md))
 - Many home agents that follow the same price can create a new peak. Choosing by chance among similar hours lowered the peak by 13 to 31% in a simulation. ([homes that all charge at once](../../sources/papers/2612.37185.md))
 - For questions about transformers, planning first raised quality and took longer. MCP added waiting time without better results. ([test for transformer care](../../sources/papers/2612.00963.md))
+- Agents planned experiments that people approved, and so corrected a digital copy of a pumped loop. Repairs held only for the conditions that were tested. ([repairing a digital copy](../../sources/papers/2612.11456.md))
+- An agent with engineering programs builds grid models from a plain request, with a check of each result. ([grid models from a request](../../sources/papers/2612.09039.md))
+- An agent that mixes forecasts lowered the error for six wind parks by 6.66%. ([wind power in bad weather](../../sources/papers/2612.16954.md))
+- In a laboratory one language model held a tiny generator on target for 54 minutes. ([one model for three machines](../../sources/papers/2611.39146.md))
 
 ## Approaches compared
 
@@ -63,3 +67,7 @@ This rests on one test and one supplier's report, so confidence is low.
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](../../sources/papers/2612.00963.md), grade B
 - [Trustworthy large language models (LLMs) for power-system operations: From Grid Copilots to verifiable decision support](../../sources/papers/doi.org-10.1016-j.nexus.2026.100870-3a96e8.md), grade A
 - [Task-Aware Harness Provisioning for LLM Agents in Mission-Critical Infrastructure Operations](../../sources/papers/2608.17433.md), grade B
+- [Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems](../../sources/papers/2612.11456.md), grade B
+- [A Training-Free LLM-based Agentic System for Natural-Language-Guided Customized Power Grid Model Generation](../../sources/papers/2612.09039.md), grade B
+- [WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather](../../sources/papers/2612.16954.md), grade B
+- [A multi-domain physical AI agent for operating energy systems](../../sources/papers/2611.39146.md), grade B

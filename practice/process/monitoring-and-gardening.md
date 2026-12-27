@@ -5,7 +5,7 @@ applies_to: "Software in use that agents help to look after"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 13
+independent_sources: 14
 disagreement: "None found"
 ---
 # Monitoring and gardening
@@ -32,6 +32,7 @@ Give the upkeep to agents as many small, named tasks, and never as an open reque
 ### Failures in use
 
 - An agent that knows which service depends on which finds the cause more often than one with logs alone, on test systems. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
+- A team of agents named the fault and its service exactly in 47.91% of 455 cases with a cheap model. ([how a fault spreads](../../sources/papers/2612.30905.md))
 - An agent that starts with the alarm gives engineers at WhatsApp a first analysis in about five minutes. It named the exact cause for 41% and misled for 4%. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
 - Only 12% of people in a supplier's survey were very confident that they would quickly notice an agent getting worse. ([LangChain survey](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
 - Removing personal data from records can hide faults. With one word for every address, no mix-up of two customers was found, against 35 of 79 with full records. Use a different token for each person. ([hidden names, hidden faults](../../sources/papers/2612.23685.md))
@@ -96,3 +97,4 @@ Nothing yet.
 - [Can Large Language Models Generate Observability-Aware Code?](../../sources/papers/2607.05785.md), grade B
 - [Free to Look, Free to Reason: Simple LLM Harnesses Outdiagnose Hand-Crafted Root Cause Analysis Agents](../../sources/papers/2610.35767.md), grade B
 - [Update from Hell: Can Coding Agents Survive Hidden Breakage in Dependency Upgrades?](../../sources/papers/2608.30300.md), grade B
+- [HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction](../../sources/papers/2612.30905.md), grade B

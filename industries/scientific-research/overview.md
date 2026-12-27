@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 18
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -33,6 +33,7 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - Of 24 systems that do research by themselves, none showed an outside check of its results. ([checking AI scientists](../../sources/papers/2608.05179.md))
 - On real data four coding agents did the analysis well but mostly left out controls and tests of robustness. ([agents that look for findings](../../sources/papers/2609.05079.md))
 - In mathematics a plain agent with a proof checker solved all 12 problems of a hard contest for 1.28 dollars each. ([proofs with a plain agent](../../sources/papers/2610.17331.md))
+- In chemistry a plain agent beat a special search program by 16 to 29 points at a quarter of the cost, when both planned how to make new molecules. ([simple agent plans chemistry](../../sources/papers/2612.38860.md))
 - Passing the proof checker is not enough. People had to correct what some statements meant in proofs made from 20 papers. ([papers to checked proofs](../../sources/papers/2611.26272.md))
 - Models are poor stand-ins for people in studies. In one well-known game nearly all setups failed to answer as people do. ([models in place of people](../../sources/papers/doi.org-10.1073-pnas.2501660122-c3f448.md))
 - An agent wrote working plans for simulated automatic laboratories at the first try in 97% of cases. ([setting up laboratory runs](../../sources/papers/2605.16552.md))
@@ -94,3 +95,4 @@ Confidence is low for each single row, which rests on one to three studies.
 - [Take caution in using LLMs as human surrogates](../../sources/papers/doi.org-10.1073-pnas.2501660122-c3f448.md), grade A
 - [From Prompts to Protocols: An AI Agent for Laboratory Automation](../../sources/papers/2605.16552.md), grade B
 - [ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](../../sources/papers/2612.03381.md), grade B
+- [The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses](../../sources/papers/2612.38860.md), grade B

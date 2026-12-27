@@ -92,7 +92,7 @@
 | arxiv:2611.36849 | SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence | 2026-11-27 | https://arxiv.org/abs/2611.36849 |  |  | skipped |
 | arxiv:2611.36851 | Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent Serving | 2026-11-27 | https://arxiv.org/abs/2611.36851 | operations-and-cost | medium | catalogued |
 | arxiv:2611.36857 | QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification | 2026-11-27 | https://arxiv.org/abs/2611.36857 | reasoning-and-planning | medium | catalogued |
-| arxiv:2611.36888 | DSArena: Evaluating LLMs as Data Science Agents through Human Preferences | 2026-11-27 | https://arxiv.org/abs/2611.36888 | evaluation, human-oversight, models-for-agents | medium | catalogued |
+| arxiv:2611.36888 | DSArena: Evaluating LLMs as Data Science Agents through Human Preferences | 2026-11-27 | https://arxiv.org/abs/2611.36888 | evaluation, practice | high | noted |
 | arxiv:2611.36894 | MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation | 2026-11-27 | https://arxiv.org/abs/2611.36894 | multi-agent-systems, safety-and-security | medium | catalogued |
 | arxiv:2611.36896 | PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents | 2026-11-27 | https://arxiv.org/abs/2611.36896 | industry-scientific-research, reasoning-and-planning | low | catalogued |
 | arxiv:2611.36935 | G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning | 2026-11-27 | https://arxiv.org/abs/2611.36935 | tools-and-protocols, models-for-agents | medium | catalogued |
@@ -153,7 +153,7 @@
 | arxiv:2611.38125 | Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents | 2026-11-27 | https://arxiv.org/abs/2611.38125 | evaluation, safety-and-security, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.38132 | Skill-Venus: Towards Agent-Oriented Skill Search | 2026-11-27 | https://arxiv.org/abs/2611.38132 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.38133 | Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms | 2026-11-27 | https://arxiv.org/abs/2611.38133 |  | low | skipped |
-| arxiv:2611.38183 | Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL | 2026-11-27 | https://arxiv.org/abs/2611.38183 | foundations | medium | catalogued |
+| arxiv:2611.38183 | Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL | 2026-11-27 | https://arxiv.org/abs/2611.38183 | retrieval-and-rag, multi-agent-systems | high | noted |
 | arxiv:2611.38197 | ADROIT: Agentic Dark matter Reinterpretation and Operator Inference Toolkit | 2026-11-27 | https://arxiv.org/abs/2611.38197 | operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.38204 | Coarse Agents and Intergroup Phenomena | 2026-11-27 | https://arxiv.org/abs/2611.38204 | multi-agent-systems | medium | catalogued |
 | arxiv:2611.38242 | LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks | 2026-11-27 | https://arxiv.org/abs/2611.38242 | models-for-agents | medium | catalogued |
@@ -206,7 +206,7 @@
 | arxiv:2611.39112 | Aligning Tool Descriptions and Implementations to Detect Prompt Injections in LLM Agents | 2026-11-28 | https://arxiv.org/abs/2611.39112 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2611.39113 | Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation | 2026-11-28 | https://arxiv.org/abs/2611.39113 | tools-and-protocols, evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2611.39123 | Recursively Self-Improving LLM Agents with Causality-Driven Exploration | 2026-11-28 | https://arxiv.org/abs/2611.39123 | reasoning-and-planning | medium | catalogued |
-| arxiv:2611.39146 | A multi-domain physical AI agent for operating energy systems | 2026-11-28 | https://arxiv.org/abs/2611.39146 | industry-scientific-research, industry-energy, frameworks-and-platforms | low | catalogued |
+| arxiv:2611.39146 | A multi-domain physical AI agent for operating energy systems | 2026-11-28 | https://arxiv.org/abs/2611.39146 | industry-energy | high | noted |
 | arxiv:2611.39149 | When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints | 2026-11-28 | https://arxiv.org/abs/2611.39149 | workflows-and-orchestration, models-for-agents | medium | catalogued |
 | arxiv:2612.08119 | GeoSem4D: Enhancing Spatiotemporal Collaborative Multi-Agent Perception via Geometry-Semantic Evidence | 2026-11-28 | https://arxiv.org/abs/2612.08119 | multi-agent-systems | medium | catalogued |
 | arxiv:2611.39193 | Integrated Coherent Ising Machine Based on Spiking Dynamics of Photonic Bose-Hubbard Dimers With Applications in Multi-Agent Reinforcement Learning | 2026-11-29 | https://arxiv.org/abs/2611.39193 |  |  | skipped |

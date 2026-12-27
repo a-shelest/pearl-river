@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 41
+independent_sources: 43
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -29,6 +29,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
 - Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
 - Old public tests may be in the models' training. Two models found the right files three times as often on SWE-bench Verified as on similar sets. ([tests that models remember](../../sources/papers/2512.10218.md))
+- Tests of database questions have mistakes in more than half of their tasks. Correcting them moved agents by up to nine places. ([wrong answers in SQL tests](../../sources/papers/2601.08778.md))
+- Public rankings of coding agents do not hold the runs needed to tell whether a harness suits your model. ([can rankings compare harnesses?](../../sources/papers/2612.00693.md))
 - Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
 
 ### Who should judge
@@ -160,3 +162,5 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B
 - [Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?](../../sources/papers/2612.10511.md), grade B
 - [ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](../../sources/papers/2612.03381.md), grade B
+- [Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards](../../sources/papers/2601.08778.md), grade B
+- [Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench](../../sources/papers/2612.00693.md), grade B

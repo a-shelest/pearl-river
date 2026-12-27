@@ -8,6 +8,7 @@
 | arxiv:2601.08323 | AtomMem : Learnable Dynamic Agentic Memory with Atomic Memory Operation | 2026-01-13 | https://arxiv.org/abs/2601.08323 | memory | medium | catalogued |
 | arxiv:2601.08343 | When KV Cache Reuse Fails in Multi-Agent Systems: Cross-Candidate Interaction is Crucial for LLM Judges | 2026-01-13 | https://arxiv.org/abs/2601.08343 | multi-agent-systems, evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2601.08699 | RAGShaper: Eliciting Sophisticated Agentic RAG Skills via Automated Data Synthesis | 2026-01-13 | https://arxiv.org/abs/2601.08699 | retrieval-and-rag, tools-and-protocols | medium | catalogued |
+| arxiv:2601.08778 | Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards | 2026-01-13 | https://arxiv.org/abs/2601.08778 | evaluation, retrieval-and-rag | high | noted |
 | arxiv:2602.06052 | A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents | 2026-01-14 | https://arxiv.org/abs/2602.06052 | memory, foundations | high | noted |
 | arxiv:2601.11144 | Deep GraphRAG: A Balanced Approach to Hierarchical Retrieval and Adaptive Integration | 2026-01-16 | https://arxiv.org/abs/2601.11144 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2601.12307 | Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline | 2026-01-18 | https://arxiv.org/abs/2601.12307 | multi-agent-systems, operations-and-cost | high | noted |

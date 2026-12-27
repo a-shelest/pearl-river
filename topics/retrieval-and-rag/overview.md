@@ -68,6 +68,7 @@ The evidence is four comparisons on public question sets, all preprints, that po
 
 ## Where to look next
 
+- [Questions to databases](questions-to-databases.md) covers answers from tables and not from texts.
 - [Agentic RAG survey](https://arxiv.org/abs/2501.09136) sorts the designs by control, number of agents and use of knowledge.
 - [Chunking survey in IEEE Access](https://doi.org/10.1109/access.2026.3742213) reviews ways to split text in full.
 - [Evaluation of RAG survey](https://arxiv.org/abs/2405.07437) lists measures and test sets for retrieval.

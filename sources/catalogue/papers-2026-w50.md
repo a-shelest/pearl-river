@@ -74,7 +74,7 @@
 | arxiv:2612.11419 | Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover | 2026-12-07 | https://arxiv.org/abs/2612.11419 | operations-and-cost | high | noted |
 | arxiv:2612.11425 | Code2LiveDeck: Agentic Generation of Dynamic Presentations | 2026-12-07 | https://arxiv.org/abs/2612.11425 | foundations | low | catalogued |
 | arxiv:2612.11426 | Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration | 2026-12-07 | https://arxiv.org/abs/2612.11426 | multi-agent-systems, foundations | medium | catalogued |
-| arxiv:2612.11456 | Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems | 2026-12-07 | https://arxiv.org/abs/2612.11456 | industry-energy, workflows-and-orchestration, frameworks-and-platforms | low | catalogued |
+| arxiv:2612.11456 | Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems | 2026-12-07 | https://arxiv.org/abs/2612.11456 | industry-energy, industry-manufacturing, human-oversight | high | noted |
 | arxiv:2612.11458 | ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction | 2026-12-07 | https://arxiv.org/abs/2612.11458 |  |  | skipped |
 | arxiv:2612.11499 | HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation | 2026-12-07 | https://arxiv.org/abs/2612.11499 | multi-agent-systems, agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.11517 | TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering | 2026-12-07 | https://arxiv.org/abs/2612.11517 | foundations | low | catalogued |
@@ -184,7 +184,7 @@
 | arxiv:2612.13894 | git-signoff: Bringing Human Accountability Back to Agent-Powered Research | 2026-12-08 | https://arxiv.org/abs/2612.13894 | human-oversight | medium | catalogued |
 | arxiv:2612.13899 | CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs | 2026-12-08 | https://arxiv.org/abs/2612.13899 |  |  | skipped |
 | arxiv:2612.13915 | Uvac: Resource-Curve-Driven Predictive Scheduler for Agentic AI Sandboxes | 2026-12-08 | https://arxiv.org/abs/2612.13915 | safety-and-security, operations-and-cost | medium | catalogued |
-| arxiv:2612.13924 | PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window? | 2026-12-08 | https://arxiv.org/abs/2612.13924 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2612.13924 | PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window? | 2026-12-08 | https://arxiv.org/abs/2612.13924 | safety-and-security, practice | high | noted |
 | arxiv:2612.13974 | Choosing the Second Check: Provenance-Guided Verification for AI Agents | 2026-12-08 | https://arxiv.org/abs/2612.13974 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.13980 | Who Said That? Identity and Intent in Coding-Agent Handoffs | 2026-12-08 | https://arxiv.org/abs/2612.13980 | agentic-software-development | medium | catalogued |
 | arxiv:2612.14007 | A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems | 2026-12-08 | https://arxiv.org/abs/2612.14007 | memory | medium | catalogued |
@@ -255,7 +255,7 @@
 | arxiv:2612.15179 | AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction | 2026-12-09 | https://arxiv.org/abs/2612.15179 | evaluation | medium | catalogued |
 | arxiv:2612.15198 | Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions | 2026-12-09 | https://arxiv.org/abs/2612.15198 | multi-agent-systems, evaluation | medium | catalogued |
 | arxiv:2612.15230 | Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement | 2026-12-09 | https://arxiv.org/abs/2612.15230 | retrieval-and-rag, workflows-and-orchestration, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.15236 | CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures | 2026-12-09 | https://arxiv.org/abs/2612.15236 | evaluation | medium | catalogued |
+| arxiv:2612.15236 | CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures | 2026-12-09 | https://arxiv.org/abs/2612.15236 | industry-telecoms, industry-customer-service, evaluation | high | noted |
 | arxiv:2612.15249 | HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses | 2026-12-09 | https://arxiv.org/abs/2612.15249 | workflows-and-orchestration, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.15274 | Authorizing Agent Tool Calls on Clean Model State | 2026-12-09 | https://arxiv.org/abs/2612.15274 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.15283 | AI agents write the fastest GPU molecular dynamics engine | 2026-12-09 | https://arxiv.org/abs/2612.15283 | industry-scientific-research, evaluation | low | catalogued |
@@ -343,7 +343,7 @@
 | arxiv:2612.16892 | MemCtrl: Do users have control over their agent's memory? | 2026-12-10 | https://arxiv.org/abs/2612.16892 | memory | high | noted |
 | arxiv:2612.16912 | CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies | 2026-12-10 | https://arxiv.org/abs/2612.16912 | agentic-software-development | medium | catalogued |
 | arxiv:2612.16953 | Reliability Must Be A Protocol-Level Requirement of the Agentic Web | 2026-12-10 | https://arxiv.org/abs/2612.16953 | tools-and-protocols, operations-and-cost | medium | catalogued |
-| arxiv:2612.16954 | WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather | 2026-12-10 | https://arxiv.org/abs/2612.16954 | frameworks-and-platforms | medium | catalogued |
+| arxiv:2612.16954 | WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather | 2026-12-10 | https://arxiv.org/abs/2612.16954 | industry-energy | high | noted |
 | arxiv:2612.16979 | FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation | 2026-12-10 | https://arxiv.org/abs/2612.16979 | industry-scientific-research, reasoning-and-planning | low | catalogued |
 | arxiv:2612.16981 | Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents | 2026-12-10 | https://arxiv.org/abs/2612.16981 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.16984 | Can Coding Agents Build Search Engines? | 2026-12-10 | https://arxiv.org/abs/2612.16984 | agentic-software-development | medium | catalogued |
@@ -371,7 +371,7 @@
 | arxiv:2612.17336 | Agentic Video Motion Editing with Point Tracks | 2026-12-10 | https://arxiv.org/abs/2612.17336 |  | low | skipped |
 | arxiv:2612.17342 | MAGE: Metric Agentic Geometry Estimation using Accidental Rulers | 2026-12-10 | https://arxiv.org/abs/2612.17342 | foundations | low | catalogued |
 | arxiv:2612.17347 | MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search | 2026-12-10 | https://arxiv.org/abs/2612.17347 | retrieval-and-rag, evaluation | medium | catalogued |
-| arxiv:2612.17584 | LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces | 2026-12-10 | https://arxiv.org/abs/2612.17584 | operations-and-cost | medium | catalogued |
+| arxiv:2612.17584 | LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces | 2026-12-10 | https://arxiv.org/abs/2612.17584 | industry-telecoms, retrieval-and-rag, knowledge-graphs | high | noted |
 | arxiv:2612.17590 | BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving | 2026-12-10 | https://arxiv.org/abs/2612.17590 | multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2612.17597 | EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents | 2026-12-10 | https://arxiv.org/abs/2612.17597 | operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.17605 | Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments? | 2026-12-10 | https://arxiv.org/abs/2612.17605 | industry-scientific-research, evaluation | low | catalogued |

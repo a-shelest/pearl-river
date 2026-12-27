@@ -3,4 +3,5 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2507.13499 | AI-Assisted Fixes to Code Review Comments at Scale | 2025-07-17 | https://arxiv.org/abs/2507.13499 | agentic-software-development, human-oversight | high | noted |
+| arxiv:2507.14372 | Text-to-SQL for Enterprise Data Analytics | 2025-07-18 | https://arxiv.org/abs/2507.14372 | retrieval-and-rag, knowledge-graphs, tools-and-protocols | high | noted |
 | web:doi.org/10.1145/3690624.3709425 | AddrLLM: Address Rewriting via Large Language Model on Nationwide Logistics Data | 2025-07-20 | https://doi.org/10.1145/3690624.3709425 | industry-logistics | high | noted |

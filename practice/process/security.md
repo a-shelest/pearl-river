@@ -5,7 +5,7 @@ applies_to: "Software written with coding agents, and the pipeline that builds i
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 14
+independent_sources: 16
 disagreement: "Two studies seem to differ on invented packages. See What is known"
 ---
 # Security in the development process
@@ -39,6 +39,8 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 
 - Anyone who can write to a repository on GitHub can read its secrets. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md))
 - Hidden text on GitHub already tries to mislead coding agents. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
+- Repairs of security holes in public packages are visible before any warning. The best agent missed 59% of 89 such repairs, so take new versions quickly. ([security fixes nobody announced](../../sources/papers/2612.13924.md))
+- Run two scanners on the workflow files of the project. Nine were compared, and each misses weaknesses that it claims to cover. ([scanners for workflows](../../sources/papers/2601.14455.md))
 - Isolation comes first, because every check by a model misses something. ([containing Claude](../../sources/articles/anthropic.com-engineering-how-we-contain-claude-65f1b7.md))
 
 ## Approaches compared
@@ -98,3 +100,5 @@ Nothing yet.
 - [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](../../sources/papers/2612.06106.md), grade B
 - [PatchBench: Evaluating AI Agents for Vulnerability Patching](../../sources/papers/2609.04075.md), grade B
 - [Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study](../../sources/papers/2610.34290.md), grade B
+- [PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?](../../sources/papers/2612.13924.md), grade B
+- [Unpacking Security Scanners for GitHub Actions Workflows](../../sources/papers/2601.14455.md), grade B

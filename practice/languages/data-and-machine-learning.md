@@ -5,7 +5,7 @@ applies_to: "Analysis, data pipelines and training of models"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 8
 disagreement: "None found"
 ---
 # Language for data and machine learning
@@ -24,6 +24,10 @@ The advice on libraries is general knowledge. No study was read that compares la
 - SQL is used by 58.4% and Python by 58.0% of people in a large survey. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
 - Agents that wrote whole pieces of analysis made at least one silent mistake in method in 49.9% of them. The code ran, and the score looked good. ([silent failures](../../sources/papers/2610.14115.md))
 - Once the request is clear, the best models write pandas, Polars, Ibis and PySpark equally well. Vague answers to their questions can make the result worse. ([agents that work with tables](../../sources/papers/2612.04701.md))
+- A workflow that names the statistical question first, and checks the conclusion against the numbers, raised supported conclusions from 74.1% to 85.4%. ([does the conclusion follow?](../../sources/papers/2612.26972.md))
+- People vote for longer analyses with more charts. Votes do not show that the method is right. ([what users like in an analysis](../../sources/papers/2611.36888.md))
+- One agent that repairs until the numbers agree moved climate code from Fortran to JAX as well as a team did. ([climate code to a new language](../../sources/papers/2612.33732.md))
+- A weak SQL query can read 20 times more data than a good one. ([what a query costs](../../sources/papers/2512.22364.md))
 
 ## Approaches compared
 
@@ -48,11 +52,11 @@ Starting point: **Python and SQL**.
 
 ## Practical examples
 
-Nothing yet.
+- NASA's project moves parts of a climate model with an agent and compares each part with the old program. ([climate code to a new language](../../sources/papers/2612.33732.md))
 
 ## Open questions
 
-- Which kind of SQL do models write best?
+- Which kind of SQL do models write best? How to let people ask a database is on the page about [questions to databases](../../topics/retrieval-and-rag/questions-to-databases.md).
 - Which automatic checks find silent mistakes in an analysis?
 
 ## Where to look next
@@ -65,3 +69,7 @@ Nothing yet.
 - [Stack Overflow Developer Survey 2026: technology](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md), grade C
 - [The Silent Failures in Agentic Data Science](../../sources/papers/2610.14115.md), grade B
 - [dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming](../../sources/papers/2612.04701.md), grade B
+- [StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents](../../sources/papers/2612.26972.md), grade B
+- [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](../../sources/papers/2611.36888.md), grade B
+- [Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate](../../sources/papers/2612.33732.md), grade B
+- [Cost Trade-offs of Reasoning and Non-Reasoning Large Language Models in Text-to-SQL](../../sources/papers/2512.22364.md), grade B

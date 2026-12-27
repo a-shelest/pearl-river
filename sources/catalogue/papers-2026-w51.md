@@ -280,7 +280,7 @@
 | arxiv:2612.26947 | Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents | 2026-12-16 | https://arxiv.org/abs/2612.26947 | operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2612.26961 | Agent-Driven Optimization for Semantic Query Plans | 2026-12-16 | https://arxiv.org/abs/2612.26961 | retrieval-and-rag, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.26966 | Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence | 2026-12-16 | https://arxiv.org/abs/2612.26966 | multi-agent-systems, operations-and-cost | medium | catalogued |
-| arxiv:2612.26972 | StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents | 2026-12-16 | https://arxiv.org/abs/2612.26972 | evaluation | medium | catalogued |
+| arxiv:2612.26972 | StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents | 2026-12-16 | https://arxiv.org/abs/2612.26972 | evaluation, practice | high | noted |
 | arxiv:2612.27064 | TrialCopilot: An agentic AI system for target trial emulation using real-world data | 2026-12-16 | https://arxiv.org/abs/2612.27064 | industry-health-and-life-sciences, frameworks-and-platforms | low | catalogued |
 | arxiv:2612.27067 | MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning | 2026-12-16 | https://arxiv.org/abs/2612.27067 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2612.27078 | From Actions to Agents: Constructing canonical percept-action loops from causal models | 2026-12-16 | https://arxiv.org/abs/2612.27078 |  | low | skipped |
@@ -463,7 +463,7 @@
 | arxiv:2612.30799 | DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents | 2026-12-18 | https://arxiv.org/abs/2612.30799 | human-oversight, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.30868 | The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs | 2026-12-18 | https://arxiv.org/abs/2612.30868 | human-oversight | medium | catalogued |
 | arxiv:2612.30897 | SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination | 2026-12-18 | https://arxiv.org/abs/2612.30897 | evaluation, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.30905 | HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction | 2026-12-18 | https://arxiv.org/abs/2612.30905 | multi-agent-systems, frameworks-and-platforms | medium | catalogued |
+| arxiv:2612.30905 | HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction | 2026-12-18 | https://arxiv.org/abs/2612.30905 | practice, multi-agent-systems, operations-and-cost | high | noted |
 | arxiv:2612.30917 | Beyond AI for Software Engineering: When Agent Skills Leave the Codebase | 2026-12-18 | https://arxiv.org/abs/2612.30917 | tools-and-protocols, agentic-software-development | medium | catalogued |
 | arxiv:2612.30927 | AION: Agentic Intent-Driven Orchestration for AI-Native 6G | 2026-12-18 | https://arxiv.org/abs/2612.30927 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.30972 | ReFactor: Reflection-Augmented Agentic Video Generation | 2026-12-18 | https://arxiv.org/abs/2612.30972 | reasoning-and-planning, agentic-software-development | medium | catalogued |
@@ -595,6 +595,6 @@
 | arxiv:2612.33706 | Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications | 2026-12-20 | https://arxiv.org/abs/2612.33706 | multi-agent-systems, human-oversight | medium | catalogued |
 | arxiv:2612.33717 | Automated Collection of Data on Occupational Regulation Using AI Agents | 2026-12-20 | https://arxiv.org/abs/2612.33717 | foundations | low | catalogued |
 | arxiv:2612.33723 | Multiplexer: Shaping Web Agents as Standing Information Needs Evolve | 2026-12-20 | https://arxiv.org/abs/2612.33723 | tools-and-protocols | medium | catalogued |
-| arxiv:2612.33732 | Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate | 2026-12-20 | https://arxiv.org/abs/2612.33732 | evaluation, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.33732 | Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate | 2026-12-20 | https://arxiv.org/abs/2612.33732 | practice, industry-science, multi-agent-systems | high | noted |
 | arxiv:2612.33746 | Recursive Autonomous Science through Self-Improving Agent Harnessing | 2026-12-20 | https://arxiv.org/abs/2612.33746 | workflows-and-orchestration, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33758 | Quality-Blind Detection of Settling in Agentic AI Loops | 2026-12-20 | https://arxiv.org/abs/2612.33758 | workflows-and-orchestration | medium | catalogued |

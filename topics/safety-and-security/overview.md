@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 51
+independent_sources: 53
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -34,6 +34,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 - Fixing the steps from the trusted request, and checking where data may go, was the most effective of ten defences. It also cost the most normal usefulness. ([CaMeL](../../sources/papers/2503.18813.md), [AutoDojo](../../sources/papers/2606.15057.md))
 - Checking each tool call against rules stopped every attack in a test on a live machine, on one model. ([LivePI](../../sources/papers/2605.17986.md))
+- A shell that records which outside data influenced a step asked for approval 5 to 23 times less often than a closed environment, and still caught every unsafe action in its makers' tests. ([a shell that follows the data](../../sources/papers/2611.41839.md))
 - Rules outside the model cut successful attacks from 25.8 to 4.2% in a small independent repeat, at about 15 times the model calls. An attack aimed at it did not do better, but only one was tried. ([repeat of Progent](../../sources/papers/2606.26479.md))
 - Splitting a reading agent from an acting agent cut 649 known attacks to 2. Nobody attacked the split design itself. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - A fixed check in code on what leaves the system leaked nothing in 15,000 attempts. ([nine defences](../../sources/papers/2604.23887.md))
@@ -46,6 +47,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 - Agents with 2026 models followed hidden instructions in 11 to 30% of cases on a live test machine. Group chat was the worst channel. ([LivePI](../../sources/papers/2605.17986.md))
 - In public GitHub projects real attacks are still rare: 43 in about 145 million items from 2026. They target the agents that sort issues, review code and run builds. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
+- They will get easier: when a model may try ten times and sees the answers, the strongest of 20 succeeded in 12.6% of sessions against strong models. ([attackers that try ten times](../../sources/papers/2612.09713.md))
 - Fraud gets cheaper. Middle-sized open models can run a romance scam for less than a tenth of the cost of human labour, while leading commercial models refused. ([what a romance scam costs](../../sources/papers/2612.06014.md))
 - Vague requests are riskier. When the user leaves the action open, filters let through about half of the attacks. ([AutoDojo](../../sources/papers/2606.15057.md))
 
@@ -196,3 +198,5 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [A Critical Evaluation of Defenses against Prompt Injection Attacks](../../sources/papers/2505.18333.md), grade B
 - [Cheap Date? Measuring The Cost of Agentic AI Romance Scams](../../sources/papers/2612.06014.md), grade B
 - [Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain](../../sources/papers/2604.08407.md), grade B
+- [Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots](../../sources/papers/2612.09713.md), grade B
+- [Flowsh: An Information Flow-Controlled Shell for AI Agents](../../sources/papers/2611.41839.md), grade B

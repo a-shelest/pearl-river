@@ -5,7 +5,7 @@ applies_to: "Mobile and fixed networks, up to the end of 2026. The results in re
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 5
+independent_sources: 7
 disagreement: "None found"
 ---
 # Telecoms
@@ -23,6 +23,8 @@ Start with agents that find the cause of a fault and suggest a repair. Large ope
 - On a test network, saving a point to return to and undoing bad changes made unsafe runs fewer. Still, 25 to 29% of the agents' reports of success were wrong. ([undo in mobile networks](../../sources/papers/2612.11301.md))
 - In a public test agents did badly on the cause of faults, and often gave a right answer without the evidence. More computing did not help. ([fault finding in phone networks](../../sources/papers/2608.12002.md))
 - Agents understood network problems and still did not keep the ordered steps of a repair. ([steps in phone network repairs](../../sources/papers/2604.06209.md))
+- On logs of 5G networks, a map of terms and a checked plan raised a small open model from 41.3% to 87.7% right answers. The strongest closed model did better without them. ([questions to network logs](../../sources/papers/2612.17584.md))
+- A test for contact centres of phone companies finds that agents often leave the written procedure. ([following the procedure on the phone](../../sources/papers/2612.15236.md))
 
 ## Approaches compared
 
@@ -38,6 +40,7 @@ Both numbers come from the companies and measure different things, so they can't
 | Job | Default | Choose something else when |
 |---|---|---|
 | Finding the cause of faults | Agents with a map of the network that suggest a repair to engineers | The fault has a known procedure: normal automation |
+| Questions to large logs | A strong model with SQL, or a small model in your own house with a map of terms and a checked plan | The question is always the same: a fixed report |
 | Changing settings | A short list of allowed actions, each with a way back and an independent check | The change is critical: a person approves |
 
 ## Practical examples
@@ -62,3 +65,5 @@ Both numbers come from the companies and measure different things, so they can't
 - [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](../../sources/papers/2612.11301.md), grade B
 - [CTBench: Evaluating Troubleshooting Capabilities of AI Agents in Realistic Telecom Network Operations](../../sources/papers/2608.12002.md), grade B
 - [TelcoAgent-Bench: A Multilingual Benchmark for Telecom AI Agents](../../sources/papers/2604.06209.md), grade B
+- [LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces](../../sources/papers/2612.17584.md), grade B
+- [CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures](../../sources/papers/2612.15236.md), grade B

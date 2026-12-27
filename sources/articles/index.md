@@ -58,6 +58,7 @@ Built by `scripts/run.py`. Do not edit.
 | [What is Pub/Sub?](docs.cloud.google.com-pubsub-docs-overview-91ee3b.md) | unknown | C | practice |
 | [What is Cloud Run](docs.cloud.google.com-run-docs-overview-what-is-cloud-run-5ad0cf.md) | unknown | C | practice |
 | [Cloud SQL overview](docs.cloud.google.com-sql-docs-introduction-ba3cb5.md) | unknown | C | practice |
+| [Semantic Layer vs. Text-to-SQL: 2026 Benchmark Update](docs.getdbt.com-blog-semantic-layer-vs-text-to-sql-2026-1259d7.md) | 2026-04-07 | C | retrieval-and-rag, tools-and-protocols, evaluation |
 | [OpenID Connect in GitHub Actions](docs.github.com-en-actions-concepts-security-openid-connect-44d818.md) | unknown | C | practice |
 | [Secure use reference for GitHub Actions](docs.github.com-en-actions-reference-security-secure-use-03b05e.md) | unknown | C | practice |
 | [GitHub Actions runner pricing](docs.github.com-en-billing-reference-actions-runner-pricing-977932.md) | unknown | C | practice, operations-and-cost |

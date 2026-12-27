@@ -288,7 +288,7 @@
 | arxiv:2612.38798 | Interrogate, Then Read: Selective Observation Access for LLM Agents | 2026-12-23 | https://arxiv.org/abs/2612.38798 | foundations | low | catalogued |
 | arxiv:2612.38804 | Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents | 2026-12-23 | https://arxiv.org/abs/2612.38804 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.38837 | Intelligent PQCD Copilot: An AI Agent for Exclusive Heavy-Hadron Calculations | 2026-12-23 | https://arxiv.org/abs/2612.38837 | industry-scientific-research | low | catalogued |
-| arxiv:2612.38860 | The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses | 2026-12-23 | https://arxiv.org/abs/2612.38860 | workflows-and-orchestration | medium | catalogued |
+| arxiv:2612.38860 | The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses | 2026-12-23 | https://arxiv.org/abs/2612.38860 | industry-science, agentic-software-development, reasoning-and-planning | high | noted |
 | arxiv:2612.38895 | Securing Agentic AI with OS-Level Intent-Driven Capabilities | 2026-12-23 | https://arxiv.org/abs/2612.38895 | safety-and-security | medium | catalogued |
 | arxiv:2612.38896 | Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling | 2026-12-23 | https://arxiv.org/abs/2612.38896 | models-for-agents | medium | catalogued |
 | arxiv:2612.38927 | Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving | 2026-12-23 | https://arxiv.org/abs/2612.38927 | operations-and-cost | medium | catalogued |
