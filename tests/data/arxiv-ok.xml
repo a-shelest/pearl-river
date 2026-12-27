@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/x</id>
+  <title>arXiv Query: search_query=ti:agent</title>
+  <opensearch:totalResults>2336</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/abs/2612.11111v2</id>
+    <title>First paper
+  about agents</title>
+    <published>2026-12-20T10:00:00Z</published>
+    <summary>We study agents.</summary>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.22222v1</id>
+    <title>Second paper</title>
+    <published>2026-12-21T10:00:00Z</published>
+    <summary>We study more agents.</summary>
+  </entry>
+</feed>
