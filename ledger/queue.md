@@ -15,9 +15,8 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:sample-1-defaults | 3 | Sample 1 needs default choices for language, database and architecture, and tools with a checked licence | 2026-12-27 |
 | gap:sample-1-process | 3 | Sample 1 needs an independent source that compares a guided process with one direct request. Start with arXiv 2608.25202 | 2026-12-27 |
-| gap:sample-2-languages | 3 | Sample 2 needs independent sources on TypeScript, Go and C#, and notes on arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
-| gap:language-comparison | 3 | No study compares languages or front-end frameworks for maintained software written by agents | 2026-12-28 |
+| gap:csharp-and-front-end-frameworks | 3 | No test results for agents writing C#, and none that compare front-end frameworks | 2026-12-28 |
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:review-share-agent-teams | 3 | Hypothesis human-review-limits-delivery: time by step (coding, waiting, review, release) for teams where agents write most changes, from a source without a product to sell | 2026-12-28 |
 | gap:containers-comparison-rest | 4 | Containers page covers AWS and Azure from supplier guides. Missing: Google Cloud, Alibaba Cloud and open source, a real application with numbers, AKS pricing, and an independent comparison of working time | 2026-12-27 |

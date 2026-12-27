@@ -46,6 +46,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Automated Design of Agentic Systems](2408.08435.md) | 2024-08-15 | B | workflows-and-orchestration, reasoning-and-planning |
 | [TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](2412.14161.md) | 2024-12-18 | B | evaluation, practice |
 | [RAG vs. GraphRAG: A Systematic Evaluation and Key Insights](2502.11371.md) | 2025-02-17 | B | retrieval-and-rag, knowledge-graphs |
+| [SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?](2502.12115.md) | 2025-02-17 | B | evaluation, agentic-software-development |
 | [Towards an AI co-scientist](2502.18864.md) | 2025-02-26 | C | multi-agent-systems, reasoning-and-planning |
 | [Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents](2503.00061.md) | 2025-02-27 | B | safety-and-security |
 | [Why Do Multi-Agent LLM Systems Fail?](2503.13657.md) | 2025-03-17 | B | multi-agent-systems, evaluation |
@@ -53,6 +54,9 @@ Built by `scripts/run.py`. Do not edit.
 | [Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance](2503.18238.md) | 2025-03-23 | B | human-oversight, practice |
 | [Defeating Prompt Injections by Design](2503.18813.md) | 2025-03-24 | B | safety-and-security, tools-and-protocols |
 | [Agentic Large Language Models, a survey](2503.23037.md) | 2025-03-29 | B | foundations, reasoning-and-planning |
+| [Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving](2504.02605.md) | 2025-04-03 | B | evaluation, practice |
+| [SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents](2504.08703.md) | 2025-04-11 | B | evaluation, practice |
+| [Type-Constrained Code Generation with Language Models](2504.09246.md) | 2025-04-12 | B | agentic-software-development |
 | [A Survey of AI Agent Protocols](2504.16736.md) | 2025-04-23 | B | tools-and-protocols |
 | [Robin: A multi-agent system for automating scientific discovery](2505.13400.md) | 2025-05-19 | C | multi-agent-systems, reasoning-and-planning |
 | [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](2505.22954.md) | 2025-05-29 | B | agentic-software-development, models-for-agents |
@@ -109,7 +113,9 @@ Built by `scripts/run.py`. Do not edit.
 | [Evaluation of Prompt Injection Defenses in Large Language Models](2604.23887.md) | 2026-04-26 | C | safety-and-security |
 | [LLM Ghostbusters: Surgical Package Hallucination Suppression via Adaptive Unlearning](2605.01047.md) | 2026-05-01 | B | practice, safety-and-security |
 | [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](2605.01160.md) | 2026-05-01 | B | agentic-software-development, practice |
+| [Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables](2605.10039.md) | 2026-05-11 | B | agentic-software-development |
 | [Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations](2605.14830.md) | 2026-05-14 | B | human-oversight, operations-and-cost |
+| [Trellis: Bringing Compiler-Guided Repair into Agentic Code Generation](2605.15238.md) | 2026-05-14 | B | agentic-software-development, tools-and-protocols |
 | [From Runnable to Shippable: Multi-Agent Test-Driven Development for Generating Full-Stack Web Applications from Requirements](2605.17242.md) | 2026-05-17 | B | agentic-software-development, evaluation |
 | [LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection](2605.17986.md) | 2026-05-18 | B | safety-and-security, evaluation |
 | [One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise](2605.18461.md) | 2026-05-18 | C | agentic-software-development |
@@ -170,6 +176,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository](2609.29172.md) | 2026-09-24 | B | agentic-software-development, practice |
 | [Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development](2609.30863.md) | 2026-09-25 | B | agentic-software-development, practice |
 | [AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents](2609.32915.md) | 2026-09-26 | B | safety-and-security, tools-and-protocols |
+| [Multi-SWT-Bench: A Multilingual Benchmark for Reproduction Test Generation](2609.34752.md) | 2026-09-28 | B | evaluation, agentic-software-development, practice |
 | [The Default Trap: Rethinking Plan Evaluation in Tool-Using LLM Agents](2609.36829.md) | 2026-09-29 | B | reasoning-and-planning, evaluation |
 | [Merged, Not Measured: An Empirical Study of Performance Issues Fixed by Coding Agents](2609.37985.md) | 2026-09-29 | B | agentic-software-development, evaluation |
 | [Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution](2609.38108.md) | 2026-09-29 | B | reasoning-and-planning, workflows-and-orchestration |
@@ -206,6 +213,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Loop Engineering: Version-Bound, Evidence-Gated Coordination for Production Coding Agents](2611.18571.md) | 2026-07-24 | B | practice, workflows-and-orchestration, agentic-software-development |
 | [Level Up! AI-Driven Challenges and Adaptations to Code Review Practices](2611.18939.md) | 2026-11-13 | B | agentic-software-development, human-oversight |
 | [HEAMS: Holistic Evaluation of Agent Memory Systems](2611.20144.md) | 2026-11-15 | B | memory, safety-and-security, evaluation |
+| [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](2611.20455.md) | 2026-11-16 | B | retrieval-and-rag, agentic-software-development |
 | [Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code](2611.21501.md) | 2026-11-16 | B | industry-education, agentic-software-development |
 | [When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review](2611.23283.md) | 2026-10-24 | B | multi-agent-systems, agentic-software-development |
 | [AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services](2611.23354.md) | 2026-11-17 | B | industry-legal |

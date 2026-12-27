@@ -5,14 +5,16 @@ applies_to: "Web services that agents mostly write. The evidence comes from smal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 3
+independent_sources: 9
 disagreement: "none found"
 ---
 # Language for a web API written by agents
 
 ## Short answer
 
-Choose TypeScript or Python, whichever your team can already read, and prefer TypeScript with strict types if you have no preference. This is a careful judgement and not a measured result: no study was found that compares languages for web services written by agents. The evidence says only that agents can write any common language, and that Python costs the fewest tokens in small exercises.
+Choose Python with type hints and a type checker, or TypeScript with strict types if you also write the browser part. In the tests found, agents did best in Python and well in TypeScript, and they were weakest in Go. Those tests are about repairing and testing existing code, and not about writing a new service, so confidence is low. The language that your reviewers read best still matters more than these differences.
+
+Changed on 2026-12-28: before, TypeScript came first by judgement alone. Then tests with results for each language were found, and Python leads in them.
 
 ## What is known
 
@@ -20,26 +22,33 @@ Choose TypeScript or Python, whichever your team can already read, and prefer Ty
 - Agents built a working chess engine in each of 17 languages. The language still shaped the result, but the authors say that no ranking is possible. ([chess engines](../../sources/papers/2606.13763.md))
 - In a language that a model has seen little of, most failed attempts did not even compile. ([languages and tokens](../../sources/papers/2607.22807.md))
 - A team that relied on types, schemas and tests as its main check reports good results. It did not compare languages. ([insurance platform](../../sources/papers/2612.15607.md))
+- In a test of 340 cases, agents did better in Python than on average in all twelve setups. TypeScript was best or second best with most newer agents. Go stayed below the average in all twelve. ([tests in eight languages](../../sources/papers/2609.34752.md))
+- In records of thirteen models, by our own sums, Go was lowest for twelve of them, at 52.9% on average. Rust, Java, PHP, C and JavaScript with TypeScript lay between 65 and 71%, which is too close to call. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md))
+- In early 2025 the lead of Python was far larger, at about half solved against 12 to 23% elsewhere. Part of that came from harder problems. ([repairs in eight languages](../../sources/papers/2504.02605.md), [Amazon's test in four languages](../../sources/papers/2504.08703.md))
+- Checking with the compiler while the agent writes gave up to 11% more passed tests in C, C++ and TypeScript. ([compiler inside the agent](../../sources/papers/2605.15238.md))
+- A method that only allows fitting types halved compile faults in TypeScript. ([types that guide the model](../../sources/papers/2504.09246.md))
 
 ## Approaches compared
 
 | Language | For | Against |
 |---|---|---|
-| Python | Fewest tokens, seen most by models | Types are optional, so more mistakes show up only when it runs |
-| TypeScript | Types catch mismatched data before it runs, and one language for server and browser | Not measured in the studies read |
-| Go, C#, Java | Types, mature tools for services | Java costs about a third more tokens. Go and C# were not measured |
+| Python | Fewest tokens, best results in tests of repair | Types are optional, so more mistakes show up only when it runs, unless a type checker is part of the build |
+| TypeScript | Types catch mismatched data before it runs, and one language for server and browser. Close to Python with newer agents | Few projects in the tests |
+| Java | Types, mature tools for services, results close to the others | About a third more tokens in small exercises |
+| Go | Simple and quick to compile | Lowest results in two tests, perhaps because of harder projects |
+| C# | Types, mature tools for services | Not measured in the studies read |
 | Rust | Strictest checks, fast | About 7 to 57% more tokens, and fewer people who can review it |
 
-Only the token figures are measured. The rest is general knowledge of the languages.
+The token figures and test results are measured. The rest is general knowledge of the languages.
 
 ## Best choice for each type of job
 
 | If this matters most | Choose |
 |---|---|
-| No special need | TypeScript with strict types, or Python if the team knows it better |
+| No special need | Python with a type checker in the build |
+| One language for server and browser | TypeScript with strict types |
 | People who can review the code | The language they read best. Review is the tight spot, see [agentic software development](../../topics/agentic-software-development/overview.md) |
-| Low running cost and speed under load | Go, C# or Rust. Measure your own service first |
-| Data and machine learning beside the API | Python |
+| Low running cost and speed under load | Rust, Java, C# or Go. Measure your own service first |
 
 Confidence is low. This choice should be tested in a sample, with the same service in two or three languages.
 
@@ -51,7 +60,8 @@ Nothing yet.
 
 - Does strict typing reduce faults in services written by agents?
 - How do languages compare on maintenance after months of changes by agents?
-- What is the evidence for Go, C# and TypeScript?
+- What is the evidence for C#?
+- Is Go really harder for agents, or are the projects in the tests harder?
 
 ## Where to look next
 
@@ -62,3 +72,9 @@ Nothing yet.
 - [The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages](../../sources/papers/2607.22807.md), grade B
 - [Do programming languages still matter to your AI coding agent teammate? Evidence at scale from chess engines](../../sources/papers/2606.13763.md), grade C
 - [Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](../../sources/papers/2612.15607.md), grade C
+- [Multi-SWT-Bench: A Multilingual Benchmark for Reproduction Test Generation](../../sources/papers/2609.34752.md), grade B
+- [SWE-bench Multilingual](../../sources/articles/swebench.com-multilingual.html-f7605f.md), grade B
+- [Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving](../../sources/papers/2504.02605.md), grade B
+- [SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents](../../sources/papers/2504.08703.md), grade B
+- [Trellis: Bringing Compiler-Guided Repair into Agentic Code Generation](../../sources/papers/2605.15238.md), grade B
+- [Type-Constrained Code Generation with Language Models](../../sources/papers/2504.09246.md), grade B

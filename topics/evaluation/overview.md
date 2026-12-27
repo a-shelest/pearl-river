@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 29
+independent_sources: 32
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -55,6 +55,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ### Well-known tests and what they cover
 
 - Repairing code: SWE-bench has 2,294 real problems from twelve Python projects. The best model solved 1.96% in 2023. ([SWE-bench](../../sources/papers/2310.06770.md))
+- Repairing code in other languages: SWE-bench Multilingual has 300 problems in nine languages, and Multi-SWE-bench 1,632 in seven. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md), [repairs in eight languages](../../sources/papers/2504.02605.md))
+- Paid work: 1,400 tasks for freelancers with their price. ([paid work for freelancers](../../sources/papers/2502.12115.md))
 - Talking with customers under rules: in 2024 all eight tries of a task worked in under 25% of cases in the shop part. ([tau-bench](../../sources/papers/2406.12045.md))
 - General questions with tools: people got 92% and GPT-4 with tools 15% in 2023. ([GAIA](../../sources/papers/2311.12983.md))
 - Websites: the best agent finished 14.41% and people 78.24% in 2023. ([WebArena](../../sources/papers/2307.13854.md))
@@ -138,3 +140,6 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [Measuring AI Ability to Complete Long Software Tasks](../../sources/papers/2503.14499.md), grade A
 - [Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents](../../sources/papers/2612.11767.md), grade C
 - [Interpreting Coding Agents Through Their Behavioral Trajectories](../../sources/papers/2611.17440.md), grade B
+- [SWE-bench Multilingual](../../sources/articles/swebench.com-multilingual.html-f7605f.md), grade B
+- [Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving](../../sources/papers/2504.02605.md), grade B
+- [SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?](../../sources/papers/2502.12115.md), grade B

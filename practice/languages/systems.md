@@ -5,7 +5,7 @@ applies_to: "Fast or low-level software: engines, network services, code close t
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 4
+independent_sources: 5
 disagreement: "None found"
 ---
 # Language for systems software
@@ -21,6 +21,7 @@ Rust for new work, when the team can review it. Its compiler finds whole classes
 - Checking with the compiler and handing back its messages cut the average rate of Rust code that did not compile from 65.9% to 20.7%. ([compiler feedback](../../sources/papers/2607.13921.md))
 - Agents solved up to 21.2% of real tasks in 34 Rust projects, and 28.6% with help to repeat each fault. An old model was used. ([Rust tasks](../../sources/papers/doi.org-10.1145-3744916.3773108-2de739.md))
 - Small problems in Rust cost 7 to 57% more tokens than in Python, depending on the model. ([languages and tokens](../../sources/papers/2607.22807.md))
+- On real problems Rust was not behind. By our own sums of thirteen models it had the highest average, 70.8%, and Go the lowest, 52.9%, with a margin of about ten points. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md))
 - Even so, a program that compiles can break in use, because no compiler checks settings and packages between files. ([patchwork faults](../../sources/papers/2607.08981.md))
 
 ## Approaches compared
@@ -42,7 +43,7 @@ Starting point: **Rust**, with the compiler in the agent's loop.
 |---|---|
 | People who can review it | Go, if nobody on the team reads Rust well |
 | A large C++ program exists | Stay, and move single parts to Rust |
-| Time to the first version | Go |
+| Time to the first version | Go, although agents did worst in it in two tests |
 
 ## Practical examples
 
@@ -65,3 +66,4 @@ Nothing yet.
 - [Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents](../../sources/papers/doi.org-10.1145-3744916.3773108-2de739.md), grade A
 - [The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages](../../sources/papers/2607.22807.md), grade B
 - [The Patchwork Problem in LLM-Generated Code](../../sources/papers/2607.08981.md), grade B
+- [SWE-bench Multilingual](../../sources/articles/swebench.com-multilingual.html-f7605f.md), grade B

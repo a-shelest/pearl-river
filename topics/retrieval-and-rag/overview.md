@@ -5,7 +5,7 @@ applies_to: "Finding facts in your own documents to answer questions. Memory of 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 13
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
 # Retrieval and RAG
@@ -27,6 +27,7 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - Plain search does better on questions about one fact. Graphs do better on questions that need several steps. On one test set, each solved about one question in eight that the other missed. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - One study finds plain vector search better than the standard graph method and close to the best ones, at a fraction of the cost. ([UnWeaver](../../sources/papers/2603.29875.md))
 - Splitting text by meaning did not beat splitting it by size on long academic texts. ([chunking](../../sources/papers/2607.01852.md))
+- For finding files in code, plain word search matches search by meaning once a model adds likely names to the question. ([searching code by word or meaning](../../sources/papers/2611.20455.md))
 - Models of 2023 used facts at the start or end of a long text best and missed those in the middle. Send few passages, with the best ones first. ([lost in the middle](../../sources/papers/2307.03172.md))
 - A model trained to look things up only when needed was better at facts than one that always looks up. ([Self-RAG](../../sources/papers/2310.11511.md))
 - Checking rights only by instruction or filter leaks secret documents. The search must see only what everyone in the conversation may see. ([rights in shared search](../../sources/papers/2509.14608.md))
@@ -85,3 +86,4 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B
 - [Lost in the Middle: How Language Models Use Long Contexts](../../sources/papers/2307.03172.md), grade A
 - [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](../../sources/papers/2310.11511.md), grade B
+- [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](../../sources/papers/2611.20455.md), grade B

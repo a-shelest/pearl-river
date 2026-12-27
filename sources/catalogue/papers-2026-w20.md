@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2605.10039 | Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables | 2026-05-11 | https://arxiv.org/abs/2605.10039 | agentic-software-development | high | noted |
 | arxiv:2605.11225 | PIVOT: Bridging Planning and Execution in LLM Agents via Trajectory Refinement | 2026-05-11 | https://arxiv.org/abs/2605.11225 | reasoning-and-planning | medium | catalogued |
 | arxiv:2605.11611 | CuSearch: Curriculum Rollout Sampling via Search Depth for Agentic RAG | 2026-05-12 | https://arxiv.org/abs/2605.11611 | retrieval-and-rag | medium | catalogued |
 | arxiv:2605.13139 | SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle | 2026-05-13 | https://arxiv.org/abs/2605.13139 | evaluation, agentic-software-development | medium | catalogued |
@@ -11,6 +12,7 @@
 | arxiv:2605.14892 | Beyond Individual Intelligence: Surveying Collaboration, Failure Attribution, and Self-Evolution in LLM-based Multi-Agent Systems | 2026-05-14 | https://arxiv.org/abs/2605.14892 | multi-agent-systems, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.15030 | WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections | 2026-05-14 | https://arxiv.org/abs/2605.15030 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2605.15109 | Why Neighborhoods Matter: Traversal Context and Provenance in Agentic GraphRAG | 2026-05-14 | https://arxiv.org/abs/2605.15109 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2605.15238 | Trellis: Bringing Compiler-Guided Repair into Agentic Code Generation | 2026-05-14 | https://arxiv.org/abs/2605.15238 | agentic-software-development, tools-and-protocols | high | noted |
 | arxiv:2605.15710 | SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory | 2026-05-15 | https://arxiv.org/abs/2605.15710 | memory, evaluation | medium | catalogued |
 | arxiv:2605.16561 | Compile-time Security Analysis and Optimization of Sensitive String Producers | 2026-05-15 | https://arxiv.org/abs/2605.16561 | safety-and-security | medium | catalogued |
 | arxiv:2605.16637 | HexAGenT: Efficient Agentic LLM Serving via Workflow- and Heterogeneity-Aware Scheduling | 2026-05-15 | https://arxiv.org/abs/2605.16637 | workflows-and-orchestration, operations-and-cost | medium | catalogued |

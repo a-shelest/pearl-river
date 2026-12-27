@@ -5,6 +5,7 @@
 | arxiv:2609.34313 | ControlScope: Workflow Revision and Reliability in LLM Agents | 2026-09-28 | https://arxiv.org/abs/2609.34313 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2609.34385 | Just-In-Time Agent Memory with Runtime Agentic Research | 2026-09-28 | https://arxiv.org/abs/2609.34385 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2609.34463 | CoDeL: Co-Evolutionary Defense against Indirect Prompt Injection in LLM-based Agents | 2026-09-28 | https://arxiv.org/abs/2609.34463 | safety-and-security | medium | catalogued |
+| arxiv:2609.34752 | Multi-SWT-Bench: A Multilingual Benchmark for Reproduction Test Generation | 2026-09-28 | https://arxiv.org/abs/2609.34752 | evaluation, agentic-software-development, practice | high | noted |
 | arxiv:2609.34930 | PDEU-Bench: Benchmarking the Personalized Planning Lifecycle of Tool-Calling LLM Agents | 2026-09-28 | https://arxiv.org/abs/2609.34930 | tools-and-protocols, evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2609.35304 | Signal or Noise? Modality Contribution and Cooperation in Multimodal GraphRAG | 2026-09-28 | https://arxiv.org/abs/2609.35304 | retrieval-and-rag, knowledge-graphs, multi-agent-systems | medium | catalogued |
 | arxiv:2609.36121 | Render Before Reading: Visual Rendering as a Prompt Injection Defense | 2026-09-28 | https://arxiv.org/abs/2609.36121 | safety-and-security | medium | catalogued |

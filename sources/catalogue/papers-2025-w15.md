@@ -6,3 +6,5 @@
 | arxiv:2504.10499 | Graph-based Approaches and Functionalities in Retrieval-Augmented Generation: A Comprehensive Survey | 2025-04-08 | https://arxiv.org/abs/2504.10499 | retrieval-and-rag, foundations | medium | catalogued |
 | arxiv:2504.07467 | Defense against Prompt Injection Attacks via Mixture of Encodings | 2025-04-10 | https://arxiv.org/abs/2504.07467 | safety-and-security | medium | catalogued |
 | arxiv:2504.08417 | Belief States for Cooperative Multi-Agent Reinforcement Learning under Partial Observability | 2025-04-11 | https://arxiv.org/abs/2504.08417 |  |  | skipped |
+| arxiv:2504.08703 | SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents | 2025-04-11 | https://arxiv.org/abs/2504.08703 | evaluation, practice | high | noted |
+| arxiv:2504.09246 | Type-Constrained Code Generation with Language Models | 2025-04-12 | https://arxiv.org/abs/2504.09246 | agentic-software-development | high | noted |

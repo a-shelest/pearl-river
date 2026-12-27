@@ -86,4 +86,5 @@ Built by `scripts/run.py`. Do not edit.
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
 | [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |
+| [SWE-bench Multilingual](swebench.com-multilingual.html-f7605f.md) | unknown | B | evaluation, agentic-software-development, practice |
 | [Deutsche Telekom: MINDR and the RAN Guardian Agent](telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md) | 2026-02-25 | C | industry-telecoms, human-oversight |

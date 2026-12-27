@@ -50,3 +50,4 @@
 | web:scrum.org/node/110627 | Empiricism at Machine Speed Part 3: The Agentic Case Study |  | https://www.scrum.org/node/110627 | practice, multi-agent-systems | high | noted |
 | web:strandsagents.com | Strands Agents |  | https://strandsagents.com/ | frameworks-and-platforms | high | noted |
 | web:survey.stackoverflow.co/2026/technology | Stack Overflow Developer Survey 2026: technology |  | https://survey.stackoverflow.co/2026/technology | practice | high | noted |
+| web:swebench.com/multilingual.html | SWE-bench Multilingual |  | https://www.swebench.com/multilingual.html | evaluation, agentic-software-development, practice | high | noted |
