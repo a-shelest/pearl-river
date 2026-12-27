@@ -81,6 +81,7 @@ Default for a new idea: **the simplest line in the table above that passes your 
 
 ## Where to look next
 
+- [Context](../context/overview.md) covers what an agent should get to read.
 - [Levels of Autonomy for AI Agents](https://arxiv.org/abs/2506.12469) describes the five levels named after the person's role in full.
 - [Generative to Agentic AI](https://arxiv.org/abs/2504.18875) surveys how the field grew out of generative AI.
 - [AI Agents vs. Agentic AI](https://doi.org/10.1016/j.inffus.2025.103599) is a widely cited attempt to separate the two terms.

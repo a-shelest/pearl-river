@@ -41,4 +41,5 @@
 | arxiv:2611.01836 | NEIGHBOR: Aligning Service Behaviour and Evidence Use in an LLM Agent for Community Resident Services | 2026-11-01 | https://arxiv.org/abs/2611.01836 | industry-public-sector, industry-customer-service | high | noted |
 | arxiv:2611.01953 | Step-Zero Attack: Agent Safety Before Observability | 2026-11-01 | https://arxiv.org/abs/2611.01953 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2611.01976 | Beyond Prompt Injection: The Tool Update Gap in LLM Agent Security | 2026-11-01 | https://arxiv.org/abs/2611.01976 | tools-and-protocols, safety-and-security | medium | catalogued |
+| arxiv:2611.02017 | Switch-SWE: Do Coding Agents Hold Focus When Switching Between Unfinished Tasks? | 2026-11-01 | https://arxiv.org/abs/2611.02017 | context, agentic-software-development | high | noted |
 | arxiv:2611.02285 | Modern Software Engineering with Verification Agents: A Spec-First Architecture for Autonomous Synthesis, Verification IRs, and Organizational Scale | 2026-11-01 | https://arxiv.org/abs/2611.02285 | agentic-software-development, frameworks-and-platforms | medium | catalogued |

@@ -5,6 +5,7 @@ Built by `scripts/run.py`. Do not edit.
 | folder | pages |
 |---|---|
 | [agentic-software-development](agentic-software-development/index.md) | 1 |
+| [context](context/index.md) | 1 |
 | [evaluation](evaluation/index.md) | 1 |
 | [foundations](foundations/index.md) | 1 |
 | [frameworks-and-platforms](frameworks-and-platforms/index.md) | 1 |

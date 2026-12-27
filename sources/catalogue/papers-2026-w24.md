@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2606.09090 | Context Rot in AI-Assisted Software Development: Repurposing Documentation Consistency for AI Configuration Artifacts | 2026-06-08 | https://arxiv.org/abs/2606.09090 | context, practice-documents | high | noted |
 | arxiv:2606.09315 | Brain-Prompt Injection: A Route-Safety Audit for BCI-LLM Agents | 2026-06-08 | https://arxiv.org/abs/2606.09315 | safety-and-security | medium | catalogued |
 | arxiv:2606.09361 | Bespoke-Card: Why Tune When You Can Generate? Synthesizing Workload-Specific Cardinality Estimators | 2026-06-08 | https://arxiv.org/abs/2606.09361 | foundations | low | catalogued |
 | arxiv:2606.09692 | Observability for Delegated Execution in Agentic AI Systems | 2026-06-08 | https://arxiv.org/abs/2606.09692 | operations-and-cost, human-oversight | medium | catalogued |

@@ -4,7 +4,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 38 |
+| Answered | 39 |
 | Partial | 49 |
 | Pointers only | 0 |
 | Not started | 0 |
@@ -12,6 +12,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
 | [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 59 | 2026-12-28 | 2027-03-28 |
+| [Context](topics/context/overview.md) | Answered | medium | 21 | 2026-12-28 | 2027-03-28 |
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Answered | medium | 25 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |

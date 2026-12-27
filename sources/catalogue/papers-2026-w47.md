@@ -17,6 +17,7 @@
 | arxiv:2611.23700 | Auditable Clinical Support with Decision Agents | 2026-11-18 | https://arxiv.org/abs/2611.23700 | reasoning-and-planning | medium | catalogued |
 | arxiv:2611.24184 | VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions | 2026-11-18 | https://arxiv.org/abs/2611.24184 | evaluation | medium | catalogued |
 | arxiv:2611.24362 | PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents | 2026-11-18 | https://arxiv.org/abs/2611.24362 | safety-and-security | medium | catalogued |
+| arxiv:2611.25673 | CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks | 2026-11-19 | https://arxiv.org/abs/2611.25673 | context, evaluation | high | noted |
 | arxiv:2611.26272 | Paper2Lean: Agentic Autoformalization of Mathematical Research Papers at Scale | 2026-11-19 | https://arxiv.org/abs/2611.26272 | industry-scientific-research, multi-agent-systems | high | noted |
 | arxiv:2611.26427 | MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management | 2026-11-19 | https://arxiv.org/abs/2611.26427 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2611.26480 | Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent Runtimes | 2026-11-19 | https://arxiv.org/abs/2611.26480 | operations-and-cost, frameworks-and-platforms, practice | high | noted |

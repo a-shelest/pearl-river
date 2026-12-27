@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2606.29718 | Diagnosing and Mitigating Context Rot in Long-horizon Search | 2026-06-29 | https://arxiv.org/abs/2606.29718 | context, retrieval-and-rag | high | noted |
 | arxiv:2606.29955 | SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows | 2026-06-29 | https://arxiv.org/abs/2606.29955 | industry-office-work, industry-finance, evaluation | high | noted |
 | arxiv:2606.29981 | Hephaestus: Toward a Cybersecurity AI Scientist | 2026-06-29 | https://arxiv.org/abs/2606.29981 | safety-and-security | medium | catalogued |
 | arxiv:2606.30085 | Tastes without distinction: silicon samples and the synthetic construction of tastes | 2026-06-29 | https://arxiv.org/abs/2606.30085 | simulating-people, industry-media-and-marketing | high | noted |

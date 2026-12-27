@@ -68,6 +68,21 @@ Source: [note](sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing
 An agent that reads a proposed change and reports problems before it is merged. Also called: review agent, automated review. Label: common.
 Source: [note](sources/papers/2610.13668.md). More: [agentic software development](topics/agentic-software-development/overview.md).
 
+### Compaction
+
+Shortening the history of an agent so that it can go on working, mostly by a summary. Label: common.
+Source: [note](sources/papers/2611.25673.md). More: [context](topics/context/overview.md).
+
+### Context engineering
+
+Choosing what a model gets to read at each step, and what is left out. The word replaces "prompt engineering" for agents that work over many steps. Label: common.
+Source: [note](sources/papers/2507.13334.md). More: [context](topics/context/overview.md).
+
+### Context rot
+
+Answers get worse as the text in front of the model grows, even when it still fits. Some authors use the word for old statements in instruction files. Label: common.
+Source: [note](sources/articles/research.trychroma.com-context-rot-fb9bfe.md). More: [context](topics/context/overview.md).
+
 ### Context window
 
 The text a model can take into account at one time. When it is full, older text must be shortened, dropped or stored elsewhere. Also called: context. Label: common.

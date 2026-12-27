@@ -97,6 +97,7 @@ Choose something else when:
 
 ## Where to look next
 
+- [Context](../context/overview.md) covers what to leave out and when to clear old output.
 - [OpenTelemetry conventions for generative AI](https://github.com/open-telemetry/semantic-conventions-genai) aim to be the common format for agent records. They were still marked as in development in August 2026.
 - [Evidence tracing in agents](https://arxiv.org/abs/2606.04990) surveys how to record what an answer rests on.
 - [AgentSight](https://doi.org/10.1145/3766882.3767169) watches an agent from the operating system.

@@ -16,6 +16,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Building effective agents](anthropic.com-engineering-building-effective-agents-090bba.md) | 2024-12-19 | C | workflows-and-orchestration, foundations, frameworks-and-platforms |
 | [How we built Claude Code auto mode](anthropic.com-engineering-claude-code-auto-mode-6cdaef.md) | 2026-03-25 | C | human-oversight, safety-and-security |
 | [Demystifying evals for AI agents](anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md) | 2026-01-09 | C | evaluation |
+| [Effective context engineering for AI agents](anthropic.com-engineering-effective-context-engineering-for-ai-agents-42f679.md) | 2025-09-29 | C | context, foundations |
 | [How we contain Claude across products](anthropic.com-engineering-how-we-contain-claude-65f1b7.md) | 2026-05-25 | C | safety-and-security, human-oversight |
 | [Writing effective tools for agents](anthropic.com-engineering-writing-tools-for-agents-5f5724.md) | 2025-09-11 | C | tools-and-protocols |
 | [Evidence from scaling agents at Anthropic](anthropic.com-institute-scaling-agents-0b9581.md) | 2026-12-15 | C | multi-agent-systems, operations-and-cost, agentic-software-development |
@@ -141,6 +142,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Procore customer story: Haskell](procore.com-casestudies-haskell-83059d.md) | 2026-12-28 | C | industry-construction, retrieval-and-rag |
 | [Booking Holdings AI Assistants Slash Costs and Boost Bookings](pymnts.com-earnings-2026-booking-holdings-ai-assistants-slash-costs-and-boost-bo-6ede91.md) | 2026-04-28 | C | industry-travel, industry-customer-service |
 | [AWS re:Invent 2026: Top Announcements and Takeaways](ranthebuilder.cloud-blog-aws-re-invent-2026-top-announcements-and-takeaways-8ebb14.md) | 2026-12-04 | D | practice, frameworks-and-platforms |
+| [Context Rot: How Increasing Input Tokens Impacts LLM Performance](research.trychroma.com-context-rot-fb9bfe.md) | 2025-07-14 | C | context, retrieval-and-rag |
 | [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md) | 2026-04-09 | D | models-for-agents |
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
 | [Improving smallholder agriculture with generative AI: The impact of Farmer.Chat in Kenya](socialscienceregistry.org-trials-17035-6483ef.md) | 2026-07-27 | C | industry-agriculture |

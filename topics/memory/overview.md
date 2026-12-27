@@ -99,6 +99,7 @@ Nothing yet. All evidence so far comes from tests and not from products in use.
 
 ## Where to look next
 
+- [Context](../context/overview.md) covers what to show the agent and how to shorten a long history.
 These were not read, only their titles or abstracts.
 
 - [DolphinBench](https://arxiv.org/abs/2609.24971) tests memory through finished work tasks and reports cost and waiting time too. It comes from the company behind Mem0.

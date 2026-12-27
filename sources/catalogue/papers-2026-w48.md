@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2611.30360 | ArguShield: Enforcing Minimum-Necessary Disclosure in Tool-Calling LLM Agents | 2026-11-23 | https://arxiv.org/abs/2611.30360 | tools-and-protocols | medium | catalogued |
 | arxiv:2611.30405 | Optimistic Online Learning for Coding Agents with Aggregate Feedback | 2026-11-23 | https://arxiv.org/abs/2611.30405 | agentic-software-development, models-for-agents | medium | catalogued |
+| arxiv:2611.30494 | Revisiting LLMs as Context Engineers | 2026-11-23 | https://arxiv.org/abs/2611.30494 | context, training-agents | high | noted |
 | arxiv:2611.30674 | The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing | 2026-11-23 | https://arxiv.org/abs/2611.30674 | simulating-people, practice-requirements | high | noted |
 | arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | industry-health-and-life-sciences, reasoning-and-planning | high | noted |
 | arxiv:2611.31205 | ACAP: Asynchronous Coding Agents for Efficient Robot Control | 2026-11-23 | https://arxiv.org/abs/2611.31205 | robots, multi-agent-systems | high | noted |
