@@ -5,7 +5,7 @@ applies_to: "Assistants that run on your own computer and act for you"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 9
 disagreement: "None found"
 ---
 # Personal assistants compared
@@ -19,6 +19,7 @@ These assistants are useful and risky at the same time, because they read messag
 ## What is known
 
 - OpenClaw and five products based on it all showed serious weaknesses in 205 tests. ([OpenClaw attacks](../sources/papers/2604.03131.md))
+- OpenClaw can be steered from many more places than the chat, and its protection covers them unevenly. ([ways into an assistant](../sources/papers/2612.23098.md))
 - A study sorted 470 security reports about OpenClaw. Three faults together let an outsider run code on the computer. ([470 security reports](../sources/papers/2603.27517.md))
 - OpenClaw runs tools directly on your computer unless you set up isolation. ([openclaw](../sources/repos/openclaw--openclaw.md))
 - Each of these products guards a different place: OpenClaw controls who can reach it, and Hermes shows approvals in many channels. ([inside Claude Code](../sources/papers/2604.14228.md))
@@ -52,7 +53,6 @@ Nothing yet.
 ## Where to look next
 
 - [Taming OpenClaw](https://arxiv.org/abs/2603.11619) goes through threats and protections step by step.
-- [External inputs in OpenClaw](https://arxiv.org/abs/2612.23098) follows how outside text reaches the agent.
 
 ## Sources
 
@@ -64,3 +64,4 @@ Nothing yet.
 - [SoK: Agentic Skills, Beyond Tool Use in LLM Agents](../sources/papers/2602.20867.md), grade B
 - [screenpipe/screenpipe](../sources/repos/screenpipe--screenpipe.md), grade C
 - [aaif-goose/goose](../sources/repos/aaif-goose--goose.md), grade C
+- [Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw](../sources/papers/2612.23098.md), grade B

@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 97
+independent_sources: 99
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -40,6 +40,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Tests of database questions have mistakes in more than half of their tasks. Correcting them moved agents by up to nine places. ([wrong answers in SQL tests](../../sources/papers/2601.08778.md))
 - Public rankings of coding agents do not hold the runs needed to tell whether a harness suits your model. ([can rankings compare harnesses?](../../sources/papers/2612.00693.md))
 - Independent reviewers called 16 of 37 public tests flawed and only 10 sound. Look a test up in their list before you quote it. ([reviews of 37 public tests](../../sources/articles/epoch.ai-benchmarks-reviews-0613ba.md))
+- People who build tests agree on frequent faults: weak checks, ways to cheat, and answers that are already known. ([how to build a test](../../sources/papers/2612.05127.md))
 - Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
 - The harness changes the result as well, so test the pair of model and harness that you will use. ([the harness changes the result](../../sources/papers/2605.27922.md))
 
@@ -107,6 +108,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Long work on a computer: the best model of mid 2026 finished 20.6% of tasks that take a person about 1.6 hours. ([OSWorld 2.0](../../sources/papers/2606.29537.md))
 - Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
 - Usable office work at the end of 2026: the best of ten systems scored 58.2 of 100 on 120 tasks. ([office work test](../../sources/papers/2611.41685.md))
+- Whole paid projects: after questions to a simulated client, the best of nine models built 67% of 100 projects worth 4,000 dollars or more. ([whole paid projects](../../sources/papers/2610.31854.md))
 - Finance work: with a short request the best eight models averaged 49.8 of 100, and 27.6 when serious mistakes counted as a stop. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - Office tasks in banking, consulting and law: the best model passed 84.2% at the end of 2026. Reviewers call this test sound. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - Repeating AI research: 23.9% of 423 runs met the rules. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
@@ -265,3 +267,5 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations](../../sources/papers/2411.00640.md), grade B
 - [LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code](../../sources/papers/2403.07974.md), grade A
 - [BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions](../../sources/papers/2406.15877.md), grade A
+- [How to Create a Benchmark: Best Practices in the Agentic Era](../../sources/papers/2612.05127.md), grade D
+- [SWE-Clar: Can Coding Agents Clarify Incomplete Client Requirements and Deliver Greenfield Software?](../../sources/papers/2610.31854.md), grade B

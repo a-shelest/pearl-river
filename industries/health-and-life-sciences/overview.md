@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 39
+independent_sources: 40
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -31,6 +31,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Finding new uses for drugs.** Two systems proposed existing drugs that then worked on cells in the laboratory: Robin for an eye disease, and Google's Co-Scientist for a blood cancer. Neither has been tested on patients for this. The makers wrote both papers. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
 - **Sorting measurements from home.** Against six clinicians an agent found 95.8% of emergencies, more than any single clinician, but raised too much alarm in about 22% of cases. The makers tested it on old records. ([sorting home measurements](../../sources/papers/2603.09052.md))
 - **Getting facts out of records.** At the university hospital in Essen, doctors accepted 96.5% of 7,326 values that an agent took from patient records, each with its source. ([records search in Essen](../../sources/papers/2606.19602.md))
+- **Plans of medical trials as data.** Agents found the right passage but copied it wrongly. A loop of checks raised a small open model by 6 to 59 points. ([long plans into data](../../sources/papers/2610.18507.md))
 - **Giving codes to records.** Letting a second agent revise the instructions from real errors raised the score by 6.5 to 9.9 points. ([self-revised coding of diagnoses](../../sources/papers/2612.21618.md))
 - **Asking and ordering.** Exam scores of about 85% fell to 40 to 46% when the agent had to question the patient. All twelve strong models ordered too many tests. ([asking the patient](../../sources/papers/2612.30413.md), [doctors' orders by agents](../../sources/papers/2612.03266.md))
 - **Exams against conversations.** Accuracy fell to under a tenth in the worst case when models had to talk to a simulated patient and order tests. ([AgentClinic](../../sources/papers/doi.org-10.1038-s41746-026-02674-7-fb685b.md))
@@ -132,3 +133,4 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial](../../sources/papers/doi.org-10.1038-s41591-024-03456-y-f632cb.md), grade A
 - [A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation](../../sources/papers/doi.org-10.1038-s41746-025-01670-7-0c1ffd.md), grade A
 - [Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review](../../sources/papers/doi.org-10.1001-jama.2024.21700-7cfc39.md), grade A
+- [The Last Mile of Coding Agents for Long-Document Tasks: An Empirical Study on Clinical Trial Protocol Digitization](../../sources/papers/2610.18507.md), grade B

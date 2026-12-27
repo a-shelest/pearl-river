@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 37
+independent_sources: 38
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -31,6 +31,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - A cheaper kind of structure is a note with key words and links to related notes. ([A-MEM](../../sources/papers/2502.12110.md))
 - A smaller test agrees that plain word search mostly beats search by meaning for old conversations. ([word search is often enough](../../sources/papers/2605.15184.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
+- A comparison of four memory products agrees: the best was right in only 20.5%, and the differences were uncertain. ([four memory products](../../sources/papers/2608.13883.md))
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For learning from old work, a coding agent that searches raw records as files was right in 72.5% and search by meaning in 48.5%. It takes longer. ([experience as files](../../sources/papers/2605.12493.md))
 - A side path for each part of a long task, of which only the result is kept, matched normal agents with a text ten times smaller. The model was trained for this. ([side work folded away](../../sources/papers/2510.11967.md))
@@ -144,3 +145,4 @@ These were not read, only their titles or abstracts.
 - [Cognitive Architectures for Language Agents](../../sources/papers/2309.02427.md), grade D
 - [ExpeL: LLM Agents Are Experiential Learners](../../sources/papers/2308.10144.md), grade A
 - [AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases](../../sources/papers/2407.12784.md), grade A
+- [MemoryLake on MemoryArena: A Matched Study of Agent Memory Backends](../../sources/papers/2608.13883.md), grade C

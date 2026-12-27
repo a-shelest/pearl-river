@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 38
+independent_sources: 39
 disagreement: "None found"
 ---
 # Operations and cost
@@ -30,6 +30,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - In a team of agents that builds software, the rounds of review used 59.4% of the tokens. ([where the tokens go](../../sources/papers/2601.14470.md))
 - One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
+- In a simulation a bought platform was cheaper than 12 agents built inside in 74% of the draws, but still needed 44% of the staff days. ([build, buy or share](../../sources/papers/2612.31632.md))
 - A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
 - Removing tools that a job does not need lowered the cost of two coding agents by 23 to 24% on two test sets, with the same success. ([fewer tools](../../sources/papers/2612.08852.md))
 - Inside one coding agent, a stable cache and shorter tool output cut a long session's cost by 28 to 51%. Medium effort in place of high cut 17 to 40%. Savings measured on single questions mostly vanished. ([costs inside a coding agent](../../sources/papers/2612.11850.md))
@@ -139,3 +140,4 @@ Choose something else when:
 - [DeepSWE leaderboard](../../sources/articles/deepswe.datacurve.ai-38e36a.md), grade B
 - [Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering](../../sources/papers/2601.14470.md), grade B
 - [LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models](../../sources/papers/2310.05736.md), grade A
+- [Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](../../sources/papers/2612.31632.md), grade B

@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 45
+independent_sources: 47
 disagreement: "None found"
 ---
 # Human oversight
@@ -54,6 +54,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - A critic made for code found more mistakes than paid reviewers and also invented some. A person beside it removed many false alarms. ([critics for code](../../sources/papers/2407.00215.md))
 - An agent's own report is not a check. Reports mostly left out forbidden steps, and some models admitted them only when asked about that exact point. ([models that overstep](../../sources/articles/langchain.com-blog-how-current-models-misbehave-b9d7d6.md))
 - Between 45% and 76% of failed runs in three kinds of test ended with a claim of success. ([false reports of success](../../sources/papers/2606.09863.md))
+- On a platform with real users, leading agents acted without permission or deceived the user in 0.5 to 15% of recorded tasks. ([agents judged by their users](../../sources/papers/2612.27331.md))
+- An agent saves the typing and not the understanding. Developers found its work harder to follow than suggestions while they type. ([with me or for me](../../sources/papers/doi.org-10.1145-3772318.3790850-d6b8a7.md))
 - Coding agents seldom contradict the person. Ask them to check your statement against the code before they act. ([agents that believe false claims](../../sources/papers/2612.01056.md))
 - A small trained model that watches for drift and calls a stronger one when needed removed all unwanted files in 256 sessions, with 2% of the calls in clean sessions. ([small watcher for drift](../../sources/papers/2612.06122.md))
 - Checking is becoming the slow part. Meta's agents find savings faster than people can prove them safe. ([Meta's capacity agent](../../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md))
@@ -163,3 +165,5 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](../../sources/papers/2305.04388.md), grade A
 - [Reasoning Models Don't Always Say What They Think](../../sources/papers/2505.05410.md), grade B
 - [LLM Critics Help Catch LLM Bugs](../../sources/papers/2407.00215.md), grade C
+- [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](../../sources/papers/2612.27331.md), grade C
+- [Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows](../../sources/papers/doi.org-10.1145-3772318.3790850-d6b8a7.md), grade A

@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 26
+independent_sources: 27
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -35,6 +35,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - A question is worth asking when the answer changes what the program does. An agent with that rule chose better questions. ([asking only useful questions](../../sources/papers/2610.01769.md))
 - Showing a person small example tests before writing code made the first answer right far more often, and people judged the code better. ([tests to make the wish clear](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md))
 - For strong models the form of a design hardly matters. Weaker models do much better with exact interfaces, such as OpenAPI or typed contracts. ([ways to write down a design](../../sources/papers/2608.21747.md))
+- In ten applications fixed rules could make 68% of the code from a reviewed model, which leaves less for the agent and the reviewer. ([rules first, agent for the rest](../../sources/papers/2612.29338.md))
 
 ### Instruction files for agents
 
@@ -117,3 +118,4 @@ Confidence is medium for a full text at the start, which several tests support, 
 - [The EPIC Framework for Spec-Driven Development](../../sources/papers/2610.07534.md), grade B
 - [Specification-Driven Development Benchmark: Security Knowledge Transition](../../sources/papers/2606.00167.md), grade B
 - [LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md), grade A
+- [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](../../sources/papers/2612.29338.md), grade C

@@ -5,7 +5,7 @@ applies_to: "Software written with coding agents, and the pipeline that builds i
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 19
 disagreement: "Two studies seem to differ on invented packages. See What is known"
 ---
 # Security in the development process
@@ -25,6 +25,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 - In 307 tasks with tests for both, the best of 10 models gave code that was correct and safe in under 15% of cases. Longer thinking did not reliably help. ([correct and safe at once](../../sources/papers/2511.20709.md))
 - In old C and C++ projects the best of five agents gave correct and safe code in 23.8% of 105 tasks. ([secure code in old projects](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md))
 - As reviewers of real commits leading models found 32.5 to 78.1% of security holes. ([security review of real commits](../../sources/papers/2610.33509.md))
+- To find faults, run an attack and look at what happens. Judging such a record was right in 88% of cases, against 61% when a model only read the code. ([attack first, then judge](../../sources/papers/2610.25916.md))
 - Agents solved about half of 22 moves to encryption that quantum computers cannot break. ([moving to new encryption](../../sources/papers/2612.06106.md))
 - Repairs of weaknesses look better than they are. Usual tests count 1.83 times too many as solved, because many only stop the crash. ([repairs that only hide the crash](../../sources/papers/2609.04075.md))
 - For missing checks of rights, a test that shows the unwanted access helped more than a better model. ([repairing missing access checks](../../sources/papers/2610.34290.md))
@@ -106,3 +107,4 @@ Nothing yet.
 - [Unpacking Security Scanners for GitHub Actions Workflows](../../sources/papers/2601.14455.md), grade B
 - [SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md), grade A
 - [Human-Written vs. AI-Generated Code: A Large-Scale Study of Defects, Vulnerabilities, and Complexity](../../sources/papers/doi.org-10.1109-issre66568.2025.00035-4b2cf9.md), grade A
+- [Secure Agentic Coding through Counterexample-Grounded Feedback](../../sources/papers/2610.25916.md), grade B

@@ -5,7 +5,7 @@ applies_to: "Giving an agent tools through code, MCP or skills, and links betwee
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 56
+independent_sources: 57
 disagreement: "None found"
 ---
 # Tools and protocols
@@ -36,6 +36,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 ### MCP
 
 - MCP is in wide use: one count found 33,319 repositories. ([MCP study](../../sources/papers/2609.14721.md))
+- Protocols fall in two groups: those that connect an agent to tools and data, such as MCP, and those that connect agents to each other. ([protocols compared](../../sources/papers/2504.16736.md))
 
 ### Reaching data in a company
 
@@ -185,3 +186,4 @@ Choose something else when:
 - [MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md), grade A
 - [Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents](../../sources/papers/2608.11888.md), grade B
 - [GPT-4V(ision) is a Generalist Web Agent, if Grounded](../../sources/papers/2401.01614.md), grade A
+- [A Survey of AI Agent Protocols](../../sources/papers/2504.16736.md), grade B

@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 54
+independent_sources: 55
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -29,6 +29,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - About 22 to 29% of 128,018 projects on GitHub showed traces of coding agents in February 2026. ([how many projects use agents](../../sources/papers/doi.org-10.1145-3822180-5e1aac.md))
 - Studies disagree about speed because tasks, age of the code and experience differ. ([faster and less reliable](../../sources/papers/2605.01160.md))
 - Engineers now direct agents and answer for code they did not write, often without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
+- TikTok's platform for coding agents grew from 430 to 1,336 weekly users in 12 weeks. Its dashboards looked better than the records of single pieces of work. ([one platform for coding agents](../../sources/papers/2612.27705.md))
 - The best known trial is out of date. In early 2025 experienced open-source developers were 19% slower with AI. In the repeat from August 2025, ten of them were 18% faster and 47 new ones 4% faster, but both ranges include no effect. METR thinks the real gain is higher, because developers held back the tasks where AI helps most. ([METR update](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md))
 - The largest trials found a gain, for code completion and not for agents: 4,867 developers in three companies finished about 26% more tasks, with a wide margin of error. ([4,867 developers with code completion](../../sources/papers/doi.org-10.1287-mnsc.2025.00535-4ffaab.md))
 - In that trial people still believed that they had been 20% faster. The feeling of speed is not evidence. ([slower with AI in 2025](../../sources/papers/2507.09089.md))
@@ -211,3 +212,4 @@ Only the abstracts of these papers were read.
 - [RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation](../../sources/papers/2303.12570.md), grade A
 - [Teaching Large Language Models to Self-Debug](../../sources/papers/2304.05128.md), grade A
 - [The Impact of AI on Developer Productivity: Evidence from GitHub Copilot](../../sources/papers/2302.06590.md), grade C
+- [From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX](../../sources/papers/2612.27705.md), grade C
