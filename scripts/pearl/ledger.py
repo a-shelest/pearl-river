@@ -1,5 +1,7 @@
 """What each run did, and what comes next."""
 import datetime
+import hashlib
+import re
 import secrets
 import zoneinfo
 from pathlib import Path
@@ -87,10 +89,34 @@ def log_item(root, run_id, item, result):
         _write_queue(root, queue)
 
 
+def _queue_gap(root, run_id, reason, what, day):
+    # The id comes from the text, so recording the same gap twice makes one entry.
+    digest = hashlib.sha256(what.encode("utf-8")).hexdigest()[:6]
+    put(root, {"id": f"gap:{run_id}-{digest}", "reason": reason, "what": what, "added": day})
+
+
 def note_gap(root, run_id, reason, what, now):
     what = " ".join(what.split())
-    put(root, {"id": f"gap:{run_id}-{secrets.token_hex(2)}", "reason": reason, "what": what, "added": stamp(now)[:10]})
+    _queue_gap(root, run_id, reason, what, stamp(now)[:10])
     _append(root, run_id, f"- **Gap found (reason {reason}):** {what}")
+
+
+def plan_more(root, run_id, items):
+    path = run_file(root, run_id)
+    meta, body = read_page(path)
+    meta["planned"] = [*meta["planned"], *(item for item in items if item not in meta["planned"])]
+    write_page(path, meta, body)
+
+
+def replay_run(root, run_id):
+    """Bring the queue up to date with a run file that was rescued: drop what it did, add the gaps it found."""
+    path = run_file(root, run_id)
+    if not path.exists():
+        return
+    meta, body = read_page(path)
+    _write_queue(root, {name: row for name, row in _read_queue(root).items() if name not in meta["done"]})
+    for reason, what in re.findall(r"^- \*\*Gap found \(reason (\d)\):\*\* (.+)$", body, re.MULTILINE):
+        _queue_gap(root, run_id, int(reason), what, meta["started"][:10])
 
 
 def finish_run(root, run_id, status, next_items, now):
