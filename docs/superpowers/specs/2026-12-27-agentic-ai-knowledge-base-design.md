@@ -63,6 +63,8 @@ state-of-play.md     latest trends in research, industry and open source
 coverage.md          every topic and its status
 topics/              one folder per area, one page per topic
 industries/          one folder per industry, one page per use case
+projects/            open source projects compared by kind, and what each teaches
+companies/           one page per major player: news, direction, case studies, learning
 sources/
   registry.md        trusted sources, why they are trusted, last checked
   catalogue/         every item found, one line each, split by type and week
@@ -83,9 +85,15 @@ scripts/             download, duplicate check, index building, quality checks
 
 - **Topics:** foundations, reasoning and planning, memory, retrieval and RAG, knowledge graphs, tools and protocols, workflows and orchestration, multi-agent systems, evaluation, safety and security, operations and cost, human oversight, models for agents, frameworks and platforms, agentic software development.
 - **Agentic software development** holds Alexy's original questions: methodology, languages, databases, architecture, quality gates, dividing work, merge queues, CI/CD, testing and release.
+- **Projects:** personal assistants, coding agents, agent frameworks, visual workflow builders, memory and retrieval, browser and tool access. Alexy's list is the starting set, in [seed sources](2026-12-27-seed-sources.md).
+- **Companies:** Anthropic, OpenAI, Microsoft and GitHub, Google, AWS, Meta, Alibaba Cloud, LangChain, Hugging Face. Their news, research, case studies, examples and learning pages are in the seed sources.
 - **Industries:** health and life sciences, scientific research, finance, legal, manufacturing, retail, education, public sector, energy, telecoms, customer service, software.
 
 Runs may add topics. Merging or removing one is recorded in the ledger.
+
+### Project lessons
+
+Each studied project gets one note in `sources/repos/`: how it is built, how it handles memory, tools, workflow, permissions and failures, what its users complain about, and what it teaches. Comparisons live in `projects/`. The lessons go into the topic pages, so the memory page holds what Mem0 and Hermes teach about memory. A reader should not need to know a project's name to find the lesson.
 
 ### Topic page
 
@@ -103,11 +111,11 @@ Each page has: a short answer, what is known, approaches compared, when to use e
 ### Evidence grades **(call)**
 
 - **A:** peer reviewed, or independently reproduced.
-- **B:** preprint, official documentation, or a case study with measured results.
-- **C:** a company's claim about its own product or project.
+- **B:** preprint, or a case study with measured results from someone other than the vendor.
+- **C:** a company's claim about its own product or project, including its own case studies.
 - **D:** opinion or popularity, including GitHub stars.
 
-A and B count as strong. Every claim on a topic page links to its source note. Where sources disagree, the page says so.
+A and B count as strong. Official documentation is reliable for what a product does, but it is graded C for how well it works. Every claim on a topic page links to its source note. Where sources disagree, the page says so.
 
 ## First snapshot
 
@@ -115,10 +123,10 @@ A and B count as strong. Every claim on a topic page links to its source note. W
 |---|---|---|
 | arXiv, last 30 days | 2,336 papers with "agent" in the title | Catalogue all |
 | Earlier landmark papers and surveys | Not counted | Find by citations through OpenAlex and by survey reference lists |
-| GitHub over 1,000 stars | 978 "ai-agents", 984 "mcp", 352 "rag", overlapping | Catalogue all, study the top 100 |
+| GitHub over 1,000 stars | 978 "ai-agents", 984 "mcp", 352 "rag", overlapping | Catalogue all. Study Alexy's list first, then others up to about 100 |
 | Microsoft Learn | 289 modules, 64 learning paths mentioning agents | Catalogue all, notes on the best |
 | Claude Academy | Reachable, not counted | Catalogue all, notes on the best |
-| Company showcases (Anthropic, OpenAI, Google Cloud, Microsoft) | Reachable, not counted | One page per use case with a measurable result |
+| Major players' news, research, case studies and examples | Reachable, not counted | One page per company, and one per use case with a measurable result |
 
 Items go through three levels:
 
@@ -126,7 +134,9 @@ Items go through three levels:
 2. **Note.** Relevant items get a short note: what it claims, evidence grade, link.
 3. **Full read.** The most important items are read in full, best first, for as long as usage allows. The first target is about 300 papers.
 
-Importance considers how directly the item is about agents, the strength of evidence, citations or real use, and whether it fills a gap. Repositories also need a commit in the last 90 days, because stars alone are a weak signal.
+Importance considers how directly the item is about agents, the strength of evidence, citations or real use, and whether it fills a gap. Repositories are chosen by what they teach, not by stars alone. One with no commit in the last 90 days is marked inactive, but can still be studied for its ideas. MetaGPT and Aider are examples. Local model runners (GPT4All, Jan, LocalAI) get a catalogue entry only **(call)**.
+
+Searching GitHub by tag is not enough. 17 of the 39 repositories on Alexy's list, including OpenClaw, OpenCode, Claude Code and Codex, have none of the "ai-agents", "mcp" or "rag" tags. The catalogue also uses keyword searches, the seed list, and projects named in papers and articles.
 
 Topic pages are updated after each batch, not at the end, so the repository is useful throughout.
 
@@ -183,11 +193,19 @@ A failed check is fixed in the run, or recorded in the ledger and put at the top
 - Runs do not execute code from the repositories they study.
 - Runs do not change `AGENTS.md`, `tasks/`, `config.md` or `scripts/`. They record suggested improvements in the ledger for Alexy to approve.
 
+## Is it actually useful? **(call)**
+
+The repository keeps a list of about 30 real questions, across research, industry and software. Once a week a run answers them using only the .md files. Each answer is scored as answered with sources, pointed to the right place, or failed. The score goes in the README, and failures go to the top of the queue. This measures whether the repository answers questions, which counting pages and links does not.
+
+## Testing the hypothesis **(call)**
+
+The idea that agentic development has clear winners is a hypothesis. For each such question, runs also search for evidence against the leading answer. "It depends, and here is on what" is an acceptable result.
+
 ## Factory readiness
 
 Each week the factory check lists combinations of software type, cloud and methodology. A combination is covered when its topics are "Answered" and there is at least one practical example with results. Until then `readiness.md` says there is not enough information yet, and the missing pieces go to the queue.
 
-Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. How samples are built belongs to the factory design.
+Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. Sample builds start once the agentic software development topics are "Answered", so they test real findings and do not compete with the snapshot for usage **(call)**. How samples are built belongs to the factory design.
 
 The first covered combination is the signal to publish a first factory snapshot under the separate factory design.
 
