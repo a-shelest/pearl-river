@@ -5,7 +5,7 @@ applies_to: "Teams that release web software and use coding agents"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 13
 disagreement: "None found"
 ---
 # Build, test and release
@@ -29,6 +29,7 @@ Keep changes small and always be ready to release. Every change goes through the
 - Occasional contributors more often merge agent changes without running the checks. So let the system require them. ([who checks agent changes](../../sources/papers/2601.20106.md))
 - Few projects have replaced pull requests. Most add tools or limit who may send them. ([what replaces pull requests](../../sources/papers/2610.34933.md))
 - A pipeline is also a target. Give it the least access, fix outside actions to an exact version, and sign in to the cloud without stored keys. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md), [GitHub sign-in to clouds](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md))
+- Comments by strangers could take over agents in 4,714 GitHub workflows, for example to steal passwords. ([comments that hijack workflows](../../sources/papers/2605.11229.md))
 
 ## Approaches compared
 
@@ -81,3 +82,4 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [What Will Replace Pull Requests? Rethinking Software Collaboration for AI Agents](../../sources/papers/2610.34933.md), grade B
 - [Software delivery: find the phase where work stops](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md), grade C
 - [Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository](../../sources/papers/2609.29172.md), grade B
+- [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](../../sources/papers/2605.11229.md), grade B

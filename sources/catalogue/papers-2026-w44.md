@@ -12,6 +12,7 @@
 | arxiv:2610.36188 | Skill Dreaming: Evolving Repository Skills through Pull Request Streams | 2026-10-26 | https://arxiv.org/abs/2610.36188 | agentic-software-development, models-for-agents | medium | catalogued |
 | arxiv:2610.36335 | OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning | 2026-10-26 | https://arxiv.org/abs/2610.36335 | retrieval-and-rag, knowledge-graphs, reasoning-and-planning | medium | catalogued |
 | arxiv:2610.36346 | Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents | 2026-10-26 | https://arxiv.org/abs/2610.36346 | practice, agentic-software-development | high | noted |
+| arxiv:2610.36405 | kw-bench: Breaking Frontier Harnesses on Real-World Tasks | 2026-10-26 | https://arxiv.org/abs/2610.36405 | evaluation, agentic-software-development, industry-finance | high | noted |
 | arxiv:2610.36484 | CogArena: Benchmarking Multimodal Agents on Interactive Behavioral Experiments | 2026-10-27 | https://arxiv.org/abs/2610.36484 | evaluation | medium | catalogued |
 | arxiv:2610.36511 | Do AI Scientists Know What's New? | 2026-10-27 | https://arxiv.org/abs/2610.36511 | industry-scientific-research, evaluation | medium | catalogued |
 | arxiv:2610.36553 | NextEval: An Agent-Based Solver and Benchmark for Derivative-Free Optimization | 2026-10-27 | https://arxiv.org/abs/2610.36553 | evaluation | medium | catalogued |
@@ -20,6 +21,7 @@
 | arxiv:2610.37332 | Hidden in Plain Sight: an Empirical Study about The Instruction Stacks of Coding Agents | 2026-10-27 | https://arxiv.org/abs/2610.37332 | agentic-software-development | medium | catalogued |
 | arxiv:2610.37459 | M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents | 2026-10-27 | https://arxiv.org/abs/2610.37459 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2610.38361 | Manifest-Assisted Retrieval in Artificial Intelligence Search: Evidence Gaps and a Security Evaluation | 2026-10-28 | https://arxiv.org/abs/2610.38361 | practice, tools-and-protocols | high | noted |
+| arxiv:2610.38521 | Security Impact of Coding Agent's Memory Files | 2026-10-28 | https://arxiv.org/abs/2610.38521 | safety-and-security, memory, agentic-software-development | high | noted |
 | arxiv:2610.39733 | Bank-World: A Benchmark for Evaluating Agents on Banking Workflows | 2026-10-29 | https://arxiv.org/abs/2610.39733 | industry-finance, evaluation | high | noted |
 | arxiv:2610.40256 | When Requirements Interact: Scaling Long-Horizon Coding via Interdependent Specifications | 2026-10-29 | https://arxiv.org/abs/2610.40256 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | web:services.google.com/fh/files/misc/learnlm_oct26.pdf | Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms | 2026-10-29 | https://services.google.com/fh/files/misc/learnlm_oct26.pdf | industry-education | high | noted |
@@ -31,6 +33,7 @@
 | arxiv:2611.00628 | AgentPRO: Coordinating Compiler Optimizations for LLM Agent Workflows | 2026-10-31 | https://arxiv.org/abs/2611.00628 | workflows-and-orchestration, multi-agent-systems, agentic-software-development | medium | catalogued |
 | arxiv:2611.01383 | Toward Executable Multi-framework Front-end Code Generation with Self-Correction | 2026-11-01 | https://arxiv.org/abs/2611.01383 | practice | high | noted |
 | arxiv:2611.01446 | I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents | 2026-11-01 | https://arxiv.org/abs/2611.01446 | tools-and-protocols, agentic-software-development | medium | catalogued |
+| arxiv:2611.01563 | CHATDIFY: Automating End-to-End Dify Workflow Synthesis from Natural Language via Multi-Agent Collaboration | 2026-11-01 | https://arxiv.org/abs/2611.01563 | workflows-and-orchestration, frameworks-and-platforms | high | noted |
 | arxiv:2611.01953 | Step-Zero Attack: Agent Safety Before Observability | 2026-11-01 | https://arxiv.org/abs/2611.01953 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2611.01976 | Beyond Prompt Injection: The Tool Update Gap in LLM Agent Security | 2026-11-01 | https://arxiv.org/abs/2611.01976 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2611.02285 | Modern Software Engineering with Verification Agents: A Spec-First Architecture for Autonomous Synthesis, Verification IRs, and Organizational Scale | 2026-11-01 | https://arxiv.org/abs/2611.02285 | agentic-software-development, frameworks-and-platforms | medium | catalogued |

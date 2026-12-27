@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2605.10039 | Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables | 2026-05-11 | https://arxiv.org/abs/2605.10039 | agentic-software-development | high | noted |
 | arxiv:2605.11225 | PIVOT: Bridging Planning and Execution in LLM Agents via Trajectory Refinement | 2026-05-11 | https://arxiv.org/abs/2605.11225 | reasoning-and-planning | medium | catalogued |
+| arxiv:2605.11229 | Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution | 2026-05-11 | https://arxiv.org/abs/2605.11229 | safety-and-security, workflows-and-orchestration | high | noted |
 | arxiv:2605.11611 | CuSearch: Curriculum Rollout Sampling via Search Depth for Agentic RAG | 2026-05-12 | https://arxiv.org/abs/2605.11611 | retrieval-and-rag | medium | catalogued |
 | arxiv:2605.13139 | SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle | 2026-05-13 | https://arxiv.org/abs/2605.13139 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2605.14126 | Reinforcement Learning for Tool-Calling Agents in Fast Healthcare Interoperability Resources (FHIR) | 2026-05-13 | https://arxiv.org/abs/2605.14126 | tools-and-protocols, models-for-agents | medium | catalogued |

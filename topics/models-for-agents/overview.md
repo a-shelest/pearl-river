@@ -5,7 +5,7 @@ applies_to: "Choosing a model for an agent. The page does not rank named models,
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 11
+independent_sources: 12
 disagreement: "An independent test finds no gain from switching between models, and GitHub reports one for its own product. See What is known"
 ---
 # Models for agents
@@ -19,6 +19,7 @@ Start with one of the strongest models available and get the job working. The mo
 ## What is known
 
 - The model matters most for success. Between harnesses success differed by 1.8 points, between models by 15.9. ([HarnessTax](../../sources/papers/2612.05657.md))
+- A second study with seven models agrees: on average no harness led, and a change of harness moved about as many results as running the same one again. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - The same holds for frameworks: on a fixed model, four frameworks nearly always reached the same success rate. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Teams with agents in real use mostly choose ready-made strong models. 70% do no further training. ([agents in production](../../sources/papers/2512.04123.md))
 - [Routers](../../glossary.md#model-router) solved fewer coding tasks than the best single model and were not cheaper. A perfect choice for each task would more than halve the cost, so the idea may still pay later. ([routers](../../sources/papers/2612.09311.md))
@@ -80,3 +81,4 @@ Nothing yet.
 - [Small Language Models as Autonomous Operational Agents](../../sources/papers/2612.38017.md), grade C
 - [gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research](../../sources/papers/2612.10543.md), grade B
 - [Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents](../../sources/papers/2612.31619.md), grade B
+- [What Does a Harness Buy? Tokens, Mostly](../../sources/papers/2610.04433.md), grade A

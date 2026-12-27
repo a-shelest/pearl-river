@@ -384,7 +384,7 @@
 | arxiv:2612.29305 | ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation | 2026-12-17 | https://arxiv.org/abs/2612.29305 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.29306 | PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations? | 2026-12-17 | https://arxiv.org/abs/2612.29306 | evaluation | medium | catalogued |
 | arxiv:2612.29325 | Negotiation-Based Attacks on Language Model Agents | 2026-12-17 | https://arxiv.org/abs/2612.29325 | safety-and-security | medium | catalogued |
-| arxiv:2612.29338 | The BESSER method: a Low-Code Workflow for Reliable Agentic Development | 2026-12-17 | https://arxiv.org/abs/2612.29338 | workflows-and-orchestration, operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2612.29338 | The BESSER method: a Low-Code Workflow for Reliable Agentic Development | 2026-12-17 | https://arxiv.org/abs/2612.29338 | agentic-software-development, workflows-and-orchestration | high | noted |
 | arxiv:2612.29384 | Self-Induced Livelock in LLM Agent Harnesses | 2026-12-17 | https://arxiv.org/abs/2612.29384 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.29390 | Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving | 2026-12-17 | https://arxiv.org/abs/2612.29390 | operations-and-cost | medium | catalogued |
 | arxiv:2612.29395 | Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility | 2026-12-17 | https://arxiv.org/abs/2612.29395 | evaluation, reasoning-and-planning | medium | catalogued |

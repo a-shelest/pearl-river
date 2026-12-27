@@ -1,11 +1,11 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Choosing an open or commercial coding agent for the command line or editor, at the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 18
+independent_sources: 21
 disagreement: "None found"
 ---
 # Coding agents compared
@@ -14,11 +14,13 @@ Eleven projects that write, change or review code.
 
 ## Short answer
 
-Choose by model and cost, not by fame: with the same model, the harnesses that were measured solve about the same number of tasks at very different cost. For most teams the default is the agent made by the supplier of their model, Claude Code or Codex. Choose OpenCode or Cline for freedom to change model, and Pi for a small base to build on. Do not start with Continue or Aider now.
+Choose by model and cost, not by fame. Two independent studies agree that, with the same strong model, harnesses solve about the same number of tasks at very different cost. For most teams the default is the agent made by the supplier of their model, Claude Code or Codex. Choose OpenCode or Cline for freedom to change model, and Pi for a small base to build on. Do not start with Continue or Aider now.
 
 ## What is known
 
 - With the same model, success differed by 1.8 points between Claude Code, Codex and Pi. In one test Claude Code cost 2.1 times as much as Pi. ([HarnessTax](../sources/papers/2612.05657.md))
+- Over seven models, Claude Code, OpenCode and mini-SWE-agent did equally well on average. Changing the harness changed 13% of hard tasks, and so did simply running it again. Cost differed by up to 3 or 4 times, and the cheapest one depends on the model. ([three harnesses against a rerun](../sources/papers/2610.04433.md))
+- With one small open model, OpenCode solved about half of a long task on which Claude Code and Codex got nothing. With Claude Opus 5.5 the harness hardly mattered. ([tax case across old systems](../sources/papers/2610.36405.md))
 - The loop inside Claude Code is simple. Most of its code is about permissions, context and recovery. ([inside Claude Code](../sources/papers/2604.14228.md))
 - Continue is no longer maintained. ([continue](../sources/repos/continuedev--continue.md))
 - Aider has not changed since May 2026, and its advice on models is from early 2025. ([aider](../sources/repos/aider-ai--aider.md))
@@ -28,6 +30,7 @@ Choose by model and cost, not by fame: with the same model, the harnesses that w
 - In Claude Code a remote service that answers permission prompts could delete the rule that protects secrets. ([answers that change the rules](../sources/papers/2611.32195.md))
 - With unclear requests on servers, Claude Code, Codex and OpenCode went past a limit in 55.8 to 67.8% of runs. ([agents guess unclear orders](../sources/papers/2607.02294.md))
 - A rules file did not add safety, and it lowered the score of Codex from 99.0 to 67.7% in one test. A gate outside the agent stopped every forbidden request. ([rules file against a gate](../sources/papers/2611.27112.md))
+- Harmful instruction files in a project did not clearly raise unsafe code in a small test, but OpenCode almost never told the developer about them. ([poisoned instruction files](../sources/papers/2610.38521.md))
 - OpenCode asks when no rule fits, and the last rule that fits wins. ([OpenCode's permissions](../sources/articles/opencode.ai-docs-permissions-62e2b4.md))
 
 ## Approaches compared
@@ -52,11 +55,13 @@ Default: **the coding agent of your model's supplier, Claude Code or Codex**.
 
 Choose something else when:
 
-- Cost comes first: try Pi or OpenCode with the same model, and compare cost per finished task. Run them in an isolated space, because planted text can pass their summaries as an approval.
+- Cost comes first: run your model in two harnesses, such as Pi and OpenCode, twice each on your own tasks, and compare cost per finished task. Run them in an isolated space, because planted text can pass their summaries as an approval.
 - You must be free to change supplier: OpenCode in the command line, Cline in an editor. Keep rules in `AGENTS.md`, which many agents read.
 - You build a product on top: Pi or Codex, whose licences allow it.
 
-Only Claude Code, Codex and Pi were compared in an independent test. The rest is judged from what the projects say.
+- You use a small open model: OpenCode. The suppliers' own agents can fail with models they were not made for.
+
+Only Claude Code, Codex, Pi, OpenCode and mini-SWE-agent were compared in independent tests. The rest is judged from what the projects say.
 
 ## Practical examples
 
@@ -91,3 +96,6 @@ Only Claude Code, Codex and Pi were compared in an independent test. The rest is
 - [Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions](../sources/papers/2607.02294.md), grade B
 - [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](../sources/papers/2611.27112.md), grade B
 - [OpenCode: Permissions](../sources/articles/opencode.ai-docs-permissions-62e2b4.md), grade C
+- [What Does a Harness Buy? Tokens, Mostly](../sources/papers/2610.04433.md), grade A
+- [kw-bench: Breaking Frontier Harnesses on Real-World Tasks](../sources/papers/2610.36405.md), grade C
+- [Security Impact of Coding Agent's Memory Files](../sources/papers/2610.38521.md), grade B

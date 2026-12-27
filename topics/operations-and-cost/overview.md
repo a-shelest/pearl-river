@@ -5,7 +5,7 @@ applies_to: "The cost and running of agents that call a model over the internet.
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 21
+independent_sources: 22
 disagreement: "None found"
 ---
 # Operations and cost
@@ -21,6 +21,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 ### Where the money goes
 
 - For the same model and nearly the same success, one coding harness cost up to 2.1 times as much as another. ([HarnessTax](../../sources/papers/2612.05657.md))
+- Over seven models the dearest harness cost from under 10% to 3 or 4 times more than the cheapest, and which one was cheapest changed with the model. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - Subagents tripled the cost of one harness on one test without better results. ([HarnessTax](../../sources/papers/2612.05657.md))
 - One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
@@ -105,3 +106,4 @@ Choose something else when:
 - [Measuring Session State Recovery for Crashed LLM Agents](../../sources/papers/2612.00477.md), grade B
 - [ORCA-bench: How Ready Are Language Model Agents for Oncall?](../../sources/papers/2607.28545.md), grade B
 - [Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries](../../sources/papers/2612.02513.md), grade B
+- [What Does a Harness Buy? Tokens, Mostly](../../sources/papers/2610.04433.md), grade A
