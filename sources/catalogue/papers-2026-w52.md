@@ -157,7 +157,7 @@
 | arxiv:2612.36306 | Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery | 2026-12-22 | https://arxiv.org/abs/2612.36306 | operations-and-cost | medium | catalogued |
 | arxiv:2612.36344 | How Much of Agent-Benchmark Progress Is Certifiable? | 2026-12-22 | https://arxiv.org/abs/2612.36344 | evaluation | high | noted |
 | arxiv:2612.36368 | Interleaved Dynamic Games: Symmetric Feedback Policies for Asynchronous Multi-Agent Sequential Decision-Making | 2026-12-22 | https://arxiv.org/abs/2612.36368 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.36371 | From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks | 2026-12-22 | https://arxiv.org/abs/2612.36371 | human-oversight, agentic-software-development, frameworks-and-platforms | medium | catalogued |
+| arxiv:2612.36371 | From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks | 2026-12-22 | https://arxiv.org/abs/2612.36371 | frameworks-and-platforms | high | noted |
 | arxiv:2612.36383 | CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations | 2026-12-22 | https://arxiv.org/abs/2612.36383 | evaluation | medium | catalogued |
 | arxiv:2612.36385 | Epistemic Pairwise Maximin Share for Three Types and One Additional Agent | 2026-12-22 | https://arxiv.org/abs/2612.36385 |  |  | catalogued |
 | arxiv:2612.36391 | ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting | 2026-12-22 | https://arxiv.org/abs/2612.36391 |  |  | skipped |

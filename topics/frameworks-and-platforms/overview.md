@@ -1,8 +1,80 @@
 ---
-status: Not started
+status: Answered
+confidence: medium
+applies_to: "Code libraries for building your own agent, in 2026. Visual builders and cloud platforms are not compared yet"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 10
+disagreement: "Sources differ on whether to use a framework at all. See What is known"
 ---
 # Frameworks and platforms
 
-What agent frameworks and platforms do, and when to use one.
+What to build an agent with: plain code, a library, or a ready-made [harness](../../glossary.md#harness).
 
-Nothing collected yet.
+## Short answer
+
+Write the first version as plain code that calls the model directly. The core is a short loop, and most teams with agents in real use work this way. Take a framework when you need what is hard to build: progress that survives failures, waiting for people, or a record of each run. Among open ones LangGraph has the best evidence so far, and Microsoft Agent Framework fits teams that use C#. A framework will not make the answers better.
+
+## What is known
+
+- Success depends on the model, not the framework. In 450 runs on simple tasks, four frameworks nearly always reached the same rate. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- Cost differs a lot: CrewAI used 10 to 20 times the tokens of AutoGen for the same tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- 17 of 20 interviewed teams with agents in real use built their own code, and two had moved away from a framework. In the wider survey 61% use one, most often LangChain or LangGraph. ([agents in production](../../sources/papers/2512.04123.md))
+- Suppliers give the same advice: begin with direct calls, because a framework can hide what the model receives. ([Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md))
+- LangGraph scored best of ten frameworks on 14 good practices, and projects built on it were most often kept up to date. ([framework practices](../../sources/papers/2612.36371.md))
+- 97% of projects built on frameworks still show at least one weak practice. ([framework practices](../../sources/papers/2612.36371.md))
+- Most reported bugs give a wrong result, not a crash. ([bug reports](../../sources/papers/2602.21806.md))
+- The part that connects to models has the most bugs, and all five frameworks studied fail in similar ways. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
+- In a finished product such as Claude Code the loop is simple. Most of the code handles permissions, context and recovery. ([inside Claude Code](../../sources/papers/2604.14228.md))
+
+## Approaches compared
+
+| Approach | Good for | Weak point | Evidence |
+|---|---|---|---|
+| Plain code with direct calls | Most first versions, full control | You build saving, waiting and records yourself | [agents in production](../../sources/papers/2512.04123.md) |
+| LangGraph (Python, TypeScript) | Long work with saved state, mixed fixed and free steps | More to learn than a simple agent needs | [LangGraph](../../sources/articles/docs.langchain.com-oss-python-langgraph-overview-2c25b7.md), [framework practices](../../sources/papers/2612.36371.md) |
+| Microsoft Agent Framework (.NET, Python) | Teams on C# or Azure | No independent test found | [Microsoft Agent Framework](../../sources/articles/learn.microsoft.com-en-us-agent-framework-overview-agent-framework-overview-f81a10.md) |
+| CrewAI | A quick trial with several roles | High token use in one test | [framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md) |
+| A ready-made harness, such as Claude Code or Codex | Work with files and a command line | Costs differ, tied to a product | [inside Claude Code](../../sources/papers/2604.14228.md), [HarnessTax](../../sources/papers/2612.05657.md) |
+
+## Best choice for each type of job
+
+Default for a new agent: **plain code with direct calls to the model**, in the language the team knows.
+
+Choose something else when:
+
+- Work runs for hours, must survive failures or waits for people: LangGraph, or Microsoft Agent Framework for C#.
+- The agent mainly edits files and runs commands: build on an existing harness.
+- You must be free to change model supplier: avoid a supplier's own library, or hide it behind a small interface of your own.
+
+Whatever you choose, fix its version, set your own limit on steps and cost, and log tool calls yourself.
+
+## Practical examples
+
+Nothing yet. Notes on single projects will be linked from [projects](../../projects/index.md).
+
+## Open questions
+
+- How do visual builders such as Dify, n8n and Langflow compare?
+- What do the cloud platforms for agents from AWS, Microsoft, Google and Alibaba add, and what do they cost?
+- How do the libraries from OpenAI, Google, AWS and Anthropic compare in an independent test?
+
+## Where to look next
+
+- [Nine agent frameworks compared](https://dev.to/aws/nine-agent-frameworks-compared-with-data-and-code-2imh) shows the same small agent in nine libraries. The author works for AWS, which makes one of them, and used AI for the research. It is from March 2026.
+- [Agent developer practices](https://arxiv.org/abs/2512.01939) compares ten frameworks from what developers write about them.
+- [The 2025 AI Agent Index](https://aiagentindex.mit.edu) documents 30 finished products, with what is known about their safety.
+
+## Sources
+
+- [An Empirical Comparison of Agentic AI Frameworks Across Six Language Models](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md), grade B
+- [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
+- [Building effective agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md), grade C
+- [From Design Choices to Engineering Risks: A Large-Scale Empirical Study of Best Practices and Code Smells in Developer-Facing Open-Source Agent Frameworks](../../sources/papers/2612.36371.md), grade B
+- [Where Agent Frameworks Fall Short](../../sources/papers/2602.21806.md), grade B
+- [Understanding Bugs in Modern Agentic Frameworks](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md), grade A
+- [Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](../../sources/papers/2604.14228.md), grade B
+- [LangGraph overview](../../sources/articles/docs.langchain.com-oss-python-langgraph-overview-2c25b7.md), grade C
+- [Microsoft Agent Framework overview](../../sources/articles/learn.microsoft.com-en-us-agent-framework-overview-agent-framework-overview-f81a10.md), grade C
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../../sources/papers/2612.05657.md), grade B

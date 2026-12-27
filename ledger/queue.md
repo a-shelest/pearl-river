@@ -28,7 +28,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | company:microsoft-and-github | 4 | Microsoft and GitHub: news, direction, case studies, examples and learning pages. Page: companies/microsoft-and-github.md | 2026-12-27 |
 | company:openai | 4 | OpenAI: news, direction, case studies, examples and learning pages. Page: companies/openai.md | 2026-12-27 |
 | gap:containers-comparison-rest | 4 | Containers page covers AWS and Azure from supplier guides. Missing: Google Cloud, Alibaba Cloud and open source, a real application with numbers, AKS pricing, and an independent comparison of working time | 2026-12-27 |
-| gap:evaluation-beyond-code | 4 | Evaluation page covers coding agents and grader faults only. Missing: agents for research, customer service and other work, models as judges, and how many runs are enough | 2026-12-27 |
 | gap:news-before-2026-12-24 | 4 | News run catalogued only the newest 30 arXiv papers, all from 2026-12-24. Older agent papers and the news pages in the registry still need a first pass | 2026-12-27 |
 | gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
 | gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
@@ -103,15 +102,9 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | question:reusing-code | 4 | Reusing code: when is it cheaper to write it again? | 2026-12-27 |
 | question:sprints | 4 | Sprints: do agents need them, and what is the least project management that works? | 2026-12-27 |
 | question:story-points | 4 | Story points: how should agent work be sized and forecast? | 2026-12-27 |
-| topic:foundations | 4 | Foundations: what an agent is, how agents differ from other software, and the ideas everything else builds on. Page: topics/foundations/overview.md | 2026-12-27 |
-| topic:frameworks-and-platforms | 4 | Frameworks and platforms: what agent frameworks and platforms do, and when to use one. Page: topics/frameworks-and-platforms/overview.md | 2026-12-27 |
-| topic:human-oversight | 4 | Human oversight: when people should approve, review or take over, and what makes that work. Page: topics/human-oversight/overview.md | 2026-12-27 |
-| topic:knowledge-graphs | 4 | Knowledge graphs: when linked facts help agents, and how to build and query them. Page: topics/knowledge-graphs/overview.md | 2026-12-27 |
-| topic:models-for-agents | 4 | Models for agents: which kinds of model suit which agent jobs, and how to compare them. Page: topics/models-for-agents/overview.md | 2026-12-27 |
-| topic:operations-and-cost | 4 | Operations and cost: running agents: monitoring, speed, cost and reliability. Page: topics/operations-and-cost/overview.md | 2026-12-27 |
-| topic:reasoning-and-planning | 4 | Reasoning and planning: how agents break down goals, plan, check themselves and recover. Page: topics/reasoning-and-planning/overview.md | 2026-12-27 |
-| topic:retrieval-and-rag | 4 | Retrieval and RAG: how agents find the right information, and the main types of retrieval. Page: topics/retrieval-and-rag/overview.md | 2026-12-27 |
-| topic:tools-and-protocols | 4 | Tools and protocols: how agents call tools and each other, including MCP and A2A. Page: topics/tools-and-protocols/overview.md | 2026-12-27 |
-| topic:workflows-and-orchestration | 4 | Workflows and orchestration: types of workflow, when to fix the steps, and when to let the agent decide. Page: topics/workflows-and-orchestration/overview.md | 2026-12-27 |
+| gap:agent-monitoring-tools | 4 | Operations page does not compare tools that record and watch agent runs | 2026-12-28 |
+| gap:browser-and-desktop-control | 4 | Tools page does not cover agents that control browsers and desktops | 2026-12-28 |
 | gap:industry-real-use | 4 | Industry pages for finance, legal, manufacturing, public sector, energy, telecoms and retail lack an independent measurement of agents in real use | 2026-12-28 |
+| gap:oversight-law | 4 | Human oversight page does not cover what laws such as the EU AI Act ask for | 2026-12-28 |
 | gap:safety-beyond-injection | 4 | Safety page covers hidden instructions only. Missing: poisoned tools and skills, isolation, permissions in practice, agents acting against their owner, attacks across agents. Start with arXiv 2603.18063 and 2612.06023 | 2026-12-28 |
+| gap:visual-builders-and-cloud-platforms | 4 | Frameworks page does not compare visual builders (Dify, n8n, Langflow) or the agent platforms of AWS, Microsoft, Google and Alibaba | 2026-12-28 |

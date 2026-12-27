@@ -1,8 +1,74 @@
 ---
-status: Not started
+status: Answered
+confidence: medium
+applies_to: "Choosing between fixed steps and a free agent. Links between several agents have their own page"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 8
+disagreement: "None found. The studies differ on how much an agent adds, because the tasks differ"
 ---
 # Workflows and orchestration
 
-Types of workflow, when to fix the steps, and when to let the agent decide.
+How to arrange the steps of a job: fixed in code, chosen by a model, or a mix.
 
-Nothing collected yet.
+## Short answer
+
+Fix the steps in code wherever you know them, and let the model decide only where you do not. This mix is what most teams in real use run today. Let code handle everything that must be right, such as totals, limits and permissions. Give any open part a limit on steps and cost. When an agent keeps doing the same job, turn its successful runs into a fixed [workflow](../../glossary.md#workflow).
+
+## What is known
+
+- Short and controlled wins in real use. In a study of deployed agents, 68% take at most ten steps before a person steps in, and 16 of 20 teams use structured workflows. ([agents in production](../../sources/papers/2512.04123.md))
+- More freedom can finish more work, at a price. In IKEA's voice service the agent raised the share of calls finished without a handover by 148%, but people called back 20% more often and each conversation cost about 1.8 times as much. ([IKEA](../../sources/papers/2612.30628.md))
+- An agent in charge of searching documents cost up to 3.6 times as much as a fixed pipeline, and was not better in every test. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
+- Repeated jobs do not need an agent each time. Workflows made from an agent's own runs solved every test case at 98 times lower cost, and paid for themselves after 31 to 50 runs. ([compiled workflows](../../sources/papers/2611.36322.md))
+- Code is the better place for rules. In one travel service, 80% of fixes to the agent's behaviour changed only code, and 2% only the instructions. ([travel agent](../../sources/papers/2612.40356.md))
+- Loops that check and redo work help for a few rounds and then hurt. With a weak checker they make good answers worse. ([checking loops](../../sources/papers/2612.35337.md))
+- Writing a plan does not make an agent follow it. Only 22% to 45% of runs kept the structure of their plan unless code enforced it. ([declared plans](../../sources/papers/2609.38108.md))
+
+## Approaches compared
+
+| Approach | Good for | Weak point | Evidence |
+|---|---|---|---|
+| One model call with good context | Single questions, sorting, rewriting | No actions, no checking | [Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md) |
+| Fixed workflow with model steps | Known processes, high volume | Breaks on cases nobody foresaw | [agents in production](../../sources/papers/2512.04123.md), [compiled workflows](../../sources/papers/2611.36322.md) |
+| Agent inside limits | Varied tasks whose steps you cannot list | Costs more and is harder to test | [IKEA](../../sources/papers/2612.30628.md), [fixed or agentic RAG](../../sources/papers/2601.07711.md) |
+| Several agents | Independent parts | See [multi-agent systems](../multi-agent-systems/overview.md) | [agents in production](../../sources/papers/2512.04123.md) |
+
+## Best choice for each type of job
+
+Default for automating a business process: **a fixed workflow in code, with model steps where language or judgement is needed**.
+
+Choose something else when:
+
+- A single call already does the job: stop there.
+- The steps differ from case to case and cannot be listed: use one agent with a limit on steps and cost, and a person at the risky points.
+- An agent already does the job well and often: turn its runs into a workflow.
+- Work runs for hours or waits for people: use a tool that saves its progress. See [frameworks](../frameworks-and-platforms/overview.md).
+
+## Practical examples
+
+- IKEA tested both designs with real callers in three countries. ([IKEA](../../sources/papers/2612.30628.md))
+- A travel company split the work: the model understands and writes, code decides. ([travel agent](../../sources/papers/2612.40356.md))
+
+## Open questions
+
+- Do fixed workflows still win as models get better? The largest study of real use has data from 2025.
+- Which measure shows that a customer's problem is really solved, and not only that the call ended?
+- How should a workflow hand over to an agent, and back, when it meets a case it does not know?
+
+## Where to look next
+
+- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) explains five common workflow patterns with drawings.
+- [Survey of agent workflows](https://arxiv.org/abs/2508.01186) compares many systems and their features.
+
+## Sources
+
+- [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
+- [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](../../sources/papers/2612.30628.md), grade C
+- [Is Agentic RAG worth it? An experimental comparison of RAG approaches](../../sources/papers/2601.07711.md), grade B
+- [Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks](../../sources/papers/2611.36322.md), grade B
+- [Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent](../../sources/papers/2612.40356.md), grade C
+- [Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them](../../sources/papers/2612.35337.md), grade C
+- [Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution](../../sources/papers/2609.38108.md), grade B
+- [Building effective agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md), grade C

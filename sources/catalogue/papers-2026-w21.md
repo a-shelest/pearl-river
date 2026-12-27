@@ -8,6 +8,7 @@
 | arxiv:2605.18684 | Reversa: A Reverse Documentation Engineering Framework for Converting Legacy Software into Operational Specifications for AI Agents | 2026-05-18 | https://arxiv.org/abs/2605.18684 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2605.18918 | ESLD (External Surrogate Latent Defense): A Latent-Space Architecture for Faster, Stronger Prompt-Injection Defense | 2026-05-18 | https://arxiv.org/abs/2605.18918 | safety-and-security | medium | catalogued |
 | arxiv:2605.19194 | MMoA: An AI-Agent framework with recurrence for Memoried Mixure-of-Agent | 2026-05-18 | https://arxiv.org/abs/2605.19194 | frameworks-and-platforms | medium | catalogued |
+| arxiv:2605.19196 | Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents? | 2026-05-18 | https://arxiv.org/abs/2605.19196 | evaluation, industry-scientific-research | high | noted |
 | arxiv:2605.20923 | Causal Past Logic for Runtime Verification of Distributed LLM Agent Workflows | 2026-05-20 | https://arxiv.org/abs/2605.20923 | workflows-and-orchestration, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.21994 | Ex-GraphRAG: Interpretable Evidence Routing for Graph-Augmented LLMs | 2026-05-21 | https://arxiv.org/abs/2605.21994 | retrieval-and-rag, knowledge-graphs, models-for-agents | medium | catalogued |
 | arxiv:2605.22154 | IdleSpec: Exploiting Idle Time via Speculative Planning for LLM Agents | 2026-05-21 | https://arxiv.org/abs/2605.22154 | reasoning-and-planning | medium | catalogued |

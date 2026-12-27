@@ -1,8 +1,93 @@
 ---
-status: Not started
+status: Answered
+confidence: medium
+applies_to: "The cost and running of agents that call a model over the internet. Hosting your own models is only touched"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 14
+disagreement: "None found"
 ---
 # Operations and cost
 
-Running agents: monitoring, speed, cost and reliability.
+What agents cost to run, how to lower it, and how to see what they do.
 
-Nothing collected yet.
+## Short answer
+
+Measure cost per finished task, not per token. Most of the cost comes from sending the same text again with every call. So remove tools the agent does not need, limit the length of tool output, and only ever add to the end of the prompt so that the [cache](../../glossary.md#prompt-cache) keeps working. Set a limit on steps and money for each run. Record every step of every run from the first day.
+
+## What is known
+
+### Where the money goes
+
+- For the same model and nearly the same success, one coding harness cost up to 2.1 times as much as another. ([HarnessTax](../../sources/papers/2612.05657.md))
+- Subagents tripled the cost of one harness on one test without better results. ([HarnessTax](../../sources/papers/2612.05657.md))
+- One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
+- A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
+
+### Keeping the cache
+
+- Text behind an unchanged start costs 10 to 50 times less. Every edit to old text loses that discount for what follows. ([clearing context](../../sources/papers/2612.28038.md))
+- Clearing old results after every step cost 2.35 times the best possible in one recorded session. One rare, large sweep came within 1%. ([clearing context](../../sources/papers/2612.28038.md))
+- Trimming old steps one by one left 30% of the text to compute again, against 4.8% without trimming. ([lost cache](../../sources/papers/2612.11419.md))
+- Failed steps left in the history lower success later on. ([cost of failure](../../sources/papers/2611.35727.md))
+
+### Seeing what happened
+
+- Checking simple rules on every recorded step found the step that caused a failure 75% more often than earlier methods. ([AgentRx](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.598-0602f1.md))
+- A framework's own record of a run can be wrong or incomplete, so keep your own log of tool calls. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
+- Reliability is the problem that teams with agents in real use name first. ([agents in production](../../sources/papers/2512.04123.md))
+
+## Approaches compared
+
+| Way to save | Effect found | Watch out for | Evidence |
+|---|---|---|---|
+| Cap the length of tool output | Lower cost, no measurable loss | Very low caps may hide facts | [HarnessTax](../../sources/papers/2612.05657.md) |
+| Only add to the end of the prompt | Most text at 10 to 50 times lower price | Tools listed in changing order break it | [lost cache](../../sources/papers/2612.11419.md), [MCP changes](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) |
+| Clear old results rarely | Close to the best possible | Depends on the cache price | [clearing context](../../sources/papers/2612.28038.md) |
+| Turn repeated jobs into workflows | 98 times cheaper on simple tasks | Only for jobs that repeat | [compiled workflows](../../sources/papers/2611.36322.md) |
+| A cheaper model | Only if it finishes the task | More steps can cost more | [energy per task](../../sources/papers/2610.32417.md), [routers](../../sources/papers/2612.09311.md) |
+
+## Best choice for each type of job
+
+Default for running an agent: **a stable prompt that only grows, few tools, capped tool output, a limit on steps and money, and a full record of each run**.
+
+Choose something else when:
+
+- The same job runs many times a day: turn it into a workflow.
+- The session is very long: summarise once, late, and not early. Shrinking the context very early lowered success. ([HarnessTax](../../sources/papers/2612.05657.md))
+- You host the model yourself: look first at how long the server keeps the cache. ([lost cache](../../sources/papers/2612.11419.md))
+
+## Practical examples
+
+- IKEA's agent cost less per turn than its fixed flow, but more per conversation, because conversations grew longer. ([IKEA](../../sources/papers/2612.30628.md))
+
+## Open questions
+
+- What does a finished task cost in real services, including the time people spend?
+- Which recording tool fits which team? None has been compared here.
+- How should alarms work for an agent that fails without an error?
+
+## Where to look next
+
+- [OpenTelemetry conventions for generative AI](https://github.com/open-telemetry/semantic-conventions-genai) aim to be the common format for agent records. They were still marked as in development in August 2026.
+- [Evidence tracing in agents](https://arxiv.org/abs/2606.04990) surveys how to record what an answer rests on.
+- [AgentSight](https://doi.org/10.1145/3766882.3767169) watches an agent from the operating system.
+
+## Sources
+
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../../sources/papers/2612.05657.md), grade B
+- [An Empirical Comparison of Agentic AI Frameworks Across Six Language Models](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md), grade B
+- ["Fix This, Please": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent](../../sources/papers/2612.28460.md), grade B
+- [Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents](../../sources/papers/2610.32417.md), grade B
+- [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](../../sources/papers/2612.28038.md), grade B
+- [Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover](../../sources/papers/2612.11419.md), grade B
+- [The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents](../../sources/papers/2611.35727.md), grade B
+- [AgentRx: Diagnosing AI Agent Failures from Execution Trajectories](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.598-0602f1.md), grade A
+- [Understanding Bugs in Modern Agentic Frameworks](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md), grade A
+- [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
+- [Model Context Protocol: key changes in 2026-07-28](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md), grade C
+- [Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks](../../sources/papers/2611.36322.md), grade B
+- [RouteMatrix: Do Routers Adapt to Different Model Pools in Agentic Coding?](../../sources/papers/2612.09311.md), grade B
+- [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](../../sources/papers/2612.30628.md), grade C

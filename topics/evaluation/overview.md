@@ -1,12 +1,12 @@
 ---
-status: Partial
-confidence: low
-applies_to: Agents that write code or change data in a system, judged by automated tests. Other kinds of agent are not covered yet
+status: Answered
+confidence: medium
+applies_to: "Judging whether an agent works, for code and other work. Testing of models on their own is not covered"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 2
-disagreement: Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions
+independent_sources: 11
+disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
 
@@ -14,52 +14,87 @@ How to measure whether an agent works, and which tests can be trusted.
 
 ## Short answer
 
-Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist, not to decide. Then run the agents on your own past tasks and let the people who would accept the work judge a sample without knowing who made it. Before you trust any score, test the [grader](../../glossary.md#grader) itself. In the two studies read so far, automated scores were too high by about 24 and 29 percentage points, for different reasons.
+Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist, not to decide. Then collect tasks from your own work, spread over many projects or customers, and have a person solve each one once. Grade the result, not the path. Let rules in code check what they can, let people judge a sample, and use a [model as a judge](../../glossary.md#model-as-a-judge) only for qualities where you have seen it agree with people. Before you trust any score, test the [grader](../../glossary.md#grader) itself.
 
 ## What is known
 
+### Scores can mislead
+
 - Passing the tests is not the same as being good enough. Maintainers would have refused about half of the agent changes that passed [SWE-bench Verified](../../glossary.md#swe-bench-verified), after allowing for how often they refuse human work. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
-- People are not a perfect measure either. The same maintainers accepted only 68% of human changes that had really been merged, so a human review needs a human baseline. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
-- A grader can be wrong without any sign of it. In one setup a side effect in the grading code raised success from 65.5% to 94.3% and changed which agent came first. The fault appeared because the author scored runs after they ended, so it does not show that published scores for that benchmark are wrong. ([faulty graders](../../sources/papers/2610.16067.md))
-- Simple checks catch many grader faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. They missed graders that accept wrong numbers too easily. ([faulty graders](../../sources/papers/2610.16067.md))
-- The test setup changes the result. Switching the language of the simulated user made one agent stall more often in one set of tasks and less often in another. ([faulty graders](../../sources/papers/2610.16067.md))
+- A grader can be wrong without any sign of it. In one setup a side effect in the grading code raised success from 65.5% to 94.3% and changed which agent came first. ([faulty graders](../../sources/papers/2610.16067.md))
+- In a test for business agents some checks contradicted each other or could not be met. Keeping only tasks that a person could pass raised every score by 1.4 to 12 points. ([business benchmark](../../sources/papers/2612.35219.md))
+- A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
+- Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
+
+### Who should judge
+
+- Two models that agree with each other are not proof. They agreed with each other much more than with human experts. ([judges and experts](../../sources/papers/2612.27710.md))
+- Models found less than 55% of the faults placed in the work of research agents. ([research judges](../../sources/papers/2605.19196.md))
+- For voice conversations, models could judge some qualities well and others not. ([voice judges](../../sources/papers/2608.24314.md))
+- People are not a perfect measure either. Maintainers accepted only 68% of human changes that had really been merged, so include human work as a baseline. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- In real use 74% of teams rely mainly on people, and 75% have no formal benchmark. ([agents in production](../../sources/papers/2512.04123.md))
+
+### How many runs
+
+- For a rough score a sample can do. One method needed 61 of 500 tasks on average to land within about four points. ([fewer runs](../../sources/papers/2612.40453.md))
+- More different projects help more than more tasks from the same project. ([real progress](../../sources/papers/2612.36344.md))
+
+### Checking the test itself
+
+- Simple checks catch many faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. They missed graders that accept wrong numbers too easily. ([faulty graders](../../sources/papers/2610.16067.md))
 
 ## Approaches compared
 
 | Approach | Good for | Weak point | Evidence |
 |---|---|---|---|
-| Public benchmark score | Making a shortlist | Shows that tests pass, not that people accept the work | [METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) |
-| Your own tasks with automated tests | Repeated comparison at low cost | The grader can be wrong, so test it first | [faulty graders](../../sources/papers/2610.16067.md) |
-| Review by the people who accept the work, without knowing the author | The final decision | Slow, and reviewers disagree, so include human work as a baseline | [METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) |
+| Public benchmark score | Making a shortlist | Shows that tests pass, not that people accept the work | [METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md), [real progress](../../sources/papers/2612.36344.md) |
+| Your own tasks, checked by code | Repeated comparison at low cost | The grader can be wrong, so test it first | [faulty graders](../../sources/papers/2610.16067.md), [business benchmark](../../sources/papers/2612.35219.md) |
+| A model as judge | Large volumes, single clear qualities | Misses faults, and agrees with other models more than with experts | [judges and experts](../../sources/papers/2612.27710.md), [research judges](../../sources/papers/2605.19196.md) |
+| People who do not know the author | The final decision | Slow, and they disagree | [METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) |
+| Measuring in real use | Whether it helps | Needs a comparison group and a good measure | [IKEA](../../sources/papers/2612.30628.md) |
 
 ## Best choice for each type of job
 
-The evidence is too thin to name a default in [best-fit.md](../../best-fit.md): two studies, neither peer reviewed, and no test of the advice itself. Until there is more, a careful starting point for choosing a coding agent is the three approaches above in that order. Skip the human review only when a wrong change is cheap to find and undo.
+Default for choosing or changing an agent: **your own past tasks from many projects, checked by code where possible, with people judging a sample blind**.
+
+Choose something else when:
+
+- You only need a shortlist: use public scores, and ignore small differences.
+- The work is text, advice or conversation: write down each quality, compare a model judge with people on each, and keep people for those where they differ.
+- The agent already serves people: run it beside the old way and measure whether the problem was solved, not only whether the case was closed.
+- A wrong result is cheap to find and undo: skip the human sample.
+
+Nobody has tested this method as a whole. Each part rests on one to three studies, mostly preprints.
 
 ## Practical examples
 
-Nothing yet.
+- METR asked maintainers to judge changes without knowing which came from an agent. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- IKEA ran an agent beside the old system for two weeks and counted repeated calls as well as finished ones. ([IKEA](../../sources/papers/2612.30628.md))
 
 ## Open questions
 
-- How often do tests refuse correct work? METR found it in 1 of 27 tasks in a small check. OpenAI reports it for about a third of 138 tasks, picked because a model often failed them. The samples differ too much to say which is typical. (The [METR note](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) is here. The OpenAI article is linked below and has no note yet.)
+- How often do tests refuse correct work? METR found it in 1 of 27 tasks in a small check. OpenAI reports it for about a third of 138 tasks, picked because a model often failed them. (The [METR note](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) is here. The OpenAI article is linked below and has no note yet.)
 - How large is the gap between tests and acceptance for models released in 2026?
-- How should agents that do not write code be judged, such as those for research or customer service?
-- When can another model do the judging, and how is that model checked?
-- How many tasks and repeated runs are enough for a fair comparison?
+- How many people and samples does a fair blind review need?
 
 ## Where to look next
 
-Only the abstracts of the papers below were read, and most of the OpenAI article.
-
-- [MergeReady-Bench](https://arxiv.org/abs/2612.02506) measures how often newer agents produce changes that are ready to merge, and not only correct.
-- [How to Create a Benchmark](https://arxiv.org/abs/2612.05127) explains how to design tasks and graders for agents.
-- [How Much of Agent-Benchmark Progress Is Certifiable?](https://arxiv.org/abs/2612.36344) covers which benchmark gains hold up on new tasks and new projects.
-- [Titrate](https://arxiv.org/abs/2612.40453) covers how many tasks you need to run for a score of a given accuracy.
+- [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) is a step-by-step guide to building your own tests, from a supplier.
+- [Evaluation and Benchmarking of LLM Agents](https://doi.org/10.1145/3711896.3736570) surveys what to measure and which tests exist.
+- [Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416) lists benchmarks by ability and by field.
+- [MergeReady-Bench](https://arxiv.org/abs/2612.02506) measures how often newer agents produce changes that are ready to merge.
 - [OpenAI on SWE-bench Verified](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/) explains why OpenAI stopped using it: faulty tests, and models that had seen the answers.
-- [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) is a supplier's guide to building your own tests. Not read yet.
 
 ## Sources
 
 - [Many SWE-bench-Passing PRs Would Not Be Merged into Main](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md), grade B
-- [When Agent Evaluation Becomes Unreliable](../../sources/papers/2610.16067.md), grade B
+- [When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark](../../sources/papers/2610.16067.md), grade B
+- [Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym](../../sources/papers/2612.35219.md), grade B
+- [Demystifying evals for AI agents](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md), grade C
+- [How Much of Agent-Benchmark Progress Is Certifiable?](../../sources/papers/2612.36344.md), grade B
+- [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](../../sources/papers/2612.27710.md), grade B
+- [Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents?](../../sources/papers/2605.19196.md), grade B
+- [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](../../sources/papers/2608.24314.md), grade B
+- [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
+- [Titrate: Evaluating LLM agents with fewer executions](../../sources/papers/2612.40453.md), grade B
+- [From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot](../../sources/papers/2612.30628.md), grade C

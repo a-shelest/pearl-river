@@ -1,8 +1,73 @@
 ---
-status: Not started
+status: Partial
+confidence: medium
+applies_to: "Choosing a model for an agent. The page does not rank named models, because rankings change every few weeks"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 7
+disagreement: "None found"
 ---
 # Models for agents
 
-Which kinds of model suit which agent jobs, and how to compare them.
+Which kind of model to use for an agent, and when a small or local one is enough.
 
-Nothing collected yet.
+## Short answer
+
+Start with one of the strongest models available and get the job working. The model decides whether an agent succeeds far more than the [harness](../../glossary.md#harness) or the framework does. Then try cheaper models on your own test tasks, and keep the cheapest one that still passes. Automatic switching between models does not pay yet for coding. Use a small local model for narrow steps, or when data must not leave your computers.
+
+## What is known
+
+- The model matters most for success. Between harnesses success differed by 1.8 points, between models by 15.9. ([HarnessTax](../../sources/papers/2612.05657.md))
+- The same holds for frameworks: on a fixed model, four frameworks nearly always reached the same success rate. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- Teams with agents in real use mostly choose ready-made strong models. 70% do no further training. ([agents in production](../../sources/papers/2512.04123.md))
+- [Routers](../../glossary.md#model-router) solved fewer coding tasks than the best single model and were not cheaper. A perfect choice for each task would more than halve the cost, so the idea may still pay later. ([routers](../../sources/papers/2612.09311.md))
+- [Small models](../../glossary.md#small-language-model) gain from tools, but become less reliable as agents: finished runs fell from 99.7% to 79.9%. ([small models in finance](../../sources/papers/2604.19299.md))
+- A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
+- Storing a local model in fewer bits saves energy per token, but can use up to 3.5 times as much per finished task. ([energy per task](../../sources/papers/2610.32417.md))
+
+## Approaches compared
+
+| Approach | Good for | Weak point | Evidence |
+|---|---|---|---|
+| One strong commercial model | Getting it right, varied tasks | Price per token, data leaves your computers | [agents in production](../../sources/papers/2512.04123.md), [HarnessTax](../../sources/papers/2612.05657.md) |
+| A router over several models | Nothing proven for coding yet | Fewer tasks solved at no lower cost | [routers](../../sources/papers/2612.09311.md) |
+| A small local model | Narrow steps, private data | One run in five may not finish | [small models in finance](../../sources/papers/2604.19299.md), [small coding models](../../sources/papers/2612.30224.md) |
+
+## Best choice for each type of job
+
+Default for a new agent: **one strong model for everything, then a cheaper one where your own tests show no loss**.
+
+Choose something else when:
+
+- Data may not leave your computers: use the largest open model you can run, keep each task narrow, and check every result.
+- Volume is high and the task is simple: use a small model for that step and pass failures to the strong one. This is our reasoning from the results above. No source here tested it.
+
+This page names no model on purpose. For current rankings use the links below, then test on your own tasks.
+
+## Practical examples
+
+Nothing yet.
+
+## Open questions
+
+- Which open models are good enough for which agent jobs now?
+- When does further training of a small model beat instructions for a strong one?
+- How much does changing the model break an agent that works? Teams report that it does. ([agents in production](../../sources/papers/2512.04123.md))
+
+## Where to look next
+
+- [Terminal-Bench](https://www.tbench.ai/) ranks models and harnesses on tasks in a command line.
+- [SWE-bench](https://www.swebench.com/) ranks agents on real bug reports. Read [evaluation](../evaluation/overview.md) first.
+- [Artificial Analysis](https://artificialanalysis.ai/) compares price, speed and test results of current models.
+- [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) compares how well models call tools.
+
+## Sources
+
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../../sources/papers/2612.05657.md), grade B
+- [An Empirical Comparison of Agentic AI Frameworks Across Six Language Models](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md), grade B
+- [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
+- [RouteMatrix: Do Routers Adapt to Different Model Pools in Agentic Coding?](../../sources/papers/2612.09311.md), grade B
+- [Rethinking Scale: Deployment Trade-offs of Small Language Models under Agent Paradigms](../../sources/papers/2604.19299.md), grade B
+- [Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks](../../sources/papers/2612.30224.md), grade B
+- [Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents](../../sources/papers/2610.32417.md), grade B

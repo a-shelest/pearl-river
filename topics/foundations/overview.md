@@ -1,12 +1,12 @@
 ---
-status: Pointers only
-confidence: low
-applies_to: Anyone deciding whether to build an agent and how much freedom to give it. How agents work inside is not covered yet
+status: Partial
+confidence: medium
+applies_to: "Anyone deciding whether to build an agent and how much freedom to give it. How language models work inside is not covered"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 1
-disagreement: Sources define an agent differently. See What is known
+independent_sources: 7
+disagreement: "Sources define an agent differently. See What is known"
 ---
 # Foundations
 
@@ -16,44 +16,65 @@ What an agent is, how agents differ from other software, and the ideas everythin
 
 There is no agreed definition of an [agent](../../glossary.md#agent). A useful working meaning is a program in which a model chooses its own next steps and tools to reach a goal, while ordinary software follows steps that a developer fixed in advance. So skip the debate about the word. Write down what the system may do, which steps it chooses itself, and when a person must approve.
 
-This page rests on one survey so far. The links below go further.
+Then start with the simplest design that could work, and add freedom only where a test shows that it helps.
 
 ## What is known
 
-- The word covers very different systems: one that calls a tool, one that follows a goal over many steps, and one that changes with experience. Ask which one a source means before you compare results. ([survey](../../sources/papers/2609.11018.md))
-- OpenAI stresses that an agent does a task for you on its own. Anthropic stresses that the model decides its own steps and tool use. ([survey](../../sources/papers/2609.11018.md))
-- Being an agent can be seen as a matter of degree. One proposal uses five lines: acting on its surroundings, learning, working without people, pursuing goals, and staying consistent over time. ([survey](../../sources/papers/2609.11018.md))
-- [Autonomy](../../glossary.md#autonomy) is a design choice and separate from ability. A strong model can still be made to ask first. ([survey](../../sources/papers/2609.11018.md))
-- One scale names five levels after the person's role: operator, collaborator, consultant, approver and observer. ([survey](../../sources/papers/2609.11018.md))
+### What the words mean
+
+- The word covers very different systems: one that calls a tool, one that follows a goal over many steps, and one that changes with experience. Ask which one a source means before you compare results. ([defining agents](../../sources/papers/2609.11018.md))
+- OpenAI stresses that an agent does a task for you on its own. Anthropic stresses that the model decides its own steps and tool use. ([defining agents](../../sources/papers/2609.11018.md))
+- A [workflow](../../glossary.md#workflow) has its steps fixed in code. In an agent the model chooses them. ([Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md))
+- [Autonomy](../../glossary.md#autonomy) is a design choice and separate from ability. A strong model can still be made to ask first. ([defining agents](../../sources/papers/2609.11018.md))
+- One scale names five levels after the person's role: operator, collaborator, consultant, approver and observer. ([defining agents](../../sources/papers/2609.11018.md))
+
+### The parts of an agent
+
+- The core is a short loop: call the model, run the tools it asks for, add the results, repeat. In a finished product most of the code is around the loop: permissions, context, extensions and saved sessions. ([inside Claude Code](../../sources/papers/2604.14228.md))
+- The model decides most of the success, and the program around it decides much of the cost. ([HarnessTax](../../sources/papers/2612.05657.md))
+- Research on agents falls in three parts: reasoning, acting and working together. ([agent survey](../../sources/papers/2503.23037.md))
+
+### How agents are used
+
+- Agents in real use are kept short and controlled. 68% take at most ten steps before a person steps in. ([agents in production](../../sources/papers/2512.04123.md))
+- Most makers of agent products publish little about safety and testing. ([agent index](../../sources/papers/doi.org-10.1145-3805689.3806728-30a4d2.md))
 
 ## Approaches compared
 
-Nothing yet.
+From least to most freedom. Move down only when the line above fails your test.
+
+| Approach | Use it when | Read more |
+|---|---|---|
+| One call to a model | The answer needs no actions | [Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md) |
+| Fixed workflow with model steps | You can list the steps | [workflows](../workflows-and-orchestration/overview.md) |
+| One agent with tools | The steps differ from case to case | [tools](../tools-and-protocols/overview.md), [oversight](../human-oversight/overview.md) |
+| Several agents | The work splits into independent parts | [multi-agent systems](../multi-agent-systems/overview.md) |
 
 ## Best choice for each type of job
 
-The evidence read so far is too thin to name a default. The open choice is between one model call, a workflow with fixed steps, one agent and several agents. The first four links below are about that choice.
+Default for a new idea: **the simplest line in the table above that passes your own test**. The reasons and the evidence are on the pages it links to.
 
 ## Practical examples
 
-Nothing yet.
+- See the pages by [industry](../../industries/index.md).
 
 ## Open questions
 
-- When is an agent worth its extra cost over a single model call or a fixed workflow?
 - Which scale of autonomy do teams use in practice, and does it help them?
-- What are the parts of an agent, and which of them matter most for good results?
+- How will the best design change as models get better at long tasks?
 
 ## Where to look next
 
-Only the abstracts of the papers and a summary of the Anthropic article were read.
-
-- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) explains the difference between a workflow with fixed steps and an agent, five common workflow patterns, and why to start with the simplest one. It is from December 2024, by a company that sells models.
-- [When Does LLM Orchestration Pay Off?](https://arxiv.org/abs/2608.00685) measures how much extra model calls improve on a single one, and what they cost.
-- [What Do Additional Agents Buy?](https://arxiv.org/abs/2612.28759) compares one agent with several on the same tasks, and suggests starting with one.
-- [Do More Agents Help?](https://arxiv.org/abs/2606.05670) compares six setups with several agents against one agent on ten benchmarks.
 - [Levels of Autonomy for AI Agents](https://arxiv.org/abs/2506.12469) describes the five levels named after the person's role in full.
+- [Generative to Agentic AI](https://arxiv.org/abs/2504.18875) surveys how the field grew out of generative AI.
+- [AI Agents vs. Agentic AI](https://doi.org/10.1016/j.inffus.2025.103599) is a widely cited attempt to separate the two terms.
 
 ## Sources
 
-- [Defining AI Agents](../../sources/papers/2609.11018.md), grade C
+- [Defining AI Agents: A Compendium of Criteria, Metrics, and Benchmarks](../../sources/papers/2609.11018.md), grade C
+- [Building effective agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md), grade C
+- [Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](../../sources/papers/2604.14228.md), grade B
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../../sources/papers/2612.05657.md), grade B
+- [Agentic Large Language Models, a survey](../../sources/papers/2503.23037.md), grade B
+- [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
+- [The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems](../../sources/papers/doi.org-10.1145-3805689.3806728-30a4d2.md), grade A

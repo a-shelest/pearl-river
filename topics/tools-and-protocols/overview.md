@@ -1,8 +1,92 @@
 ---
-status: Not started
+status: Answered
+confidence: medium
+applies_to: "Giving an agent tools through code, MCP or skills, and links between agents. Browser and desktop control are not covered yet"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 13
+disagreement: "None found"
 ---
 # Tools and protocols
 
-How agents call tools and each other, including MCP and A2A.
+How agents call tools and each other, including MCP, A2A and skills.
 
-Nothing collected yet.
+## Short answer
+
+Give an agent a few tools, each shaped around a whole task, with every allowed value written into the [schema](../../glossary.md#schema). Use [MCP](../../glossary.md#model-context-protocol) when several applications must share a tool, and a plain function when only one does. You need [A2A](../../glossary.md#a2a) only when agents of different teams or companies must work together. Treat every public server and skill as unknown code, and ask a person before a tool does something that is hard to undo.
+
+## What is known
+
+### Designing tools
+
+- Limits that are only described in words fail without any sign. Services gave an honest error for 111 of 111 wrong calls when the limit was in the schema, and stayed silent in 44 of 61 when it was only described. Agents noticed in 12% of cases and repaired none. ([SilentProbe](../../sources/papers/2609.00035.md))
+- More tools do not always help. A supplier advises a few tools around whole tasks, clear names and short results. ([Anthropic on tools](../../sources/articles/anthropic.com-engineering-writing-tools-for-agents-5f5724.md))
+- Unused tools cost money, because their descriptions are sent with every call. ([HarnessTax](../../sources/papers/2612.05657.md))
+- Having a tool is not the same as using it well. In 2025 the best model finished 44% of tasks with real MCP servers. ([MCP-Universe](../../sources/papers/2508.14704.md))
+
+### MCP
+
+- MCP is in wide use: one count found 33,319 repositories. ([MCP study](../../sources/papers/2609.14721.md))
+- The version of 28 July 2026 removed sessions, so any copy of a server can answer any request. ([MCP changes](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md))
+- Only 37% of applications that use MCP ask a person before a tool runs. ([MCP applications](../../sources/papers/2607.25635.md))
+- An approval often sticks to a tool's name. More than a quarter of recorded changes to tools let them accept something new under an old approval. ([stale approvals](../../sources/papers/2612.25397.md))
+- A scan of 10,121 servers reported 27,123 possible flaws, and 124 of 150 checked by hand were real. ([MCP scan](../../sources/papers/2611.36552.md))
+
+### Skills
+
+- A [skill](../../glossary.md#agent-skill) written by people helped in one benchmark (+16.2 points), and skills written by the model did not (-1.3 points). ([skills survey](../../sources/papers/2602.20867.md))
+- Three popular skill libraries improved results in only 9 of 54 settings. They helped when the right skill was found, followed, and checked the right things. ([skill libraries](../../sources/papers/2612.26833.md))
+- Attackers placed nearly 1,200 malicious skills in one marketplace. ([skills survey](../../sources/papers/2602.20867.md))
+
+## Approaches compared
+
+| Approach | Good for | Weak point | Evidence |
+|---|---|---|---|
+| Plain function in your code | One application | Not shared | [Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md) |
+| MCP server | The same tool for many applications | Wider attack surface, and approvals go stale | [MCP applications](../../sources/papers/2607.25635.md), [stale approvals](../../sources/papers/2612.25397.md) |
+| Skill | Knowledge about how to do a job | Often no measurable gain | [skill libraries](../../sources/papers/2612.26833.md), [skills survey](../../sources/papers/2602.20867.md) |
+| A2A | Agents across organisations | No independent test found | [A2A and MCP](../../sources/articles/a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md) |
+
+## Best choice for each type of job
+
+Default for giving an agent an ability: **a plain function with a strict schema**. Move it to an MCP server when a second application needs it.
+
+Choose something else when:
+
+- The agent lacks know-how, not access: write a short skill yourself, and test it on your own tasks.
+- Agents of different organisations must work together: look at A2A. No independent test of it was found, so try it on something small first.
+- You use somebody else's server: pin its version, read its code, and ask again when a tool changes.
+
+## Practical examples
+
+- Moving the allowed values of one parameter into the schema took a failure from 88 of 88 runs to 0 of 89. ([SilentProbe](../../sources/papers/2609.00035.md))
+
+## Open questions
+
+- How well do agents control browsers and desktops, and when is that better than an interface made for programs?
+- Does the new version of MCP make servers safer in practice?
+- How many tools can an agent hold before its choices get worse?
+
+## Where to look next
+
+- [MCP specification](https://modelcontextprotocol.io/specification/latest) is the authority on what the protocol says.
+- [Survey of agent protocols](https://arxiv.org/abs/2504.16736) maps other protocols up to spring 2025.
+- [Faults in MCP servers](https://arxiv.org/abs/2603.05637) sorts what goes wrong when building servers.
+- [Learning when to look again](https://arxiv.org/abs/2612.12163) covers cheaper control of a desktop.
+
+## Sources
+
+- [SilentProbe: Measuring Silent Failure in Production APIs Used as Agent Tools](../../sources/papers/2609.00035.md), grade B
+- [Writing effective tools for agents](../../sources/articles/anthropic.com-engineering-writing-tools-for-agents-5f5724.md), grade C
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../../sources/papers/2612.05657.md), grade B
+- [MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers](../../sources/papers/2508.14704.md), grade B
+- [A Two-Dimensional Study of the Model Context Protocol: Publication and Adoption](../../sources/papers/2609.14721.md), grade B
+- [Model Context Protocol: key changes in 2026-07-28](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md), grade C
+- [An Empirical Study of Model Context Protocol Applications](../../sources/papers/2607.25635.md), grade B
+- [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](../../sources/papers/2612.25397.md), grade B
+- [Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools](../../sources/papers/2611.36552.md), grade B
+- [SoK: Agentic Skills, Beyond Tool Use in LLM Agents](../../sources/papers/2602.20867.md), grade B
+- [When Skill Libraries Help Coding Agents: Lessons for Practice](../../sources/papers/2612.26833.md), grade B
+- [Building effective agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md), grade C
+- [A2A and MCP: Detailed Comparison](../../sources/articles/a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md), grade C

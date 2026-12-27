@@ -4,28 +4,28 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 1 |
-| Partial | 17 |
-| Pointers only | 4 |
-| Not started | 9 |
+| Answered | 7 |
+| Partial | 21 |
+| Pointers only | 3 |
+| Not started | 0 |
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
 | [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
-| [Evaluation](topics/evaluation/overview.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
-| [Foundations](topics/foundations/overview.md) | Pointers only | low | 1 | 2026-12-28 | 2027-03-28 |
-| [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Not started |  |  |  |  |
-| [Human oversight](topics/human-oversight/overview.md) | Not started |  |  |  |  |
-| [Knowledge graphs](topics/knowledge-graphs/overview.md) | Not started |  |  |  |  |
+| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 11 | 2026-12-28 | 2027-03-28 |
+| [Foundations](topics/foundations/overview.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
+| [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
+| [Human oversight](topics/human-oversight/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
+| [Knowledge graphs](topics/knowledge-graphs/overview.md) | Partial | medium | 3 | 2026-12-28 | 2027-03-28 |
 | [Memory](topics/memory/overview.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
-| [Models for agents](topics/models-for-agents/overview.md) | Not started |  |  |  |  |
+| [Models for agents](topics/models-for-agents/overview.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 8 | 2026-12-28 | 2027-03-28 |
-| [Operations and cost](topics/operations-and-cost/overview.md) | Not started |  |  |  |  |
-| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Not started |  |  |  |  |
-| [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Not started |  |  |  |  |
+| [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
+| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
+| [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Safety and security](topics/safety-and-security/overview.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
-| [Tools and protocols](topics/tools-and-protocols/overview.md) | Not started |  |  |  |  |
-| [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Not started |  |  |  |  |
+| [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
+| [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
