@@ -38,5 +38,5 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w49](papers-2026-w49.md) | 12 |
 | [papers-2026-w50](papers-2026-w50.md) | 5 |
 | [papers-2026-w51](papers-2026-w51.md) | 18 |
-| [papers-2026-w52](papers-2026-w52.md) | 35 |
+| [papers-2026-w52](papers-2026-w52.md) | 60 |
 | [repos-undated](repos-undated.md) | 39 |

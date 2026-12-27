@@ -6,8 +6,8 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 |---|---|
 | Answered | 0 |
 | Partial | 2 |
-| Pointers only | 1 |
-| Not started | 12 |
+| Pointers only | 2 |
+| Not started | 11 |
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Not started |  |  |  |  |
 | [Human oversight](topics/human-oversight/overview.md) | Not started |  |  |  |  |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Not started |  |  |  |  |
-| [Memory](topics/memory/overview.md) | Not started |  |  |  |  |
+| [Memory](topics/memory/overview.md) | Pointers only | low | 1 | 2026-12-28 | 2027-03-28 |
 | [Models for agents](topics/models-for-agents/overview.md) | Not started |  |  |  |  |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Not started |  |  |  |  |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Not started |  |  |  |  |

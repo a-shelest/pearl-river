@@ -24,6 +24,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | company:microsoft-and-github | 4 | Microsoft and GitHub: news, direction, case studies, examples and learning pages. Page: companies/microsoft-and-github.md | 2026-12-27 |
 | company:openai | 4 | OpenAI: news, direction, case studies, examples and learning pages. Page: companies/openai.md | 2026-12-27 |
 | gap:evaluation-beyond-code | 4 | Evaluation page covers coding agents and grader faults only. Missing: agents for research, customer service and other work, models as judges, and how many runs are enough | 2026-12-27 |
+| gap:news-before-2026-12-24 | 4 | News run catalogued only the newest 30 arXiv papers, all from 2026-12-24. Older agent papers and the news pages in the registry still need a first pass | 2026-12-27 |
 | gap:review-methods-compared | 4 | No source read so far compares human, automated and risk-based review of agent changes, so agentic software development has no default choice | 2026-12-27 |
 | gap:software-development-rest | 4 | Agentic software development page covers output, review and merging only. Missing: methods, languages, databases, architecture, testing, CI/CD and release. Start with arXiv 2608.25202 on specifications, then 2607.22807 and 2606.13763 on languages | 2026-12-27 |
 | github:aaif-goose/goose | 4 | Study aaif-goose/goose (personal assistants) and write what it teaches | 2026-12-27 |
