@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2509.18661 | Agentic AutoSurvey: Let LLMs Survey LLMs | 2025-09-23 | https://arxiv.org/abs/2509.18661 | foundations | medium | catalogued |
 | arxiv:2509.18713 | MemOrb: A Plug-and-Play Verbal-Reinforcement Memory Layer for E-Commerce Customer Service | 2025-09-23 | https://arxiv.org/abs/2509.18713 | memory, models-for-agents | medium | catalogued |
-| arxiv:2509.19515 | A Longitudinal Randomized Control Study of Companion Chatbot Use: Anthropomorphism and Its Mediating Role on Social Impacts | 2025-09-23 | https://arxiv.org/abs/2509.19515 |  |  | catalogued |
+| arxiv:2509.19515 | A Longitudinal Randomized Control Study of Companion Chatbot Use: Anthropomorphism and Its Mediating Role on Social Impacts | 2025-09-23 | https://arxiv.org/abs/2509.19515 | multi-agent-systems | medium | catalogued |
 | arxiv:2509.19566 | Nano Bio-Agents (NBA): Small Language Model Agents for Genomics | 2025-09-23 | https://arxiv.org/abs/2509.19566 | models-for-agents | medium | catalogued |
 | arxiv:2509.21011 | Automatic Red Teaming LLM-based Agents with Model Context Protocol Tools | 2025-09-25 | https://arxiv.org/abs/2509.21011 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2510.01260 | IoT-MCP: Bridging LLMs and IoT Systems Through Model Context Protocol | 2025-09-25 | https://arxiv.org/abs/2510.01260 | tools-and-protocols | medium | catalogued |

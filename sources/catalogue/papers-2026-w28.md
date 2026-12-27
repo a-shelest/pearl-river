@@ -4,15 +4,15 @@
 |---|---|---|---|---|---|---|
 | arxiv:2607.05677 | From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software | 2026-07-06 | https://arxiv.org/abs/2607.05677 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2607.05785 | Can Large Language Models Generate Observability-Aware Code? | 2026-07-07 | https://arxiv.org/abs/2607.05785 | operations-and-cost, agentic-software-development | medium | catalogued |
-| arxiv:2607.06101 | Agents That Teach: Towards Designing Incidental Learning Back into AI-Assisted Software Development | 2026-07-07 | https://arxiv.org/abs/2607.06101 |  |  | catalogued |
+| arxiv:2607.06101 | Agents That Teach: Towards Designing Incidental Learning Back into AI-Assisted Software Development | 2026-07-07 | https://arxiv.org/abs/2607.06101 | industry-education, agentic-software-development, operations-and-cost | medium | catalogued |
 | arxiv:2607.06411 | RuBench: A Repository-Level Agentic Coding Benchmark with Natively Authored Russian Task Specifications | 2026-07-07 | https://arxiv.org/abs/2607.06411 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2607.06873 | Mining Workflow Graphs for Black-Box Boundary Testing of Conversational LLM Agents | 2026-07-08 | https://arxiv.org/abs/2607.06873 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2607.07774 | ScopeJudge: Cost-Aware Pre-Execution Gating for Offensive Security Agents | 2026-07-08 | https://arxiv.org/abs/2607.07774 | evaluation, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2607.07980 | 3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse | 2026-07-08 | https://arxiv.org/abs/2607.07980 | agentic-software-development, foundations | medium | catalogued |
 | arxiv:2608.28606 | Cognitive Cells: A Compositional Framework for Populations of Small Language Models | 2026-07-08 | https://arxiv.org/abs/2608.28606 | models-for-agents, frameworks-and-platforms | medium | catalogued |
 | arxiv:2607.08147 | Prismata: Confining Cross-Site Prompt Injection in Web Agents | 2026-07-09 | https://arxiv.org/abs/2607.08147 | tools-and-protocols, safety-and-security | medium | catalogued |
-| arxiv:2607.08691 | ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation | 2026-07-09 | https://arxiv.org/abs/2607.08691 |  |  | catalogued |
-| arxiv:2607.08849 | Experimental Evidence on the Learning Impact of Generative AI | 2026-07-09 | https://arxiv.org/abs/2607.08849 |  |  | catalogued |
+| arxiv:2607.08691 | ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation | 2026-07-09 | https://arxiv.org/abs/2607.08691 | agentic-software-development, retrieval-and-rag | medium | catalogued |
+| arxiv:2607.08849 | Experimental Evidence on the Learning Impact of Generative AI | 2026-07-09 | https://arxiv.org/abs/2607.08849 | industry-scientific-research, industry-education, models-for-agents | low | catalogued |
 | arxiv:2607.08981 | The Patchwork Problem in LLM-Generated Code | 2026-07-09 | https://arxiv.org/abs/2607.08981 | practice, agentic-software-development | high | noted |
 | arxiv:2607.09822 | Memory-Conditioned Tool Calling for Camera-First Visual Agents | 2026-07-10 | https://arxiv.org/abs/2607.09822 | memory, tools-and-protocols | medium | catalogued |
 | arxiv:2607.09902 | Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code | 2026-07-10 | https://arxiv.org/abs/2607.09902 | agentic-software-development, human-oversight | high | read |

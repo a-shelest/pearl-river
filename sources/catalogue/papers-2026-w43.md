@@ -2,7 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2610.25916 | Secure Agentic Coding through Counterexample-Grounded Feedback | 2026-10-19 | https://arxiv.org/abs/2610.25916 |  |  | catalogued |
+| arxiv:2610.25916 | Secure Agentic Coding through Counterexample-Grounded Feedback | 2026-10-19 | https://arxiv.org/abs/2610.25916 | practice, safety-and-security | high | noted |
 | arxiv:2610.27032 | M-Plan: Comprehensive Planning For LLM Agents with Memory Arrangement | 2026-10-19 | https://arxiv.org/abs/2610.27032 | memory, reasoning-and-planning | medium | catalogued |
 | arxiv:2610.27722 | HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots | 2026-10-20 | https://arxiv.org/abs/2610.27722 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2610.28611 | Semantic Observability for Autonomous Systems Diagnostics | 2026-10-20 | https://arxiv.org/abs/2610.28611 | evaluation, operations-and-cost | medium | catalogued |
@@ -11,7 +11,7 @@
 | arxiv:2610.32338 | From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents | 2026-10-23 | https://arxiv.org/abs/2610.32338 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2610.32417 | Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents | 2026-10-23 | https://arxiv.org/abs/2610.32417 | operations-and-cost, models-for-agents | high | noted |
 | arxiv:2610.33191 | Whale You Go Green? Immediate and Longitudinal Effects of Embodied Conversational AI Avatars on Sustainable Behavioral Tendencies and Pro-Environmental Attitudes | 2026-10-23 | https://arxiv.org/abs/2610.33191 |  |  | skipped |
-| arxiv:2610.33343 | From Cosmetic to Structural: A Paired Experiment on Metric-Guided Agentic Refactoring | 2026-10-23 | https://arxiv.org/abs/2610.33343 |  |  | catalogued |
+| arxiv:2610.33343 | From Cosmetic to Structural: A Paired Experiment on Metric-Guided Agentic Refactoring | 2026-10-23 | https://arxiv.org/abs/2610.33343 | practice, agentic-software-development | high | noted |
 | arxiv:2610.33509 | Can Agentic Code Review Catch Vulnerabilities Before They Are Merged? | 2026-10-24 | https://arxiv.org/abs/2610.33509 | safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2611.23283 | When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review | 2026-10-24 | https://arxiv.org/abs/2611.23283 | multi-agent-systems, agentic-software-development | high | noted |
 | arxiv:2610.34073 | Memory Tax: Dissecting the Net Value of Agent Memory | 2026-10-25 | https://arxiv.org/abs/2610.34073 | memory, retrieval-and-rag, evaluation | high | noted |

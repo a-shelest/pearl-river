@@ -2,7 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2608.23564 | SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration? | 2026-08-24 | https://arxiv.org/abs/2608.23564 |  |  | catalogued |
+| arxiv:2608.23564 | SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration? | 2026-08-24 | https://arxiv.org/abs/2608.23564 | agentic-software-development | medium | catalogued |
 | arxiv:2608.24214 | MetaRAG: Belief-Action Aligned Policy Optimization for Agentic RAG | 2026-08-25 | https://arxiv.org/abs/2608.24214 | retrieval-and-rag, models-for-agents | medium | catalogued |
 | arxiv:2608.24314 | Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight | 2026-08-25 | https://arxiv.org/abs/2608.24314 | evaluation, industry-customer-service | high | noted |
 | arxiv:2608.24569 | When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs | 2026-08-25 | https://arxiv.org/abs/2608.24569 | workflows-and-orchestration, models-for-agents | medium | catalogued |

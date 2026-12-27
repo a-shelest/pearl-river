@@ -9,5 +9,5 @@
 | arxiv:2609.11018 | Defining AI Agents: A Compendium of Criteria, Metrics, and Benchmarks | 2026-09-10 | https://arxiv.org/abs/2609.11018 | foundations, evaluation | high | read |
 | arxiv:2609.11065 | MOSAIC: Query-Aware Exploration Policy Adaptation for GraphRAG | 2026-09-10 | https://arxiv.org/abs/2609.11065 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2609.13470 | OrchSLM: Probing the Dynamics of Small Language Model Orchestration | 2026-09-11 | https://arxiv.org/abs/2609.13470 | workflows-and-orchestration, models-for-agents | medium | catalogued |
-| arxiv:2609.13860 | ClinAgent: A ReAct-Based Agent for Conversational Access to Clinical Trial Information | 2026-09-12 | https://arxiv.org/abs/2609.13860 |  |  | catalogued |
+| arxiv:2609.13860 | ClinAgent: A ReAct-Based Agent for Conversational Access to Clinical Trial Information | 2026-09-12 | https://arxiv.org/abs/2609.13860 | industry-health-and-life-sciences, reasoning-and-planning | low | catalogued |
 | arxiv:2609.14721 | A Two-Dimensional Study of the Model Context Protocol: Publication and Adoption | 2026-09-13 | https://arxiv.org/abs/2609.14721 | tools-and-protocols | high | noted |

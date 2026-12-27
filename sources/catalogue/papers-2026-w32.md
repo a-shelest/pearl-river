@@ -9,7 +9,7 @@
 | arxiv:2608.04265 | Strategic Evaluation of Planning Strategies for LLM Agents in Cyber-Physical Systems | 2026-08-04 | https://arxiv.org/abs/2608.04265 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2608.05108 | Agent Against Agent: An Agentic System for Automatic Prompt Injection Red Teaming | 2026-08-05 | https://arxiv.org/abs/2608.05108 | safety-and-security | medium | catalogued |
 | arxiv:2608.05495 | PromptShield Home: Ambient Multimodal Prompt Injection Defense for Smart-Home Agents | 2026-08-06 | https://arxiv.org/abs/2608.05495 | safety-and-security | medium | catalogued |
-| arxiv:2608.05822 | Agent-Based Test Assertion Generation via Diverse Perspective Aggregation | 2026-08-06 | https://arxiv.org/abs/2608.05822 |  |  | catalogued |
+| arxiv:2608.05822 | Agent-Based Test Assertion Generation via Diverse Perspective Aggregation | 2026-08-06 | https://arxiv.org/abs/2608.05822 |  | low | skipped |
 | arxiv:2608.06041 | LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs | 2026-08-06 | https://arxiv.org/abs/2608.06041 | practice, models-for-agents | high | noted |
 | arxiv:2608.06370 | The Bitter Lesson of Tool Calling | 2026-08-06 | https://arxiv.org/abs/2608.06370 | tools-and-protocols | medium | catalogued |
 | arxiv:2608.06663 | The Horizon Gap: Planning, Memory, Execution, Training, and Evaluation for Long-Horizon LLM Agents | 2026-08-07 | https://arxiv.org/abs/2608.06663 | memory, evaluation, reasoning-and-planning | medium | catalogued |

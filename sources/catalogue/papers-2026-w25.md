@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2606.20717 | MIRAGE: Stealthy Visual Prompt Injection for Vulnerability Detection in Web Agents | 2026-06-16 | https://arxiv.org/abs/2606.20717 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2606.18829 | GateMem: Benchmarking Memory Governance in Multi-Principal Shared-Memory Agents | 2026-06-17 | https://arxiv.org/abs/2606.18829 | memory, evaluation, safety-and-security | medium | catalogued |
-| arxiv:2606.18874 | Making AI Scientists Auditable from Evidence to Claim | 2026-06-17 | https://arxiv.org/abs/2606.18874 |  |  | catalogued |
+| arxiv:2606.18874 | Making AI Scientists Auditable from Evidence to Claim | 2026-06-17 | https://arxiv.org/abs/2606.18874 | industry-scientific-research, human-oversight | medium | catalogued |
 | arxiv:2606.19235 | CodeSentinel: A Three-Layer Defense Against Indirect Prompt Injection in Code Contexts | 2026-06-17 | https://arxiv.org/abs/2606.19235 | safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2606.19602 | Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why | 2026-06-17 | https://arxiv.org/abs/2606.19602 | retrieval-and-rag | medium | catalogued |
 | arxiv:2606.20529 | LedgerAgent: Tracking Observations and Verifying Actions for Tool-Calling Language Agents | 2026-06-18 | https://arxiv.org/abs/2606.20529 | tools-and-protocols, reasoning-and-planning | medium | catalogued |

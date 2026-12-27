@@ -3,7 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2610.07534 | The EPIC Framework for Spec-Driven Development | 2026-10-06 | https://arxiv.org/abs/2610.07534 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
-| arxiv:2610.07557 | CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers? | 2026-10-06 | https://arxiv.org/abs/2610.07557 |  |  | catalogued |
+| arxiv:2610.07557 | CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers? | 2026-10-06 | https://arxiv.org/abs/2610.07557 | foundations | low | catalogued |
 | arxiv:2610.08082 | POLAR: Ontology-Guided Risk Prevention for Tool-Calling LLM Agents | 2026-10-06 | https://arxiv.org/abs/2610.08082 | knowledge-graphs, tools-and-protocols | medium | catalogued |
 | arxiv:2610.08364 | Transect: Retaining Observability for Long-Horizon LLM Agent Evaluations | 2026-10-06 | https://arxiv.org/abs/2610.08364 | evaluation, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2610.08951 | ASPIRE: Agentic Safety & Prompt Injection Red-teaming Engine | 2026-10-06 | https://arxiv.org/abs/2610.08951 | safety-and-security | medium | catalogued |
@@ -11,7 +11,7 @@
 | arxiv:2610.09681 | Cost-Efficient Theorem Proving via Agent Orchestration in Program Verification | 2026-10-07 | https://arxiv.org/abs/2610.09681 | workflows-and-orchestration, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | web:doi.org/10.1145/3832783.3834335 | GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices | 2026-10-07 | https://doi.org/10.1145/3832783.3834335 | practice, operations-and-cost | high | noted |
 | web:doi.org/10.1145/3832783.3834378 | Understanding Bugs in Modern Agentic Frameworks | 2026-10-07 | https://doi.org/10.1145/3832783.3834378 | frameworks-and-platforms | high | noted |
-| arxiv:2610.11179 | Who Pays the Review Cost? Triage, Fairness, and Accountability in AI-authored Pull Requests | 2026-10-08 | https://arxiv.org/abs/2610.11179 |  |  | catalogued |
+| arxiv:2610.11179 | Who Pays the Review Cost? Triage, Fairness, and Accountability in AI-authored Pull Requests | 2026-10-08 | https://arxiv.org/abs/2610.11179 | human-oversight, operations-and-cost | medium | catalogued |
 | arxiv:2610.11634 | LTBD: Learnable Trust-Boundary Delimiters for Prompt Injection Defense | 2026-10-08 | https://arxiv.org/abs/2610.11634 | safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2610.12187 | Autonomous Code Migration for Quantum Programming Languages: A Case Study with QED-C Benchmarks | 2026-10-08 | https://arxiv.org/abs/2610.12187 |  |  | skipped |
 | arxiv:2610.12190 | DataSense-Bench: The First Step Toward an AI Scientist | 2026-10-08 | https://arxiv.org/abs/2610.12190 | evaluation | medium | catalogued |

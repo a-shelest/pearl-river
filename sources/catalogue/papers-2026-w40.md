@@ -20,7 +20,7 @@
 | arxiv:2610.00980 | Can AI Scientists Coordinate at Runtime? | 2026-10-01 | https://arxiv.org/abs/2610.00980 | multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2610.01819 | ProbeAudit: Evaluating the Reliability of Experiment Selection in AI Scientists | 2026-10-01 | https://arxiv.org/abs/2610.01819 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.02858 | Harness-Aware Distillation for Small Language Model Agents | 2026-10-02 | https://arxiv.org/abs/2610.02858 | workflows-and-orchestration, models-for-agents | medium | catalogued |
-| arxiv:2610.02952 | GTDD: Generative Test-Driven Development for AI Coding Agents with Adversarial Testing | 2026-10-02 | https://arxiv.org/abs/2610.02952 |  |  | catalogued |
+| arxiv:2610.02952 | GTDD: Generative Test-Driven Development for AI Coding Agents with Adversarial Testing | 2026-10-02 | https://arxiv.org/abs/2610.02952 | agentic-software-development, evaluation | medium | catalogued |
 | arxiv:2610.03010 | Engineering Sustainable Agents: A Systematic Comparison of Agentic LLMs for Developer Workflows | 2026-10-02 | https://arxiv.org/abs/2610.03010 | workflows-and-orchestration, human-oversight, agentic-software-development | medium | catalogued |
 | arxiv:2610.03969 | How Do Coding Agents Optimize Software and Report Performance Validation? A Large-Scale Empirical Study of Open-Source Pull Requests | 2026-10-02 | https://arxiv.org/abs/2610.03969 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
 | arxiv:2610.04672 | MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability | 2026-10-03 | https://arxiv.org/abs/2610.04672 | multi-agent-systems, evaluation, operations-and-cost | medium | catalogued |

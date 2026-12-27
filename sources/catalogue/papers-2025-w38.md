@@ -7,4 +7,4 @@
 | arxiv:2509.13978 | LLM Agents for Interactive Workflow Provenance: Reference Architecture and Evaluation Methodology | 2025-09-17 | https://arxiv.org/abs/2509.13978 | workflows-and-orchestration, evaluation | medium | catalogued |
 | arxiv:2509.16325 | Overhearing LLM Agents: A Survey, Taxonomy, and Roadmap | 2025-09-19 | https://arxiv.org/abs/2509.16325 | foundations | medium | catalogued |
 | arxiv:2509.16676 | Governed By Agents: A Survey On The Role Of Agentic AI In Future Computing Environments | 2025-09-20 | https://arxiv.org/abs/2509.16676 | safety-and-security, foundations | medium | catalogued |
-| arxiv:2509.16941 | SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? | 2025-09-21 | https://arxiv.org/abs/2509.16941 |  |  | catalogued |
+| arxiv:2509.16941 | SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks? | 2025-09-21 | https://arxiv.org/abs/2509.16941 | agentic-software-development, evaluation | medium | catalogued |
