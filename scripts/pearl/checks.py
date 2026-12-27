@@ -110,6 +110,8 @@ def _check_note(root, path, meta, sections, catalogue):
 
 def _check_topic(root, path, meta, sections, catalogue):
     status = meta.get("status")
+    if status == "Not started":
+        return []
     problems = _basics(meta, sections, TOPIC_FIELDS, TOPIC_SECTIONS if status in ("Answered", "Partial") else [])
     problems += _one_of(meta, "status", STATUSES) + _one_of(meta, "confidence", ["low", "medium", "high"])
     problems += _dates(meta, "reviewed", "next_review")

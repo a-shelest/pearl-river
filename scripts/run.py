@@ -86,7 +86,7 @@ class Runner:
         now = self.clock()
         for dead in close_dead_runs(self.root, run_id, now):
             print(f"Run {dead} was interrupted. Its open items are back in the queue.")
-        items = take(self.root, args.items)
+        items = take(self.root, args.items, args.only)
         start_run(self.root, run_id, args.task, args.minutes, [item["id"] for item in items], now)
         self.remember(run=run_id, minutes=args.minutes, started=now.isoformat(), saved=now.isoformat(), base=base,
                       merged=merged)
@@ -118,7 +118,7 @@ class Runner:
 
     def next(self, args):
         meta = read_page(run_file(self.root, self.state["run"]))[0]
-        items = [item for item in take(self.root, 10 ** 6) if item["id"] not in meta["planned"]][:args.items]
+        items = [item for item in take(self.root, 10 ** 6, args.only) if item["id"] not in meta["planned"]][:args.items]
         plan_more(self.root, self.state["run"], [item["id"] for item in items])
         self.show_items(items)
         return OK
@@ -237,7 +237,11 @@ def read_arguments(argv):
     start.add_argument("--task", required=True)
     start.add_argument("--minutes", type=int, required=True)
     start.add_argument("--items", type=int, default=5)
-    command("next", "Take more items from the queue.").add_argument("--items", type=int, default=1)
+    more = command("next", "Take more items from the queue.")
+    more.add_argument("--items", type=int, default=1)
+    for taking in (start, more):
+        taking.add_argument("--only", type=lambda text: [kind.strip() for kind in text.split(",")],
+                            help="only these kinds of items, such as topic,question. Reason 1 always comes through")
     command("known", "Is this address in the catalogue? Exit code 0: known. 1: new.").add_argument("url")
     fetch = command("fetch", "Search a source and catalogue what is new. Exit code 4: the source failed.")
     fetch.add_argument("source", choices=["arxiv", "github"])

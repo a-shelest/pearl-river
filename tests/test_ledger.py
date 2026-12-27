@@ -40,6 +40,17 @@ class Ledger(unittest.TestCase):
         self.assertEqual(self.queue(), ["b"])
         self.assertEqual(self.status("r1"), "interrupted")
 
+    def test_take_only_some_kinds_but_never_hide_urgent_work(self):
+        for name, reason in (("topic:rag", 4), ("practice:ci", 4), ("question:sprints", 3), ("fix:topics/a.md", 1)):
+            put(self.root, item(name, reason))
+        self.assertEqual([entry["id"] for entry in take(self.root, 9, ["topic", "question"])],
+                         ["fix:topics/a.md", "question:sprints", "topic:rag"])
+
+    def test_kinds_come_in_the_order_they_are_named(self):
+        for name in ("company:x", "topic:rag"):
+            put(self.root, item(name, 4))
+        self.assertEqual([entry["id"] for entry in take(self.root, 9, ["topic", "company"])], ["topic:rag", "company:x"])
+
     def test_closing_twice_changes_nothing(self):
         self.start("r1", ["a"])
         close_dead_runs(self.root, "r2", NOW)

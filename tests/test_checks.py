@@ -187,6 +187,10 @@ class Checks(unittest.TestCase):
         self.pointers_page("")
         self.one_problem("topics/planning/planning.md", "Where to look next", "topics/planning/planning.md")
 
+    def test_a_page_that_is_not_started_only_needs_its_status(self):
+        write_page(self.root / TOPIC, {"status": "Not started"}, "# Agent memory\n\nNothing yet.\n")
+        self.assertEqual(self.problems(), [])
+
     def test_unreadable_page(self):
         (self.root / TOPIC).write_text("---\nstatus\n---\n# X\n", "utf-8")
         self.one_problem(TOPIC, "colon")

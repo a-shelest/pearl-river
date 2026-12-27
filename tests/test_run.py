@@ -236,6 +236,18 @@ class Run(unittest.TestCase):
         self.assertIn("Topic b", self.output)
         self.assertEqual(read_page(self.one / f"ledger/runs/{name}.md")[0]["planned"], ["a", "b"])
 
+    def test_only_some_kinds_of_items(self):
+        for name in ("topic:rag", "practice:ci"):
+            put(self.alexy, {"id": name, "reason": 4, "what": f"Look at {name}", "added": "2026-12-01"})
+        commit(self.alexy, "topics/x.md", "x\n")
+        git(self.alexy, "push", "-q")
+        self.start(self.one, "--only", "topic")
+        self.assertIn("topic:rag", self.output)
+        self.assertNotIn("practice:ci", self.output)
+        self.assertNotIn("Topic a", self.output)
+        self.call(self.one, "next", "--only", "practice, topic", "--items", "3")
+        self.assertIn("practice:ci", self.output)
+
     def test_commands_need_a_run(self):
         for args in (["save", "-m", "x"], ["time"], ["finish"], ["done", "a", "--result", "x"]):
             with self.subTest(args):

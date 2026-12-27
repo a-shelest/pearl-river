@@ -1,0 +1,34 @@
+# Sample check
+
+## Purpose
+
+Decide each day whether there is enough evidence to design a small sample project. The samples are in [readiness](../factory/readiness.md).
+
+## Minutes
+
+30. About five if nothing relevant changed.
+
+## Steps
+
+1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
+2. `python3 scripts/run.py start --task sample-check --minutes 30 --items 1 --only sample`
+3. See which pages changed since the last sample check, using the run list. If none of them matters to a sample, go to step 8.
+4. Check each candidate against "Ready to experiment" and record a verdict with links for each point:
+   - at least two credible options are known, each backed by a source that is not its vendor;
+   - the question is stated, with what each result would mean;
+   - everything that is not compared is fixed to a sensible default;
+   - every tool has trusted documentation and a licence that allows its use;
+   - it is safe, measurable and can run on free infrastructure.
+5. For each missing point: `python3 scripts/run.py gap --reason 3 --what "Sample 2 needs an independent source on Go"`
+6. If a candidate passes, write its design in `factory/samples/`: what it sets up, the options and their evidence, how success is measured, and the usage it expects. Mark it `waiting`.
+7. `python3 scripts/run.py save -m "Check the samples"`
+8. `python3 scripts/run.py check`, fix, then `python3 scripts/run.py finish`.
+9. If a new design is waiting, end with a request to the owner: what will be built, why, and what to look at.
+
+## What to write
+
+Verdicts in the readiness page, gaps, and at most one new design.
+
+## When to stop
+
+When every candidate has a verdict. Never build anything in this task, and never mark a design as validated. Only a person does that. Ask once for each design, not every day.

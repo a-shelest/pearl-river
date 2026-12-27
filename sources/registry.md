@@ -1,0 +1,66 @@
+# Source registry
+
+Where runs look first, and why each source can be trusted. The addresses were tried on 2026-12-27, but the sources themselves are not reviewed yet. That is the first source check.
+
+- **Why we trust it** says for what. A company's documentation is reliable for what its product does, not for how well it works.
+- **Failures** counts runs in a row that could not reach it. Three failures put it in the next source check.
+- A source that is no longer good stays in the list, marked as dropped, with the reason.
+
+| source | kind | why we trust it, and for what | limits | last checked | failures |
+|---|---|---|---|---|---|
+| [Anthropic: News](https://www.anthropic.com/news) | news | Not reviewed yet |  | never | 0 |
+| [Anthropic: Articles](https://claude.com/blog) | news | Not reviewed yet |  | never | 0 |
+| [Anthropic: Research](https://www.anthropic.com/research) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Anthropic: Engineering](https://www.anthropic.com/engineering) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Anthropic: Customers](https://claude.com/customers) | case studies | Not reviewed yet |  | never | 0 |
+| [Anthropic: Claude Academy](https://academy.claude.com) | learning and examples | Not reviewed yet |  | never | 0 |
+| [Anthropic: Claude Code docs](https://code.claude.com/docs/llms.txt) | learning and examples | Not reviewed yet |  | never | 0 |
+| [OpenAI: News](https://openai.com/news/) | news | Not reviewed yet |  | never | 0 |
+| [OpenAI: Developer blog](https://developers.openai.com/blog) | news | Not reviewed yet |  | never | 0 |
+| [OpenAI: Research](https://openai.com/research/) | research and engineering | Not reviewed yet |  | never | 0 |
+| [OpenAI: Stories](https://openai.com/stories/) | case studies | Not reviewed yet |  | never | 0 |
+| [OpenAI: Academy](https://academy.openai.com) | learning and examples | Not reviewed yet |  | never | 0 |
+| [OpenAI: Cookbook](https://developers.openai.com/cookbook) | learning and examples | Not reviewed yet |  | never | 0 |
+| [OpenAI: Codex docs](https://developers.openai.com/codex) | learning and examples | Not reviewed yet |  | never | 0 |
+| [Microsoft and GitHub: Azure blog](https://azure.microsoft.com/en-us/blog/) | news | Not reviewed yet |  | never | 0 |
+| [Microsoft and GitHub: GitHub AI blog](https://github.blog/ai-and-ml/) | news | Not reviewed yet |  | never | 0 |
+| [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Microsoft and GitHub: Agent Framework blog](https://devblogs.microsoft.com/agent-framework/) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Microsoft and GitHub: Customers](https://www.microsoft.com/en-us/customers/) | case studies | Not reviewed yet |  | never | 0 |
+| [Microsoft Learn](https://learn.microsoft.com/en-us/training/) | learning and examples | Not reviewed yet |  | never | 0 |
+| [Microsoft and GitHub: Azure AI architectures](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/) | learning and examples | Not reviewed yet |  | never | 0 |
+| [Google: AI blog](https://blog.google/technology/ai/) | news | Not reviewed yet |  | never | 0 |
+| [Google: DeepMind](https://deepmind.google/discover/blog/) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Google: Use cases](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders) | case studies | Not reviewed yet |  | never | 0 |
+| [Google: ADK docs](https://google.github.io/adk-docs/) | learning and examples | Not reviewed yet |  | never | 0 |
+| [AWS: Machine learning blog](https://aws.amazon.com/blogs/machine-learning/) | news | Not reviewed yet |  | never | 0 |
+| [Meta: AI blog](https://ai.meta.com/blog/) | news | Not reviewed yet |  | never | 0 |
+| [Alibaba Cloud: Blog](https://www.alibabacloud.com/blog) | news | Not reviewed yet |  | never | 0 |
+| [LangChain: Blog](https://www.langchain.com/blog) | news | Not reviewed yet |  | never | 0 |
+| [Hugging Face: Blog](https://huggingface.co/blog) | news | Not reviewed yet |  | never | 0 |
+| [Hugging Face: Papers](https://huggingface.co/papers) | research and engineering | Not reviewed yet |  | never | 0 |
+| [arXiv](https://arxiv.org) | papers | Not reviewed yet |  | never | 0 |
+| [OpenAlex](https://openalex.org) | papers | Not reviewed yet |  | never | 0 |
+| [OpenReview](https://openreview.net/) | papers | Not reviewed yet |  | never | 0 |
+| [ACL Anthology](https://aclanthology.org/) | papers | Not reviewed yet |  | never | 0 |
+| [ACM](https://dl.acm.org/) | papers | Not reviewed yet | Refuses automated reading. Find its papers through OpenAlex and read the author's free copy | never | 0 |
+| [IEEE](https://ieeexplore.ieee.org/) | papers | Not reviewed yet | Refuses automated reading. Find its papers through OpenAlex and read the author's free copy | never | 0 |
+| [MCP](https://modelcontextprotocol.io/specification) | standards and security | Not reviewed yet |  | never | 0 |
+| [A2A](https://a2a-protocol.org/latest/) | standards and security | Not reviewed yet |  | never | 0 |
+| [OWASP GenAI](https://genai.owasp.org/) | standards and security | Not reviewed yet |  | never | 0 |
+| [SWE-bench](https://www.swebench.com/) | independent tests | Not reviewed yet |  | never | 0 |
+| [Terminal-Bench](https://www.tbench.ai/) | independent tests | Not reviewed yet |  | never | 0 |
+| [METR](https://metr.org/) | independent tests | Not reviewed yet |  | never | 0 |
+| [Stanford AI Index](https://hai.stanford.edu/ai-index) | industry surveys | Not reviewed yet |  | never | 0 |
+| [DORA](https://dora.dev/) | industry surveys | Not reviewed yet |  | never | 0 |
+| [Superpowers](https://github.com/obra/superpowers) | agent development methods | Not reviewed yet |  | never | 0 |
+| [Spec Kit](https://github.com/github/spec-kit) | agent development methods | Not reviewed yet |  | never | 0 |
+| [Martin Fowler](https://martinfowler.com/) | engineering practice | Not reviewed yet |  | never | 0 |
+| [Thoughtworks Radar](https://www.thoughtworks.com/radar) | engineering practice | Not reviewed yet |  | never | 0 |
+| [Google SRE](https://sre.google/) | engineering practice | Not reviewed yet |  | never | 0 |
+| [Software Engineering Institute](https://www.sei.cmu.edu/) | engineering practice | Not reviewed yet |  | never | 0 |
+| [ACM SIGSOFT](https://www2.sigsoft.org/) | engineering practice | Not reviewed yet |  | never | 0 |
+| [CNCF](https://www.cncf.io/) | cloud, security and governance | Not reviewed yet |  | never | 0 |
+| [OpenSSF](https://openssf.org/) | cloud, security and governance | Not reviewed yet |  | never | 0 |
+| [NIST](https://www.nist.gov/artificial-intelligence) | cloud, security and governance | Not reviewed yet |  | never | 0 |
+| [agentic.ai](https://agentic.ai) | leads only | Not reviewed yet | A directory of tools. Helps find things, never counts as evidence | never | 0 |

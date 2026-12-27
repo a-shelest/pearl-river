@@ -1,0 +1,28 @@
+# Coverage
+
+Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
+
+| Status | Pages |
+|---|---|
+| Answered | 0 |
+| Partial | 0 |
+| Pointers only | 0 |
+| Not started | 15 |
+
+| page | status | confidence | sources | reviewed | next review |
+|---|---|---|---|---|---|
+| [Agentic software development](topics/agentic-software-development/overview.md) | Not started |  |  |  |  |
+| [Evaluation](topics/evaluation/overview.md) | Not started |  |  |  |  |
+| [Foundations](topics/foundations/overview.md) | Not started |  |  |  |  |
+| [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Not started |  |  |  |  |
+| [Human oversight](topics/human-oversight/overview.md) | Not started |  |  |  |  |
+| [Knowledge graphs](topics/knowledge-graphs/overview.md) | Not started |  |  |  |  |
+| [Memory](topics/memory/overview.md) | Not started |  |  |  |  |
+| [Models for agents](topics/models-for-agents/overview.md) | Not started |  |  |  |  |
+| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Not started |  |  |  |  |
+| [Operations and cost](topics/operations-and-cost/overview.md) | Not started |  |  |  |  |
+| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Not started |  |  |  |  |
+| [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Not started |  |  |  |  |
+| [Safety and security](topics/safety-and-security/overview.md) | Not started |  |  |  |  |
+| [Tools and protocols](topics/tools-and-protocols/overview.md) | Not started |  |  |  |  |
+| [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Not started |  |  |  |  |

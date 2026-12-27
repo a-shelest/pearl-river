@@ -62,9 +62,16 @@ def put(root, item):
     _write_queue(root, queue)
 
 
-def take(root, count):
-    queue = _read_queue(root)
-    return sorted(queue.values(), key=lambda row: (row["reason"], row["added"], row["id"]))[:count]
+def take(root, count, kinds=None):
+    """The next items. `kinds` keeps only ids that start with them, in that order, but reason 1 always comes through."""
+    def rank(row):
+        kind = row["id"].partition(":")[0]
+        place = kinds.index(kind) if kinds and kind in kinds else -1
+        return row["reason"], place, row["added"], row["id"]
+
+    rows = [row for row in _read_queue(root).values()
+            if not kinds or row["reason"] == 1 or row["id"].partition(":")[0] in kinds]
+    return sorted(rows, key=rank)[:count]
 
 
 def start_run(root, run_id, task, minutes, items, now):

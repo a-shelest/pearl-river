@@ -1,0 +1,7 @@
+# Topics: safety and security
+
+Built by `scripts/run.py`. Do not edit.
+
+| page | status | confidence | reviewed |
+|---|---|---|---|
+| [Safety and security](overview.md) | Not started |  |  |

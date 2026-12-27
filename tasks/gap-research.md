@@ -1,0 +1,30 @@
+# Gap research
+
+## Purpose
+
+Work through the top of the queue in depth, so that weak pages become answers. Look for evidence for and against open hypotheses.
+
+## Minutes
+
+90
+
+## Steps
+
+1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
+2. `python3 scripts/run.py start --task gap-research --minutes 90 --items 2 --only topic,gap,question,industry,company,github`
+3. Once a week, on the first run after Sunday, spend the first 20 minutes outside the queue. Look for something important that is on none of our lists, such as a new way of working. Add it as a gap.
+4. For each item, write down the questions a reader would bring to that page. Search for sources that answer them, starting with the catalogue. Look for independent tests before vendor pages.
+5. Read the best sources in full, write their notes, and update the page.
+6. For a project, write one note on how it is built, how it handles memory, tools, workflow, permissions and failures, what its users complain about, and what it teaches. Put the lessons on the topic pages.
+7. For each open hypothesis that the reading touches, add the evidence for or against, whichever it is.
+8. Record the item and save: `python3 scripts/run.py done ITEM --result "Now Answered, five notes"`, then `python3 scripts/run.py save -m "Answer how agents forget"`.
+9. If time is left, take another: `python3 scripts/run.py next --items 1 --only topic,gap,question`
+10. `python3 scripts/run.py check`, fix, then `python3 scripts/run.py finish`.
+
+## What to write
+
+Notes for what was read, better pages for the items taken, evidence on open hypotheses, and new gaps.
+
+## When to stop
+
+When `time` says `close`. One finished page is worth more than three started ones.
