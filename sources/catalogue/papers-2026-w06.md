@@ -11,3 +11,4 @@
 | arxiv:2603.29875 | UnWeaving the knots of GraphRAG -- turns out VectorRAG is almost enough | 2026-02-06 | https://arxiv.org/abs/2603.29875 | retrieval-and-rag, knowledge-graphs | high | noted |
 | arxiv:2602.07359 | W&D:Scaling Parallel Tool Calling for Efficient Deep Research Agents | 2026-02-07 | https://arxiv.org/abs/2602.07359 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2602.10133 | AgentTrace: A Structured Logging Framework for Agent System Observability | 2026-02-07 | https://arxiv.org/abs/2602.10133 | operations-and-cost, frameworks-and-platforms | medium | catalogued |
+| arxiv:2603.29888 | Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations | 2026-02-08 | https://arxiv.org/abs/2603.29888 | industry-customer-service, human-oversight | high | noted |

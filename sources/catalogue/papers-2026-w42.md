@@ -16,3 +16,4 @@
 | arxiv:2610.21948 | Following Delegation Traces to Study Human Oversight in Interaction with Multimodal AI | 2026-10-15 | https://arxiv.org/abs/2610.21948 | operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2610.24055 | ToolRosetta: Surface-Form Invariance of Tool-Call Guards | 2026-10-16 | https://arxiv.org/abs/2610.24055 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2610.24744 | ReTRACE: Feedback-Guided LLM Agent in a Chemistry Harness for Retrosynthesis Planning | 2026-10-17 | https://arxiv.org/abs/2610.24744 | workflows-and-orchestration, operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2610.25461 | Selling in the Wild: Benchmark and Randomized Field Evidence for a Sales Agent Trained on Commercial Conversations | 2026-10-18 | https://arxiv.org/abs/2610.25461 | industry-retail, models-for-agents | high | noted |

@@ -5,7 +5,7 @@ applies_to: "New business applications by small and middle-sized teams. The evid
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 10
 disagreement: "None found"
 ---
 # Architecture
@@ -30,6 +30,8 @@ Build one program with strict modules, and split off a service only when you can
 - In a nine-month build with agents, rules were broken most in the middle of long sessions. Checks in the build found this, and clear messages let the agent repair 38 of 41 cases within two tries. ([nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md))
 - Faults between files, such as a missing setting or a route without its check for sign-in, pass types and tests. ([patchwork faults](../../sources/papers/2607.08981.md))
 - Tidier code costs fewer tokens to review, mostly because its files are smaller. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
+- Agents are worst at keeping dependencies in order: 4.3% of such cases were solved. Of all results 13.3% passed every test and still broke the structure. ([structure that lasts](../../sources/papers/2603.27745.md))
+- Meta gained most by making the code simpler, and by letting the agent look at the real state of the app. ([Meta builds an app with agents](../../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md))
 
 ### ACID and SOLID
 
@@ -82,3 +84,5 @@ Our own view on ACID, without a source: it is a promise of the database, so choo
 - [The Patchwork Problem in LLM-Generated Code](../../sources/papers/2607.08981.md), grade B
 - [CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests](../../sources/papers/2610.21914.md), grade B
 - [Are We SOLID Yet? An Empirical Study on Prompting LLMs to Detect Design Principle Violations](../../sources/papers/doi.org-10.1109-ase63991.2025.00350-6d7bca.md), grade A
+- [Needle in the Repo: A Benchmark for Maintainability in AI-Generated Repository Edits](../../sources/papers/2603.27745.md), grade B
+- [How Meta Built Forum With AI-Native Engineering](../../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md), grade C

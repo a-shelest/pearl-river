@@ -5,7 +5,7 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 20
+independent_sources: 23
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -40,6 +40,9 @@ This page covers output, review and merging. Other parts have their own pages: [
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - A fixed process of finding the place, repairing and checking beat the free open source agents of 2024 on one test, for 0.70 dollars a problem. ([Agentless](../../sources/papers/2407.01489.md))
 - An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
+- When wishes change along the way, only 15.4% of failed stages were repaired within two corrections. ([requests that change](../../sources/papers/2610.35488.md))
+- About 30% of real runs at one company went wrong. A second program that watches and gives a hint repaired most of the simple cases. ([putting agents back on track](../../sources/papers/2602.17037.md))
+- For very rare languages, strong agents write a Python program that produces the code. Without that way out they did much worse. ([unfamiliar languages](../../sources/papers/2606.10933.md))
 - Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. ([when agents claim to be done](../../sources/papers/2612.31933.md))
 - In one large change without human review, checking the plan and the code 31 times against each other corrected 201 mistakes. It is a single case. ([specification first, no review](../../sources/papers/2608.12440.md))
 - Engineers now direct agents and answer for code they did not write, often without clear rules from their company. ([engineers in a sandwich](../../sources/papers/2612.41096.md))
@@ -116,3 +119,6 @@ Only the abstracts of these papers were read.
 - [Using Agentic AI for contextualized and multifaceted code review at Ericsson](../../sources/papers/2609.15877.md), grade C
 - [Agentless: Demystifying LLM-based Software Engineering Agents](../../sources/papers/2407.01489.md), grade B
 - [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](../../sources/papers/2505.22954.md), grade B
+- [Benchmarking Coding Agents under Evolving Requirements](../../sources/papers/2610.35488.md), grade B
+- [Wink: Recovering from Misbehaviors in Coding Agents](../../sources/papers/2602.17037.md), grade B
+- [Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages](../../sources/papers/2606.10933.md), grade B

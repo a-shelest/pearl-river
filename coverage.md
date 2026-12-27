@@ -5,21 +5,21 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 7 |
-| Partial | 62 |
-| Pointers only | 1 |
+| Partial | 63 |
+| Pointers only | 0 |
 | Not started | 0 |
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 20 | 2026-12-28 | 2027-03-28 |
-| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 28 | 2026-12-28 | 2027-03-28 |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 23 | 2026-12-28 | 2027-03-28 |
+| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 29 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Partial | medium | 22 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 12 | 2026-12-28 | 2027-03-28 |
-| [Human oversight](topics/human-oversight/overview.md) | Partial | medium | 19 | 2026-12-28 | 2027-03-28 |
+| [Human oversight](topics/human-oversight/overview.md) | Partial | medium | 20 | 2026-12-28 | 2027-03-28 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Memory](topics/memory/overview.md) | Partial | medium | 16 | 2026-12-28 | 2027-03-28 |
+| [Memory](topics/memory/overview.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Models for agents](topics/models-for-agents/overview.md) | Partial | medium | 11 | 2026-12-28 | 2027-03-28 |
-| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 22 | 2026-12-28 | 2027-03-28 |
+| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 23 | 2026-12-28 | 2027-03-28 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 21 | 2026-12-28 | 2027-03-28 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 12 | 2026-12-28 | 2027-03-28 |
@@ -44,7 +44,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for systems software](practice/languages/systems.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
 | [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
-| [Architecture](practice/process/architecture.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
+| [Architecture](practice/process/architecture.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
@@ -66,10 +66,10 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Google](companies/google.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Hugging Face](companies/hugging-face.md) | Partial | low | 1 | 2026-12-28 | 2027-03-28 |
 | [LangChain](companies/langchain.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
-| [Meta](companies/meta.md) | Pointers only | low | 0 | 2026-12-28 | 2027-03-28 |
+| [Meta](companies/meta.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Microsoft and GitHub](companies/microsoft-and-github.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [OpenAI](companies/openai.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
-| [Customer service](industries/customer-service/overview.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
+| [Customer service](industries/customer-service/overview.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Partial | high | 6 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
 | [Finance](industries/finance/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
@@ -77,7 +77,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Legal](industries/legal/overview.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
 | [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Public sector](industries/public-sector/overview.md) | Partial | medium | 4 | 2026-12-28 | 2027-03-28 |
-| [Retail](industries/retail/overview.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
+| [Retail](industries/retail/overview.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Scientific research](industries/scientific-research/overview.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [Software and IT](industries/software/overview.md) | Partial | medium | 11 | 2026-12-28 | 2027-03-28 |
 | [Telecoms](industries/telecoms/overview.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |

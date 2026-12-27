@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 19
+independent_sources: 20
 disagreement: "None found"
 ---
 # Human oversight
@@ -41,6 +41,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - 74% of teams with agents in real use rely mainly on people to judge results. ([agents in production](../../sources/papers/2512.04123.md))
 - Checking only what looks most suspicious can miss a whole type of problem, more often than checking at random. ([audit starvation](../../sources/papers/2612.41276.md))
 - The reasons an agent writes down do not show why it acted. ([plans and reasons](../../sources/papers/2612.24075.md))
+- People paired with an agent made 50% more advertisements, with better text and more similar results. ([people paired with agents](../../sources/papers/2503.18238.md))
 
 ### When control fails
 
@@ -113,3 +114,4 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks](../../sources/papers/2612.27877.md), grade B
 - [Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents](../../sources/papers/2612.30153.md), grade B
 - [Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization](../../sources/papers/2612.33814.md), grade B
+- [Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance](../../sources/papers/2503.18238.md), grade B

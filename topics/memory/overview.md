@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 16
+independent_sources: 17
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -30,6 +30,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
 - Over long streams of work, stores for memory lowered cost but did not reliably raise success. Runs differed a lot. ([learning over long work](../../sources/papers/2612.10884.md))
 - Lessons that were tested several times before the agent kept them raised results by 4.8 to 10 points. Tested once, they could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
+- Meta keeps knowledge in files with tests. A correction becomes a change that must pass all older cases, and a person approves it. ([Meta's second brain](../../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
 - Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
 
 ### What harms
@@ -103,3 +104,4 @@ These were not read, only their titles or abstracts.
 - [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](../../sources/papers/2612.10884.md), grade B
 - [MemCtrl: Do users have control over their agent's memory?](../../sources/papers/2612.16892.md), grade B
 - [MemGPT: Towards LLMs as Operating Systems](../../sources/papers/2310.08560.md), grade B
+- [An Organizational Second Brain: Building an AI That Learns From Experts](../../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md), grade C

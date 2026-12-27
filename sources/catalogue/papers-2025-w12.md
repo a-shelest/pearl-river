@@ -8,3 +8,4 @@
 | arxiv:2503.14499 | Measuring AI Ability to Complete Long Software Tasks | 2025-03-18 | https://arxiv.org/abs/2503.14499 | evaluation, models-for-agents | high | noted |
 | arxiv:2503.16416 | Survey on Evaluation of LLM-based Agents | 2025-03-20 | https://arxiv.org/abs/2503.16416 | evaluation, foundations | medium | catalogued |
 | arxiv:2503.18016 | Retrieval Augmented Generation and Understanding in Vision: A Survey and New Outlook | 2025-03-23 | https://arxiv.org/abs/2503.18016 | retrieval-and-rag, foundations | medium | catalogued |
+| arxiv:2503.18238 | Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance | 2025-03-23 | https://arxiv.org/abs/2503.18238 | human-oversight, practice | high | noted |

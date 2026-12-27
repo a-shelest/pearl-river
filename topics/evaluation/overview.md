@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 28
+independent_sources: 29
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -28,6 +28,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Some tests need a name that the task never mentions. Affected parts failed in 81% of runs, against 48% for others. ([hidden names in tests](../../sources/papers/2610.30635.md))
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
 - Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
+- Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
 
 ### Who should judge
 
@@ -136,3 +137,4 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [AgentBench: Evaluating LLMs as Agents](../../sources/papers/2308.03688.md), grade A
 - [Measuring AI Ability to Complete Long Software Tasks](../../sources/papers/2503.14499.md), grade A
 - [Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents](../../sources/papers/2612.11767.md), grade C
+- [Interpreting Coding Agents Through Their Behavioral Trajectories](../../sources/papers/2611.17440.md), grade B

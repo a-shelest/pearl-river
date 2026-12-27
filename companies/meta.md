@@ -1,46 +1,67 @@
 ---
-status: Pointers only
+status: Partial
 confidence: low
-applies_to: "What Meta publishes about agents, at the end of 2026"
+applies_to: "What Meta offers and publishes about agents, at the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 0
+independent_sources: 2
 disagreement: "None found"
 ---
 # Meta
 
-The company behind the Llama and Muse models.
+The company behind the Llama and Muse models. It publishes how it uses agents in its own work.
 
 ## Short answer
 
-Nothing about agents from Meta has been read closely yet. The links below are where to look. The newest entry on its AI blog when we looked was from July 2026.
+Read Meta for its engineering reports, and not for a product to build on. Its reports agree on one point: put routing, rules and checks in code, and give each agent only the knowledge it needs. Its newest known model, Muse Spark, is closed. The figures are Meta's own, except where a trial is named.
 
 ## What is known
 
-Nothing yet.
+### Agents at work inside Meta
+
+- A program that only routes work to 14 specialised agents replaced one agent that knew everything and mixed up its rules. Preparing a data column fell from about a day to under an hour. ([Meta's thin orchestrator](../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md))
+- In real use about 30% of the runs of a coding agent went wrong. A second program that watches and gives hints lowered tool failures and interventions in a live trial. ([putting agents back on track](../sources/papers/2602.17037.md))
+- A small team built an app in eight weeks with agents that test their own work. The largest gains came from simpler code and better tools, not from prompts. ([Meta builds an app with agents](../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md))
+- Expert corrections become changes to knowledge files, which must pass all older cases before a person approves them. ([Meta's second brain](../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
+- Investigating slow code takes about 30 minutes in place of ten hours, with shared tools and skills written by experts. ([Meta's efficiency agents](../sources/articles/engineering.fb.com-2026-04-16-developer-tools-capacity-efficiency-at-meta-how-un-44a040.md))
+- Agents turn privacy rules into exact ones and search the code for places that break them. This is still an experiment. ([Meta tests privacy rules](../sources/articles/engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md))
+- Chosen low-risk changes merge without a person. They spent 35% less time in review and were undone at a third of the usual rate. ([merging without a person](../sources/papers/2605.30208.md))
+
+### Models
+
+- Muse Spark of April 2026 is closed, unlike Llama. Meta said open models would follow. ([Muse Spark is closed](../sources/articles/rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md))
 
 ## Approaches compared
 
-Nothing yet.
+See [several agents or one](../topics/multi-agent-systems/overview.md) for how Meta's design fits with independent tests.
 
 ## Best choice for each type of job
 
-Nothing yet.
+No default is named on a company page. See [models for agents](../topics/models-for-agents/overview.md).
 
 ## Practical examples
 
-Nothing yet.
+- The five steps of the [privacy search](../sources/articles/engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md) come with example prompts that you can adapt.
 
 ## Open questions
 
 - Which of its models are still open, and how do they do as agents?
+- How often do its agents' changes cause problems later?
 
 ## Where to look next
 
+- [Engineering at Meta](https://engineering.fb.com/) has the reports, often several on agents each month.
 - [AI at Meta blog](https://ai.meta.com/blog/) announces models and research.
-- [AI at Meta resources](https://ai.meta.com/resources/) lists its libraries, data and publications.
+- [Safely unleashing agents at Meta](https://atscaleconference.com/videos/our-journey-to-safely-unleash-agents-at-meta-scale/) is a talk of July 2026 on limits for agents.
 
 ## Sources
 
-Nothing yet.
+- [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md), grade C
+- [Wink: Recovering from Misbehaviors in Coding Agents](../sources/papers/2602.17037.md), grade B
+- [How Meta Built Forum With AI-Native Engineering](../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md), grade C
+- [An Organizational Second Brain: Building an AI That Learns From Experts](../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md), grade C
+- [Capacity Efficiency at Meta: How Unified AI Agents Optimize Performance at Hyperscale](../sources/articles/engineering.fb.com-2026-04-16-developer-tools-capacity-efficiency-at-meta-how-un-44a040.md), grade C
+- [Exploring AI-Assisted Privacy Vulnerability Discovery](../sources/articles/engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md), grade C
+- [Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency](../sources/papers/2605.30208.md), grade C
+- [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](../sources/articles/rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md), grade D

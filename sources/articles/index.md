@@ -37,6 +37,11 @@ Built by `scripts/run.py`. Do not edit.
 | [Secure use reference for GitHub Actions](docs.github.com-en-actions-reference-security-secure-use-03b05e.md) | unknown | C | practice |
 | [LangGraph overview](docs.langchain.com-oss-python-langgraph-overview-2c25b7.md) | unknown | C | frameworks-and-platforms, workflows-and-orchestration |
 | [Continuous delivery](dora.dev-capabilities-continuous-delivery-6a600d.md) | unknown | C | practice |
+| [Capacity Efficiency at Meta: How Unified AI Agents Optimize Performance at Hyperscale](engineering.fb.com-2026-04-16-developer-tools-capacity-efficiency-at-meta-how-un-44a040.md) | 2026-04-16 | C | operations-and-cost, tools-and-protocols |
+| [An Organizational Second Brain: Building an AI That Learns From Experts](engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md) | 2026-09-02 | C | memory, retrieval-and-rag, human-oversight |
+| [How Meta Built Forum With AI-Native Engineering](engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md) | 2026-10-15 | C | agentic-software-development, practice |
+| [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md) | 2026-10-19 | C | multi-agent-systems, workflows-and-orchestration |
+| [Exploring AI-Assisted Privacy Vulnerability Discovery](engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md) | 2026-12-14 | C | safety-and-security, practice |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
 | [UK Government Digital Service: AI coding assistant trial](gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md) | 2025-09-12 | B | industry-public-sector, agentic-software-development |
@@ -65,6 +70,7 @@ Built by `scripts/run.py`. Do not edit.
 | [OATI and California ISO: from AI pilot to production in the control room](oati.com-p-2793-ad08c5.md) | unknown | C | industry-energy |
 | [OpenAI: The Hugging Face incident and the road ahead](openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md) | 2026-08-26 | C | safety-and-security, multi-agent-systems, human-oversight |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
+| [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md) | 2026-04-09 | D | models-for-agents |
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
 | [Stack Overflow Developer Survey 2026: technology](survey.stackoverflow.co-2026-technology-179763.md) | unknown | C | practice |

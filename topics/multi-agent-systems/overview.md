@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 22
+independent_sources: 23
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -23,6 +23,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Five of six team designs lost to one agent over ten tests. The sixth gained 3 points for 1.27 times the tokens. ([do more agents help](../../sources/papers/2606.05670.md))
 - Many systems are simpler than they sound. Of 443 open projects 67.3% are fixed workflows or have one agent. ([really several agents?](../../sources/papers/2612.05071.md))
 - An exception: 128 agents on a small open model beat one strong agent on one large task that has tests. ([teams of small models](../../sources/papers/2612.31619.md))
+- Another exception: a program at Meta that only routes, with 14 specialised agents, beat one agent that knew the rules of every system and mixed them up. ([Meta's thin orchestrator](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md))
 - When all agents use the same model, one agent playing all the roles did as well at a lower cost. ([strong single agent](../../sources/papers/2601.12307.md))
 - Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
 - The first study of debate found gains in mathematics and facts. Another found that one model with a strong prompt does almost as well. ([debate between models](../../sources/papers/2305.14325.md), [discussion against one good prompt](../../sources/papers/2402.18272.md))
@@ -105,3 +106,4 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Improving Factuality and Reasoning in Language Models through Multiagent Debate](../../sources/papers/2305.14325.md), grade B
 - [Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?](../../sources/papers/2402.18272.md), grade B
 - [Mixture-of-Agents Enhances Large Language Model Capabilities](../../sources/papers/2406.04692.md), grade B
+- [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md), grade C

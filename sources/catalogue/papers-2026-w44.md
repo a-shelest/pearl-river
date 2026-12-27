@@ -7,6 +7,7 @@
 | arxiv:2610.34933 | What Will Replace Pull Requests? Rethinking Software Collaboration for AI Agents | 2026-10-26 | https://arxiv.org/abs/2610.34933 | agentic-software-development, practice, human-oversight | high | noted |
 | arxiv:2610.34938 | How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation | 2026-10-26 | https://arxiv.org/abs/2610.34938 | workflows-and-orchestration, reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2610.35297 | Testing with Coding Agents: A Large-Scale Comparison of Agent-Supported and Human-Authored Pull Requests | 2026-10-26 | https://arxiv.org/abs/2610.35297 | agentic-software-development | high | noted |
+| arxiv:2610.35488 | Benchmarking Coding Agents under Evolving Requirements | 2026-10-26 | https://arxiv.org/abs/2610.35488 | agentic-software-development, evaluation | high | noted |
 | arxiv:2610.36100 | CohortFlow: A Steerable Clinical Cohort Curation Agent with Localized Semantic Correction | 2026-10-26 | https://arxiv.org/abs/2610.36100 | industry-health-and-life-sciences | low | catalogued |
 | arxiv:2610.36188 | Skill Dreaming: Evolving Repository Skills through Pull Request Streams | 2026-10-26 | https://arxiv.org/abs/2610.36188 | agentic-software-development, models-for-agents | medium | catalogued |
 | arxiv:2610.36335 | OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning | 2026-10-26 | https://arxiv.org/abs/2610.36335 | retrieval-and-rag, knowledge-graphs, reasoning-and-planning | medium | catalogued |

@@ -6,4 +6,5 @@
 | arxiv:2602.16313 | MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks | 2026-02-18 | https://arxiv.org/abs/2602.16313 | memory, evaluation | medium | catalogued |
 | arxiv:2602.16493 | MMA: Multimodal Memory Agent | 2026-02-18 | https://arxiv.org/abs/2602.16493 | memory | medium | catalogued |
 | arxiv:2602.16699 | Calibrate-Then-Act: Cost-Aware Exploration in LLM Agents | 2026-02-18 | https://arxiv.org/abs/2602.16699 | operations-and-cost | medium | catalogued |
+| arxiv:2602.17037 | Wink: Recovering from Misbehaviors in Coding Agents | 2026-02-19 | https://arxiv.org/abs/2602.17037 | operations-and-cost, agentic-software-development | high | noted |
 | arxiv:2602.18764 | The Convergence of Schema-Guided Dialogue Systems and the Model Context Protocol | 2026-02-21 | https://arxiv.org/abs/2602.18764 | tools-and-protocols | medium | catalogued |
