@@ -8,7 +8,19 @@ Items marked **(call)** are Claude's proposals. Items marked **(review)** are al
 
 Build a source that knows every topic in agentic AI, open to anybody. A person or an agent brings a question to this repository and gets the answer, or is sent to a trusted source that has it. It does not try to collect more than anyone else. Knowing where to find trusted information counts as success.
 
-The software factory is one application of the knowledge base. Separate scheduled tasks read the collected files and publish factory snapshots. This design covers the knowledge base, the schedule and the check that decides when there is enough evidence for a factory. The factory itself gets its own design after that **(call)**.
+The software factory is one application of the knowledge base. Separate scheduled tasks read the collected files and publish factory snapshots. This design covers the knowledge base, the schedule and the check that decides when there is enough evidence for a factory. The factory gets its own design later, once there is evidence for it.
+
+## Decided by Alexy on 2026-12-27
+
+- **The knowledge base is the main product.** The software factory is one application of it.
+- **It knows every topic,** and answers or sends people to a trusted source. It does not try to out-collect anyone.
+- **There is a best choice for each type of job,** not necessarily one overall winner.
+- **No early factory.** The first version waits for evidence. Samples test ideas in practice before that.
+- **Every sample design is validated by a human** before anything is built.
+- **No set of founding documents.** The README, `AGENTS.md` and this design are enough.
+- **A large first snapshot** uses the Pro allowance in five-hour bursts. Later runs fill gaps.
+- **AWS and Azure come first,** then Alibaba Cloud and Google Cloud, organised by job.
+- **Samples run on free infrastructure,** and the language sample includes Rust.
 
 ## Goals
 
