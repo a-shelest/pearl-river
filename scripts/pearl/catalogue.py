@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit
 
-from scripts.pearl.files import safe_name, write_text
+from scripts.pearl.files import read_table, safe_name, table, write_text
 
 FOLDER = Path("sources/catalogue")
 COLUMNS = ["id", "title", "date", "url", "topics", "importance", "status"]
@@ -51,46 +51,18 @@ def _file_for(item):
     return FOLDER / f"{kind}-{year}-w{week:02d}.md"
 
 
-def _cell(value):
-    text = ", ".join(value) if isinstance(value, list) else str(value)
-    return " ".join(text.split()).replace("\\", "\\\\").replace("|", "\\|")
-
-
-def _cells(line):
-    cells, current, escaped = [], "", False
-    for letter in line.strip()[1:-1]:
-        if escaped:
-            current, escaped = current + letter, False
-        elif letter == "\\":
-            escaped = True
-        elif letter == "|":
-            cells.append(current.strip())
-            current = ""
-        else:
-            current += letter
-    return [*cells, current.strip()]
-
-
 def _read(path):
     kind = path.name.rsplit("-", 2 if path.stem[-3:-2] == "w" else 1)[0]
     found = {}
-    for line in path.read_text("utf-8").splitlines():
-        if not line.startswith("|"):
-            continue
-        cells = _cells(line)
-        if len(cells) != len(COLUMNS) or cells[0] == "id" or set(cells[0]) == {"-"}:
-            continue
-        item = dict(zip(COLUMNS, cells))
+    for item in read_table(path.read_text("utf-8"), COLUMNS):
         item["topics"] = [topic for topic in item["topics"].split(", ") if topic]
         found[item["id"]] = {**item, "kind": kind}
     return found
 
 
 def _write(path, items):
-    rows = ["| " + " | ".join(_cell(item.get(column, "")) for column in COLUMNS) + " |"
-            for item in sorted(items.values(), key=lambda item: (item.get("date", ""), item["id"]))]
-    write_text(path, "\n".join([f"# Catalogue: {path.stem}", "", "| " + " | ".join(COLUMNS) + " |",
-                                "|" + "---|" * len(COLUMNS), *rows, ""]))
+    rows = sorted(items.values(), key=lambda item: (item.get("date", ""), item["id"]))
+    write_text(path, f"# Catalogue: {path.stem}\n\n{table(COLUMNS, rows)}")
 
 
 def load_catalogue(root):

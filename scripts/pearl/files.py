@@ -111,3 +111,43 @@ def safe_name(text):
 
 def load_config(root):
     return read_page(Path(root) / "config.md")[0]
+
+
+def _cell(value):
+    text = ", ".join(value) if isinstance(value, list) else str(value)
+    return " ".join(text.split()).replace("\\", "\\\\").replace("|", "\\|")
+
+
+def _cells(line):
+    cells, current, escaped = [], "", False
+    for letter in line.strip()[1:-1]:
+        if escaped:
+            current, escaped = current + letter, False
+        elif letter == "\\":
+            escaped = True
+        elif letter == "|":
+            cells.append(current.strip())
+            current = ""
+        else:
+            current += letter
+    return [*cells, current.strip()]
+
+
+def table(columns, rows):
+    lines = ["| " + " | ".join(_cell(row.get(column, "")) for column in columns) + " |" for row in rows]
+    return "\n".join(["| " + " | ".join(columns) + " |", "|" + "---|" * len(columns), *lines, ""])
+
+
+def read_table(text, columns):
+    """Rows of every table in the text that has exactly these columns."""
+    rows, inside = [], False
+    for line in text.splitlines():
+        if not line.startswith("|"):
+            inside = False
+            continue
+        cells = _cells(line)
+        if cells == columns:
+            inside = True
+        elif inside and len(cells) == len(columns) and not all(set(cell) == {"-"} for cell in cells):
+            rows.append(dict(zip(columns, cells)))
+    return rows
