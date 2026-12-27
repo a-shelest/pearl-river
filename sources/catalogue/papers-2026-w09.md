@@ -9,6 +9,7 @@
 | web:doi.org/10.1093/jamia/ocag018 | Comparing ambient scribes: a randomized crossover clinical trial addressing ambient scribe technologies’ impact on physician burnout | 2026-02-23 | https://doi.org/10.1093/jamia/ocag018 | industry-health | high | noted |
 | arxiv:2602.20867 | SoK: Agentic Skills, Beyond Tool Use in LLM Agents | 2026-02-24 | https://arxiv.org/abs/2602.20867 | tools-and-protocols, safety-and-security | high | noted |
 | arxiv:2602.21806 | Where Agent Frameworks Fall Short | 2026-02-25 | https://arxiv.org/abs/2602.21806 | frameworks-and-platforms | high | noted |
+| arxiv:2602.22124 | SWE-Protégé: Learning to Selectively Collaborate With an Expert Unlocks Small Language Models as Software Engineering Agents | 2026-02-25 | https://arxiv.org/abs/2602.22124 | training-agents, models-for-agents, operations-and-cost | high | noted |
 | arxiv:2602.22406 | Towards Autonomous Memory Agents | 2026-02-25 | https://arxiv.org/abs/2602.22406 | memory | medium | catalogued |
 | web:doi.org/10.1109/tse.2026.3667895 | Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents | 2026-02-25 | https://doi.org/10.1109/tse.2026.3667895 | industry-manufacturing, multi-agent-systems | high | noted |
 | arxiv:2602.22953 | General Agent Evaluation | 2026-02-26 | https://arxiv.org/abs/2602.22953 | frameworks-and-platforms, models-for-agents, evaluation | high | noted |

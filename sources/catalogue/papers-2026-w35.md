@@ -19,6 +19,7 @@
 | arxiv:2608.25992 | ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs | 2026-08-26 | https://arxiv.org/abs/2608.25992 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2608.26226 | LLM Agents for Time-Series: A Survey | 2026-08-26 | https://arxiv.org/abs/2608.26226 | foundations | medium | catalogued |
 | web:doi.org/10.21203/rs.3.rs-10522514/v1 | Generative AI and Agricultural Productivity: Evidence from Peanut Farmers in China | 2026-08-26 | https://doi.org/10.21203/rs.3.rs-10522514/v1 | industry-agriculture | high | noted |
+| arxiv:2608.27266 | Naive Prompt Optimization: Rethinking the Need for Complex Prompt Search | 2026-08-27 | https://arxiv.org/abs/2608.27266 | training-agents, operations-and-cost | high | noted |
 | arxiv:2608.27338 | One Model, Many Minds: Unlocking Multi-Agent Synergy in a Single Agent via Mixture of Roles | 2026-08-27 | https://arxiv.org/abs/2608.27338 | multi-agent-systems | medium | catalogued |
 | arxiv:2608.28497 | On the Maintenance and Co-evolution of Agent Plugins: An Empirical Study of Claude Code Plugin Marketplaces | 2026-08-28 | https://arxiv.org/abs/2608.28497 | agentic-software-development | medium | catalogued |
 | arxiv:2608.28972 | Legacy System Modernization with Coding Agents: A Case Study | 2026-08-29 | https://arxiv.org/abs/2608.28972 | practice-coding, practice-languages | high | noted |

@@ -31,3 +31,4 @@
 | arxiv:2606.08018 | UniQL: Towards Dialect-Universal Benchmarking for Text-to-SQL | 2026-06-06 | https://arxiv.org/abs/2606.08018 | industry-data, practice-languages | high | noted |
 | arxiv:2609.04208 | AI Writes Code, Humans Pay the Debt. An Empirical Study on the Sustainability and Evolution of Agent-Generated Code | 2026-06-06 | https://arxiv.org/abs/2609.04208 | human-oversight, agentic-software-development | medium | catalogued |
 | arxiv:2606.08867 | Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework | 2026-06-07 | https://arxiv.org/abs/2606.08867 | evaluation, operations-and-cost, industry-finance, industry-customer-service | high | noted |
+| arxiv:2606.08881 | Benchmarking Vision-Language-Action Models on SO-101: Failure and Recovery Analysis | 2026-06-07 | https://arxiv.org/abs/2606.08881 | robots, evaluation | high | noted |

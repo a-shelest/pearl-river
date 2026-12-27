@@ -96,11 +96,12 @@ Nothing yet.
 
 - Does the gain that GitHub reports from mixing models hold in an outside test?
 - Which open models are good enough for which agent jobs now?
-- When does further training of a small model beat instructions for a strong one?
+- At what number of calls does further training of a small model pay? See [training agents](../training-agents/overview.md).
 - How much does changing the model break an agent that works? Teams report that it does. ([agents in production](../../sources/papers/2512.04123.md))
 
 ## Where to look next
 
+- [Training agents](../training-agents/overview.md) says when to tune prompts and when to train a model.
 - [Terminal-Bench](https://www.tbench.ai/) ranks models and harnesses on tasks in a command line.
 - [SWE-bench](https://www.swebench.com/) ranks agents on real bug reports. Read [evaluation](../evaluation/overview.md) first.
 - [Artificial Analysis](https://artificialanalysis.ai/) compares price, speed and test results of current models.

@@ -343,7 +343,7 @@
 | arxiv:2612.04820 | MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data | 2026-12-03 | https://arxiv.org/abs/2612.04820 | multi-agent-systems, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.04831 | LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents | 2026-12-03 | https://arxiv.org/abs/2612.04831 | memory | medium | catalogued |
 | arxiv:2612.04866 | When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools | 2026-12-03 | https://arxiv.org/abs/2612.04866 | tools-and-protocols, evaluation | high | noted |
-| arxiv:2612.04874 | TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute | 2026-12-03 | https://arxiv.org/abs/2612.04874 | operations-and-cost, models-for-agents | medium | catalogued |
+| arxiv:2612.04874 | TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute | 2026-12-03 | https://arxiv.org/abs/2612.04874 | training-agents, evaluation | high | noted |
 | arxiv:2612.04896 | PAT: A Local Physical Agent That Teaches Its Own VLA | 2026-12-03 | https://arxiv.org/abs/2612.04896 |  | low | skipped |
 | arxiv:2612.04925 | ShadowTool: Advancing Serverless Workflows Ahead of Agent Decisions | 2026-12-03 | https://arxiv.org/abs/2612.04925 | workflows-and-orchestration, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.04935 | PingParty: Real-Time Coordination of Embodied Agent Teams | 2026-12-03 | https://arxiv.org/abs/2612.04935 |  |  | skipped |

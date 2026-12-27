@@ -4,8 +4,8 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 37 |
-| Partial | 48 |
+| Answered | 38 |
+| Partial | 49 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -25,9 +25,11 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 2026-12-28 | 2027-03-28 |
 | [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 2026-12-28 | 2027-03-28 |
 | [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Robots](topics/robots/overview.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 2026-12-28 | 2027-03-28 |
 | [Simulating people](topics/simulating-people/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 2026-12-28 | 2027-03-28 |
+| [Training agents](topics/training-agents/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Voice agents](topics/voice-agents/overview.md) | Answered | medium | 15 | 2026-12-28 | 2027-03-28 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 24 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |

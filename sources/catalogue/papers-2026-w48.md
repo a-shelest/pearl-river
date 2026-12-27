@@ -6,6 +6,7 @@
 | arxiv:2611.30405 | Optimistic Online Learning for Coding Agents with Aggregate Feedback | 2026-11-23 | https://arxiv.org/abs/2611.30405 | agentic-software-development, models-for-agents | medium | catalogued |
 | arxiv:2611.30674 | The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing | 2026-11-23 | https://arxiv.org/abs/2611.30674 | simulating-people, practice-requirements | high | noted |
 | arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | industry-health-and-life-sciences, reasoning-and-planning | high | noted |
+| arxiv:2611.31205 | ACAP: Asynchronous Coding Agents for Efficient Robot Control | 2026-11-23 | https://arxiv.org/abs/2611.31205 | robots, multi-agent-systems | high | noted |
 | arxiv:2611.31316 | Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review | 2026-11-23 | https://arxiv.org/abs/2611.31316 | agentic-software-development, evaluation | high | noted |
 | arxiv:2611.31460 | Below the Stopwatch: Checking the Performance Claims of Coding Agents in the Kernel | 2026-11-23 | https://arxiv.org/abs/2611.31460 | agentic-software-development | medium | catalogued |
 | arxiv:2611.32195 | When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy | 2026-11-24 | https://arxiv.org/abs/2611.32195 | safety-and-security, human-oversight | high | noted |

@@ -23,5 +23,6 @@
 | arxiv:2610.13494 | Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits | 2026-10-09 | https://arxiv.org/abs/2610.13494 | multi-agent-systems, human-oversight | medium | catalogued |
 | arxiv:2610.13668 | (When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection | 2026-10-09 | https://arxiv.org/abs/2610.13668 | agentic-software-development, human-oversight | high | read |
 | arxiv:2610.14115 | The Silent Failures in Agentic Data Science | 2026-10-09 | https://arxiv.org/abs/2610.14115 | practice, evaluation | high | noted |
+| arxiv:2610.14576 | Iterate on an LLM, Serve on an SLM | 2026-10-10 | https://arxiv.org/abs/2610.14576 | training-agents, models-for-agents, operations-and-cost | high | noted |
 | arxiv:2610.15640 | Context-Aware Precision Scheduling for Small Language Models | 2026-10-11 | https://arxiv.org/abs/2610.15640 | operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2610.15708 | SpecForge: Recursive Self-Improvement for Coding Agents via Behavioral Specifications | 2026-10-11 | https://arxiv.org/abs/2610.15708 | reasoning-and-planning, agentic-software-development | medium | catalogued |

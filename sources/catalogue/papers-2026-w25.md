@@ -9,6 +9,7 @@
 | arxiv:2606.18874 | Making AI Scientists Auditable from Evidence to Claim | 2026-06-17 | https://arxiv.org/abs/2606.18874 | industry-scientific-research, human-oversight | medium | catalogued |
 | arxiv:2606.19235 | CodeSentinel: A Three-Layer Defense Against Indirect Prompt Injection in Code Contexts | 2026-06-17 | https://arxiv.org/abs/2606.19235 | safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2606.19602 | Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why | 2026-06-17 | https://arxiv.org/abs/2606.19602 | industry-health-and-life-sciences, retrieval-and-rag | high | noted |
+| arxiv:2606.19980 | ENPIRE: Agentic Robot Policy Self-Improvement in the Real World | 2026-06-18 | https://arxiv.org/abs/2606.19980 | robots, training-agents | high | noted |
 | arxiv:2606.20408 | NRT-Bench: Benchmarking Multi-Turn Red-Teaming of LLM Operator Agents in Safety-Critical Control Rooms | 2026-06-18 | https://arxiv.org/abs/2606.20408 | industry-energy, safety-and-security | high | noted |
 | arxiv:2606.20529 | LedgerAgent: Tracking Observations and Verifying Actions for Tool-Calling Language Agents | 2026-06-18 | https://arxiv.org/abs/2606.20529 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2606.21155 | Who Checks the Citations? Benchmarking Legal Hallucination Detection | 2026-06-19 | https://arxiv.org/abs/2606.21155 | industry-legal, evaluation | high | noted |

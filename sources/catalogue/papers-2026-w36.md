@@ -23,6 +23,7 @@
 | arxiv:2609.04075 | PatchBench: Evaluating AI Agents for Vulnerability Patching | 2026-09-03 | https://arxiv.org/abs/2609.04075 | industry-cybersecurity, evaluation | high | noted |
 | arxiv:2609.05079 | TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents | 2026-09-04 | https://arxiv.org/abs/2609.05079 | evaluation, industry-scientific-research | high | noted |
 | arxiv:2609.05139 | NS-ST-GraphRAG: Neuro-Symbolic Spatio-Temporal GraphRAG for Literary Knowledge Processing | 2026-09-04 | https://arxiv.org/abs/2609.05139 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
+| arxiv:2609.05178 | LIBERO-RECOVER: Beyond Task Success Towards Failure Recovery in Robotic Manipulation Models | 2026-09-04 | https://arxiv.org/abs/2609.05178 | robots, evaluation | high | noted |
 | arxiv:2609.05774 | Inference-Time Graph Engineering for Multi-Agent LLM Workflows | 2026-09-04 | https://arxiv.org/abs/2609.05774 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2609.05938 | SurveyAgent-HKA: A multi-agent framework for scientific survey generation with LLMs and human knowledge augmentation | 2026-09-05 | https://arxiv.org/abs/2609.05938 | multi-agent-systems, human-oversight, foundations | medium | catalogued |
 | arxiv:2609.09203 | OpenDiscoveryTrace: Process Traces for Evaluating AI Scientist Workflows | 2026-09-05 | https://arxiv.org/abs/2609.09203 | workflows-and-orchestration, evaluation, operations-and-cost | medium | catalogued |

@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2605.17774 | Internalizing Tool Knowledge in Small Language Models via QLoRA Fine-Tuning | 2026-05-18 | https://arxiv.org/abs/2605.17774 | training-agents, tools-and-protocols | high | noted |
 | arxiv:2605.17965 | BLAgent: Agentic RAG for File-Level Bug Localization | 2026-05-18 | https://arxiv.org/abs/2605.17965 | retrieval-and-rag, agentic-software-development | medium | catalogued |
 | arxiv:2605.17986 | LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection | 2026-05-18 | https://arxiv.org/abs/2605.17986 | safety-and-security, evaluation | high | noted |
 | arxiv:2605.18461 | One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise | 2026-05-18 | https://arxiv.org/abs/2605.18461 | agentic-software-development | high | noted |

@@ -49,6 +49,7 @@ The evidence is too thin to name a default.
 
 ## Where to look next
 
+- [Robots](../../topics/robots/overview.md) covers agents that move things.
 - [Scoping review of 164 studies on agents in manufacturing](https://doi.org/10.3390/make8120414) is the widest map found, from December 2026. Abstract read only.
 - [Defending LLM Agents That Write to Industrial Controllers](https://arxiv.org/abs/2612.33286) is about safety. Title read only.
 

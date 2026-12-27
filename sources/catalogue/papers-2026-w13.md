@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2603.22148 | OpenEarth-Agent: From Tool Calling to Tool Creation for Open-Environment Earth Observation | 2026-03-23 | https://arxiv.org/abs/2603.22148 | tools-and-protocols | medium | catalogued |
+| arxiv:2603.22435 | CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation | 2026-03-23 | https://arxiv.org/abs/2603.22435 | robots, evaluation | high | noted |
 | arxiv:2604.14165 | EviSearch: Trustworthy Extraction and Synthesis of Clinical Trial Evidence with Agents that Improve with Use | 2026-03-23 | https://arxiv.org/abs/2604.14165 | safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2603.23129 | Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy Repair | 2026-03-24 | https://arxiv.org/abs/2603.23129 | models-for-agents, frameworks-and-platforms | medium | catalogued |
 | arxiv:2603.24284 | The Specification Gap: Coordination Failure Under Partial Knowledge in Code Agents | 2026-03-25 | https://arxiv.org/abs/2603.24284 | multi-agent-systems, operations-and-cost, agentic-software-development | medium | catalogued |
