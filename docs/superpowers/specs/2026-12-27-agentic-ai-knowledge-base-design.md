@@ -55,6 +55,35 @@ Alexy chose the first, with a much larger first snapshot than originally propose
 
 For storage, Alexy chose .md files as the knowledge base. A vector database would search by meaning, but it needs a running service and cannot be read on GitHub. An index can be generated from the .md files later if needed.
 
+## Learning process
+
+The loop is Alexy's. The last column is Claude's mapping of it to tasks **(call)**.
+
+| Step | What happens | Task |
+|---|---|---|
+| 1. Collect | Find papers, projects, news and case studies | News, gap research, snapshot bursts |
+| 2. Classify and store | Tag, grade the evidence, write the note | Every run that collects |
+| 3. Find duplicates and gaps | Skip what is known, record what is missing | Every run, and weekly trends and coverage |
+| 4. Save current interests | Keep the queue of gaps and open questions | Every run |
+| 5. Test against hypotheses | Look for evidence for and against each open one | Gap research |
+| 6. Build hypotheses | Form new ones from what was found | Weekly hypothesis review |
+| 7. Test in practice | Build a validated sample when reading cannot settle it | Daily sample check, then sample build |
+| 8. Explain the results | Say what was learned and update the pages that relied on it | Weekly hypothesis review |
+| 9. Repeat | New gaps and hypotheses feed the queue | Every run |
+
+### Hypothesis rules **(proposed)**
+
+Each hypothesis has one file in `hypotheses/`: the statement, the type of job it applies to, what would disprove it, evidence for and against, its status and its history.
+
+- **Say first what would disprove it.** This is written before any testing.
+- **Test on new evidence.** The findings that suggested a hypothesis cannot also count as proof of it. Only evidence added afterwards counts.
+- **Compare, don't demonstrate.** One working sample shows that something can work, not that it is the best choice. A sample that tests a best choice builds at least two options for the same job and measures both the same way.
+- **Judge before inventing.** The weekly review first settles open hypotheses, then adds new ones. At most ten are open at once, so research stays focused.
+- **Three results:** supported, rejected or open. A rejected one stays on record with the reason.
+- **Results expire.** A supported hypothesis is tested again after 90 days, or sooner if new evidence disagrees.
+
+The first hypotheses come from Alexy's original questions. For example: "When agents write the code, build and test speed matter more than ease of writing when choosing a language."
+
 ## Structure
 
 ```
@@ -64,6 +93,7 @@ state-of-play.md     latest trends in research, industry and open source
 coverage.md          every topic and its status
 best-fit.md          the best choice for each type of job, with evidence
 topics/              one folder per area, one page per topic
+hypotheses/          one file per hypothesis, with evidence and history
 industries/          one folder per industry, one page per use case
 projects/            open source projects compared by kind, and what each teaches
 companies/           one page per major player: news, direction, case studies, learning
@@ -154,9 +184,11 @@ The snapshot is done when the catalogue is complete, every topic has at least po
 | Task | When | Length |
 |---|---|---|
 | News: new papers, releases, articles | Daily, about 6am | 30 minutes |
-| Gap research: top of the queue, in depth | Daily, evening | 60 to 90 minutes |
-| Trends and coverage: state of play, duplicates, stale pages | Weekly | 60 minutes |
+| Gap research: top of the queue in depth, including evidence for and against open hypotheses | Daily, evening | 60 to 90 minutes |
+| Trends and coverage: state of play, duplicates, stale pages, the 30-question test | Weekly | 60 minutes |
+| Hypothesis review: judge open ones, explain results, form new ones | Weekly | 60 minutes |
 | Sample check: is there enough data to design a sample prototype | Daily, after gap research | About 5 minutes if nothing relevant changed, up to 30 if it did |
+| Sample build: build and measure one validated sample | Only after a human validates its design | Set in the design |
 | Factory check: use readiness and sample results to decide on a factory snapshot | Weekly | 60 minutes |
 | Source check: are sources still good, are there new ones | Monthly | 60 minutes |
 
