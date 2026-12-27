@@ -6,14 +6,15 @@ Items marked **(call)** are Claude's proposals. Everything else comes from Alexy
 
 ## Intent
 
-Build the most comprehensive online source on agentic AI, open to anybody. A person or an agent brings a question to this repository and gets the answer, or a pointer to exactly where the answer is.
+Build a source that knows every topic in agentic AI, open to anybody. A person or an agent brings a question to this repository and gets the answer, or is sent to a trusted source that has it. It does not try to collect more than anyone else. Knowing where to find trusted information counts as success.
 
 The software factory is one application of the knowledge base. Separate scheduled tasks read the collected files and publish factory snapshots. This design covers the knowledge base, the schedule and the check that decides when there is enough evidence for a factory. The factory itself gets its own design after that **(call)**.
 
 ## Goals
 
 - Cover academic research, industry practice and practical open source work on agentic AI, in every field and not only software.
-- Give every topic a page early, even if the page only points to sources.
+- Know every topic. Give each one a page early, even if the page only points to trusted sources.
+- Name the best choice for each type of job, with the evidence for it.
 - Keep knowledge in indexed .md files with source references.
 - Make every run auditable, and let the next run continue where the last one stopped.
 - Find gaps and choose the next work without being told.
@@ -29,7 +30,7 @@ The software factory is one application of the knowledge base. Separate schedule
 
 - Pages that sound confident without sources behind them.
 - The same knowledge written in several places.
-- A list of links with no answers.
+- Links to sources nobody has checked, or with no line on what they answer.
 - Republishing papers whose licence does not allow it.
 - Runs that lose work when usage runs out.
 
@@ -61,6 +62,7 @@ README.md            overview, where we are, links
 AGENTS.md            how an agent finds answers here, and the rules for runs
 state-of-play.md     latest trends in research, industry and open source
 coverage.md          every topic and its status
+best-fit.md          the best choice for each type of job, with evidence
 topics/              one folder per area, one page per topic
 industries/          one folder per industry, one page per use case
 projects/            open source projects compared by kind, and what each teaches
@@ -97,7 +99,7 @@ Each studied project gets one note in `sources/repos/`: how it is built, how it 
 
 ### Topic page
 
-Each page has: a short answer, what is known, approaches compared, when to use each, practical examples, open questions, where to look next, and sources. The top of the page records status, confidence, last review date and next review date.
+Each page has: a short answer, what is known, approaches compared, the best choice for each type of job, practical examples, open questions, where to look next, and sources. The top of the page records status, confidence, last review date and next review date.
 
 ### Status rules **(call)**
 
@@ -105,7 +107,7 @@ Each page has: a short answer, what is known, approaches compared, when to use e
 |---|---|
 | Answered | Main questions answered by at least three independent sources, one of them strong |
 | Partial | Some main questions answered |
-| Pointers only | Links to where the answer is, with a line on each |
+| Pointers only | Links to trusted sources that have the answer, with a line on what each one answers |
 | Not started | Listed, nothing collected |
 
 ### Evidence grades **(call)**
@@ -195,17 +197,17 @@ A failed check is fixed in the run, or recorded in the ledger and put at the top
 
 ## Is it actually useful? **(call)**
 
-The repository keeps a list of about 30 real questions, across research, industry and software. Once a week a run answers them using only the .md files. Each answer is scored as answered with sources, pointed to the right place, or failed. The score goes in the README, and failures go to the top of the queue. This measures whether the repository answers questions, which counting pages and links does not.
+The repository keeps a list of about 30 real questions, across research, industry and software. Once a week a run answers them using only the .md files. Each answer is scored as answered with sources, sent to a trusted source that has the answer, or failed. The first two both count as success. The score goes in the README, and failures go to the top of the queue. This measures whether the repository answers questions, which counting pages and links does not.
 
-## Testing the hypothesis **(call)**
+## Best choice for each job
 
-The idea that agentic development has clear winners is a hypothesis. For each such question, runs also search for evidence against the leading answer. "It depends, and here is on what" is an acceptable result.
+Alexy's view is that there may be no overall winner, but there is a best choice for each type of job. Findings follow that shape: for this kind of job, under these conditions, this is the best choice, and here is the evidence. `best-fit.md` collects them. Runs also look for evidence against the current best choice, and say so when there is not enough to choose yet.
 
 ## Factory readiness
 
 Each week the factory check lists combinations of software type, cloud and methodology. A combination is covered when its topics are "Answered" and there is at least one practical example with results. Until then `readiness.md` says there is not enough information yet, and the missing pieces go to the queue.
 
-Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. Sample builds start once the agentic software development topics are "Answered", so they test real findings and do not compete with the snapshot for usage **(call)**. How samples are built belongs to the factory design.
+Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. Sample builds start two weeks after the first snapshot run. By then there is evidence for them to test, and they do not compete with the snapshot for usage. How samples are built belongs to the factory design.
 
 The first covered combination is the signal to publish a first factory snapshot under the separate factory design.
 
