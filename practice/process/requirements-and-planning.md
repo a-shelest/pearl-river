@@ -33,7 +33,7 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 - When a project keeps several such files, one in six compared sections gives different guidance. ([instruction files](../../sources/papers/2611.02383.md))
 - The form of a rules file made no measurable difference in 1,650 sessions. The longer the agent wrote, the more it forgot the rule. ([how to shape a rules file](../../sources/papers/2605.10039.md))
 - Agents mostly read files written for them. Manuals were 10.6% of all uses of documents, and descriptions of interfaces 1.3%. ([what agents read](../../sources/papers/2608.20195.md))
-- Outdated files mislead. Agents opened old test files in up to 33% of runs, and a written warning helped only some. Remove such files. ([old files mislead agents](../../sources/papers/2612.34047.md))
+- Outdated files mislead. Agents opened old test files in up to 33% of tasks, and a written warning helped only some. Remove such files. ([old files mislead agents](../../sources/papers/2612.34047.md))
 
 ### Planning and dividing work
 

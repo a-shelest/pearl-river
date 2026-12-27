@@ -27,7 +27,7 @@ Keep one set of plain Markdown files beside the code. Put the few things an agen
 
 - Old, wrong statements were the largest group of failures in one person's record: 48 of 118. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
 - A monthly check by a model found about half of the known old statements. What it reported was right in at least 93% of cases. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
-- Agents opened outdated files in up to 33% of runs, also when warned. ([old files mislead agents](../../sources/papers/2612.34047.md))
+- Agents opened outdated files in up to 33% of tasks without being asked. A warning helped two agents, and pointed the third to the file. ([old files mislead agents](../../sources/papers/2612.34047.md))
 - Around 70% of specifications that no longer matched were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
 
 ### What helps

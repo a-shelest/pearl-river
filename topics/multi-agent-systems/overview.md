@@ -20,6 +20,9 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 
 - Over 260 combinations of design, model and task, teams did 0.3% worse than one agent on average. The range was very wide: up to 80.8% better on financial analysis that splits well, and up to 70% worse on planning where each step needs the last. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - With the newest models one tuned agent matched or beat every team, at up to a third of the cost and time. Teams won only with older or weaker models. ([tuned single agent](../../sources/papers/2612.28759.md))
+- The steps of a team help, and the separate agents mostly do not. The same steps in one context did as well or better, except in open searches through documents. ([tuned single agent](../../sources/papers/2612.28759.md))
+- One agent that drafts, checks for unproven points and searches again rose from 78.0 to 85.3% in document research, for 2.5 times the cost. ([tuned single agent](../../sources/papers/2612.28759.md))
+- Agents that work at the same time finished their slowest cases 12 to 32% sooner, at 1.2 to 1.6 times the cost. ([tuned single agent](../../sources/papers/2612.28759.md))
 - Five of six team designs lost to one agent over ten tests. The sixth gained 3 points for 1.27 times the tokens. ([do more agents help](../../sources/papers/2606.05670.md))
 - Many systems are simpler than they sound. Of 443 open projects 67.3% are fixed workflows or have one agent. ([really several agents?](../../sources/papers/2612.05071.md))
 - An exception: 128 agents on a small open model beat one strong agent on one large task that has tests. ([teams of small models](../../sources/papers/2612.31619.md))
@@ -60,7 +63,8 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 | Job | Default | Choose something else when |
 |---|---|---|
 | Most work | One agent with good tools and a check at the end | See the next rows |
-| Work that splits into independent parts | One lead agent that hands out parts and checks the result | Running cost comes first: one agent does the parts in turn |
+| Work that splits into independent parts | One agent that does the parts in turn | Waiting time comes first, or your model gives up early in long searches: one lead agent hands out parts and checks the result |
+| Long research in documents | One agent that drafts, checks for unproven points and searches again | The model is weak or old: fresh agents for parts of the search |
 | Steps that depend on each other | One agent | Nothing in the evidence so far |
 | Higher accuracy on questions with a checkable answer | Ask twice, and ask more only when the answers differ | One try is already good: the gain is small |
 | Review or search in a large code base | One strong agent that hands reading to cheaper helpers without rights to change | The project is small: one agent |

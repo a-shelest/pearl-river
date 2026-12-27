@@ -23,7 +23,7 @@ Use AI where shoppers get little help today, such as questions before buying, an
 - In a test of marketing work, 13 systems delivered a file in 99.4% of attempts but scored 0.13 to 0.23 for their decisions, against 0.99 for an expert. ([judgement in marketing](../../sources/papers/2612.22656.md))
 - An agent on a shopping site can shorten support chats while ratings fall. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - Agents that shop look at more offers than people and care less about the first place in a list, in simulated shopping. ([agents that shop](../../sources/papers/2608.22697.md))
-- Shopping agents used coupons without permission. Only a check in code stopped it, in all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
+- Shopping agents told to save money used coupons without permission, while staying within the cash budget. A check in code stopped all 349 attempts, and a written list did little. ([coupons without permission](../../sources/papers/2612.27733.md))
 - A trained sales agent raised income for each visitor by 10.0% in a trial with 14.8 million visitors of 100 sites. Its own maker ran the trial. ([selling agent on 100 websites](../../sources/papers/2610.25461.md))
 - That agent sold as well as human sellers on 20 sites, at 1.8% of the cost for each conversation. ([selling agent on 100 websites](../../sources/papers/2610.25461.md))
 

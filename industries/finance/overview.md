@@ -24,7 +24,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - Correct decisions often became wrong payments: fees charged twice, totals split wrongly, or money sent before approval. ([bank work to the end](../../sources/papers/2610.39733.md))
 - A team of finance agents was not safer than one agent. With one model, attacks through hidden instructions rose from 36 to 73%, because agents trusted messages from colleagues. ([teams obey each other](../../sources/papers/2612.35728.md))
 - On financial reports, a tool for calculation raised right answers from 2 to 11 of 32 for a small model. ([second page of evidence](../../sources/papers/2612.33978.md))
-- Payments need a check in code: agents took a missing limit as permission in nearly every case. ([missing fields in a payment](../../sources/papers/2612.33455.md))
+- Payments need a check in code: agents took a missing limit as permission in nearly every case. A field marked "unknown" with a written rule stopped 99.4%. ([missing fields in a payment](../../sources/papers/2612.33455.md))
 - In 24 described payment workflows the customer approves first in 13, and automatic checks of the action are rare. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 
 ## Approaches compared

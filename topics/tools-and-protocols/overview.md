@@ -55,7 +55,8 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - A skill that names the place to change raised success from 31 to 89% for a small model. When the task already named it, the skill did nothing. ([parts of a skill](../../sources/papers/2612.12725.md))
 - Simple rewriting made better skills than three complicated methods. The newest models solved the same tasks best without a skill. ([simple rewriting of skills](../../sources/papers/2612.08318.md))
 - In a library of 112 skills an agent seldom opened the right ones. Choose them for the agent before it starts. ([skills lost in a library](../../sources/papers/2612.10543.md))
-- On 87 tasks agents opened the file of an available skill in only 43.4% of cases. Telling them to read it added 18.4 points. ([is the skill read at all?](../../sources/papers/2612.01715.md))
+- On 87 tasks agents opened an available skill in only 43.4% of cases. An order to read it first added 18.4 points. Only one of four models gained clearly from skills without that order. ([is the skill read at all?](../../sources/papers/2612.01715.md))
+- Written steps in a skill did most of the work: 33 of 39 rescued tasks used no code from it. Half of the runs that read a skill still failed, mostly through a wrong or missing result. ([is the skill read at all?](../../sources/papers/2612.01715.md))
 - A published skill for auditing spreadsheets brought no gain in 36 runs. ([a vendor skill without gain](../../sources/papers/2612.27668.md))
 - Short lessons kept from repairs that were proven to work raised success by 10.6 and 12.0 points, in the makers' test. ([repairs kept as lessons](../../sources/papers/2612.07455.md))
 - Of 1.18 million public skills, 85.7% state no licence, so you may have no right to use them. ([licences of skills](../../sources/papers/2612.36540.md))
@@ -85,7 +86,7 @@ Default for giving an agent an ability: **a plain function with a strict schema*
 
 Choose something else when:
 
-- The agent lacks know-how, not access: write a short skill yourself, and test it on your own tasks.
+- The agent lacks know-how, not access: write a short skill yourself, with what the result must look like and how to check it. Tell the agent to read it first, and test it on your own tasks.
 - Agents of different organisations must work together: look at A2A. No independent test of it was found, so try it on something small first.
 - The agent must reach company data: use the approved interface with its rules and rights. Give it the database itself only through an account that can only read.
 - A program has no interface: let the agent use the screen, with fixed steps where possible. See [browser and tool access](../../projects/browser-and-tool-access.md).
