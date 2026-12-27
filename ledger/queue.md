@@ -17,6 +17,10 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:test-f4 | 2 | F4 unanswered: no measured result of agents in health and life sciences | 2026-12-27 |
 | gap:test-f5 | 2 | F5 unanswered: no default language for a web API written by agents. Start with arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
 | gap:review-share-of-time | 3 | Evidence for or against hypotheses/human-review-limits-delivery.md: what share of the time from first commit to merge or release goes to human review, before and after agents, measured by someone outside the company | 2026-12-27 |
+| gap:sample-1-defaults | 3 | Sample 1 needs default choices for language, database and architecture, and tools with a checked licence | 2026-12-27 |
+| gap:sample-1-process | 3 | Sample 1 needs an independent source that compares a guided process with one direct request. Start with arXiv 2608.25202 | 2026-12-27 |
+| gap:sample-2-languages | 3 | Sample 2 needs independent sources on TypeScript, Go and C#, and notes on arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
+| gap:sample-4-static-analysis | 3 | Sample 4 needs an independent source on what static analysis catches in code written by agents | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
 | company:alibaba-cloud | 4 | Alibaba Cloud: news, direction, case studies, examples and learning pages. Page: companies/alibaba-cloud.md | 2026-12-27 |
 | company:anthropic | 4 | Anthropic: news, direction, case studies, examples and learning pages. Page: companies/anthropic.md | 2026-12-27 |
