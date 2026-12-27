@@ -18,7 +18,7 @@ Results apply to the agent and model used, which are recorded. Repeating a sampl
 | # | Sample | Question it answers | Options compared |
 |---|---|---|---|
 | 1 | **Path to release** | Does a guided process get from requirements to a tested release more reliably? | Requirements, plan and small tasks, against one direct request |
-| 2 | **Language** | Which language gives the best result for this kind of app when agents write the code? | TypeScript, Python, Go and C# |
+| 2 | **Language** | Which language gives the best result for this kind of app when agents write the code? | TypeScript, Python, Go, C# and Rust |
 | 3 | **Dividing the work** | How should work be split so that it merges quickly and safely? | One large change, small changes in sequence, small changes in parallel with a merge queue |
 | 4 | **Quality gates** | Which checks catch real defects, and what do they cost in time? | Tests only, tests with static analysis, and both with an agent review. Known defects are planted, including broken transactions (ACID) and poor structure (SOLID) |
 | 5 | **Architecture** | Is one well-structured application or a set of small services easier for agents to change? | Modular single application, and microservices, each given the same five changes |
@@ -34,4 +34,4 @@ Sample 1 comes first because it creates the reference app, CI/CD, release, loggi
 - **Sample 3** needs a merge queue. GitHub offers them for public repositories only when an [organisation owns the repository](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue), and pearl-river belongs to a personal account. The design for this sample chooses between a free organisation and an open source queue.
 - **Sample 7** covers short tests only. A temporary cluster cannot show how monitoring behaves over weeks.
 - **Sample 8** can check that a setup is valid, but not that it works in a real cloud. That needs a paid account later.
-- **Usage.** Four languages built three times is twelve builds. Samples therefore run one at a time, and each design states the usage it expects.
+- **Usage.** Five languages built three times is fifteen builds. Samples therefore run one at a time, and each design states the usage it expects.
