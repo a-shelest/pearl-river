@@ -15,9 +15,9 @@ sys.path.insert(0, str(REPO))
 from scripts.pearl.catalogue import KINDS, add_items, item_id, load_catalogue, note_path, update_item  # noqa: E402
 from scripts.pearl.checks import build_indexes, final_checks, pages  # noqa: E402
 from scripts.pearl.files import load_config, read_page, write_text  # noqa: E402
-from scripts.pearl.ledger import (FINAL, close_dead_runs, drop, finish_run, log_item, new_run_id,  # noqa: E402
-                                  local_date, note_gap, plan_more, put, remember_rescue, replay_run, rescued,
-                                  run_file, stamp, start_run, take)
+from scripts.pearl.ledger import (FINAL, close_dead_runs, cut_off, drop, finish_run, log_item,  # noqa: E402
+                                  local_date, new_run_id, note_gap, plan_more, put, remember_rescue, replay_run,
+                                  rescued, run_file, start_run, take)
 from scripts.pearl.lock import LockBusy, acquire, fetch, holder  # noqa: E402
 from scripts.pearl.safety import run_git  # noqa: E402
 from scripts.pearl.sources import FetchFailed, arxiv_search, github_search  # noqa: E402
@@ -102,7 +102,11 @@ class Runner:
         now = self.clock()
         for dead in close_dead_runs(self.root, run_id, now):
             print(f"Run {dead} was interrupted. What it did not finish is still in the queue.")
-        items = take(self.root, args.items, args.only)
+        last, unfinished = cut_off(self.root, args.task)
+        items = take(self.root, args.items, args.only, unfinished)
+        if last:
+            print(f"The last run of this task, {last}, was cut off. Its unfinished items come first. "
+                  f"Look at ledger/runs/{last}.md and use the notes it saved.")
         start_run(self.root, run_id, args.task, args.minutes, [item["id"] for item in items], now)
         self.remember(run=run_id, planned=True, minutes=args.minutes, started=now.isoformat(), saved=now.isoformat(),
                       base=base, merged=merged)
@@ -124,7 +128,7 @@ class Runner:
                 drop(self.root, [f"rescue:{branch}"])
             else:
                 print(f"{branch} cannot be brought in automatically. It is in the queue.")
-                put(self.root, {"id": f"rescue:{branch}", "reason": 1, "added": stamp(self.clock())[:10],
+                put(self.root, {"id": f"rescue:{branch}", "reason": 1, "added": local_date(self.clock()),
                                 "what": f"Compare the branch {branch} with main and bring in what is still useful"})
         return merged
 
@@ -147,9 +151,11 @@ class Runner:
         if not found:
             print(f"{item} is new.")
             return NEW
+        note = note_path(item, found["kind"])
+        missing = "" if (self.root / note).exists() else "none yet. It would be "
         print(f"{item} is known: {found['title']}\nTopics: {', '.join(found['topics']) or 'none'}. "
               f"Importance: {found['importance'] or 'not set'}. Status: {found['status']}.\n"
-              f"Note: {note_path(item, found['kind']).as_posix()}")
+              f"Note: {missing}{note.as_posix()}")
         return OK
 
     def fetch(self, args):
@@ -250,7 +256,7 @@ class Runner:
         queued = [item["id"] for item in take(self.root, 10 ** 6) if item["id"].startswith("fix:")]
         drop(self.root, [name for name in queued if name.removeprefix("fix:") not in broken])
         for page, found in broken.items():
-            put(self.root, {"id": f"fix:{page}", "reason": 1, "added": stamp(now)[:10],
+            put(self.root, {"id": f"fix:{page}", "reason": 1, "added": local_date(now),
                             "what": f"Fix {page}: {'; '.join(found)}"})
         if read_page(run_file(self.root, run_id))[0]["status"] not in FINAL:
             finish_run(self.root, run_id, args.status, [f"Fix {page}" for page in broken], now, changed, problems)
