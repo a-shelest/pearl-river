@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2611.02349 | APG: Agentic Static-Analysis Infrastructure on LLVM-IR Graph Databases | 2026-11-02 | https://arxiv.org/abs/2611.02349 |  |  | catalogued |
 | arxiv:2611.02383 | Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance | 2026-11-02 | https://arxiv.org/abs/2611.02383 |  |  | catalogued |
 | arxiv:2611.02566 | CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents | 2026-11-02 | https://arxiv.org/abs/2611.02566 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2611.02833 | Reimagining computational quantum research with AI scientists | 2026-11-02 | https://arxiv.org/abs/2611.02833 |  |  | catalogued |

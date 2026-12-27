@@ -12,8 +12,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
-| gap:test-f1 | 2 | F1 unanswered: no page names the kinds of agent memory, which job each suits, or an independent test | 2026-12-27 |
-| gap:test-f3 | 2 | F3 unanswered: no page says which defences against hidden instructions were tested and which are only recommended | 2026-12-27 |
 | gap:test-f4 | 2 | F4 unanswered: no measured result of agents in health and life sciences | 2026-12-27 |
 | gap:test-f5 | 2 | F5 unanswered: no default language for a web API written by agents. Start with arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
@@ -128,12 +126,10 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | topic:frameworks-and-platforms | 4 | Frameworks and platforms: what agent frameworks and platforms do, and when to use one. Page: topics/frameworks-and-platforms/overview.md | 2026-12-27 |
 | topic:human-oversight | 4 | Human oversight: when people should approve, review or take over, and what makes that work. Page: topics/human-oversight/overview.md | 2026-12-27 |
 | topic:knowledge-graphs | 4 | Knowledge graphs: when linked facts help agents, and how to build and query them. Page: topics/knowledge-graphs/overview.md | 2026-12-27 |
-| topic:memory | 4 | Memory: how agents store, find, update and forget what they learned. Page: topics/memory/overview.md | 2026-12-27 |
 | topic:models-for-agents | 4 | Models for agents: which kinds of model suit which agent jobs, and how to compare them. Page: topics/models-for-agents/overview.md | 2026-12-27 |
-| topic:multi-agent-systems | 4 | Multi-agent systems: when several agents beat one, how they divide work, and how they fail. Page: topics/multi-agent-systems/overview.md | 2026-12-27 |
 | topic:operations-and-cost | 4 | Operations and cost: running agents: monitoring, speed, cost and reliability. Page: topics/operations-and-cost/overview.md | 2026-12-27 |
 | topic:reasoning-and-planning | 4 | Reasoning and planning: how agents break down goals, plan, check themselves and recover. Page: topics/reasoning-and-planning/overview.md | 2026-12-27 |
 | topic:retrieval-and-rag | 4 | Retrieval and RAG: how agents find the right information, and the main types of retrieval. Page: topics/retrieval-and-rag/overview.md | 2026-12-27 |
-| topic:safety-and-security | 4 | Safety and security: attacks on agents, permissions, isolation and safe failure. Page: topics/safety-and-security/overview.md | 2026-12-27 |
 | topic:tools-and-protocols | 4 | Tools and protocols: how agents call tools and each other, including MCP and A2A. Page: topics/tools-and-protocols/overview.md | 2026-12-27 |
 | topic:workflows-and-orchestration | 4 | Workflows and orchestration: types of workflow, when to fix the steps, and when to let the agent decide. Page: topics/workflows-and-orchestration/overview.md | 2026-12-27 |
+| gap:safety-beyond-injection | 4 | Safety page covers hidden instructions only. Missing: poisoned tools and skills, isolation, permissions in practice, agents acting against their owner, attacks across agents. Start with arXiv 2603.18063 and 2612.06023 | 2026-12-28 |

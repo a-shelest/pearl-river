@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2610.07534 | The EPIC Framework for Spec-Driven Development | 2026-10-06 | https://arxiv.org/abs/2610.07534 | agentic-software-development, frameworks-and-platforms | medium | catalogued |
+| arxiv:2610.07557 | CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers? | 2026-10-06 | https://arxiv.org/abs/2610.07557 |  |  | catalogued |
 | arxiv:2610.08082 | POLAR: Ontology-Guided Risk Prevention for Tool-Calling LLM Agents | 2026-10-06 | https://arxiv.org/abs/2610.08082 | knowledge-graphs, tools-and-protocols | medium | catalogued |
 | arxiv:2610.08364 | Transect: Retaining Observability for Long-Horizon LLM Agent Evaluations | 2026-10-06 | https://arxiv.org/abs/2610.08364 | evaluation, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2610.08951 | ASPIRE: Agentic Safety & Prompt Injection Red-teaming Engine | 2026-10-06 | https://arxiv.org/abs/2610.08951 | safety-and-security | medium | catalogued |

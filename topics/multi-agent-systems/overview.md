@@ -1,8 +1,76 @@
 ---
-status: Not started
+status: Answered
+confidence: medium
+applies_to: "Teams of agents built on language models, up to about five agents, on tasks with a checkable result. Large swarms and open-ended work are not covered"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 8
+disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
 
 When several agents beat one, how they divide work, and how they fail.
 
-Nothing collected yet.
+## Short answer
+
+Start with one agent. Averaged over many tasks, teams do no better than one agent and cost more. Add agents when three things are true: the work splits into parts that do not depend on each other, one agent is not good enough yet, and something checks the combined result. Keeping permissions apart for safety is another good reason. Do not use debate by default.
+
+## What is known
+
+- Over 260 combinations of design, model and task, teams did 0.3% worse than one agent on average. The range was very wide: up to 80.8% better on financial analysis that splits well, and up to 70% worse on planning where each step needs the last. ([scaling agent systems](../../sources/papers/2512.08296.md))
+- Five of six team designs lost to one agent over ten tests. The sixth gained 3 points for 1.27 times the tokens. ([do more agents help](../../sources/papers/2606.05670.md))
+- When all agents use the same model, one agent playing all the roles did as well at a lower cost. ([strong single agent](../../sources/papers/2601.12307.md))
+- Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
+- One agent reviewed code about as well as a team of specialised reviewers. ([single agent for review](../../sources/papers/2611.23283.md))
+- Teams fail for three kinds of reason: poor design, agents misunderstanding each other, and weak checks. Repeated steps, ignored requirements and not noticing the end are common. ([why teams fail](../../sources/papers/2503.13657.md))
+- Teams without a central check spread mistakes more. ([scaling agent systems](../../sources/papers/2512.08296.md))
+- Splitting for safety is a different matter. One agent that reads and another that acts stopped almost all known attacks in a small test. ([OpenClaw split](../../sources/papers/2603.13424.md))
+
+## Approaches compared
+
+| Design | Good for | Weak point |
+|---|---|---|
+| One agent | Most jobs, and steps that depend on each other | Limited by one context |
+| Independent agents, results merged | Separate parts | Mistakes pass through with no check |
+| One lead that hands out and checks work | Separate parts that need a common result | Nearly 3 times extra messages |
+| Agents that talk freely, or debate | Little evidence for a use | Early agreement, and 1.4 times the tokens or more |
+| Several tries and a vote | Questions with one right answer | 2 to 4 times the tokens |
+
+The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md), [do more agents help](../../sources/papers/2606.05670.md) and [orchestration payoff](../../sources/papers/2608.00685.md).
+
+## Best choice for each type of job
+
+| Job | Default | Choose something else when |
+|---|---|---|
+| Most work | One agent with good tools and a check at the end | See the next rows |
+| Work that splits into independent parts | One lead agent that hands out parts and checks the result | Running cost comes first: one agent does the parts in turn |
+| Steps that depend on each other | One agent | Nothing in the evidence so far |
+| Higher accuracy on questions with a checkable answer | Ask several times and vote | One try is already good: the gain is small |
+
+## Practical examples
+
+Nothing yet. All sources are controlled tests.
+
+## Open questions
+
+- Do teams of different models do better than teams of one?
+- What changes for tasks that run for hours and outgrow one context?
+- How do large groups of agents behave, and who is responsible for what they do?
+
+## Where to look next
+
+- [Do AI Agent Teams Earn Their Keep?](https://arxiv.org/abs/2612.09314) asks what a team can take over from people. Title read only.
+- [Beyond Individual Intelligence](https://arxiv.org/abs/2605.14892) surveys how to find which agent caused a failure. Title read only.
+- [Communication-Centric Survey](https://arxiv.org/abs/2502.14321) lists the ways agents exchange messages. Title read only.
+
+## Sources
+
+- [Towards a Science of Scaling Agent Systems](../../sources/papers/2512.08296.md), grade B
+- [Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows](../../sources/papers/2606.05670.md), grade B
+- [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](../../sources/papers/2601.12307.md), grade B
+- [Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error](../../sources/papers/2612.04570.md), grade B
+- [When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review](../../sources/papers/2611.23283.md), grade B
+- [Why Do Multi-Agent LLM Systems Fail?](../../sources/papers/2503.13657.md), grade B
+- [Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection](../../sources/papers/2603.13424.md), grade C
+- [When Does LLM Orchestration Pay Off? A Controlled Evaluation of Accuracy, Cost, and Task Difficulty](../../sources/papers/2608.00685.md), grade B

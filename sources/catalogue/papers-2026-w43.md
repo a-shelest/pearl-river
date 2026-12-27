@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2610.25916 | Secure Agentic Coding through Counterexample-Grounded Feedback | 2026-10-19 | https://arxiv.org/abs/2610.25916 |  |  | catalogued |
 | arxiv:2610.27032 | M-Plan: Comprehensive Planning For LLM Agents with Memory Arrangement | 2026-10-19 | https://arxiv.org/abs/2610.27032 | memory, reasoning-and-planning | medium | catalogued |
 | arxiv:2610.27722 | HydraPoT: A Configurable Multi-Agent Framework for Cost-Aware LLM-Assisted Honeypots | 2026-10-20 | https://arxiv.org/abs/2610.27722 | multi-agent-systems, operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2610.28611 | Semantic Observability for Autonomous Systems Diagnostics | 2026-10-20 | https://arxiv.org/abs/2610.28611 | evaluation, operations-and-cost | medium | catalogued |

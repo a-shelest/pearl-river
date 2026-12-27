@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2607.12527 | Evidence-Grounded AI for Musculoskeletal Care | 2026-07-14 | https://arxiv.org/abs/2607.12527 |  |  | catalogued |
 | arxiv:2607.14149 | Enhancing Small Language Models Reasoning through Knowledge Graph Grounding | 2026-07-14 | https://arxiv.org/abs/2607.14149 | knowledge-graphs, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2607.14285 | ToolAlignBench: Investigating Alignment Conflicts in Tool-Calling Enabled LLMs | 2026-07-15 | https://arxiv.org/abs/2607.14285 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2607.14456 | Beyond Generalist LLMs: Specialist Agentic Systems for Structured Code Workflow Execution | 2026-07-16 | https://arxiv.org/abs/2607.14456 | workflows-and-orchestration, agentic-software-development | medium | catalogued |

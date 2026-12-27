@@ -1,12 +1,12 @@
 ---
-status: Pointers only
-confidence: low
-applies_to: Coding agents that can read records of earlier fixes and have tests to check their work. Other kinds of memory are not covered yet
+status: Partial
+confidence: medium
+applies_to: "Agents that talk with people over many sessions, or that act and write code step by step. Most tests used simulated tasks and small to middle-sized models"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 1
-disagreement: none found
+independent_sources: 8
+disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
 
@@ -14,40 +14,76 @@ How agents store, find, update and forget what they learned.
 
 ## Short answer
 
-Memory can harm an agent as well as help it. If a task has a reliable test, let the agent try without stored records first, and read one only after it fails. This rests on one small study of coding agents, so treat it as a careful starting point and not as settled advice.
+Keep the raw history and search it. That plain setup beat all 11 memory systems on one well-known test and most of them on two others. While the history still fits in the prompt, just keep it there. Add more only for a job that needs it: a few short lessons for agents that act, or a graph for hard questions over long histories if you can accept longer waiting. No tested product deletes or corrects facts reliably, so do that with ordinary code.
 
 ## What is known
 
+**Kinds of memory**
+
+- Memory is sorted by where it is kept (inside the model or in an outside store), by what it holds, and by whom it is about (the user, or the agent's own experience). What it holds can be working memory (the current task), episodic (what happened), semantic (facts) or procedural (how to do something). ([survey](../../sources/papers/2602.06052.md))
+
+**What helps**
+
+- Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
+- No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
+- For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
+- Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
+
+**What harms**
+
+- Dropping old messages is costly. Success fell from 56.7 to 22.0% in one simulated task, and saving only the plan did not repair it. ([plans fade fast](../../sources/papers/2606.22953.md))
 - A wrong record can cost more than no memory. Read first and with no test afterwards, it cut the number of solved functions by 44% and 78% for two small models. ([memory in the last place](../../sources/papers/2612.41406.md))
-- What the record holds decides the gain. A record with the actual repair solved three to four times as many failed functions as a retry, but one that only described the fault gave the smaller model no clear gain. ([memory in the last place](../../sources/papers/2612.41406.md))
-- Records with the whole repair are rare: a simple text search found one in 0.3% of cases in 79 public projects. ([memory in the last place](../../sources/papers/2612.41406.md))
+- Forgetting on request mostly fails. No tested system carried out more than 1.5% of the requests completely in one test. In another, the best erased 47% of the facts. ([Bemula](../../sources/papers/2610.18052.md), [HEAMS](../../sources/papers/2611.20144.md))
+- Good recall can go with poor privacy. One system gave helpful answers on 95% of the privacy tasks and leaked private facts on 72%. ([HEAMS](../../sources/papers/2611.20144.md))
+- A poisoned record steers later answers. Rules about what may be stored cut the share of poisoned answers from 60 to 15% in one system. ([HEAMS](../../sources/papers/2611.20144.md))
 
 ## Approaches compared
 
-Nothing yet.
+| Approach | Good for | Weak point | Evidence |
+|---|---|---|---|
+| Keep the whole history in the prompt | Short to middle-sized histories, and decisions that hang on a detail | Cost grows with length, and one test shows plain search doing better on long ones | [DC-Bench](../../sources/papers/2612.01503.md), [memory tax](../../sources/papers/2610.34073.md) |
+| Search the raw history (keywords or [embeddings](../../glossary.md#embedding)) | The default for facts and past conversations | Weak at preferences that are never said directly | [memory tax](../../sources/papers/2610.34073.md) |
+| Extracted facts and summaries | Small stores, and rules about what is kept | Details get lost or changed on the way | [memory tax](../../sources/papers/2610.34073.md) |
+| Graph with search | Hard questions over long histories | 10 to 30 times the waiting time | [11 stores compared](../../sources/papers/2608.15008.md) |
+| Short lessons from past runs | Agents that repeat a kind of task | A wrong lesson does harm, so test before trusting it | [11 stores compared](../../sources/papers/2608.15008.md), [memory in the last place](../../sources/papers/2612.41406.md) |
+| Running list of deciding facts | Long tasks that outgrow the prompt | Tested by its authors only | [DC-Bench](../../sources/papers/2612.01503.md) |
 
 ## Best choice for each type of job
 
-The evidence is too thin to name a default: one preprint with two small models and records built by its author.
+| Job | Default | Choose something else when |
+|---|---|---|
+| Remembering conversations and facts | Search over the raw history, with two rounds of searching | Private data comes first: add rules for storing and for recall. Hard questions that connect many facts: test a graph |
+| Long tasks that outgrow the prompt | Keep the goal, limits, recent results and open steps together, not only the plan | The history still fits: keep all of it |
+| Getting better at a repeated task | A few short lessons, compared with no memory | The task has a reliable test: try without memory first, and read a record only after a failure |
+
+Confidence is medium for the first row, where two studies agree, and low for the others.
 
 ## Practical examples
 
-Nothing yet.
+Nothing yet. All evidence so far comes from tests and not from products in use.
 
 ## Open questions
 
-- Which kinds of memory exist, and which one fits which job?
-- Does memory still help large models on real projects when it is compared with a plain retry?
-- How should an agent forget or correct what it stored?
+- Does plain search still win with the largest 2026 models and in real use over months?
+- How should an agent correct a fact without losing its history?
+- When is it worth training a model to manage its own memory?
 
 ## Where to look next
 
-The introduction, discussion and conclusion of the first paper were read, and only the titles of the others.
+These were not read, only their titles or abstracts.
 
-- [Memory in the Last Place](https://arxiv.org/abs/2612.41406) lists many earlier studies of memory for coding agents in its introduction, with their gains and losses.
+- [DolphinBench](https://arxiv.org/abs/2609.24971) tests memory through finished work tasks and reports cost and waiting time too. It comes from the company behind Mem0.
+- [MemoryArena](https://arxiv.org/abs/2602.16313) tests tasks where later steps depend on earlier sessions. Systems that do well on older tests do poorly on it.
+- [AgentForgetBench](https://arxiv.org/abs/2612.33038) looks at how precisely a memory can delete.
 - [Decomposing the Residue of Deletion Requests in Agent Memory](https://arxiv.org/abs/2612.41075) is about what stays behind after a deletion.
-- [When Should Robot-Use Agents Forget?](https://arxiv.org/abs/2612.41181) is about forgetting in agents that control robots.
 
 ## Sources
 
-- [Memory in the Last Place](../../sources/papers/2612.41406.md), grade C
+- [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](../../sources/papers/2602.06052.md), grade B
+- [Memory Tax: Dissecting the Net Value of Agent Memory](../../sources/papers/2610.34073.md), grade B
+- [Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents](../../sources/papers/2608.15008.md), grade B
+- [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](../../sources/papers/2612.01503.md), grade B
+- [Plans Fade Fast: Why Context Management Is Load-Bearing for LLM Agents](../../sources/papers/2606.22953.md), grade B
+- [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](../../sources/papers/2612.41406.md), grade C
+- [Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents](../../sources/papers/2610.18052.md), grade B
+- [HEAMS: Holistic Evaluation of Agent Memory Systems](../../sources/papers/2611.20144.md), grade B

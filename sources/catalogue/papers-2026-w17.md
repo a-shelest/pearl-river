@@ -7,6 +7,7 @@
 | arxiv:2604.19299 | Rethinking Scale: Deployment Trade-offs of Small Language Models under Agent Paradigms | 2026-04-21 | https://arxiv.org/abs/2604.19299 | operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2604.19931 | Hint-Writing with Deferred AI Assistance: Fostering Critical Engagement in Data Science Education | 2026-04-21 | https://arxiv.org/abs/2604.19931 |  |  | catalogued |
 | arxiv:2605.23929 | Toward Reliable Design of LLM-Enabled Agentic Workflows: Optimizing Latency-Reliability-Cost Tradeoffs | 2026-04-21 | https://arxiv.org/abs/2605.23929 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2605.04085 | Evaluating Patient Safety Risks in Generative AI: Development and Validation of a FMECA Framework for Generated Clinical Content | 2026-04-23 | https://arxiv.org/abs/2605.04085 |  |  | catalogued |
 | arxiv:2605.28840 | How Consistent Are LLM Agents? Measuring Behavioral Reproducibility in Multi-Step Tool-Calling Pipelines | 2026-04-23 | https://arxiv.org/abs/2605.28840 | tools-and-protocols, workflows-and-orchestration, evaluation | medium | catalogued |
 | arxiv:2604.22879 | Beyond Single-Agent Alignment: Preventing Context-Fragmented Violations in Multi-Agent Systems | 2026-04-24 | https://arxiv.org/abs/2604.22879 | multi-agent-systems | medium | catalogued |
 | arxiv:2604.23140 | Green Manufacturing Capacity Planning by Integrating Distributionally Robust Optimization and Generative AI | 2026-04-25 | https://arxiv.org/abs/2604.23140 |  |  | skipped |
