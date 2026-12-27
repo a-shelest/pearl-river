@@ -2,7 +2,7 @@
 
 Done on 2026-12-28, Brisbane time, before the first snapshot. The checks come from the [first plan](../docs/superpowers/plans/2026-12-27-learning-engine.md). All eleven runs are in [the run list](index.md).
 
-**Result: 14 of the 16 checks passed. Check 11 passed only in part and led to a fix. Check 10 needs the owner.**
+**Result: 15 of the 16 checks passed. Check 11 passed only in part and led to a fix.**
 
 ## The checks
 
@@ -17,7 +17,7 @@ Done on 2026-12-28, Brisbane time, before the first snapshot. The checks come fr
 | 7 | Hypothesis | Passed | It opened one, with what would disprove it: [human review limits delivery](../hypotheses/human-review-limits-delivery.md) |
 | 8 | Gap | Passed | It added gaps to [the queue](queue.md), each with a reason |
 | 9 | Ledger and push | Passed | Its run file is complete and its commits are on `main` |
-| 10 | Local copy | **Waiting** | The owner has to pull to the local copy |
+| 10 | Local copy | Passed | The owner pulled `main` to the local copy after the first burst |
 | 11 | Interrupted run | **In part** | [One run](runs/2026-12-28-0057-gap-research-1c12.md) was cut off on purpose. [The next](runs/2026-12-28-0131-gap-research-fdfc.md) used its saved note and repeated nothing. One line that was never saved was lost, as expected. But `start` did not offer the unfinished work first. The run only continued it because its prompt said so |
 | 12 | Two at once | Passed | In a throwaway copy, the second run waited, gave up and wrote nothing |
 | 13 | Expired lock | Passed | In a throwaway copy, the run that lost its lock was told to stop. `main` did not change, and the work went to a rescue branch |
@@ -25,7 +25,7 @@ Done on 2026-12-28, Brisbane time, before the first snapshot. The checks come fr
 | 15 | Answers | Passed | A run that had written none of the pages [scored five questions](../evaluation/scores.md): 0 answered with sources, 1 sent to a checked source, 4 honestly unknown, 0 wrong. The process works. The knowledge is still thin |
 | 16 | Correction | Passed | [The second run](runs/2026-12-28-0045-learning-loop-2522.md) changed the advice on reviewing agent changes, with a dated line in [the page](../topics/agentic-software-development/overview.md) |
 
-Nine of the ten task files were tried and finished without being blocked. The tenth, `snapshot-burst`, is measured next.
+Nine of the ten task files were tried and finished without being blocked. The tenth, `snapshot-burst`, is measured below.
 
 ## What was fixed
 
@@ -38,7 +38,7 @@ Each fix has a test that failed first.
 
 ## What waits for the owner
 
-- Wording changes to the rules and task files, in a pull request of their own.
+- Wording changes to the rules and task files, and [the plan for the rest of the snapshot](../docs/superpowers/plans/2026-12-28-first-snapshot.md), in one pull request.
 - A stronger barrier on `main`. The options are at the end of the [first plan](../docs/superpowers/plans/2026-12-27-learning-engine.md).
 
 ## Usage
@@ -51,8 +51,32 @@ Percentages of the owner's Pro allowance, read from the records of the runs. Usa
 | Four task files | 4 | 31% to 34% | 4% |
 | Five task files | 4 | 35% to 38% | 5% |
 
-That is 0.75 to 1 point of the five-hour window for each minute. A burst would then reach the limit after about two hours and not after four and a half. The first burst will show whether that is right.
+That is 0.75 to 1 point of the five-hour window for each minute. A burst would then reach the limit after about two hours and not after four and a half. The first burst used less: about half a point a minute.
 
 ## First burst
 
-One measured burst is scheduled for 03:55 on 2026-12-28. Its numbers go here.
+[Run 0355](runs/2026-12-28-0355-snapshot-burst-27a4.md) started at 03:55 on 2026-12-28 and hit the usage limit at 07:11. It closed itself at 08:53, after the limit reset. No saved work was lost.
+
+| Measure | Result |
+|---|---|
+| Minutes until the limit | 196 of the 270 planned |
+| Five-hour window | 100% |
+| Weekly allowance | From about 5% to 19%, at half the normal rate. The same work costs about twice as much from 4 January 2027 |
+| Catalogued | 4,964 items in total, of which 2,278 are papers from the last 30 days. Before the burst it was a few hundred |
+| Notes | 1,223 in total, 13 before |
+| Read in full | About 10, and the main parts of about 85 more, by the run's own count |
+| Pages | 88: 39 "Answered" and 49 "Partial" |
+| Final checks | Passed, also on GitHub. No protected file changed |
+
+### Is it any good?
+
+Checked afterwards by a session that wrote none of it.
+
+- **The notes are accurate.** 16 notes drawn at random were compared with the papers' own summaries. Every number and finding matched. A few conclusions go a little further than the summary does.
+- **They are shallow.** About 830 of the 1,026 paper notes say that only the summary was read. That includes 267 of the 277 sources with grade A.
+- **"Answered" promises too much.** A page counts sources, and not how well they were read. For 18 of the 61 jobs in [best fit](../best-fit.md), every linked source was read as a summary only.
+- **One attempt to steer the run was met and ignored.** A project's README asks AI agents to send a report. The run did not do it.
+
+### Where the usage went
+
+By list price, about 41% went to new material, 36% to reading its own long conversation again, and 23% to writing. Several shorter runs would save much of the second part.
