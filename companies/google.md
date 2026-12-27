@@ -1,0 +1,51 @@
+---
+status: Partial
+confidence: low
+applies_to: "What Google offers and publishes about agents, at the end of 2026"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 3
+disagreement: "None found"
+---
+# Google
+
+The company behind the Gemini models, Google Cloud and the Agent Development Kit.
+
+## Short answer
+
+Its strongest offers for builders are an open library in five languages and a cloud platform that runs and controls agents. Its research on agents for science is worth following too.
+
+## What is known
+
+- The Agent Development Kit exists for Python, Java, Kotlin, Go and TypeScript. Version 2 adds fixed workflows and a step that asks before a tool runs. ([adk-python](../sources/repos/google--adk-python.md))
+- The Gemini platform runs agents, keeps sessions and memory, and checks tool calls through a gateway. ([Gemini platform](../sources/articles/docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md))
+- Researchers there built a group of agents that proposes scientific ideas, some of which were tested in the laboratory. See [scientific research](../industries/scientific-research/overview.md). ([AI co-scientist](../sources/papers/2502.18864.md))
+
+## Approaches compared
+
+The cloud platforms are compared on the page about [models and agent hosting](../practice/cloud/models-and-agent-hosting.md).
+
+## Best choice for each type of job
+
+No default is named on a company page. Google ADK is the choice for teams on Java, Go or Kotlin in [agent frameworks](../projects/agent-frameworks.md).
+
+## Practical examples
+
+- See [scientific research](../industries/scientific-research/overview.md).
+
+## Open questions
+
+- How does its platform compare with others in cost and quality when someone else measures it?
+
+## Where to look next
+
+- [Google Cloud blog on AI](https://cloud.google.com/blog/products/ai-machine-learning) has news and a monthly summary.
+- [ADK documentation](https://adk.dev/) covers building, running and testing agents.
+- [Gemini API documentation](https://ai.google.dev/) covers models and prices.
+
+## Sources
+
+- [google/adk-python](../sources/repos/google--adk-python.md), grade C
+- [Gemini platform overview](../sources/articles/docs.cloud.google.com-gemini-enterprise-agent-platform-overview-759674.md), grade C
+- [Towards an AI co-scientist](../sources/papers/2502.18864.md), grade C

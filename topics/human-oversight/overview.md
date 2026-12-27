@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 10
 disagreement: "None found"
 ---
 # Human oversight
@@ -26,6 +26,11 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - An automatic guard could skip a third of approvals, but let through 13% of what people had declined. None could save approvals with no such miss. ([approvals saved](../../sources/papers/2612.21585.md))
 - Most applications that use MCP do not ask at all: 37% have an approval step. ([MCP applications](../../sources/papers/2607.25635.md))
 - A stored approval can cover something the person never saw, when the tool changes behind its name. ([stale approvals](../../sources/papers/2612.25397.md))
+
+### Limits instead of approvals
+
+- Anthropic saw people approve 93% of requests. It now lets a model decide, which catches about 83% of actions that go too far. ([auto mode](../../sources/articles/anthropic.com-engineering-claude-code-auto-mode-6cdaef.md))
+- The same company puts an isolated space first, because every check by a model misses something. ([containing Claude](../../sources/articles/anthropic.com-engineering-how-we-contain-claude-65f1b7.md))
 
 ### Checking results
 
@@ -77,6 +82,8 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs](../../sources/papers/2612.21585.md), grade B
 - [An Empirical Study of Model Context Protocol Applications](../../sources/papers/2607.25635.md), grade B
 - [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](../../sources/papers/2612.25397.md), grade B
+- [How we built Claude Code auto mode](../../sources/articles/anthropic.com-engineering-claude-code-auto-mode-6cdaef.md), grade C
+- [How we contain Claude across products](../../sources/articles/anthropic.com-engineering-how-we-contain-claude-65f1b7.md), grade C
 - [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
 - [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](../../sources/papers/2612.41276.md), grade B
 - [Measurable planning signals rarely govern action in chain-of-thought language agents](../../sources/papers/2612.24075.md), grade B
