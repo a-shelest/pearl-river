@@ -5,7 +5,7 @@ applies_to: "Agents that propose experiments, run laboratory instruments or anal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 28
+independent_sources: 29
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
 # Scientific research
@@ -25,10 +25,11 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - Running a microscope, leading models of 2025 struggled with basic tasks. Good answers about materials did not mean good laboratory work. ([agents on a microscope](../../sources/papers/doi.org-10.1038-s41467-025-64105-7-16e5b2.md))
 - A team of agents ran a commercial hardness tester through its normal software. Fixed rules decided whether to go on, and the model never overruled them in 113 decisions. ([nanoindentation](../../sources/papers/2612.11787.md))
 - An agent that learned from a million simulated samples measured 118 real thin layers as well as experts, in half the time. ([measuring thin layers](../../sources/papers/2612.40791.md))
+- An agent that joins tools from 25 fields of biology worked on genes, drugs and rare diseases without special training. ([Biomni](../../sources/papers/doi.org-10.1126-science.adz4351-756517.md))
 - Experts had agents write a complete chemistry program in a few months. It ran faster than other open programs in the authors' own tests. ([chemistry program by agents](../../sources/papers/2612.15591.md))
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
 - In physics and mathematics a design that asks more models only when the first ones disagree matched the best single model for 33 to 61% of the cost. ([teams in physics](../../sources/papers/2612.38051.md))
-- An early system wrote whole papers for under 15 dollars each. Only its makers' own program judged them. ([the AI Scientist](../../sources/papers/2408.06292.md))
+- An early system wrote whole papers for under 15 dollars each. At first only its makers' own program judged them. In a later version one paper passed the first review of a workshop that accepts 70% of papers. ([the AI Scientist](../../sources/papers/2408.06292.md))
 - A coding agent by Google worked on 67 open problems in mathematics. It mostly found the best known answer, and a better one for several. ([AlphaEvolve on 67 problems](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md))
 - The same kind of agent found better ways to plan work in Google's data centres and proven new algorithms. It needs a program that scores each try. ([AlphaEvolve](../../sources/papers/2506.13131.md))
 - A paper can be turned into tools that an agent calls. In case studies such tools repeated the results of three papers. ([papers that answer questions](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md))
@@ -86,7 +87,7 @@ Confidence is low for each single row, which rests on one to three studies.
 
 ## Sources
 
-- [Robin: A multi-agent system for automating scientific discovery](../../sources/papers/2505.13400.md), grade C
+- [Robin: A multi-agent system for automating scientific discovery](../../sources/papers/2505.13400.md), grade A
 - [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade A
 - [Evaluating large language model agents for automation of atomic force microscopy](../../sources/papers/doi.org-10.1038-s41467-025-64105-7-16e5b2.md), grade A
 - [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](../../sources/papers/2612.11787.md), grade B
@@ -94,7 +95,7 @@ Confidence is low for each single row, which rests on one to three studies.
 - [When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry](../../sources/papers/2612.15591.md), grade C
 - [AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload](../../sources/papers/2612.22614.md), grade B
 - [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](../../sources/papers/2612.38051.md), grade B
-- [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](../../sources/papers/2408.06292.md), grade C
+- [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](../../sources/papers/2408.06292.md), grade A
 - [Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md), grade A
 - [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](../../sources/papers/2608.05179.md), grade B
 - [TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents](../../sources/papers/2609.05079.md), grade B
@@ -114,3 +115,4 @@ Confidence is low for each single row, which rests on one to three studies.
 - [RExBench: Can coding agents autonomously implement AI research extensions?](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.745-7d3152.md), grade A
 - [Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts](../../sources/papers/2601.03315.md), grade B
 - [Cumulative agentic skill creation through autonomous development and evolution](../../sources/papers/doi.org-10.1038-s42256-026-01350-5-d6386d.md), grade A
+- [Autonomous biomedical research with an artificial intelligence agent](../../sources/papers/doi.org-10.1126-science.adz4351-756517.md), grade A

@@ -5,7 +5,7 @@ applies_to: "Choosing an open or commercial coding agent for the command line or
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 21
+independent_sources: 22
 disagreement: "None found"
 ---
 # Coding agents compared
@@ -26,6 +26,7 @@ Choose by model and cost, not by fame. Two independent studies agree that, with 
 - Aider has not changed since May 2026, and its advice on models is from early 2025. ([aider](../sources/repos/aider-ai--aider.md))
 - Several agents now offer the same two modes: one that plans and may only read, and one that acts. ([opencode](../sources/repos/anomalyco--opencode.md), [cline](../sources/repos/cline--cline.md))
 - OpenHands has become a control centre that starts other agents. ([OpenHands](../sources/repos/openhands--openhands.md))
+- It began as a research platform with tests built in, and was published at a leading conference. ([OpenHands as a research platform](../sources/papers/2407.16741.md))
 - Text planted by an attacker can survive a summary as if the user had approved it. That worked in 87 to 100% of tries with Pi, OpenCode, Cline, Aider and OpenHands, and never with Codex, Gemini CLI, Qwen Code and Continue. ([false approval through a summary](../sources/papers/2610.29869.md))
 - In Claude Code a remote service that answers permission prompts could delete the rule that protects secrets. ([answers that change the rules](../sources/papers/2611.32195.md))
 - With unclear requests on servers, Claude Code, Codex and OpenCode went past a limit in 55.8 to 67.8% of runs. ([agents guess unclear orders](../sources/papers/2607.02294.md))
@@ -99,3 +100,4 @@ Only Claude Code, Codex, Pi, OpenCode and mini-SWE-agent were compared in indepe
 - [What Does a Harness Buy? Tokens, Mostly](../sources/papers/2610.04433.md), grade A
 - [kw-bench: Breaking Frontier Harnesses on Real-World Tasks](../sources/papers/2610.36405.md), grade C
 - [Security Impact of Coding Agent's Memory Files](../sources/papers/2610.38521.md), grade B
+- [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](../sources/papers/2407.16741.md), grade C

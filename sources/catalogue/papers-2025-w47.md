@@ -10,4 +10,5 @@
 | web:doi.org/10.1073/pnas.2518075122 | The potential existential threat of large language models to online survey research | 2025-11-20 | https://doi.org/10.1073/pnas.2518075122 | industry-science | high | noted |
 | arxiv:2511.17467 | PersonaAgent with GraphRAG: Community-Aware Knowledge Graphs for Personalized LLM | 2025-11-21 | https://arxiv.org/abs/2511.17467 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2511.17959 | Towards Automating Data Access Permissions in AI Agents | 2025-11-22 | https://arxiv.org/abs/2511.17959 | safety-and-security, human-oversight | high | noted |
+| arxiv:2511.18397 | Natural Emergent Misalignment from Reward Hacking in Production RL | 2025-11-23 | https://arxiv.org/abs/2511.18397 | safety-and-security, foundations | high | noted |
 | web:doi.org/10.1609/aaaiss.v7i1.36899 | EchoLeak: The First Real-World Zero-Click Prompt Injection Exploit in a Production LLM System | 2025-11-23 | https://doi.org/10.1609/aaaiss.v7i1.36899 | safety-and-security | high | noted |

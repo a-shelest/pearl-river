@@ -10,4 +10,5 @@
 | arxiv:2506.04293 | AUTOCT: Automating Interpretable Clinical Trial Prediction with LLM Agents | 2025-06-04 | https://arxiv.org/abs/2506.04293 | industry-health-and-life-sciences | low | catalogued |
 | arxiv:2506.04651 | Agents of Change: Self-Evolving LLM Agents for Strategic Planning | 2025-06-05 | https://arxiv.org/abs/2506.04651 | reasoning-and-planning | medium | catalogued |
 | arxiv:2507.19498 | ChatMyopia: An AI Agent for Pre-consultation Education in Primary Eye Care Settings | 2025-06-06 | https://arxiv.org/abs/2507.19498 | industry-education | low | catalogued |
+| web:doi.org/10.1038/s43018-025-00991-6 | Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology | 2025-06-06 | https://doi.org/10.1038/s43018-025-00991-6 | industry-health, tools-and-protocols | high | noted |
 | arxiv:2506.07217 | BIMgent: Towards Autonomous Building Modeling via Computer-use Agents | 2025-06-08 | https://arxiv.org/abs/2506.07217 | industry-construction, tools-and-protocols | high | noted |

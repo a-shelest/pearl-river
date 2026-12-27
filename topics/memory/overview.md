@@ -5,7 +5,7 @@ applies_to: "Agents that talk with people over many sessions, or that act and wr
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 31
+independent_sources: 34
 disagreement: "Studies differ on how much a memory system adds over plain search. See What is known"
 ---
 # Memory
@@ -26,6 +26,8 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 ### What helps
 
 - Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
+- Sellers report the opposite for their own products: 26% better marks for Mem0, and up to 18.5% more accuracy for Zep. In the test by Mem0 a graph added only about 2%. ([Mem0](../../sources/papers/2504.19413.md), [Zep](../../sources/papers/2501.13956.md))
+- A cheaper kind of structure is a note with key words and links to related notes. ([A-MEM](../../sources/papers/2502.12110.md))
 - A smaller test agrees that plain word search mostly beats search by meaning for old conversations. ([word search is often enough](../../sources/papers/2605.15184.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))
 - For acting, short lessons drawn from earlier runs helped most. For writing code, a plain index gained about 2 points, and three heavier methods did worse than no memory. ([11 stores compared](../../sources/papers/2608.15008.md))
@@ -133,3 +135,6 @@ These were not read, only their titles or abstracts.
 - [From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents](../../sources/papers/2606.04329.md), grade B
 - [Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](../../sources/papers/2509.26354.md), grade A
 - [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory](../../sources/papers/2510.02373.md), grade A
+- [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](../../sources/papers/2504.19413.md), grade C
+- [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](../../sources/papers/2501.13956.md), grade C
+- [A-MEM: Agentic Memory for LLM Agents](../../sources/papers/2502.12110.md), grade A

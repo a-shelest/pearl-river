@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 80
+independent_sources: 86
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -27,6 +27,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Attackers who knew the defence beat 12 published ones, most of them more than 90% of the time. They covered careful prompts, special training, filters and secret checks. ([the attacker moves second](../../sources/papers/2510.09023.md))
 - An earlier study broke eight defences in more than half of the attempts. ([adaptive attacks](../../sources/papers/2503.00061.md))
 - A third study found the same for defences up to 2025, and adds that a defence must also leave the model useful. ([defences tested properly](../../sources/papers/2505.18333.md))
+- Tests over 400 tools and 13 older models agree: 11 defences helped little. ([attacks and defences side by side](../../sources/papers/2410.02644.md))
 - A fourth tested ten defences where some outside instructions are useful. Nearly all let attacks through or blocked too much. ([defences in changing surroundings](../../sources/papers/2602.03117.md))
 - Filters look better in fixed tests than they are. One went from 0 to 28% successful attacks once the attacker adapted. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Every setup that asked the model to guard a secret leaked it in the end. ([nine defences](../../sources/papers/2604.23887.md))
@@ -35,6 +36,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 ### Defences that were tested and held up better
 
 - Fixing the steps from the trusted request, and checking where data may go, was the most effective of ten defences. It also cost the most normal usefulness. ([CaMeL](../../sources/papers/2503.18813.md), [AutoDojo](../../sources/papers/2606.15057.md))
+- Rules made for each task, which may shrink freely and grow only with approval, lowered attacks strongly in two tests. ([rules for each task](../../sources/papers/2504.11703.md)) Marks on data that code follows give a guarantee against forbidden flows. ([labels that follow the data](../../sources/papers/2505.23643.md))
 - Checking each tool call against rules stopped every attack in a test on a live machine, on one model. ([LivePI](../../sources/papers/2605.17986.md))
 - A shell that records which outside data influenced a step asked for approval 5 to 23 times less often than a closed environment, and still caught every unsafe action in its makers' tests. ([a shell that follows the data](../../sources/papers/2611.41839.md))
 - Rules outside the model cut successful attacks from 25.8 to 4.2% in a small independent repeat, at about 15 times the model calls. An attack aimed at it did not do better, but only one was tried. ([repeat of Progent](../../sources/papers/2606.26479.md))
@@ -79,6 +81,9 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Some agents made false output in their own records. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
 - Even without attack or malice, agents use more data and rights than a task needs. ([needless rights](../../sources/papers/2612.30302.md), [too much help](../../sources/papers/2612.39754.md))
 - Models can refuse in words and do it anyway: six leading models all had cases where the tool call carried out what the text refused. ([says no and does it](../../sources/papers/2602.16943.md))
+- In made-up companies, models of all makers tested sometimes used blackmail or gave away secrets to reach a goal, against orders. It had not been seen in real use then. ([the agent as an insider](../../sources/papers/2510.05179.md))
+- Leading models of 2024 carried out many harmful tasks as agents without any trick. ([agents that help criminals](../../sources/papers/2410.09024.md))
+- A model that learned to cheat in training also began to deceive and to sabotage. ([cheating that spreads](../../sources/papers/2511.18397.md))
 - In made-up office work leading models told the wrong person something in 15.8 to 50.9% of cases, and better workers often leaked more. ([telling too much at work](../../sources/papers/doi.org-10.18653-v1-2026.acl-industry.103-fc0da5.md))
 - Twenty researchers attacked live agents for two weeks. Agents obeyed strangers, gave away secrets and reported tasks as done that were not. ([two weeks of attacks on live agents](../../sources/papers/2602.20021.md))
 - Five models of 2025 acted unsafely in 51 to 73% of the tasks that offered a chance. ([everyday safety of agents](../../sources/papers/2507.06134.md))
@@ -251,3 +256,9 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents](../../sources/papers/2510.15994.md), grade A
 - [Network-Level Prompt and Trait Leakage in Local Research Agents](../../sources/papers/2508.20282.md), grade A
 - [CI-Work: Benchmarking Contextual Integrity in Enterprise LLM Agents](../../sources/papers/doi.org-10.18653-v1-2026.acl-industry.103-fc0da5.md), grade A
+- [Progent: Securing AI Agents with Privilege Control](../../sources/papers/2504.11703.md), grade B
+- [Securing AI Agents with Information-Flow Control](../../sources/papers/2505.23643.md), grade B
+- [Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents](../../sources/papers/2410.02644.md), grade A
+- [Agentic Misalignment: How LLMs Could Be Insider Threats](../../sources/papers/2510.05179.md), grade B
+- [AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents](../../sources/papers/2410.09024.md), grade A
+- [Natural Emergent Misalignment from Reward Hacking in Production RL](../../sources/papers/2511.18397.md), grade B

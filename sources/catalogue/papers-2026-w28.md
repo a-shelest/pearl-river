@@ -18,6 +18,7 @@
 | arxiv:2607.08849 | Experimental Evidence on the Learning Impact of Generative AI | 2026-07-09 | https://arxiv.org/abs/2607.08849 | industry-education | high | noted |
 | arxiv:2607.08938 | Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation | 2026-07-09 | https://arxiv.org/abs/2607.08938 | models-for-agents, operations-and-cost | high | noted |
 | arxiv:2607.08981 | The Patchwork Problem in LLM-Generated Code | 2026-07-09 | https://arxiv.org/abs/2607.08981 | practice, agentic-software-development | high | noted |
+| web:doi.org/10.1126/science.adz4351 | Autonomous biomedical research with an artificial intelligence agent | 2026-07-09 | https://doi.org/10.1126/science.adz4351 | industry-science, industry-health | high | noted |
 | arxiv:2607.09822 | Memory-Conditioned Tool Calling for Camera-First Visual Agents | 2026-07-10 | https://arxiv.org/abs/2607.09822 | memory, tools-and-protocols | medium | catalogued |
 | arxiv:2607.09902 | Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code | 2026-07-10 | https://arxiv.org/abs/2607.09902 | agentic-software-development, human-oversight | high | read |
 | web:doi.org/10.5281/zenodo.21300359 | An Empirical Comparison of Agentic AI Frameworks Across Six Language Models | 2026-07-10 | https://doi.org/10.5281/zenodo.21300359 | frameworks-and-platforms, operations-and-cost | high | noted |

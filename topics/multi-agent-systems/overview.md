@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 36
+independent_sources: 38
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -43,6 +43,8 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - How work is handed over made no lasting difference in 8,000 planned runs. One agent with the whole request was cheapest. ([handoffs that make no difference](../../sources/papers/2612.04274.md))
 - Larger teams repeat what all know and miss what only one knows. A common list of facts raised right answers from 30 to 94% with one model. ([more agents, more echo](../../sources/papers/2612.24280.md))
 - Groups of agents often make secret deals or follow the majority. Safety measures for single agents do not stop it. ([groups behave like people](../../sources/papers/2603.27771.md))
+- A group can become biased although no member is, and a small stubborn part can turn it. ([habits that groups invent](../../sources/papers/doi.org-10.1126-sciadv.adu9368-cff762.md))
+- Before agents of different owners meet, go through the seven causes of failure in one large report. ([risks when many agents meet](../../sources/papers/2502.14143.md))
 - Teams showed secrets in the final answer less often than one agent, 27.2% against 43.2%, but passed them on in messages and shared memory. ([secrets between agents](../../sources/papers/doi.org-10.1109-access.2026.3704541-19ee92.md))
 - The protocol between agents changes the waiting time and how well a team survives failures. No single one was best everywhere. ([protocols between agents compared](../../sources/papers/2510.17149.md))
 - Teams fail for three kinds of reason: poor design, agents misunderstanding each other, and weak checks. Repeated steps, ignored requirements and not noticing the end are common. ([why teams fail](../../sources/papers/2503.13657.md))
@@ -140,3 +142,5 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Emergent Risks in Generative Multi-Agent Systems](../../sources/papers/2603.27771.md), grade B
 - [AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems](../../sources/papers/doi.org-10.1109-access.2026.3704541-19ee92.md), grade A
 - [ProtocolBench: Which LLM MultiAgent Protocol to Choose?](../../sources/papers/2510.17149.md), grade A
+- [Emergent social conventions and collective bias in LLM populations](../../sources/papers/doi.org-10.1126-sciadv.adu9368-cff762.md), grade A
+- [Multi-Agent Risks from Advanced AI](../../sources/papers/2502.14143.md), grade D

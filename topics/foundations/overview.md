@@ -5,7 +5,7 @@ applies_to: "Anyone deciding whether to build an agent and how much freedom to g
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 22
+independent_sources: 23
 disagreement: "Sources define an agent differently. See What is known"
 ---
 # Foundations
@@ -32,6 +32,7 @@ Then start with the simplest design that could work, and add freedom only where 
 
 - The core is a short loop: call the model, run the tools it asks for, add the results, repeat. In a finished product most of the code is around the loop: permissions, context, extensions and saved sessions. ([inside Claude Code](../../sources/papers/2604.14228.md))
 - The model decides most of the success, and the program around it decides much of the cost. ([HarnessTax](../../sources/papers/2612.05657.md))
+- Models make things up partly because training and tests reward a guess more than "I don't know". ([why models guess](../../sources/papers/doi.org-10.1038-s41586-026-10549-w-7a6950.md))
 - Research on agents falls in three parts: reasoning, acting and working together. ([agent survey](../../sources/papers/2503.23037.md))
 
 ### How agents are used
@@ -107,3 +108,4 @@ Default for a new idea: **the simplest line in the table above that passes your 
 - [Executable Code Actions Elicit Better LLM Agents](../../sources/papers/2402.01030.md), grade A
 - [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade B
 - [A Survey on Large Language Model based Autonomous Agents](../../sources/papers/2308.11432.md), grade B
+- [Evaluating large language models for accuracy incentivizes hallucinations](../../sources/papers/doi.org-10.1038-s41586-026-10549-w-7a6950.md), grade A

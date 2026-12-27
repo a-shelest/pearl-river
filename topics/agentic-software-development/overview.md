@@ -172,7 +172,7 @@ Only the abstracts of these papers were read.
 - [From Industry Claims to Empirical Reality: An Empirical Study of Code Review Agents in Pull Requests](../../sources/papers/2604.03196.md), grade B
 - [Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review](../../sources/papers/2611.31316.md), grade B
 - [Using Agentic AI for contextualized and multifaceted code review at Ericsson](../../sources/papers/2609.15877.md), grade C
-- [Agentless: Demystifying LLM-based Software Engineering Agents](../../sources/papers/2407.01489.md), grade B
+- [Agentless: Demystifying LLM-based Software Engineering Agents](../../sources/papers/2407.01489.md), grade A
 - [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](../../sources/papers/2505.22954.md), grade B
 - [Benchmarking Coding Agents under Evolving Requirements](../../sources/papers/2610.35488.md), grade B
 - [Wink: Recovering from Misbehaviors in Coding Agents](../../sources/papers/2602.17037.md), grade B

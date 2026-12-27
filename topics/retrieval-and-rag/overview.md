@@ -5,7 +5,7 @@ applies_to: "Finding facts in your own documents to answer questions. Memory of 
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 18
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
 # Retrieval and RAG
@@ -23,6 +23,7 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - An agent that controls the search is not always better than a fixed pipeline, and it costs more: 3.3 times the input tokens and 1.5 times the time on average. It was better at judging whether to search when questions could be of any kind, and much worse on a fact-checking test. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
 - For checking claims, the agent was always better with one model, sometimes with two and mostly worse with a fourth. More pages did not help reliably. ([checking claims with search](../../sources/papers/2612.14537.md))
 - Search agents often guess the answer and then find pages that contain their guess. 92% of wrong numbers also came back in the first results. ([guessing before searching](../../sources/papers/2612.40000.md))
+- A small model that judges the found texts first, and searches again when they do not fit, improved several designs. ([checking what the search found](../../sources/papers/2401.15884.md))
 - Links in reports by research agents mostly work, but only 39 to 77% of claims are supported by the page behind them. More searching made this worse. ([links that do not prove it](../../sources/papers/2605.06635.md))
 - Letting an agent search in several rounds lifts plain vector search a lot and narrows the gap to graphs. ([RAGSearch](../../sources/papers/2604.09666.md))
 - More searches help only up to a small number. Joining word search with search by meaning and sorting the hits again gained most. ([search with a budget](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md))
@@ -96,3 +97,4 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [Quantifying the Accuracy and Cost Impact of Design Decisions in Budget-Constrained Agentic LLM Search](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md), grade A
 - [A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces](../../sources/papers/2602.03442.md), grade B
 - [Supervising the search process produces reliable and generalizable information-seeking agents](../../sources/papers/doi.org-10.1038-s41467-026-78807-z-8505bb.md), grade A
+- [Corrective Retrieval Augmented Generation](../../sources/papers/2401.15884.md), grade B

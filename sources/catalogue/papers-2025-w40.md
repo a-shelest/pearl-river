@@ -15,3 +15,4 @@
 | arxiv:2510.02250 | Scaling Agents for Computer Use | 2025-10-02 | https://arxiv.org/abs/2510.02250 | tools-and-protocols, evaluation | high | noted |
 | web:doi.org/10.1109/esem64174.2025.00013 | Rethinking Code Review Workflows with LLM Assistance: An Empirical Study | 2025-10-02 | https://doi.org/10.1109/esem64174.2025.00013 | agentic-software-development, practice | high | noted |
 | arxiv:2510.03705 | Backdoor-Powered Prompt Injection Attacks Nullify Defense Methods | 2025-10-04 | https://arxiv.org/abs/2510.03705 | safety-and-security | medium | catalogued |
+| arxiv:2510.05179 | Agentic Misalignment: How LLMs Could Be Insider Threats | 2025-10-05 | https://arxiv.org/abs/2510.05179 | safety-and-security, human-oversight | high | noted |

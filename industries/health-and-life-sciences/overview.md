@@ -5,7 +5,7 @@ applies_to: "Agents and assistants built on language models, in primary care, vi
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 33
+independent_sources: 35
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
 # Health and life sciences
@@ -39,6 +39,8 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Wrong advice sticks.** Physicians trained in AI fell from 84.9 to 73.3% when half of the advice was wrong, although they could ignore it. ([wrong advice sticks](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md))
 - **Papers before an operation.** In a trial in Singapore a model did not save time overall, but its notes were liked slightly more. ([papers before an operation](../../sources/papers/doi.org-10.1038-s41746-025-01858-x-b021ac.md))
 - **Rare diseases.** A system with more than 40 tools named the right disease first in 57.18% of cases, almost 24 points above the next best method. ([rare diseases](../../sources/papers/doi.org-10.1038-s41586-025-10097-9-3e04eb.md))
+- **Cancer cases.** With tools for images, genes and guidelines, a model decided 87.2% of points in 20 made-up cases rightly, against 30.3% without them. ([an agent for cancer cases](../../sources/papers/doi.org-10.1038-s43018-025-00991-6-bbc823.md))
+- **Work in the patient record.** On 300 tasks in an artificial record system the best model of 2025 finished 69.67%. ([tasks in a patient record](../../sources/papers/2501.14654.md))
 - **Fitness watches.** An agent that calculates with code answered 84% of number questions about personal data correctly. ([questions to a fitness watch](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md))
 - **Checking summaries.** A model scored summaries of records nearly as experts did, in 22 seconds each. ([judging medical summaries](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md))
 - **Summing up research.** Agents failed in 2.3% of answers when they found an existing review, and in 29.8% when they did not. They often sound too sure. ([evidence summaries](../../sources/papers/2611.37125.md))
@@ -92,7 +94,7 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [AI-based Clinical Decision Support for Primary Care: A Real-World Study](../../sources/papers/2507.16947.md), grade C
 - [A prospective clinical feasibility study of a conversational diagnostic AI in an ambulatory primary care clinic](../../sources/papers/2603.08448.md), grade C
 - [A prospective randomized study of patient-centered AI for clinical visit preparation](../../sources/papers/2610.41437.md), grade C
-- [Robin: A multi-agent system for automating scientific discovery](../../sources/papers/2505.13400.md), grade C
+- [Robin: A multi-agent system for automating scientific discovery](../../sources/papers/2505.13400.md), grade A
 - [Towards an AI co-scientist](../../sources/papers/2502.18864.md), grade A
 - [From Days to Minutes: An Autonomous AI Agent Achieves Reliable Clinical Triage in Remote Patient Monitoring](../../sources/papers/2603.09052.md), grade C
 - [Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why](../../sources/papers/2606.19602.md), grade B
@@ -121,3 +123,5 @@ The studies above are the examples. The Kenyan one also shows that the tool did 
 - [From tool to teammate in a randomized controlled trial of clinician-AI collaborative workflows for diagnosis](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md), grade A
 - [Automation Bias in Large Language Model–Assisted Diagnostic Reasoning among Physicians Trained in AI Literacy — A Randomized Clinical Trial](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md), grade A
 - [Clinical and economic impact of a large language model in perioperative medicine: a randomized crossover trial](../../sources/papers/doi.org-10.1038-s41746-025-01858-x-b021ac.md), grade A
+- [Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology](../../sources/papers/doi.org-10.1038-s43018-025-00991-6-bbc823.md), grade A
+- [MedAgentBench: A Realistic Virtual EHR Environment to Benchmark Medical LLM Agents](../../sources/papers/2501.14654.md), grade A

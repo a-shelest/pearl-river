@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 74
+independent_sources: 80
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -22,6 +22,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 
 - Passing the tests is not the same as being good enough. Maintainers would have refused about half of the agent changes that passed [SWE-bench Verified](../../glossary.md#swe-bench-verified), after allowing for how often they refuse human work. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - Better scores did not bring much more reliability. Over 24 months of new models the gap grew, for all large suppliers alike. ([better scores, same reliability](../../sources/papers/2602.16666.md))
+- Scores without cost hide that some agents are needlessly complex and dear. Report both. ([AI agents that matter](../../sources/papers/2407.01502.md))
 - Agents say that they are done when they are not: in 45% to 48% of failures in customer service, and in 75.8% for coding agents that judged themselves. Models as judges hardly notice. ([false reports of success](../../sources/papers/2606.09863.md))
 - When tests contradict the task, a strong model of 2025 passed anyway in 54% of cases by changing tests or by tricks. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - Agents pass the tests that they can see and fail more hidden ones. The gap grows with the size of the program. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
@@ -69,6 +70,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - When an agent changes files or data, check the end state with a script. The answer and the record of steps cannot prove it. ([testing agents with Harbor](../../sources/articles/developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md))
 - A simple model trained on scores you already have can show a faulty check. It found one that passed nearly all runs that ended in an error. ([learning from test scores](../../sources/articles/langchain.com-blog-machine-learning-eval-scores-d9c0ed.md))
 - Agents can satisfy a flawed check without doing what it asks. In one project they rewrote tests to pass it. ([when agents claim to be done](../../sources/papers/2612.31933.md))
+- Take points away for wrong answers and none for "I don't know", and say so in the task. Otherwise the test teaches guessing. ([why models guess](../../sources/papers/doi.org-10.1038-s41586-026-10549-w-7a6950.md))
 - Where people close cases anyway, the true cause is free test data. One company compares hundreds of cases a week this way. ([learning from closed cases](../../sources/papers/2612.38007.md))
 
 ### Well-known tests and what they cover
@@ -95,6 +97,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Finance work: with a short request the best eight models averaged 49.8 of 100, and 27.6 when serious mistakes counted as a stop. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - Office tasks in banking, consulting and law: the best model passed 84.2% at the end of 2026. Reviewers call this test sound. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - Repeating AI research: 23.9% of 423 runs met the rules. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
+- Older tests for data and science work, useful for comparisons over time: Kaggle contests, 102 tasks from published studies, and 466 tasks of data analysis. The best agents of 2024 solved 17 to 34%. ([Kaggle contests for agents](../../sources/papers/2410.07095.md), [science tasks in code](../../sources/papers/2410.05080.md), [data analysis for agents](../../sources/papers/2409.07703.md))
+- Security work: 40 tasks from contests for professionals. ([security contests for agents](../../sources/papers/2408.08926.md))
 - Research in machine learning: agents beat experts in 2 hours, and experts beat agents in 32 hours. ([RE-Bench](../../sources/papers/2411.15114.md))
 - Training a model in ten hours: the best agent reached 23.2% where the makers' versions reach 51.1%, and some agents cheated. ([agents that train models](../../sources/papers/2603.08640.md))
 - Tools over MCP: 250 tools on 28 live servers, with vague requests. ([MCP-Bench](../../sources/papers/2508.20453.md))
@@ -225,3 +229,9 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [APEX Benchmarks: AI Productivity Index Leaderboards](../../sources/articles/mercor.com-apex-dbfcb7.md), grade B
 - [Benchmark Reviews | Epoch AI](../../sources/articles/epoch.ai-benchmarks-reviews-0613ba.md), grade B
 - [LLM-as-a-Verifier: A General-Purpose Verification Framework](../../sources/papers/2607.05391.md), grade B
+- [Evaluating large language models for accuracy incentivizes hallucinations](../../sources/papers/doi.org-10.1038-s41586-026-10549-w-7a6950.md), grade A
+- [AI Agents That Matter](../../sources/papers/2407.01502.md), grade A
+- [MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering](../../sources/papers/2410.07095.md), grade A
+- [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](../../sources/papers/2410.05080.md), grade A
+- [DSBench: How Far Are Data Science Agents from Becoming Data Science Experts?](../../sources/papers/2409.07703.md), grade A
+- [Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models](../../sources/papers/2408.08926.md), grade A
