@@ -86,6 +86,20 @@ class Run(unittest.TestCase):
         self.assertIn("status: interrupted", self.on_main(f"ledger/runs/{first}.md"))
         self.assertEqual(holder(self.two)[0], second)
 
+    def test_cut_off_work_is_offered_first_even_if_another_task_ran_in_between(self):
+        first = self.start(self.one, "--items", "1")
+        self.later(31)
+        git(self.alexy, "pull", "-q", "origin", "main")
+        put(self.alexy, {"id": "z", "reason": 2, "what": "Topic z", "added": "2026-12-01"})
+        commit(self.alexy, "ledger/note.md", "a test question failed\n")
+        git(self.alexy, "push", "-q", "origin", "HEAD:main")
+        self.assertEqual(self.call(self.two, "start", "--task", "trends", "--minutes", "10", "--items", "1"), 0)
+        self.assertIn("Topic z", self.output)
+        self.assertEqual(self.call(self.two, "finish"), 0)
+        self.start(self.two, "--items", "1")
+        self.assertIn("Topic a", self.output)
+        self.assertIn(f"The last run of this task, {first}, was cut off", self.output)
+
     def test_normal_finish(self):
         name = self.start(self.one, "--items", "1")
         self.assertNotIn("Topic b", self.output)
@@ -333,7 +347,11 @@ class Run(unittest.TestCase):
         self.assertIn("- arxiv:2612.00001 (2026-12-20): Agents\n", self.output)
         self.assertNotIn("About agents.", self.output)
         self.assertEqual(self.call(self.one, "known", paper["url"]), 0)
-        self.assertIn("sources/papers/2612.00001.md", self.output)
+        self.assertIn("Note: none yet. It would be sources/papers/2612.00001.md", self.output)
+        self.page(self.one, "sources/papers/2612.00001.md", "a note\n")
+        self.call(self.one, "known", paper["url"])
+        self.assertIn("Note: sources/papers/2612.00001.md", self.output)
+        (self.one / "sources/papers/2612.00001.md").unlink()
         self.assertEqual(self.call(self.one, "tag", paper["id"], "--topics", "memory, planning", "--importance", "high",
                                    "--status", "noted"), 0)
         self.call(self.one, "known", paper["url"])

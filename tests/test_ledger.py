@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from scripts.pearl.files import read_page, safe_name
-from scripts.pearl.ledger import (close_dead_runs, drop, finish_run, log_item, new_run_id, note_gap, put,
+from scripts.pearl.ledger import (close_dead_runs, cut_off, drop, finish_run, log_item, new_run_id, note_gap, put,
                                   remember_rescue, replay_run, rescued, run_file, start_run, take)
 
 NOW = datetime.datetime(2026, 12, 27, 19, 55, tzinfo=datetime.timezone.utc)
@@ -53,6 +53,30 @@ class Ledger(unittest.TestCase):
         for name in ("company:x", "topic:rag"):
             put(self.root, item(name, 4))
         self.assertEqual([entry["id"] for entry in take(self.root, 9, ["topic", "company"])], ["topic:rag", "company:x"])
+
+    def test_unfinished_work_comes_before_everything_but_urgent_work(self):
+        for name, reason in (("a", 2), ("b", 4), ("c", 1)):
+            put(self.root, item(name, reason))
+        self.assertEqual([entry["id"] for entry in take(self.root, 9, first=["b"])], ["c", "b", "a"])
+
+    def test_cut_off_work_belongs_to_the_last_run_of_the_same_task(self):
+        self.start("r1", ["a", "b"])
+        log_item(self.root, "r1", "a", "done")
+        self.assertEqual(cut_off(self.root, "news"), (None, []))
+        close_dead_runs(self.root, "r2", NOW)
+        self.assertEqual(cut_off(self.root, "news"), ("r1", ["b"]))
+        self.assertEqual(cut_off(self.root, "trends"), (None, []))
+        start_run(self.root, "r0", "news", 30, ["b"], NOW + datetime.timedelta(hours=1))
+        finish_run(self.root, "r0", "finished", [], NOW + datetime.timedelta(hours=2))
+        self.assertEqual(cut_off(self.root, "news"), (None, []))
+
+    def test_queue_uses_the_date_in_brisbane(self):
+        self.start("r1", [])
+        note_gap(self.root, "r1", 3, "No test of memory", NOW)
+        self.assertEqual(take(self.root, 1)[0]["added"], "2026-12-28")
+        drop(self.root, self.queue())
+        replay_run(self.root, "r1")
+        self.assertEqual(take(self.root, 1)[0]["added"], "2026-12-28")
 
     def test_closing_twice_changes_nothing(self):
         self.start("r1", ["a"])

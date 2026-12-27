@@ -85,12 +85,15 @@ def drop(root, names):
     _write_queue(root, {name: row for name, row in _read_queue(root).items() if name not in names})
 
 
-def take(root, count, kinds=None):
-    """The next items. `kinds` keeps only ids that start with them, in that order, but reason 1 always comes through."""
+def take(root, count, kinds=None, first=()):
+    """The next items. `kinds` keeps only ids that start with them, in that order, but reason 1 always comes through.
+
+    Items in `first` come before everything except reason 1.
+    """
     def rank(row):
         kind = row["id"].partition(":")[0]
         place = kinds.index(kind) if kinds and kind in kinds else -1
-        return row["reason"], place, row["added"], row["id"]
+        return row["reason"] != 1, row["id"] not in first, row["reason"], place, row["added"], row["id"]
 
     rows = [row for row in _read_queue(root).values()
             if not kinds or row["reason"] == 1 or row["id"].partition(":")[0] in kinds]
@@ -123,7 +126,7 @@ def note_gap(root, run_id, reason, what, now, name=None):
     """Without a name, the id comes from the text, so the same gap found by many runs stays one item."""
     what = " ".join(what.split())
     name = name or f"gap:{hashlib.sha256(what.lower().encode('utf-8')).hexdigest()[:8]}"
-    put(root, {"id": name, "reason": reason, "what": what, "added": stamp(now)[:10]})
+    put(root, {"id": name, "reason": reason, "what": what, "added": local_date(now)})
     _append(root, run_id, f"- **Gap found (reason {reason}, {name}):** {what}")
 
 
@@ -141,9 +144,10 @@ def replay_run(root, run_id):
         return
     meta, body = read_page(path)
     drop(root, meta["done"])
+    found = local_date(datetime.datetime.fromisoformat(meta["started"]))
     for reason, name, what in re.findall(r"^- \*\*Gap found \(reason (\d), (\S+)\):\*\* (.+)$", body, re.MULTILINE):
         if name not in meta["done"]:
-            put(root, {"id": name, "reason": int(reason), "what": what, "added": meta["started"][:10]})
+            put(root, {"id": name, "reason": int(reason), "what": what, "added": found})
 
 
 def rescued(root):
@@ -156,7 +160,7 @@ def rescued(root):
 def remember_rescue(root, branch, commit, now):
     path = Path(root) / RESCUED
     rows = read_table(path.read_text("utf-8"), RESCUED_COLUMNS) if path.exists() else []
-    rows.append({"branch": branch, "commit": commit, "brought in": stamp(now)[:10]})
+    rows.append({"branch": branch, "commit": commit, "brought in": local_date(now)})
     write_text(path, "# Rescued work\n\nBranches whose work is already on `main`. Runs skip them if GitHub did not delete "
                "them.\n\n" + table(RESCUED_COLUMNS, rows))
 
@@ -190,3 +194,12 @@ def close_dead_runs(root, active, now):
             finish_run(root, meta["run"], "interrupted", [], now)
             closed.append(meta["run"])
     return closed
+
+
+def cut_off(root, task):
+    """The last run of this task and its unfinished items, if that run was interrupted."""
+    runs = [read_page(path)[0] for path in (Path(root) / RUNS).glob("*.md")]
+    last = max((meta for meta in runs if meta.get("task") == task), key=lambda meta: meta["started"], default={})
+    if last.get("status") != "interrupted":
+        return None, []
+    return last["run"], [item for item in last["planned"] if item not in last["done"]]
