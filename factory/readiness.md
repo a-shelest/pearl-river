@@ -6,7 +6,14 @@ A combination is covered when its topics are "Answered" and it has at least one 
 
 ## Combinations
 
-Nothing yet.
+Checked 2026-12-28. No sample has been built, so there is no result to recommend. No topic is "Answered" yet, so nothing can be covered. The two below are the most promising, because their hosting has a first comparison.
+
+| Combination | What exists | What is missing | Covered |
+|---|---|---|---|
+| Web API on Azure, built with agents | [Containers](../practice/cloud/containers-and-kubernetes.md) and [reviewing agent changes](../topics/agentic-software-development/overview.md), both "Partial" with low confidence | A measured example. Choices for language, database, testing, release and security | No |
+| Web API on AWS, built with agents | The same two pages | The same | No |
+
+No sample design is waiting for the owner.
 
 ## Samples
 

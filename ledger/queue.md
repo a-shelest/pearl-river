@@ -16,6 +16,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:test-f3 | 2 | F3 unanswered: no page says which defences against hidden instructions were tested and which are only recommended | 2026-12-27 |
 | gap:test-f4 | 2 | F4 unanswered: no measured result of agents in health and life sciences | 2026-12-27 |
 | gap:test-f5 | 2 | F5 unanswered: no default language for a web API written by agents. Start with arXiv 2607.22807 and 2606.13763 | 2026-12-27 |
+| gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:review-share-of-time | 3 | Evidence for or against hypotheses/human-review-limits-delivery.md: what share of the time from first commit to merge or release goes to human review, before and after agents, measured by someone outside the company | 2026-12-27 |
 | gap:sample-1-defaults | 3 | Sample 1 needs default choices for language, database and architecture, and tools with a checked licence | 2026-12-27 |
 | gap:sample-1-process | 3 | Sample 1 needs an independent source that compares a guided process with one direct request. Start with arXiv 2608.25202 | 2026-12-27 |
