@@ -24,7 +24,7 @@ Results apply to the agent and model used, which are recorded. Repeating a sampl
 | 5 | **Architecture** | Is one well-structured application or a set of small services easier for agents to change? | Modular single application, and microservices, each given the same five changes |
 | 6 | **Data and search** | When is a relational database with an API the best choice, and when is a vector store searched through MCP? | Relational with an API, vector store with MCP, and plain indexed files |
 | 7 | **Running and healing** | Can agents spot and repair faults safely? | Kubernetes restart and rollback only, against an agent that reads the logs and proposes a fix |
-| 8 | **Cloud setup** | Which way of describing infrastructure works best for agents across AWS, Azure, Google Cloud and Alibaba Cloud? | Two infrastructure tools, checked without deploying |
+| 8 | **Cloud setup** | Which way of describing infrastructure works best for agents on AWS and Azure, and later Alibaba Cloud and Google Cloud? | Two infrastructure tools, checked without deploying |
 
 Sample 1 comes first because it creates the reference app, CI/CD, release, logging and Kubernetes setup that the others reuse.
 

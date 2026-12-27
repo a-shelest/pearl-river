@@ -106,12 +106,12 @@ The first hypotheses come from Alexy's original questions. For example: "When ag
 
 ## Software practice research
 
-Alexy asked for research on the software development process, cloud services and languages: their best uses, with example applications. The organisation below is Claude's proposal.
+Alexy asked for research on the software development process, cloud services and languages: their best uses, with example applications. Alexy agreed to organise cloud services by job, with the full catalogues as pointers. The rest of the table is Claude's proposal.
 
 | Track | Organised by | Covers |
 |---|---|---|
 | Development process | Stage | Requirements, architecture, security, planning, dividing work, coding, review, testing, CI/CD, release, monitoring, gardening |
-| Cloud services | The job they do | Running code, containers and Kubernetes, databases, storage, messaging, identity, secrets, monitoring, AI models and agent hosting, networking, delivery pipelines. Compared across AWS, Azure, Google Cloud, Alibaba Cloud and open source |
+| Cloud services | The job they do | Running code, containers and Kubernetes, databases, storage, messaging, identity, secrets, monitoring, AI models and agent hosting, networking, delivery pipelines. AWS and Azure are compared first, then Alibaba Cloud and Google Cloud, with open source options alongside |
 | Languages | The job they do | Web APIs, web front ends, data and machine learning, command-line tools, systems, mobile, infrastructure, agents. Covers TypeScript, JavaScript, Python, Go, Rust, Java, Kotlin, C#, Swift, C++, PHP, Ruby and SQL |
 
 **Why by job.** People ask "what should I use for this?", not "what does this service do?". It also keeps the work possible: on 2026-12-27 AWS alone listed 358 products and Microsoft's catalogue listed 136 for Azure. Every service gets a catalogue line with its job and official page. In-depth comparison goes to the services that compete for the same job.
@@ -199,7 +199,7 @@ A and B count as strong. Official documentation is reliable for what a product d
 | arXiv, last 30 days | 2,336 papers with "agent" in the title | Catalogue all |
 | Earlier landmark papers and surveys | Not counted | Find by citations through OpenAlex and by survey reference lists |
 | GitHub over 1,000 stars | 978 "ai-agents", 984 "mcp", 352 "rag", overlapping | Catalogue all. Study Alexy's list first, then others up to about 100 |
-| Cloud services | AWS lists 358, Azure 136; Google Cloud and Alibaba Cloud not counted | Catalogue all by job, then compare the main ones |
+| Cloud services | AWS lists 358, Azure 136; Google Cloud and Alibaba Cloud not counted | Catalogue by job, AWS and Azure first, then compare the main ones |
 | Microsoft Learn | 289 modules, 64 learning paths mentioning agents | Catalogue all, notes on the best |
 | Claude Academy | Reachable, not counted | Catalogue all, notes on the best |
 | Major players' news, research, case studies and examples | Reachable, not counted | One page per company, and one per use case with a measurable result |
