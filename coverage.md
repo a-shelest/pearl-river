@@ -5,7 +5,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 16 |
-| Partial | 55 |
+| Partial | 56 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -51,13 +51,14 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
-| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | medium | 23 | 2026-12-28 | 2027-03-28 |
+| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | medium | 25 | 2026-12-28 | 2027-03-28 |
 | [Security in the development process](practice/process/security.md) | Partial | medium | 9 | 2026-12-28 | 2027-03-28 |
 | [Testing](practice/process/testing.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Tools to monitor agents compared](projects/agent-monitoring.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Browser and tool access compared](projects/browser-and-tool-access.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Coding agents compared](projects/coding-agents.md) | Answered | medium | 21 | 2026-12-28 | 2027-03-28 |
+| [Guided development processes compared](projects/guided-development.md) | Partial | medium | 9 | 2026-12-28 | 2027-03-28 |
 | [Memory and document tools compared](projects/memory-documents-and-retrieval.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Personal assistants compared](projects/personal-assistants.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Visual builders compared](projects/visual-workflow-builders.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |

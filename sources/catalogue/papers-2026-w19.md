@@ -9,6 +9,7 @@
 | arxiv:2605.03275 | Beyond Similarity Search: A Unified Data Layer for Production RAG Systems | 2026-05-05 | https://arxiv.org/abs/2605.03275 | retrieval-and-rag, safety-and-security, practice | high | noted |
 | arxiv:2605.03312 | MemFlow: Intent-Driven Memory Orchestration for Small Language Model Agents | 2026-05-05 | https://arxiv.org/abs/2605.03312 | memory, workflows-and-orchestration, models-for-agents | medium | catalogued |
 | arxiv:2605.03378 | ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection | 2026-05-05 | https://arxiv.org/abs/2605.03378 | safety-and-security | medium | catalogued |
+| arxiv:2608.20341 | SDAD: Spec-Driven Agentic Development for the AI-Native SDLC | 2026-05-05 | https://arxiv.org/abs/2608.20341 |  |  | catalogued |
 | arxiv:2605.05583 | Belief Memory: Agent Memory Under Partial Observability | 2026-05-07 | https://arxiv.org/abs/2605.05583 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2605.06285 | LatentRAG: Latent Reasoning and Retrieval for Efficient Agentic RAG | 2026-05-07 | https://arxiv.org/abs/2605.06285 | retrieval-and-rag, operations-and-cost, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.06464 | To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study | 2026-05-07 | https://arxiv.org/abs/2605.06464 | agentic-software-development, practice | high | noted |

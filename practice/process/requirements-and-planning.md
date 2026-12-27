@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 23
+independent_sources: 25
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -22,6 +22,8 @@ Before a larger new feature, write the whole specification down, and keep it sho
 
 - Practitioners use specifications mostly for new features. They report more reliable agents, and more time for planning and review. ([specifications in practice](../../sources/papers/2608.25202.md))
 - Most specification files are saved once and never updated, so they describe a change and not the system. ([specifications in practice](../../sources/papers/2608.25202.md))
+- Among 114 open projects with specifications, the third with the best texts spent 11.8% of commits on bug fixes and the worst third 20.4%. The better ones also had more contributors. ([what good specifications contain](../../sources/papers/2610.07534.md))
+- Security rules written for the application lowered failed tests of a server from 50 to 36 of 221. ([security in specifications](../../sources/papers/2606.00167.md))
 - Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
 - No study read here measured whether projects with specifications turn out better than projects without. ([specifications in practice](../../sources/papers/2608.25202.md))
 - A full description at the start gave a result closer to the target than the same content bit by bit, on 30 of 40 builds. A file with the decisions so far closed most of the gap for one agent. ([full text at the start or bit by bit](../../sources/papers/2603.17104.md))
@@ -84,8 +86,7 @@ Confidence is medium for a full text at the start, which several tests support, 
 
 ## Where to look next
 
-- [Six frameworks compared](https://arxiv.org/abs/2606.04967) describes Spec Kit, OpenSpec, BMAD and three others in six dimensions. Its abstract says that a benchmark for the whole process is missing.
-- [A Gated Spec-Driven Workflow](https://arxiv.org/abs/2611.05094) follows the records of one such process. Title read only.
+- [Guided development processes compared](../../projects/guided-development.md) helps to choose between Spec Kit, OpenSpec, BMAD and Superpowers.
 
 ## Sources
 
@@ -112,3 +113,5 @@ Confidence is medium for a full text at the start, which several tests support, 
 - [Waypoint: Collaborative Planning and Authorising with Coding Agents](../../sources/papers/2611.36197.md), grade B
 - [Developers as Managers of AI Agents: A Workplace Shadowing Study](../../sources/papers/2610.33588.md), grade B
 - [Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions](../../sources/papers/2609.03028.md), grade B
+- [The EPIC Framework for Spec-Driven Development](../../sources/papers/2610.07534.md), grade B
+- [Specification-Driven Development Benchmark: Security Knowledge Transition](../../sources/papers/2606.00167.md), grade B

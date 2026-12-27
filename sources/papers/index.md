@@ -138,7 +138,9 @@ Built by `scripts/run.py`. Do not edit.
 | [Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents?](2605.19196.md) | 2026-05-18 | B | evaluation, industry-scientific-research |
 | [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](2605.21027.md) | 2026-05-20 | B | tools-and-protocols, practice |
 | [Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency](2605.30208.md) | 2026-05-28 | C | agentic-software-development, human-oversight |
+| [Specification-Driven Development Benchmark: Security Knowledge Transition](2606.00167.md) | 2026-05-29 | B | agentic-software-development, safety-and-security, practice |
 | [Parthenon Law: A Self-Evolving Legal-Agent Framework](2606.04602.md) | 2026-06-03 | B | industry-legal, evaluation, workflows-and-orchestration |
+| [From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents](2606.04967.md) | 2026-06-03 | B | agentic-software-development, frameworks-and-platforms, practice |
 | [A Taxonomy of Runtime Faults in Model Context Protocol Servers](2606.05339.md) | 2026-06-03 | B | tools-and-protocols |
 | [Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows](2606.05670.md) | 2026-06-04 | B | multi-agent-systems, evaluation, operations-and-cost |
 | [Building Customer Support AI Agents at 100M-User Scale: An Evaluation-Driven Framework](2606.08867.md) | 2026-06-07 | B | evaluation, operations-and-cost, industry-finance, industry-customer-service |
@@ -151,6 +153,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](2606.26289.md) | 2026-06-24 | B | agentic-software-development |
 | [Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents](2606.26479.md) | 2026-06-25 | C | safety-and-security, evaluation |
 | [Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem](2606.29116.md) | 2026-06-27 | B | workflows-and-orchestration, frameworks-and-platforms |
+| [Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code](2606.30689.md) | 2026-06-28 | B | agentic-software-development, practice, evaluation |
 | [Security--Fidelity Tradeoffs: The Hidden Cost of Prompt Injection Defense](2606.30783.md) | 2026-06-29 | B | safety-and-security, evaluation |
 | [Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering](2607.01087.md) | 2026-07-01 | C | agentic-software-development, human-oversight |
 | [Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts](2607.01852.md) | 2026-09-01 | A | retrieval-and-rag |
@@ -211,6 +214,7 @@ Built by `scripts/run.py`. Do not edit.
 | [How Do Coding Agents Optimize Software and Report Performance Validation? A Large-Scale Empirical Study of Open-Source Pull Requests](2610.03969.md) | 2026-10-02 | B | agentic-software-development, evaluation |
 | [What Does a Harness Buy? Tokens, Mostly](2610.04433.md) | 2026-10-03 | A | agentic-software-development, evaluation, operations-and-cost |
 | [Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale](2610.07289.md) | 2026-10-05 | C | agentic-software-development, operations-and-cost, industry-software |
+| [The EPIC Framework for Spec-Driven Development](2610.07534.md) | 2026-10-06 | B | agentic-software-development, practice |
 | [(When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection](2610.13668.md) | 2026-10-09 | B | agentic-software-development, human-oversight |
 | [The Silent Failures in Agentic Data Science](2610.14115.md) | 2026-10-09 | B | practice, evaluation |
 | [When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark](2610.16067.md) | 2026-10-12 | B | evaluation |
@@ -245,6 +249,7 @@ Built by `scripts/run.py`. Do not edit.
 | [CHATDIFY: Automating End-to-End Dify Workflow Synthesis from Natural Language via Multi-Agent Collaboration](2611.01563.md) | 2026-11-01 | B | workflows-and-orchestration, frameworks-and-platforms |
 | [Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance](2611.02383.md) | 2026-11-02 | B | agentic-software-development |
 | [Disposable Implementations: What Is Software Engineering For?](2611.04383.md) | 2026-11-03 | D | practice, agentic-software-development |
+| [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](2611.05094.md) | 2026-11-03 | B | agentic-software-development, human-oversight, practice |
 | [JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts](2611.14952.md) | 2026-11-11 | B | agentic-software-development, evaluation, practice |
 | [Spec-Driven PBT: Deriving Semantic Invariants from Code Specifications for Agentic Property-based Testing](2611.15920.md) | 2026-11-11 | B | agentic-software-development, evaluation, practice |
 | [Interpreting Coding Agents Through Their Behavioral Trajectories](2611.17440.md) | 2026-11-12 | B | evaluation, agentic-software-development |
