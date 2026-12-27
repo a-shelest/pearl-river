@@ -7,6 +7,7 @@
 | arxiv:2608.30701 | A Phased Workflow for Operating LLM-Based Coding Agents | 2026-08-31 | https://arxiv.org/abs/2608.30701 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2609.00252 | Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork | 2026-08-31 | https://arxiv.org/abs/2609.00252 | workflows-and-orchestration, multi-agent-systems, human-oversight | medium | catalogued |
 | arxiv:2609.00365 | Dr. Claw: An AI Scientist Workspace for Vibe Research | 2026-08-31 | https://arxiv.org/abs/2609.00365 | agentic-software-development | medium | catalogued |
+| arxiv:2607.01852 | Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts | 2026-09-01 | https://arxiv.org/abs/2607.01852 | retrieval-and-rag | high | noted |
 | arxiv:2609.00595 | SoK: When Safe Agents Fail Together: The Security of Multi Agent LLM Systems | 2026-09-01 | https://arxiv.org/abs/2609.00595 | safety-and-security | medium | catalogued |
 | arxiv:2609.02272 | PaperCompiler: Faithful Paper-to-Code Generation via Repository-Level Specification Compilation | 2026-09-02 | https://arxiv.org/abs/2609.02272 | agentic-software-development | medium | catalogued |
 | arxiv:2609.03335 | Latency-Aware Orchestration for Multi-Agent LLM Workflows on Heterogeneous GPUs | 2026-09-03 | https://arxiv.org/abs/2609.03335 | workflows-and-orchestration, multi-agent-systems, operations-and-cost | medium | catalogued |

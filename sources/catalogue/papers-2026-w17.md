@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2604.17886 | Latent Preference Modeling for Multi-Session Personalized Tool Calling | 2026-04-20 | https://arxiv.org/abs/2604.17886 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2604.18805 | AI scientists produce results without reasoning scientifically | 2026-04-20 | https://arxiv.org/abs/2604.18805 | reasoning-and-planning | medium | catalogued |
-| arxiv:2604.19299 | Rethinking Scale: Deployment Trade-offs of Small Language Models under Agent Paradigms | 2026-04-21 | https://arxiv.org/abs/2604.19299 | operations-and-cost, models-for-agents | medium | catalogued |
+| arxiv:2604.19299 | Rethinking Scale: Deployment Trade-offs of Small Language Models under Agent Paradigms | 2026-04-21 | https://arxiv.org/abs/2604.19299 | models-for-agents, multi-agent-systems | high | noted |
 | arxiv:2604.19931 | Hint-Writing with Deferred AI Assistance: Fostering Critical Engagement in Data Science Education | 2026-04-21 | https://arxiv.org/abs/2604.19931 |  |  | catalogued |
 | arxiv:2605.23929 | Toward Reliable Design of LLM-Enabled Agentic Workflows: Optimizing Latency-Reliability-Cost Tradeoffs | 2026-04-21 | https://arxiv.org/abs/2605.23929 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2605.04085 | Evaluating Patient Safety Risks in Generative AI: Development and Validation of a FMECA Framework for Generated Clinical Content | 2026-04-23 | https://arxiv.org/abs/2605.04085 |  |  | catalogued |

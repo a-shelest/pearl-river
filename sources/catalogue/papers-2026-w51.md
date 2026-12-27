@@ -31,7 +31,7 @@
 | arxiv:2612.21569 | From Tasks to Projects: Long-Horizon Software Engineering Agents | 2026-12-14 | https://arxiv.org/abs/2612.21569 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.21578 | Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL | 2026-12-14 | https://arxiv.org/abs/2612.21578 | memory, safety-and-security | medium | catalogued |
 | arxiv:2612.21580 | Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory | 2026-12-14 | https://arxiv.org/abs/2612.21580 | memory | medium | catalogued |
-| arxiv:2612.21585 | How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs | 2026-12-14 | https://arxiv.org/abs/2612.21585 | safety-and-security, operations-and-cost, human-oversight | medium | catalogued |
+| arxiv:2612.21585 | How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs | 2026-12-14 | https://arxiv.org/abs/2612.21585 | human-oversight, safety-and-security | high | noted |
 | arxiv:2612.21593 | SKETCH-AND-ACT: Rethinking Planning for Diffusion Language Agents | 2026-12-14 | https://arxiv.org/abs/2612.21593 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.21618 | RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding | 2026-12-14 | https://arxiv.org/abs/2612.21618 | workflows-and-orchestration, multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.21679 | A Neuro-Symbolic Architecture for Safe and Feasible Self-Recovery in Multi-Agent Manufacturing Systems | 2026-12-14 | https://arxiv.org/abs/2612.21679 | multi-agent-systems, safety-and-security | medium | catalogued |
@@ -146,7 +146,7 @@
 | arxiv:2612.23954 | FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM | 2026-12-15 | https://arxiv.org/abs/2612.23954 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.23993 | Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy | 2026-12-15 | https://arxiv.org/abs/2612.23993 | safety-and-security, foundations | medium | catalogued |
 | arxiv:2612.24034 | Think Silently, Zoom-In Out Loud: Hybrid Latent Reasoning for Long-Video Agents | 2026-12-15 | https://arxiv.org/abs/2612.24034 | reasoning-and-planning | medium | catalogued |
-| arxiv:2612.24075 | Measurable planning signals rarely govern action in chain-of-thought language agents | 2026-12-15 | https://arxiv.org/abs/2612.24075 | evaluation, safety-and-security, reasoning-and-planning | medium | catalogued |
+| arxiv:2612.24075 | Measurable planning signals rarely govern action in chain-of-thought language agents | 2026-12-15 | https://arxiv.org/abs/2612.24075 | reasoning-and-planning, human-oversight | high | noted |
 | arxiv:2612.24136 | Reasoning Geometry Guides Agentic Reinforcement Learning | 2026-12-15 | https://arxiv.org/abs/2612.24136 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2612.24166 | Complete Conflict-Based Search for Multi-Agent Path Finding | 2026-12-15 | https://arxiv.org/abs/2612.24166 |  |  | skipped |
 | arxiv:2612.24169 | PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory? | 2026-12-15 | https://arxiv.org/abs/2612.24169 | evaluation, foundations | medium | catalogued |
@@ -193,7 +193,7 @@
 | arxiv:2612.25364 | Testing Agent Updates Against Saved Checkpoints: Detecting and Repairing Misassigned Results | 2026-12-15 | https://arxiv.org/abs/2612.25364 |  |  | catalogued |
 | arxiv:2612.25370 | Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics | 2026-12-15 | https://arxiv.org/abs/2612.25370 |  |  | catalogued |
 | arxiv:2612.25372 | AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting | 2026-12-15 | https://arxiv.org/abs/2612.25372 | workflows-and-orchestration | medium | catalogued |
-| arxiv:2612.25397 | The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol | 2026-12-15 | https://arxiv.org/abs/2612.25397 | tools-and-protocols, evaluation | medium | catalogued |
+| arxiv:2612.25397 | The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol | 2026-12-15 | https://arxiv.org/abs/2612.25397 | tools-and-protocols, safety-and-security, human-oversight | high | noted |
 | arxiv:2612.25402 | CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory | 2026-12-15 | https://arxiv.org/abs/2612.25402 | memory, retrieval-and-rag | medium | catalogued |
 | arxiv:2612.25417 | SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation | 2026-12-15 | https://arxiv.org/abs/2612.25417 | tools-and-protocols | low | catalogued |
 | arxiv:2612.25435 | Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI | 2026-12-15 | https://arxiv.org/abs/2612.25435 | safety-and-security, human-oversight | medium | catalogued |
@@ -268,7 +268,7 @@
 | arxiv:2612.26760 | DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents | 2026-12-16 | https://arxiv.org/abs/2612.26760 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2612.26814 | Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations | 2026-12-16 | https://arxiv.org/abs/2612.26814 | agentic-software-development | medium | catalogued |
 | arxiv:2612.26821 | Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli | 2026-12-16 | https://arxiv.org/abs/2612.26821 | evaluation, agentic-software-development | medium | catalogued |
-| arxiv:2612.26833 | When Skill Libraries Help Coding Agents: Lessons for Practice | 2026-12-16 | https://arxiv.org/abs/2612.26833 | tools-and-protocols, agentic-software-development | medium | catalogued |
+| arxiv:2612.26833 | When Skill Libraries Help Coding Agents: Lessons for Practice | 2026-12-16 | https://arxiv.org/abs/2612.26833 | tools-and-protocols, agentic-software-development, evaluation | high | noted |
 | arxiv:2612.26858 | Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents | 2026-12-16 | https://arxiv.org/abs/2612.26858 | tools-and-protocols, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2612.26861 | WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search | 2026-12-16 | https://arxiv.org/abs/2612.26861 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.26870 | ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning | 2026-12-16 | https://arxiv.org/abs/2612.26870 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
@@ -307,7 +307,7 @@
 | arxiv:2612.27668 | Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill | 2026-12-17 | https://arxiv.org/abs/2612.27668 | tools-and-protocols, evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.27678 | Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs | 2026-12-17 | https://arxiv.org/abs/2612.27678 |  |  | catalogued |
 | arxiv:2612.27692 | PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents | 2026-12-17 | https://arxiv.org/abs/2612.27692 | tools-and-protocols | medium | catalogued |
-| arxiv:2612.27710 | Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks | 2026-12-17 | https://arxiv.org/abs/2612.27710 | evaluation | medium | catalogued |
+| arxiv:2612.27710 | Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks | 2026-12-17 | https://arxiv.org/abs/2612.27710 | evaluation, industry-health-and-life-sciences | high | noted |
 | arxiv:2612.27733 | Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce | 2026-12-17 | https://arxiv.org/abs/2612.27733 | safety-and-security | medium | catalogued |
 | arxiv:2612.27759 | Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings | 2026-12-17 | https://arxiv.org/abs/2612.27759 | evaluation | medium | catalogued |
 | arxiv:2612.27764 | Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations | 2026-12-17 | https://arxiv.org/abs/2612.27764 |  |  | catalogued |
@@ -324,7 +324,7 @@
 | arxiv:2612.28004 | Harvest Early, Cool Late: Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanless Devices | 2026-12-17 | https://arxiv.org/abs/2612.28004 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2612.28010 | ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents | 2026-12-17 | https://arxiv.org/abs/2612.28010 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2612.28020 | Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents | 2026-12-17 | https://arxiv.org/abs/2612.28020 | operations-and-cost | medium | catalogued |
-| arxiv:2612.28038 | Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents | 2026-12-17 | https://arxiv.org/abs/2612.28038 | operations-and-cost | medium | catalogued |
+| arxiv:2612.28038 | Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents | 2026-12-17 | https://arxiv.org/abs/2612.28038 | operations-and-cost, memory | high | noted |
 | arxiv:2612.28044 | Ageval: Composable and Durable Framework for Evaluating Long-Running Agents | 2026-12-17 | https://arxiv.org/abs/2612.28044 | evaluation, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.28067 | EduAgent: A Visual Feedback Agent for Teaching Python to Novices | 2026-12-17 | https://arxiv.org/abs/2612.28067 |  |  | catalogued |
 | arxiv:2612.28070 | AXN: an agent interconnection and exchange network architecture | 2026-12-17 | https://arxiv.org/abs/2612.28070 |  |  | catalogued |
@@ -346,7 +346,7 @@
 | arxiv:2612.28434 | Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11 | 2026-12-17 | https://arxiv.org/abs/2612.28434 |  |  | catalogued |
 | arxiv:2612.28436 | RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation | 2026-12-17 | https://arxiv.org/abs/2612.28436 | workflows-and-orchestration, multi-agent-systems | medium | catalogued |
 | arxiv:2612.28456 | When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents | 2026-12-17 | https://arxiv.org/abs/2612.28456 |  |  | catalogued |
-| arxiv:2612.28460 | "Fix This, Please": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent | 2026-12-17 | https://arxiv.org/abs/2612.28460 | human-oversight, agentic-software-development | medium | catalogued |
+| arxiv:2612.28460 | "Fix This, Please": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent | 2026-12-17 | https://arxiv.org/abs/2612.28460 | operations-and-cost, agentic-software-development | high | noted |
 | arxiv:2612.28517 | From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents | 2026-12-17 | https://arxiv.org/abs/2612.28517 | tools-and-protocols, evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2612.28569 | CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents | 2026-12-17 | https://arxiv.org/abs/2612.28569 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.28604 | Agent-Centric Flow Matching and Future-Replacement Credit Assignment for Realistic Traffic Simulation | 2026-12-17 | https://arxiv.org/abs/2612.28604 |  |  | skipped |
@@ -429,7 +429,7 @@
 | arxiv:2612.30215 | WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents | 2026-12-18 | https://arxiv.org/abs/2612.30215 |  |  | skipped |
 | arxiv:2612.30218 | Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness | 2026-12-18 | https://arxiv.org/abs/2612.30218 | memory, workflows-and-orchestration | low | catalogued |
 | arxiv:2612.30219 | Post-Synthesis Clock-Constraint Repair Using an LLM Agent | 2026-12-18 | https://arxiv.org/abs/2612.30219 | models-for-agents | medium | catalogued |
-| arxiv:2612.30224 | Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks | 2026-12-18 | https://arxiv.org/abs/2612.30224 | operations-and-cost, agentic-software-development | medium | catalogued |
+| arxiv:2612.30224 | Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks | 2026-12-18 | https://arxiv.org/abs/2612.30224 | models-for-agents, agentic-software-development | high | noted |
 | arxiv:2612.30298 | Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks | 2026-12-18 | https://arxiv.org/abs/2612.30298 |  |  | skipped |
 | arxiv:2612.30302 | Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents | 2026-12-18 | https://arxiv.org/abs/2612.30302 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2612.30312 | Guiding ML Research Agents through Effect Prediction and Observation | 2026-12-18 | https://arxiv.org/abs/2612.30312 | retrieval-and-rag | medium | catalogued |
@@ -451,7 +451,7 @@
 | arxiv:2612.30598 | Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene | 2026-12-18 | https://arxiv.org/abs/2612.30598 |  |  | catalogued |
 | arxiv:2612.30602 | Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering | 2026-12-18 | https://arxiv.org/abs/2612.30602 |  |  | skipped |
 | arxiv:2612.30616 | THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules | 2026-12-18 | https://arxiv.org/abs/2612.30616 | evaluation | medium | catalogued |
-| arxiv:2612.30628 | From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot | 2026-12-18 | https://arxiv.org/abs/2612.30628 | models-for-agents | medium | catalogued |
+| arxiv:2612.30628 | From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot | 2026-12-18 | https://arxiv.org/abs/2612.30628 | workflows-and-orchestration, operations-and-cost | high | noted |
 | arxiv:2612.30657 | Agentic Proofreading for Live-Cell Microscopy Tracking | 2026-12-18 | https://arxiv.org/abs/2612.30657 |  |  | catalogued |
 | arxiv:2612.30658 | CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection | 2026-12-18 | https://arxiv.org/abs/2612.30658 | multi-agent-systems, human-oversight, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.30697 | Canaries in the Harness: Investigating Instruction Compliance in Coding Agents | 2026-12-18 | https://arxiv.org/abs/2612.30697 | workflows-and-orchestration, agentic-software-development | medium | catalogued |

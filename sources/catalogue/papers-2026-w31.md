@@ -5,7 +5,7 @@
 | arxiv:2607.24341 | Simulating Tenant Responses to Energy Policy Interventions with Transaction-Cost-Aware LLM Agent | 2026-07-27 | https://arxiv.org/abs/2607.24341 | operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2607.25489 | Agentic AI in medicine: architectures, applications, evaluation, and challenges for clinical translation | 2026-07-28 | https://arxiv.org/abs/2607.25489 | evaluation | medium | catalogued |
 | arxiv:2607.25619 | SkillGate: Cost Efficient Runtime Malicious Skill File Detection in Coding Agents | 2026-07-28 | https://arxiv.org/abs/2607.25619 | tools-and-protocols, safety-and-security, operations-and-cost | medium | catalogued |
-| arxiv:2607.25635 | An Empirical Study of Model Context Protocol Applications | 2026-07-28 | https://arxiv.org/abs/2607.25635 | tools-and-protocols | medium | catalogued |
+| arxiv:2607.25635 | An Empirical Study of Model Context Protocol Applications | 2026-07-28 | https://arxiv.org/abs/2607.25635 | tools-and-protocols, human-oversight | high | noted |
 | arxiv:2607.25865 | OmniQEC: discovering practical quantum error-correcting codes by an AI scientist | 2026-07-28 | https://arxiv.org/abs/2607.25865 |  |  | catalogued |
 | arxiv:2607.26212 | Multi-Agent Debate Strategies: Survey, Taxonomy, and Challenges | 2026-07-28 | https://arxiv.org/abs/2607.26212 | multi-agent-systems, foundations | medium | catalogued |
 | arxiv:2607.26777 | CodeSpec: Dual Executable Specifications for Agentic Long-Horizon Feature Development | 2026-07-29 | https://arxiv.org/abs/2607.26777 | reasoning-and-planning, agentic-software-development | medium | catalogued |

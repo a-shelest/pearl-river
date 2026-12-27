@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2601.07192 | Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG | 2026-01-12 | https://arxiv.org/abs/2601.07192 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2601.07528 | From RAG to Agentic RAG for Faithful Islamic Question Answering | 2026-01-12 | https://arxiv.org/abs/2601.07528 | retrieval-and-rag | medium | catalogued |
-| arxiv:2601.07711 | Is Agentic RAG worth it? An experimental comparison of RAG approaches | 2026-01-12 | https://arxiv.org/abs/2601.07711 | retrieval-and-rag | medium | catalogued |
+| arxiv:2601.07711 | Is Agentic RAG worth it? An experimental comparison of RAG approaches | 2026-01-12 | https://arxiv.org/abs/2601.07711 | retrieval-and-rag, workflows-and-orchestration, operations-and-cost | high | noted |
 | arxiv:2601.08323 | AtomMem : Learnable Dynamic Agentic Memory with Atomic Memory Operation | 2026-01-13 | https://arxiv.org/abs/2601.08323 | memory | medium | catalogued |
 | arxiv:2601.08343 | When KV Cache Reuse Fails in Multi-Agent Systems: Cross-Candidate Interaction is Crucial for LLM Judges | 2026-01-13 | https://arxiv.org/abs/2601.08343 | multi-agent-systems, evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2601.08699 | RAGShaper: Eliciting Sophisticated Agentic RAG Skills via Automated Data Synthesis | 2026-01-13 | https://arxiv.org/abs/2601.08699 | retrieval-and-rag, tools-and-protocols | medium | catalogued |

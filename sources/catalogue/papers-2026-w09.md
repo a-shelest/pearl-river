@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2603.00123 | CT-Flow: Orchestrating CT Interpretation Workflow with Model Context Protocol Servers | 2026-02-23 | https://arxiv.org/abs/2603.00123 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |
+| arxiv:2602.20867 | SoK: Agentic Skills, Beyond Tool Use in LLM Agents | 2026-02-24 | https://arxiv.org/abs/2602.20867 | tools-and-protocols, safety-and-security | high | noted |
 | arxiv:2602.22406 | Towards Autonomous Memory Agents | 2026-02-25 | https://arxiv.org/abs/2602.22406 | memory | medium | catalogued |
 | arxiv:2603.00214 | Agentic Scientific Simulation: Execution-Grounded Model Construction and Reconstruction | 2026-02-27 | https://arxiv.org/abs/2603.00214 |  |  | catalogued |
 | arxiv:2603.00532 | DenoiseFlow: Uncertainty-Aware Denoising for Reliable LLM Agentic Workflows | 2026-02-28 | https://arxiv.org/abs/2603.00532 | workflows-and-orchestration, operations-and-cost | medium | catalogued |

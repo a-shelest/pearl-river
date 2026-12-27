@@ -23,7 +23,7 @@
 | arxiv:2611.35691 | VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents | 2026-11-26 | https://arxiv.org/abs/2611.35691 | retrieval-and-rag, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.35704 | TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design | 2026-11-26 | https://arxiv.org/abs/2611.35704 | operations-and-cost, agentic-software-development | medium | catalogued |
 | arxiv:2611.35707 | TIMA: Test-Time Internalization for Agentic Memory | 2026-11-26 | https://arxiv.org/abs/2611.35707 | memory | medium | catalogued |
-| arxiv:2611.35727 | The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents | 2026-11-26 | https://arxiv.org/abs/2611.35727 | operations-and-cost | medium | catalogued |
+| arxiv:2611.35727 | The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents | 2026-11-26 | https://arxiv.org/abs/2611.35727 | operations-and-cost, reasoning-and-planning, memory | high | noted |
 | arxiv:2611.35738 | Federated Agentic RAG for Service Policy Consultation | 2026-11-26 | https://arxiv.org/abs/2611.35738 | retrieval-and-rag | medium | catalogued |
 | arxiv:2611.35764 | RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment | 2026-11-26 | https://arxiv.org/abs/2611.35764 | multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2611.35765 | Agent Learning from Single-Feedback Deployment Experience | 2026-11-26 | https://arxiv.org/abs/2611.35765 | operations-and-cost | medium | catalogued |
@@ -50,7 +50,7 @@
 | arxiv:2611.36259 | BALANCER: Balanced Agentic Learning via Adaptive dyNamic Context ExtRaction for Hard Word Sense Disambiguation | 2026-11-26 | https://arxiv.org/abs/2611.36259 |  |  | catalogued |
 | arxiv:2611.36290 | SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents | 2026-11-26 | https://arxiv.org/abs/2611.36290 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2611.36311 | GenDAG: Rivaling Proprietary Image Generators with Open Models and Agentic Planning | 2026-11-26 | https://arxiv.org/abs/2611.36311 | reasoning-and-planning | medium | catalogued |
-| arxiv:2611.36322 | Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks | 2026-11-26 | https://arxiv.org/abs/2611.36322 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2611.36322 | Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks | 2026-11-26 | https://arxiv.org/abs/2611.36322 | workflows-and-orchestration, operations-and-cost | high | noted |
 | arxiv:2611.36327 | EnRealWorld: 4D World Creation as Agentic Engineering | 2026-11-26 | https://arxiv.org/abs/2611.36327 |  |  | catalogued |
 | arxiv:2611.36339 | How Good Are Coding Agents at Automatic Algorithm Design? | 2026-11-26 | https://arxiv.org/abs/2611.36339 | agentic-software-development | medium | catalogued |
 | arxiv:2611.36351 | GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development | 2026-11-26 | https://arxiv.org/abs/2611.36351 | reasoning-and-planning, agentic-software-development | medium | catalogued |
@@ -63,7 +63,7 @@
 | arxiv:2611.36517 | ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent | 2026-11-26 | https://arxiv.org/abs/2611.36517 |  |  | skipped |
 | arxiv:2611.36520 | A Tight Bound on the Approximate Core for Participatory Budgeting with Three Agents | 2026-11-26 | https://arxiv.org/abs/2611.36520 | operations-and-cost | medium | catalogued |
 | arxiv:2611.36530 | Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection | 2026-11-26 | https://arxiv.org/abs/2611.36530 | safety-and-security, operations-and-cost, agentic-software-development | medium | catalogued |
-| arxiv:2611.36552 | Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools | 2026-11-26 | https://arxiv.org/abs/2611.36552 | tools-and-protocols, safety-and-security | medium | catalogued |
+| arxiv:2611.36552 | Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools | 2026-11-26 | https://arxiv.org/abs/2611.36552 | tools-and-protocols, safety-and-security | high | noted |
 | arxiv:2611.36559 | Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents | 2026-11-26 | https://arxiv.org/abs/2611.36559 | workflows-and-orchestration, safety-and-security, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.36629 | Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking | 2026-11-26 | https://arxiv.org/abs/2611.36629 | multi-agent-systems, reasoning-and-planning, frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.36644 | MMPact: Autonomous Multimodal Context Compaction for LLM Agents | 2026-11-26 | https://arxiv.org/abs/2611.36644 |  |  | catalogued |

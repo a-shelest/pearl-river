@@ -384,7 +384,7 @@
 | arxiv:2612.05593 | PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI | 2026-12-03 | https://arxiv.org/abs/2612.05593 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2612.05633 | An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures | 2026-12-03 | https://arxiv.org/abs/2612.05633 | evaluation, frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.05645 | E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries | 2026-12-03 | https://arxiv.org/abs/2612.05645 | memory, operations-and-cost, reasoning-and-planning | medium | catalogued |
-| arxiv:2612.05657 | HarnessTax: How Much Does the Harness Matter for Coding Agents? | 2026-12-03 | https://arxiv.org/abs/2612.05657 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
+| arxiv:2612.05657 | HarnessTax: How Much Does the Harness Matter for Coding Agents? | 2026-12-03 | https://arxiv.org/abs/2612.05657 | operations-and-cost, frameworks-and-platforms, agentic-software-development | high | noted |
 | arxiv:2612.05659 | Trace-Aligned Diagnostics for Agentic AI Pipelines | 2026-12-03 | https://arxiv.org/abs/2612.05659 | workflows-and-orchestration, evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2612.05675 | Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own? | 2026-12-03 | https://arxiv.org/abs/2612.05675 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2612.05702 | A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement | 2026-12-03 | https://arxiv.org/abs/2612.05702 | operations-and-cost, foundations | medium | catalogued |
@@ -574,7 +574,7 @@
 | arxiv:2612.09300 | Battle Robots: Evaluating Agents through Robot Design and Simulated Combat | 2026-12-06 | https://arxiv.org/abs/2612.09300 |  |  | skipped |
 | arxiv:2612.09305 | BranchBenchV2 for Agentic Data Workloads | 2026-12-06 | https://arxiv.org/abs/2612.09305 | evaluation | medium | catalogued |
 | arxiv:2612.09306 | Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems | 2026-12-06 | https://arxiv.org/abs/2612.09306 | workflows-and-orchestration, operations-and-cost, human-oversight | medium | catalogued |
-| arxiv:2612.09311 | RouteMatrix: Do Routers Adapt to Different Model Pools in Agentic Coding? | 2026-12-06 | https://arxiv.org/abs/2612.09311 | agentic-software-development | medium | catalogued |
+| arxiv:2612.09311 | RouteMatrix: Do Routers Adapt to Different Model Pools in Agentic Coding? | 2026-12-06 | https://arxiv.org/abs/2612.09311 | models-for-agents, operations-and-cost | high | noted |
 | arxiv:2612.09314 | Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight | 2026-12-06 | https://arxiv.org/abs/2612.09314 | multi-agent-systems, human-oversight | medium | catalogued |
 | arxiv:2612.09322 | Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents | 2026-12-06 | https://arxiv.org/abs/2612.09322 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.09331 | Common Ground Is Convex: Agreement Across Agents' Conceptual Spaces, with Evidence from Color Naming | 2026-12-06 | https://arxiv.org/abs/2612.09331 |  |  | catalogued |

@@ -9,7 +9,7 @@
 | arxiv:2610.30635 | What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks | 2026-10-22 | https://arxiv.org/abs/2610.30635 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2610.31483 | Training Small Language Models for Transferable Tool Selection | 2026-10-22 | https://arxiv.org/abs/2610.31483 | tools-and-protocols, models-for-agents | medium | catalogued |
 | arxiv:2610.32338 | From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents | 2026-10-23 | https://arxiv.org/abs/2610.32338 | reasoning-and-planning, agentic-software-development | medium | catalogued |
-| arxiv:2610.32417 | Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents | 2026-10-23 | https://arxiv.org/abs/2610.32417 | evaluation, operations-and-cost | medium | catalogued |
+| arxiv:2610.32417 | Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents | 2026-10-23 | https://arxiv.org/abs/2610.32417 | operations-and-cost, models-for-agents | high | noted |
 | arxiv:2610.33191 | Whale You Go Green? Immediate and Longitudinal Effects of Embodied Conversational AI Avatars on Sustainable Behavioral Tendencies and Pro-Environmental Attitudes | 2026-10-23 | https://arxiv.org/abs/2610.33191 |  |  | skipped |
 | arxiv:2610.33343 | From Cosmetic to Structural: A Paired Experiment on Metric-Guided Agentic Refactoring | 2026-10-23 | https://arxiv.org/abs/2610.33343 |  |  | catalogued |
 | arxiv:2610.33509 | Can Agentic Code Review Catch Vulnerabilities Before They Are Merged? | 2026-10-24 | https://arxiv.org/abs/2610.33509 | safety-and-security, agentic-software-development | medium | catalogued |

@@ -71,7 +71,7 @@
 | arxiv:2612.11367 | Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors | 2026-12-07 | https://arxiv.org/abs/2612.11367 | reasoning-and-planning | medium | catalogued |
 | arxiv:2612.11377 | A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform | 2026-12-07 | https://arxiv.org/abs/2612.11377 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2612.11416 | VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments | 2026-12-07 | https://arxiv.org/abs/2612.11416 |  |  | catalogued |
-| arxiv:2612.11419 | Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover | 2026-12-07 | https://arxiv.org/abs/2612.11419 | operations-and-cost | medium | catalogued |
+| arxiv:2612.11419 | Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover | 2026-12-07 | https://arxiv.org/abs/2612.11419 | operations-and-cost | high | noted |
 | arxiv:2612.11425 | Code2LiveDeck: Agentic Generation of Dynamic Presentations | 2026-12-07 | https://arxiv.org/abs/2612.11425 |  |  | catalogued |
 | arxiv:2612.11426 | Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration | 2026-12-07 | https://arxiv.org/abs/2612.11426 | multi-agent-systems, foundations | medium | catalogued |
 | arxiv:2612.11456 | Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems | 2026-12-07 | https://arxiv.org/abs/2612.11456 |  |  | catalogued |

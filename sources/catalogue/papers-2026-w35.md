@@ -17,4 +17,5 @@
 | arxiv:2608.26226 | LLM Agents for Time-Series: A Survey | 2026-08-26 | https://arxiv.org/abs/2608.26226 | foundations | medium | catalogued |
 | arxiv:2608.27338 | One Model, Many Minds: Unlocking Multi-Agent Synergy in a Single Agent via Mixture of Roles | 2026-08-27 | https://arxiv.org/abs/2608.27338 | multi-agent-systems | medium | catalogued |
 | arxiv:2608.28497 | On the Maintenance and Co-evolution of Agent Plugins: An Empirical Study of Claude Code Plugin Marketplaces | 2026-08-28 | https://arxiv.org/abs/2608.28497 | agentic-software-development | medium | catalogued |
+| arxiv:2609.00035 | SilentProbe: Measuring Silent Failure in Production APIs Used as Agent Tools | 2026-08-29 | https://arxiv.org/abs/2609.00035 | tools-and-protocols, evaluation | high | noted |
 | arxiv:2608.29606 | Agent Zero Memory: Provenance-Aware Long-Term Memory for LLM Agents | 2026-08-30 | https://arxiv.org/abs/2608.29606 | memory | medium | catalogued |

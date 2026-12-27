@@ -8,9 +8,9 @@
 | arxiv:2609.34930 | PDEU-Bench: Benchmarking the Personalized Planning Lifecycle of Tool-Calling LLM Agents | 2026-09-28 | https://arxiv.org/abs/2609.34930 | tools-and-protocols, evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2609.35304 | Signal or Noise? Modality Contribution and Cooperation in Multimodal GraphRAG | 2026-09-28 | https://arxiv.org/abs/2609.35304 | retrieval-and-rag, knowledge-graphs, multi-agent-systems | medium | catalogued |
 | arxiv:2609.36121 | Render Before Reading: Visual Rendering as a Prompt Injection Defense | 2026-09-28 | https://arxiv.org/abs/2609.36121 | safety-and-security | medium | catalogued |
-| arxiv:2609.36829 | The Default Trap: Rethinking Plan Evaluation in Tool-Using LLM Agents | 2026-09-29 | https://arxiv.org/abs/2609.36829 | tools-and-protocols, evaluation, reasoning-and-planning | medium | catalogued |
+| arxiv:2609.36829 | The Default Trap: Rethinking Plan Evaluation in Tool-Using LLM Agents | 2026-09-29 | https://arxiv.org/abs/2609.36829 | reasoning-and-planning, evaluation | high | noted |
 | arxiv:2609.37985 | Merged, Not Measured: An Empirical Study of Performance Issues Fixed by Coding Agents | 2026-09-29 | https://arxiv.org/abs/2609.37985 | evaluation, agentic-software-development | medium | catalogued |
-| arxiv:2609.38108 | Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution | 2026-09-29 | https://arxiv.org/abs/2609.38108 | reasoning-and-planning | medium | catalogued |
+| arxiv:2609.38108 | Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution | 2026-09-29 | https://arxiv.org/abs/2609.38108 | reasoning-and-planning, workflows-and-orchestration | high | noted |
 | arxiv:2609.38262 | When Does Randomized Oversight Align AI Agents That Can Conceal? | 2026-09-29 | https://arxiv.org/abs/2609.38262 | human-oversight | medium | catalogued |
 | arxiv:2609.38761 | Where Do Multi-Agent Systems Fail? Evidence-Grounded Diagnosis of Collective Mechanisms | 2026-09-30 | https://arxiv.org/abs/2609.38761 | multi-agent-systems | medium | catalogued |
 | arxiv:2609.39302 | SQD-Agent: LLM-driven agentic framework for Quantum Chemistry workflows | 2026-09-30 | https://arxiv.org/abs/2609.39302 | workflows-and-orchestration, frameworks-and-platforms | medium | catalogued |
