@@ -4,6 +4,7 @@ Newest first. Built by `scripts/run.py`. Do not edit.
 
 | run | task | status | started (UTC) | finished (UTC) | items done |
 |---|---|---|---|---|---|
+| [2026-12-28-0057-gap-research-1c12](runs/2026-12-28-0057-gap-research-1c12.md) | gap-research | running | 2026-12-27T14:57:47Z |  | 0 |
 | [2026-12-28-0056-software-practice-430e](runs/2026-12-28-0056-software-practice-430e.md) | software-practice | finished | 2026-12-27T14:56:25Z | 2026-12-27T14:57:42Z | 1 |
 | [2026-12-28-0055-source-check-2418](runs/2026-12-28-0055-source-check-2418.md) | source-check | finished | 2026-12-27T14:55:46Z | 2026-12-27T14:56:20Z | 0 |
 | [2026-12-28-0054-news-ea85](runs/2026-12-28-0054-news-ea85.md) | news | finished | 2026-12-27T14:54:43Z | 2026-12-27T14:55:41Z | 0 |

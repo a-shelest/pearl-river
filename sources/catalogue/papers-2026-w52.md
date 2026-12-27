@@ -2,7 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
-| arxiv:2612.33959 | Characterizing Human-Agent Dynamics in Agent-authored Pull Requests | 2026-12-21 | https://arxiv.org/abs/2612.33959 | agentic-software-development | medium | catalogued |
+| arxiv:2612.33959 | Characterizing Human-Agent Dynamics in Agent-authored Pull Requests | 2026-12-21 | https://arxiv.org/abs/2612.33959 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2612.34327 | BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse | 2026-12-21 | https://arxiv.org/abs/2612.34327 |  |  | catalogued |
 | arxiv:2612.34404 | ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back | 2026-12-21 | https://arxiv.org/abs/2612.34404 |  |  | catalogued |
 | arxiv:2612.34508 | Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents | 2026-12-21 | https://arxiv.org/abs/2612.34508 |  |  | catalogued |
