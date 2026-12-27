@@ -112,4 +112,6 @@ Proposed by Claude on 2026-12-27, after an outside review showed these were miss
 | Independent tests | [SWE-bench](https://www.swebench.com/), [Terminal-Bench](https://www.tbench.ai/), [METR](https://metr.org/) | Works |
 | Industry surveys | [Stanford AI Index](https://hai.stanford.edu/ai-index), [DORA](https://dora.dev/) | Works |
 | Agent development methods | [Superpowers](https://github.com/obra/superpowers), [Spec Kit](https://github.com/github/spec-kit) | Works |
+| Engineering practice, for the first source check | [Martin Fowler](https://martinfowler.com/), [Thoughtworks Radar](https://www.thoughtworks.com/radar), [Google SRE](https://sre.google/), [Software Engineering Institute](https://www.sei.cmu.edu/), [ACM SIGSOFT](https://www2.sigsoft.org/) | Works |
+| Cloud, security and governance, for the first source check | [CNCF](https://www.cncf.io/), [OpenSSF](https://openssf.org/), [NIST](https://www.nist.gov/artificial-intelligence) | Works |
 | Leads only | [agentic.ai](https://agentic.ai) | Works. It is a directory of tools, so it helps find things but does not count as evidence |
