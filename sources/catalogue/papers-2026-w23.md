@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2606.01522 | Type-Error Ablation and AI Coding Agents | 2026-06-01 | https://arxiv.org/abs/2606.01522 | practice, tools-and-protocols | high | noted |
 | arxiv:2606.01613 | TechRAG: Evidence-Gated Multimodal Agentic RAG for Technical Literature Reasoning | 2026-06-01 | https://arxiv.org/abs/2606.01613 | retrieval-and-rag, reasoning-and-planning, foundations | medium | catalogued |
+| arxiv:2606.09863 | From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents | 2026-06-01 | https://arxiv.org/abs/2606.09863 | evaluation, operations-and-cost | high | noted |
 | arxiv:2606.03152 | Cost-Aware Optimization for Agentic Query Execution | 2026-06-02 | https://arxiv.org/abs/2606.03152 | operations-and-cost | medium | catalogued |
 | arxiv:2606.04220 | Dead Science Walking: Publication Bias and the AI Scientist Pipeline | 2026-06-02 | https://arxiv.org/abs/2606.04220 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2606.04425 | What If Prompt Injection Never Left? Rethinking Agent Security through Cross-Session Stored Prompt Injection | 2026-06-03 | https://arxiv.org/abs/2606.04425 | safety-and-security | medium | catalogued |

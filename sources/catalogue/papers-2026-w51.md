@@ -304,6 +304,7 @@
 | arxiv:2612.28507 | One Intent, Many Machines: Context-Grounded, Closed-Loop LLM Orchestration of Heterogeneous Endpoint Fleets Through AI-Free Agents | 2026-12-16 | https://arxiv.org/abs/2612.28507 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.30797 | DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents | 2026-12-16 | https://arxiv.org/abs/2612.30797 | evaluation | medium | catalogued |
 | arxiv:2612.32392 | NodeSnap: Pointing Priors and Element Tokens for Small Web Agents | 2026-12-16 | https://arxiv.org/abs/2612.32392 | tools-and-protocols, operations-and-cost | medium | catalogued |
+| web:doi.org/10.1145/3796507 | Large Language Model-Based Agents for Software Engineering: A Survey | 2026-12-16 | https://doi.org/10.1145/3796507 |  |  | catalogued |
 | arxiv:2612.27668 | Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill | 2026-12-17 | https://arxiv.org/abs/2612.27668 | tools-and-protocols, evaluation, industry-finance | high | noted |
 | arxiv:2612.27678 | Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs | 2026-12-17 | https://arxiv.org/abs/2612.27678 | human-oversight, operations-and-cost, tools-and-protocols | medium | catalogued |
 | arxiv:2612.27692 | PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents | 2026-12-17 | https://arxiv.org/abs/2612.27692 | tools-and-protocols | medium | catalogued |

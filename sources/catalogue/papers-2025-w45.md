@@ -7,4 +7,5 @@
 | arxiv:2511.02824 | Kosmos: An AI Scientist for Autonomous Discovery | 2025-11-04 | https://arxiv.org/abs/2511.02824 | industry-scientific-research | medium | catalogued |
 | arxiv:2511.02919 | Cache Mechanism for Agent RAG Systems | 2025-11-04 | https://arxiv.org/abs/2511.02919 | retrieval-and-rag, operations-and-cost | medium | catalogued |
 | arxiv:2511.03706 | LLM-enhanced Air Quality Monitoring Interface via Model Context Protocol | 2025-11-05 | https://arxiv.org/abs/2511.03706 | tools-and-protocols, operations-and-cost | medium | catalogued |
+| web:doi.org/10.1038/s41746-025-02005-2 | Evaluating clinical AI summaries with large language models as judges | 2025-11-05 | https://doi.org/10.1038/s41746-025-02005-2 | industry-health, evaluation | high | noted |
 | arxiv:2511.04824 | Agentic Refactoring: An Empirical Study of AI Coding Agents | 2025-11-06 | https://arxiv.org/abs/2511.04824 | practice, agentic-software-development | high | noted |

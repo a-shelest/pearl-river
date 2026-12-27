@@ -10,4 +10,5 @@
 | arxiv:2505.18333 | A Critical Evaluation of Defenses against Prompt Injection Attacks | 2025-05-23 | https://arxiv.org/abs/2505.18333 | safety-and-security, evaluation | high | noted |
 | arxiv:2505.18597 | LLMs for Supply Chain Management | 2025-05-24 | https://arxiv.org/abs/2505.18597 |  |  | catalogued |
 | arxiv:2505.18845 | Multi-Party Conversational Agents: A Survey | 2025-05-24 | https://arxiv.org/abs/2505.18845 | foundations | medium | catalogued |
+| arxiv:2505.18878 | CRMArena-Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions | 2025-05-24 | https://arxiv.org/abs/2505.18878 | evaluation, industry-customer-service, industry-retail | high | noted |
 | web:doi.org/10.3390/electronics14112146 | Large Language Model-Driven Code Compliance Checking in Building Information Modeling | 2025-05-24 | https://doi.org/10.3390/electronics14112146 | industry-construction | high | noted |

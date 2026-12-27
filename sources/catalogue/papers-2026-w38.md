@@ -8,6 +8,8 @@
 | arxiv:2609.16774 | Explainable Post-Disaster Grid Observability Recovery Using Human-Oversight Agentic LLMs | 2026-09-15 | https://arxiv.org/abs/2609.16774 | operations-and-cost, human-oversight | medium | catalogued |
 | arxiv:2609.19091 | When Agents Look Like Beacons: NIDS Evasion by Model Context Protocol Traffic | 2026-09-16 | https://arxiv.org/abs/2609.19091 |  |  | skipped |
 | arxiv:2609.19419 | Agentic AI for Density-Functional Development: Revisiting r2SCAN | 2026-09-16 | https://arxiv.org/abs/2609.19419 |  |  | skipped |
+| web:doi.org/10.1038/s41586-026-11044-y | Reimagining research papers as interactive and reliable AI agents | 2026-09-16 | https://doi.org/10.1038/s41586-026-11044-y | industry-science, tools-and-protocols | high | noted |
+| web:doi.org/10.1145/3798166 | On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub | 2026-09-16 | https://doi.org/10.1145/3798166 | agentic-software-development | high | noted |
 | arxiv:2609.19654 | Replan, Repair, or Edit? A Unified Empirical Evaluation of Travel Agents for Itinerary Revision under Resource Disruptions | 2026-09-17 | https://arxiv.org/abs/2609.19654 | reasoning-and-planning | high | noted |
 | arxiv:2609.20804 | An Empirical Study of Harness Design for Coding Agents | 2026-09-17 | https://arxiv.org/abs/2609.20804 | agentic-software-development, workflows-and-orchestration, operations-and-cost | high | noted |
 | arxiv:2609.21859 | TrialAtlas: Multi-Agent Research Organization for Clinical Trial Design and Optimization | 2026-09-18 | https://arxiv.org/abs/2609.21859 | multi-agent-systems | medium | catalogued |

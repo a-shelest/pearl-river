@@ -17,6 +17,7 @@
 | arxiv:2609.39302 | SQD-Agent: LLM-driven agentic framework for Quantum Chemistry workflows | 2026-09-30 | https://arxiv.org/abs/2609.39302 | workflows-and-orchestration, frameworks-and-platforms | medium | catalogued |
 | arxiv:2609.39564 | A2Z GameSpec-Bench: How Faithfully Can Coding Agents Generate Games from Game Design Specifications? | 2026-09-30 | https://arxiv.org/abs/2609.39564 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2609.40143 | From DNA Design to DNA Slimming: Auditable Agentic Discovery of a Deletion-Only Designer | 2026-09-30 | https://arxiv.org/abs/2609.40143 |  |  | skipped |
+| web:doi.org/10.1073/pnas.2536158123 | Mathematical discovery and exploration can be done at scale | 2026-09-30 | https://doi.org/10.1073/pnas.2536158123 | industry-science | high | noted |
 | arxiv:2610.00954 | Beyond Leaderboards: Tokenomics of Agentic Small Language Model Ensembles | 2026-10-01 | https://arxiv.org/abs/2610.00954 | evaluation, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2610.00980 | Can AI Scientists Coordinate at Runtime? | 2026-10-01 | https://arxiv.org/abs/2610.00980 | multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2610.01769 | CONTRA: Discovering and Qualifying Behavior-Changing Questions for Selective Clarification in LLM Code Generation | 2026-10-01 | https://arxiv.org/abs/2610.01769 | agentic-software-development, human-oversight, practice | high | noted |

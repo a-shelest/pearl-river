@@ -13,3 +13,5 @@
 | arxiv:2603.13026 | PISmith: Reinforcement Learning-based Red Teaming for Prompt Injection Defenses | 2026-03-13 | https://arxiv.org/abs/2603.13026 | safety-and-security, models-for-agents | medium | catalogued |
 | arxiv:2603.13424 | Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection | 2026-03-13 | https://arxiv.org/abs/2603.13424 | safety-and-security, multi-agent-systems | high | noted |
 | arxiv:2605.00827 | Separating Intelligence from Execution: A Workflow Engine for the Model Context Protocol | 2026-03-13 | https://arxiv.org/abs/2605.00827 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |
+| web:doi.org/10.1038/s41746-026-02517-5 | The role of agentic artificial intelligence in healthcare: a scoping review | 2026-03-14 | https://doi.org/10.1038/s41746-026-02517-5 | industry-health | high | noted |
+| web:doi.org/10.1609/aaai.v40i42.40895 | MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers | 2026-03-14 | https://doi.org/10.1609/aaai.v40i42.40895 | safety-and-security, tools-and-protocols | high | noted |

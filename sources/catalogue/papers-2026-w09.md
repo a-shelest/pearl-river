@@ -3,10 +3,12 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2602.19439 | OptiRepair: Closed-Loop Diagnosis and Repair of Supply Chain Optimization Models with LLM Agents | 2026-02-23 | https://arxiv.org/abs/2602.19439 | industry-logistics, reasoning-and-planning, models-for-agents | high | noted |
+| arxiv:2602.20156 | Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks | 2026-02-23 | https://arxiv.org/abs/2602.20156 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2603.00123 | CT-Flow: Orchestrating CT Interpretation Workflow with Model Context Protocol Servers | 2026-02-23 | https://arxiv.org/abs/2603.00123 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |
 | arxiv:2602.20867 | SoK: Agentic Skills, Beyond Tool Use in LLM Agents | 2026-02-24 | https://arxiv.org/abs/2602.20867 | tools-and-protocols, safety-and-security | high | noted |
 | arxiv:2602.21806 | Where Agent Frameworks Fall Short | 2026-02-25 | https://arxiv.org/abs/2602.21806 | frameworks-and-platforms | high | noted |
 | arxiv:2602.22406 | Towards Autonomous Memory Agents | 2026-02-25 | https://arxiv.org/abs/2602.22406 | memory | medium | catalogued |
+| web:doi.org/10.1109/tse.2026.3667895 | Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents | 2026-02-25 | https://doi.org/10.1109/tse.2026.3667895 | industry-manufacturing, multi-agent-systems | high | noted |
 | arxiv:2603.00214 | Agentic Scientific Simulation: Execution-Grounded Model Construction and Reconstruction | 2026-02-27 | https://arxiv.org/abs/2603.00214 | industry-scientific-research | low | catalogued |
 | arxiv:2603.00476 | Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents | 2026-02-28 | https://arxiv.org/abs/2603.00476 | tools-and-protocols, safety-and-security | high | noted |
 | arxiv:2603.00532 | DenoiseFlow: Uncertainty-Aware Denoising for Reliable LLM Agentic Workflows | 2026-02-28 | https://arxiv.org/abs/2603.00532 | workflows-and-orchestration, operations-and-cost | medium | catalogued |

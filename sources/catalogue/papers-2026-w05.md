@@ -5,6 +5,7 @@
 | arxiv:2601.20106 | Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers Use of Coding Agents | 2026-01-27 | https://arxiv.org/abs/2601.20106 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2601.20245 | How AI Impacts Skill Formation | 2026-01-28 | https://arxiv.org/abs/2601.20245 | tools-and-protocols | medium | catalogued |
 | arxiv:2601.20323 | ECG-Agent: On-Device Tool-Calling Agent for ECG Multi-Turn Dialogue | 2026-01-28 | https://arxiv.org/abs/2601.20323 | tools-and-protocols | medium | catalogued |
+| arxiv:2601.20404 | On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents | 2026-01-28 | https://arxiv.org/abs/2601.20404 | agentic-software-development, operations-and-cost | high | noted |
 | arxiv:2601.21916 | JADE: Bridging the Strategic-Operational Gap in Dynamic Agentic RAG | 2026-01-29 | https://arxiv.org/abs/2601.21916 | retrieval-and-rag | medium | catalogued |
 | arxiv:2601.22311 | From Myopic to Foresighted: Long-Horizon Planning in LLM Agents | 2026-01-29 | https://arxiv.org/abs/2601.22311 | reasoning-and-planning | medium | catalogued |
 | arxiv:2601.22386 | Specialists or Generalists? Multi-Agent and Single-Agent LLMs for Essay Grading | 2026-01-29 | https://arxiv.org/abs/2601.22386 | industry-education, multi-agent-systems | high | noted |
