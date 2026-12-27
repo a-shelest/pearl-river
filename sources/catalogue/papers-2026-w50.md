@@ -352,7 +352,7 @@
 | arxiv:2612.17071 | DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation | 2026-12-10 | https://arxiv.org/abs/2612.17071 | evaluation, reasoning-and-planning | low | catalogued |
 | arxiv:2612.17087 | Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents | 2026-12-10 | https://arxiv.org/abs/2612.17087 |  |  | catalogued |
 | arxiv:2612.17119 | CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping | 2026-12-10 | https://arxiv.org/abs/2612.17119 | operations-and-cost | medium | catalogued |
-| arxiv:2612.17122 | When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate | 2026-12-10 | https://arxiv.org/abs/2612.17122 | safety-and-security, operations-and-cost | medium | catalogued |
+| arxiv:2612.17122 | When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate | 2026-12-10 | https://arxiv.org/abs/2612.17122 | safety-and-security | high | noted |
 | arxiv:2612.17124 | RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems | 2026-12-10 | https://arxiv.org/abs/2612.17124 | memory, multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2612.17171 | ASSAY: Testing Harness Edits Where the Agent Fails | 2026-12-10 | https://arxiv.org/abs/2612.17171 | workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.17172 | PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent | 2026-12-10 | https://arxiv.org/abs/2612.17172 |  |  | skipped |
@@ -485,7 +485,7 @@
 | arxiv:2612.20381 | Interlace: Reclaiming Host KV Cache for LLM Agent Workflows | 2026-12-13 | https://arxiv.org/abs/2612.20381 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2612.20397 | How Much Can Stealthy Insiders Degrade a Team of LLM Agents? | 2026-12-13 | https://arxiv.org/abs/2612.20397 |  |  | catalogued |
 | arxiv:2612.20437 | InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure? | 2026-12-13 | https://arxiv.org/abs/2612.20437 | operations-and-cost, agentic-software-development | medium | catalogued |
-| arxiv:2612.20439 | Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System | 2026-12-13 | https://arxiv.org/abs/2612.20439 | multi-agent-systems, operations-and-cost | medium | catalogued |
+| arxiv:2612.20439 | Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System | 2026-12-13 | https://arxiv.org/abs/2612.20439 | agentic-software-development, human-oversight, multi-agent-systems | high | noted |
 | arxiv:2612.20481 | Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data | 2026-12-13 | https://arxiv.org/abs/2612.20481 |  |  | catalogued |
 | arxiv:2612.20489 | SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps | 2026-12-13 | https://arxiv.org/abs/2612.20489 | evaluation, safety-and-security, agentic-software-development | medium | catalogued |
 | arxiv:2612.20492 | Policy-Gated Verifiable Inference for GraphRAG | 2026-12-13 | https://arxiv.org/abs/2612.20492 | retrieval-and-rag, knowledge-graphs, operations-and-cost | medium | catalogued |

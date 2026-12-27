@@ -17,3 +17,4 @@
 | arxiv:2611.28763 | Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub | 2026-11-21 | https://arxiv.org/abs/2611.28763 | safety-and-security, agentic-software-development | high | noted |
 | arxiv:2611.29268 | Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection | 2026-11-22 | https://arxiv.org/abs/2611.29268 | tools-and-protocols, evaluation, safety-and-security | medium | catalogued |
 | arxiv:2611.29822 | Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills | 2026-11-22 | https://arxiv.org/abs/2611.29822 | tools-and-protocols, agentic-software-development | medium | catalogued |
+| arxiv:2612.11787 | Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents | 2026-11-22 | https://arxiv.org/abs/2612.11787 | tools-and-protocols, human-oversight, workflows-and-orchestration | high | noted |

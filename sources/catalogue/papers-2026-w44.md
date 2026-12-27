@@ -19,6 +19,7 @@
 | arxiv:2610.39733 | Bank-World: A Benchmark for Evaluating Agents on Banking Workflows | 2026-10-29 | https://arxiv.org/abs/2610.39733 | workflows-and-orchestration, evaluation | medium | catalogued |
 | arxiv:2610.40256 | When Requirements Interact: Scaling Long-Horizon Coding via Interdependent Specifications | 2026-10-29 | https://arxiv.org/abs/2610.40256 | reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2610.41307 | Erase the Injected Region: Multimodal Prompt-Injection Defense with On-Policy Self-Distillation | 2026-10-30 | https://arxiv.org/abs/2610.41307 | safety-and-security, models-for-agents | medium | catalogued |
+| arxiv:2610.41437 | A prospective randomized study of patient-centered AI for clinical visit preparation | 2026-10-30 | https://arxiv.org/abs/2610.41437 | human-oversight | high | noted |
 | arxiv:2610.41885 | How Much Can Tool Calls Reveal About You? Privacy Leakage from Tool-Call Traces | 2026-10-30 | https://arxiv.org/abs/2610.41885 | tools-and-protocols, safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2610.41905 | Completeness and Cost of Retrieval Structures for Multi-Tool Requests in LLM Agents | 2026-10-30 | https://arxiv.org/abs/2610.41905 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2610.42141 | RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory | 2026-10-30 | https://arxiv.org/abs/2610.42141 |  |  | skipped |

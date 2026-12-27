@@ -289,7 +289,7 @@
 | arxiv:2612.27210 | Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness | 2026-12-16 | https://arxiv.org/abs/2612.27210 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2612.27320 | From Assistants to Coworkers: AI Agents in the Enterprise | 2026-12-16 | https://arxiv.org/abs/2612.27320 |  |  | catalogued |
 | arxiv:2612.27330 | SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents | 2026-12-16 | https://arxiv.org/abs/2612.27330 |  |  | catalogued |
-| arxiv:2612.27331 | Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation | 2026-12-16 | https://arxiv.org/abs/2612.27331 | evaluation | medium | catalogued |
+| arxiv:2612.27331 | Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation | 2026-12-16 | https://arxiv.org/abs/2612.27331 | evaluation, models-for-agents, operations-and-cost | high | noted |
 | arxiv:2612.27408 | Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents | 2026-12-16 | https://arxiv.org/abs/2612.27408 | memory, evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.27471 | Scaling Unattended Evolution of Robot-Use Agents in the Real World | 2026-12-16 | https://arxiv.org/abs/2612.27471 |  |  | skipped |
 | arxiv:2612.27502 | Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication | 2026-12-16 | https://arxiv.org/abs/2612.27502 | multi-agent-systems, human-oversight | medium | catalogued |

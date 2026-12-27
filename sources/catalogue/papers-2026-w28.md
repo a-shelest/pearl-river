@@ -11,6 +11,7 @@
 | arxiv:2608.28606 | Cognitive Cells: A Compositional Framework for Populations of Small Language Models | 2026-07-08 | https://arxiv.org/abs/2608.28606 | models-for-agents, frameworks-and-platforms | medium | catalogued |
 | arxiv:2607.08147 | Prismata: Confining Cross-Site Prompt Injection in Web Agents | 2026-07-09 | https://arxiv.org/abs/2607.08147 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2607.08691 | ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation | 2026-07-09 | https://arxiv.org/abs/2607.08691 |  |  | catalogued |
+| arxiv:2607.08849 | Experimental Evidence on the Learning Impact of Generative AI | 2026-07-09 | https://arxiv.org/abs/2607.08849 |  |  | catalogued |
 | arxiv:2607.09822 | Memory-Conditioned Tool Calling for Camera-First Visual Agents | 2026-07-10 | https://arxiv.org/abs/2607.09822 | memory, tools-and-protocols | medium | catalogued |
 | arxiv:2607.09902 | Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code | 2026-07-10 | https://arxiv.org/abs/2607.09902 | agentic-software-development, human-oversight | high | read |
 | arxiv:2607.10463 | GRASP: GRanularity-Aware Search Policy for Agentic RAG | 2026-07-11 | https://arxiv.org/abs/2607.10463 | retrieval-and-rag | medium | catalogued |

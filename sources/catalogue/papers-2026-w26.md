@@ -8,5 +8,6 @@
 | arxiv:2607.09713 | Closed-Loop Control with Rule-Aligned Small Language Models and Multi-Agent Self-Correction | 2026-06-24 | https://arxiv.org/abs/2607.09713 | multi-agent-systems, reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2606.26479 | Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents | 2026-06-25 | https://arxiv.org/abs/2606.26479 | safety-and-security, evaluation | high | noted |
 | arxiv:2606.26793 | MIRROR: Novelty-Constrained Memory-Guided MCTS Red-Teaming for Agentic RAG | 2026-06-25 | https://arxiv.org/abs/2606.26793 | memory, retrieval-and-rag, safety-and-security | medium | catalogued |
+| web:doi.org/10.1038/s41591-026-04503-6 | Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial | 2026-06-26 | https://doi.org/10.1038/s41591-026-04503-6 | human-oversight | high | noted |
 | arxiv:2606.28756 | AICID: Unique Identifiers for AI Scientists | 2026-06-27 | https://arxiv.org/abs/2606.28756 |  |  | catalogued |
 | arxiv:2606.30689 | Citation Discipline in Spec-Driven Development: A Cross-Model Empirical Study of Output Determinism and Automated Hallucination Detection in LLM-Generated Code | 2026-06-28 | https://arxiv.org/abs/2606.30689 | agentic-software-development | medium | catalogued |
