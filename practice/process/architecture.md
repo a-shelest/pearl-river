@@ -5,7 +5,7 @@ applies_to: "New business applications by small and middle-sized teams. The evid
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 10
+independent_sources: 13
 disagreement: "None found"
 ---
 # Architecture
@@ -23,6 +23,7 @@ Build one program with strict modules, and split off a service only when you can
 - Some teams went back from many services to one program. The reasons were cost, complexity, scaling, speed and organization. ([back to one program](../../sources/papers/doi.org-10.3390-electronics13081452-8a5d63.md))
 - One program with strict modules is seen by practitioners as another way, or as a step before services. ([one program in modules](../../sources/papers/doi.org-10.1145-3643657.3643911-445620.md))
 - Setup code by agents is as clean as that of people in one measure, but their changes are four times larger. More services mean more of it. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
+- With one system spread over 46 repositories, short descriptions of each repository, folder and file helped more to find a fault than searching the code: the right file was in the first ten in 82%. ([finding faults across 46 repositories](../../sources/papers/2512.05908.md))
 
 ### Keeping the structure
 
@@ -31,6 +32,8 @@ Build one program with strict modules, and split off a service only when you can
 - Faults between files, such as a missing setting or a route without its check for sign-in, pass types and tests. ([patchwork faults](../../sources/papers/2607.08981.md))
 - Tidier code costs fewer tokens to review, mostly because its files are smaller. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
 - Agents are worst at keeping dependencies in order: 4.3% of such cases were solved. Of all results 13.3% passed every test and still broke the structure. ([structure that lasts](../../sources/papers/2603.27745.md))
+- Large clean-ups over about eleven files are hard: the best model did 41.2% of them. ([large clean-ups of code](../../sources/papers/2608.09802.md))
+- When agents act on a review comment about structure, 48.1% of the changes that pass all tests are still not what the reviewer asked for. ([acting on review comments](../../sources/papers/2612.07307.md))
 - Meta gained most by making the code simpler, and by letting the agent look at the real state of the app. ([Meta builds an app with agents](../../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md))
 
 ### ACID and SOLID
@@ -86,3 +89,6 @@ Our own view on ACID, without a source: it is a promise of the database, so choo
 - [Are We SOLID Yet? An Empirical Study on Prompting LLMs to Detect Design Principle Violations](../../sources/papers/doi.org-10.1109-ase63991.2025.00350-6d7bca.md), grade A
 - [Needle in the Repo: A Benchmark for Maintainability in AI-Generated Repository Edits](../../sources/papers/2603.27745.md), grade B
 - [How Meta Built Forum With AI-Native Engineering](../../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md), grade C
+- [Natural Language Summarization Enables Multi-Repository Bug Localization by LLMs in Microservice Architectures](../../sources/papers/2512.05908.md), grade B
+- [SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring](../../sources/papers/2608.09802.md), grade B
+- [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](../../sources/papers/2612.07307.md), grade B

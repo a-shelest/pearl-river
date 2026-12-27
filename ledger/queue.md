@@ -15,7 +15,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:sample-1-defaults | 3 | Sample 1 needs default choices for language, database and architecture, and tools with a checked licence | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
-| gap:csharp-and-front-end-frameworks | 3 | No test results for agents writing C#, and none that compare front-end frameworks | 2026-12-28 |
 | gap:guided-process-or-direct-request | 3 | No independent test compares a guided process such as Spec Kit with one direct request that has the same content | 2026-12-28 |
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:review-share-agent-teams | 3 | Hypothesis human-review-limits-delivery: time by step (coding, waiting, review, release) for teams where agents write most changes, from a source without a product to sell | 2026-12-28 |

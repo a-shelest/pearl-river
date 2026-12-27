@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2607.18057 | Test Coverage Analysis of Agentic Pull Requests | 2026-07-20 | https://arxiv.org/abs/2607.18057 | agentic-software-development, evaluation, practice | high | noted |
 | arxiv:2607.18161 | TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization | 2026-07-20 | https://arxiv.org/abs/2607.18161 | practice, agentic-software-development | high | noted |
 | arxiv:2607.18806 | AI Tour Meeting: Group Travel Planning by LLM Agents | 2026-07-21 | https://arxiv.org/abs/2607.18806 | reasoning-and-planning | medium | catalogued |
 | arxiv:2607.19794 | TriAgent: Divergence-Aware Multi-Agent Committees for Cost-Efficient Financial Sentiment Analysis | 2026-07-22 | https://arxiv.org/abs/2607.19794 | multi-agent-systems, operations-and-cost, agentic-software-development | medium | catalogued |

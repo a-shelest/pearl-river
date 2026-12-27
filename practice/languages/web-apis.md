@@ -5,7 +5,7 @@ applies_to: "Web services that agents mostly write. The evidence comes from smal
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 9
+independent_sources: 10
 disagreement: "none found"
 ---
 # Language for a web API written by agents
@@ -25,6 +25,7 @@ Changed on 2026-12-28: before, TypeScript came first by judgement alone. Then te
 - In a test of 340 cases, agents did better in Python than on average in all twelve setups. TypeScript was best or second best with most newer agents. Go stayed below the average in all twelve. ([tests in eight languages](../../sources/papers/2609.34752.md))
 - In records of thirteen models, by our own sums, Go was lowest for twelve of them, at 52.9% on average. Rust, Java, PHP, C and JavaScript with TypeScript lay between 65 and 71%, which is too close to call. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md))
 - In early 2025 the lead of Python was far larger, at about half solved against 12 to 23% elsewhere. Part of that came from harder problems. ([repairs in eight languages](../../sources/papers/2504.02605.md), [Amazon's test in four languages](../../sources/papers/2504.08703.md))
+- In C# the same agents and models of 2025 solved 40% of tasks, against 70% of a known Python set. The tasks may differ in difficulty. ([repairs in C#](../../sources/papers/2511.02352.md))
 - Checking with the compiler while the agent writes gave up to 11% more passed tests in C, C++ and TypeScript. ([compiler inside the agent](../../sources/papers/2605.15238.md))
 - A method that only allows fitting types halved compile faults in TypeScript. ([types that guide the model](../../sources/papers/2504.09246.md))
 
@@ -48,7 +49,7 @@ The token figures and test results are measured. The rest is general knowledge o
 | No special need | Python with a type checker in the build |
 | One language for server and browser | TypeScript with strict types |
 | People who can review the code | The language they read best. Review is the tight spot, see [agentic software development](../../topics/agentic-software-development/overview.md) |
-| Low running cost and speed under load | Rust, Java, C# or Go. Measure your own service first |
+| Low running cost and speed under load | Rust or Java first, since agents were weaker in Go and C#. Measure your own service first |
 
 Confidence is low. This choice should be tested in a sample, with the same service in two or three languages.
 
@@ -78,3 +79,4 @@ Nothing yet.
 - [SWE-PolyBench: A multi-language benchmark for repository level evaluation of coding agents](../../sources/papers/2504.08703.md), grade B
 - [Trellis: Bringing Compiler-Guided Repair into Agentic Code Generation](../../sources/papers/2605.15238.md), grade B
 - [Type-Constrained Code Generation with Language Models](../../sources/papers/2504.09246.md), grade B
+- [SWE-Sharp-Bench: A Reproducible Benchmark for C# Software Engineering Tasks](../../sources/papers/2511.02352.md), grade B

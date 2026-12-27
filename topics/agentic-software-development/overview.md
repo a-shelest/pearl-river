@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 30
+independent_sources: 32
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -52,6 +52,7 @@ This page covers output, review and merging, and gives [one way of working from 
 
 - No sudden drop in quality showed up in reverted changes or quick fixes. Those measures miss defects, incidents and code that gets harder to maintain. The next study followed single lines for longer and did find a difference. ([enterprise study](../../sources/papers/2607.01904.md))
 - Agent code needs more fixing after the merge. In 182 open-source projects its lines were corrected at a rate 49% higher than lines by people (95% range: 5% to 112%), and people made about half of those bug fixes. Total upkeep was about the same. ([after the merge](../../sources/papers/2607.09902.md))
+- Two other studies of public projects disagree. Lines by agents were not changed sooner than lines by people in 215 projects, and agent files were changed less often in 100 projects. The answer depends on the agent, the time and how lines are counted. ([how long agent code lives](../../sources/papers/2601.16809.md), [who maintains agent files](../../sources/papers/2605.06464.md))
 - Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
 - Projects that merged more changes without any review had more upkeep of agent code. This is a link and not proof of a cause. ([after the merge](../../sources/papers/2607.09902.md))
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
@@ -167,3 +168,5 @@ Only the abstracts of these papers were read.
 - [3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse](../../sources/papers/2607.07980.md), grade B
 - [Early-Stage Prediction of Review Effort in AI-Generated Pull Requests](../../sources/papers/2601.00753.md), grade B
 - [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](../../sources/papers/2605.01160.md), grade B
+- [Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source](../../sources/papers/2601.16809.md), grade B
+- [To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study](../../sources/papers/2605.06464.md), grade B

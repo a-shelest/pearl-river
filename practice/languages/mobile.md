@@ -5,7 +5,7 @@ applies_to: "Applications for phones that agents help to write"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 1
+independent_sources: 2
 disagreement: "None found"
 ---
 # Language for mobile applications
@@ -22,6 +22,7 @@ The choice of language is our own judgement, because no study compared the langu
 
 - On tasks from a real iPhone application in Swift and Objective-C, the best of 22 setups finished 12%. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
 - The same model did up to six times better in one agent than in another. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
+- In open projects 71% of agents' changes to Android applications were accepted and 63% for iPhone. Changes to structure and build did worst. ([agents in phone applications](../../sources/papers/2602.12144.md))
 - A short request to program defensively raised the share of passed tests by 7.4 points. Long, complex requests made results worse. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
 
 ## Approaches compared
@@ -60,3 +61,4 @@ Nothing yet.
 ## Sources
 
 - [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md), grade A
+- [On the Adoption of AI Coding Agents in Open-source Android and iOS Development](../../sources/papers/2602.12144.md), grade B

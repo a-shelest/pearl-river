@@ -7,4 +7,5 @@
 | arxiv:2512.02230 | Benchmarking LLM Agents for Wealth-Management Workflows | 2025-12-01 | https://arxiv.org/abs/2512.02230 | workflows-and-orchestration, evaluation | medium | catalogued |
 | arxiv:2512.03262 | Is Vibe Coding Safe? Benchmarking Vulnerability of Agent-Generated Code in Real-World Tasks | 2025-12-02 | https://arxiv.org/abs/2512.03262 | practice, safety-and-security | high | noted |
 | arxiv:2512.04123 | Measuring Agents in Production | 2025-12-02 | https://arxiv.org/abs/2512.04123 | workflows-and-orchestration, frameworks-and-platforms, human-oversight, evaluation, operations-and-cost, models-for-agents | high | noted |
+| arxiv:2512.05908 | Natural Language Summarization Enables Multi-Repository Bug Localization by LLMs in Microservice Architectures | 2025-12-05 | https://arxiv.org/abs/2512.05908 | retrieval-and-rag, agentic-software-development, practice | high | noted |
 | arxiv:2512.06060 | Reinforcement Learning Integrated Agentic RAG for Software Test Cases Authoring | 2025-12-05 | https://arxiv.org/abs/2512.06060 | retrieval-and-rag, models-for-agents, agentic-software-development | medium | catalogued |

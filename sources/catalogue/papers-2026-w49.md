@@ -477,7 +477,7 @@
 | arxiv:2612.07186 | NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses | 2026-12-04 | https://arxiv.org/abs/2612.07186 | workflows-and-orchestration, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.07271 | MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents | 2026-12-04 | https://arxiv.org/abs/2612.07271 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.07273 | Cooperative agents specialize more but explore less | 2026-12-04 | https://arxiv.org/abs/2612.07273 | multi-agent-systems | medium | catalogued |
-| arxiv:2612.07307 | GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews | 2026-12-04 | https://arxiv.org/abs/2612.07307 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2612.07307 | GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews | 2026-12-04 | https://arxiv.org/abs/2612.07307 | agentic-software-development, evaluation, practice | high | noted |
 | arxiv:2612.07311 | Predictive Safety Filtering for Communication-Free Learning-Based Nonlinear Multi-Agent Systems | 2026-12-04 | https://arxiv.org/abs/2612.07311 | multi-agent-systems, safety-and-security | medium | catalogued |
 | arxiv:2612.07398 | Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution? | 2026-12-04 | https://arxiv.org/abs/2612.07398 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |
 | arxiv:2612.07418 | PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents | 2026-12-04 | https://arxiv.org/abs/2612.07418 | tools-and-protocols, operations-and-cost | medium | catalogued |

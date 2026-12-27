@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 22
+independent_sources: 23
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -28,6 +28,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - First requests left out something needed in 56% of 100 real sessions. Eight models lost 53 to 67 points when they had to find the rest in the code, and planning mode did not help. ([requests that leave things out](../../sources/papers/2610.17757.md))
 - Missing a requirement that nobody wrote down was the largest cause of failure in 163 repairs and features, in 24.5 to 46.0% of cases. ([where agents lose the requirement](../../sources/papers/2608.09072.md))
 - The same final requirements reached through changes of mind failed in 35 of 100 cases that worked with the direct text. ([changed minds confuse agents](../../sources/papers/2608.09799.md))
+- In 3,553 real sessions late requirements were followed by twice as much replaced code. Warning the agent that more would come did not help. ([wishes that come late](../../sources/papers/2609.03028.md))
 - Checking each step of a guided process against the code raised quality by only 0.15 on a scale of 1 to 5. ([Spec Kit with checks against the code](../../sources/papers/2604.05278.md))
 - A question is worth asking when the answer changes what the program does. An agent with that rule chose better questions. ([asking only useful questions](../../sources/papers/2610.01769.md))
 - For strong models the form of a design hardly matters. Weaker models do much better with exact interfaces, such as OpenAPI or typed contracts. ([ways to write down a design](../../sources/papers/2608.21747.md))
@@ -110,3 +111,4 @@ Confidence is medium for a full text at the start, which several tests support, 
 - [CONTRA: Discovering and Qualifying Behavior-Changing Questions for Selective Clarification in LLM Code Generation](../../sources/papers/2610.01769.md), grade B
 - [Waypoint: Collaborative Planning and Authorising with Coding Agents](../../sources/papers/2611.36197.md), grade B
 - [Developers as Managers of AI Agents: A Workplace Shadowing Study](../../sources/papers/2610.33588.md), grade B
+- [Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions](../../sources/papers/2609.03028.md), grade B
