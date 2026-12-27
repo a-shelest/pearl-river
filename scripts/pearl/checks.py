@@ -1,0 +1,325 @@
+"""Checks at the end of a run, and the index pages that are built from the files."""
+import datetime
+import re
+from pathlib import Path
+
+from scripts.pearl.catalogue import COLUMNS, FOLDER, load_catalogue, note_path
+from scripts.pearl.files import RESERVED, load_config, read_page, read_table, table, write_text
+from scripts.pearl.ledger import RUNS
+
+STATUSES = ["Answered", "Partial", "Pointers only", "Not started"]
+NOTE_FOLDERS = [f"sources/{kind}" for kind in ("papers", "repos", "articles", "courses")]
+PAGE_FOLDERS = ["topics", "practice", "projects", "companies", "industries"]
+INDEXED = [*PAGE_FOLDERS, "hypotheses", *NOTE_FOLDERS, str(FOLDER)]
+NOTE_FIELDS = ["id", "url", "published", "read", "grade", "topics"]
+NOTE_SECTIONS = ["What the source says", "What we conclude", "Limits"]
+TOPIC_FIELDS = ["status", "confidence", "applies_to", "tested", "reviewed", "next_review", "independent_sources",
+                "disagreement"]
+TOPIC_SECTIONS = ["Short answer", "What is known", "Open questions", "Sources"]
+HYPOTHESIS_FIELDS = ["status", "job", "opened", "result_expires"]
+HYPOTHESIS_SECTIONS = ["What would disprove it", "Evidence it came from", "Evidence for", "Evidence against", "History"]
+UPPER_NAMES = {"README.md", "AGENTS.md", "CLAUDE.md", "LICENSE"}
+_LINK = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
+_CODE = re.compile(r"^```.*?^```[^\n]*$|`[^`\n]*`", re.MULTILINE | re.DOTALL)
+_NAME = re.compile(r"[a-z0-9._-]{1,100}")
+
+
+# Reading a page
+
+def _sections(body):
+    parts = re.split(r"^## +(.+?) *$", body, flags=re.MULTILINE)
+    return {name: text.strip() for name, text in zip(parts[1::2], parts[2::2])}
+
+
+def _title(body, path):
+    found = re.search(r"^# +(.+)$", body, re.MULTILINE)
+    return found.group(1).strip() if found else path.stem
+
+
+def _links(path, text):
+    """Links to other files here, as (address as written, file, heading)."""
+    found = []
+    for _, address in _LINK.findall(_CODE.sub("", text)):
+        if not re.match(r"[a-z][a-z0-9+.-]*:", address, re.IGNORECASE):
+            name, _, heading = address.partition("#")
+            found.append((address, (path.parent / name).resolve() if name else path.resolve(), heading))
+    return found
+
+
+def _headings(path):
+    lines = re.findall(r"^#+ +(.+?) *$", _CODE.sub("", path.read_text("utf-8")), re.MULTILINE)
+    return {re.sub(r"[^\w\- ]", "", _LINK.sub(r"\1", line).lower()).replace(" ", "-") for line in lines}
+
+
+def _notes_linked(root, path, text):
+    folders = [(root / folder).resolve() for folder in NOTE_FOLDERS]
+    return {file for _, file, _ in _links(path, text) if file.parent in folders and file.name != "index.md"}
+
+
+def _claims(text):
+    """Each bullet, table row or paragraph is one claim."""
+    claims, rows = [], 0
+    for line in text.splitlines():
+        line, rows = line.rstrip(), rows + 1 if line.startswith("|") else 0
+        if not line or line.startswith("#") or 0 < rows <= 2:
+            claims.append("")
+        elif rows or re.match(r"\s*(?:[-*]|\d+\.) ", line) or not claims:
+            claims.append(line.strip())
+        else:
+            claims[-1] = f"{claims[-1]} {line.strip()}".strip()
+    return [claim for claim in claims if claim and claim != "Nothing yet."]
+
+
+def _is_date(value):
+    try:
+        return bool(datetime.date.fromisoformat(str(value)))
+    except ValueError:
+        return False
+
+
+# Rules for one page. Each returns a list of problems.
+
+def _basics(meta, sections, fields, needed):
+    problems = [f"needs {field} at the top" for field in fields if meta.get(field) in (None, "", [])]
+    return problems + [f"needs text under '{name}'" for name in needed if not sections.get(name)]
+
+
+def _dates(meta, *fields, other=()):
+    return [f"{field} must be a date such as 2026-01-31, not {meta[field]!r}" for field in fields
+            if meta.get(field) and meta[field] not in other and not _is_date(meta[field])]
+
+
+def _one_of(meta, field, allowed):
+    value = meta.get(field)
+    return [f"{field} must be one of {', '.join(allowed)}, not {value!r}"] if value and value not in allowed else []
+
+
+def _check_note(root, path, meta, sections, catalogue):
+    problems = _basics(meta, sections, NOTE_FIELDS, NOTE_SECTIONS)
+    problems += _one_of(meta, "grade", ["A", "B", "C", "D"])
+    problems += _dates(meta, "published", "read", other=("unknown",))
+    if meta.get("url") and not re.match(r"https?://\S+$", str(meta["url"])):
+        problems.append("url must be a full web address")
+    item = meta.get("id")
+    if item and item not in catalogue:
+        problems.append(f"{item} is not in the catalogue")
+    if item and re.match(r"(arxiv|github|web):", item) and path.name != note_path(item).name:
+        problems.append(f"the note for {item} belongs in {note_path(item).name}")
+    return problems
+
+
+def _check_topic(root, path, meta, sections, catalogue):
+    status = meta.get("status")
+    problems = _basics(meta, sections, TOPIC_FIELDS, TOPIC_SECTIONS if status in ("Answered", "Partial") else [])
+    problems += _one_of(meta, "status", STATUSES) + _one_of(meta, "confidence", ["low", "medium", "high"])
+    problems += _dates(meta, "reviewed", "next_review")
+    known, look = sections.get("What is known", ""), sections.get("Where to look next", "")
+    for claim in _claims(known):
+        if not _notes_linked(root, path, claim):
+            problems.append(f"a claim has no link to a note: {claim[:80]}")
+    notes = _notes_linked(root, path, "\n".join(sections.values()))
+    independent = meta.get("independent_sources", 0)
+    if not isinstance(independent, int) or independent > len(notes):
+        problems.append(f"independent_sources is {independent}, but the page links to {len(notes)} notes")
+    elif status == "Answered" and independent < 3:
+        problems.append("Answered needs at least three independent sources")
+    elif status == "Answered" and not any(_grade(note) in ("A", "B") for note in notes):
+        problems.append("Answered needs at least one strong source, graded A or B")
+    if status == "Pointers only":
+        pointers = [claim for claim in _claims(look) if _LINK.search(claim)]
+        if not pointers:
+            problems.append("needs links under 'Where to look next'")
+        for claim in pointers:
+            if len(re.findall(r"\w+", _LINK.sub("", claim))) < 3:
+                problems.append(f"a link does not say what it answers: {claim[:80]}")
+    return problems
+
+
+def _grade(note):
+    try:
+        return read_page(note)[0].get("grade")
+    except (OSError, ValueError):
+        return None
+
+
+def _check_hypothesis(root, path, meta, sections, catalogue):
+    problems = _basics(meta, sections, HYPOTHESIS_FIELDS, HYPOTHESIS_SECTIONS)
+    problems += _one_of(meta, "status", ["open", "supported", "rejected"])
+    problems += _dates(meta, "opened") + _dates(meta, "result_expires", other=("none",))
+    origin = _notes_linked(root, path, sections.get("Evidence it came from", ""))
+    proof = _notes_linked(root, path, sections.get("Evidence for", ""))
+    for note in sorted(origin & proof):
+        problems.append(f"{note.name} suggested the hypothesis, so it cannot also be evidence for it")
+    if meta.get("status") == "supported":
+        if not proof - origin:
+            problems.append("supported needs new notes under 'Evidence for'")
+        if meta.get("result_expires") == "none":
+            problems.append("a supported result needs a date in result_expires")
+    return problems
+
+
+def _rules_for(path):
+    folder = path.as_posix()
+    if path.suffix != ".md" or path.name == "index.md":
+        return None
+    if any(folder.startswith(f"{name}/") for name in NOTE_FOLDERS):
+        return _check_note
+    if any(folder.startswith(f"{name}/") for name in PAGE_FOLDERS):
+        return _check_topic
+    return _check_hypothesis if folder.startswith("hypotheses/") else None
+
+
+# Rules for the whole knowledge base
+
+def _bad_name(path):
+    parts = [part for part in path.parts if part not in UPPER_NAMES and not part.startswith(".")]
+    return any(not _NAME.fullmatch(part) or part.split(".")[0] in RESERVED or part.endswith(".") for part in parts)
+
+
+def _pages(root):
+    skipped = {"docs", "templates", "tests", "scripts"}
+    pages = (path.relative_to(root) for path in root.rglob("*.md"))
+    return sorted(path for path in pages if path.parts[0] not in skipped and not path.parts[0].startswith("."))
+
+
+def _broken_links(root):
+    problems, headings = [], {}
+    for page in _pages(root):
+        for address, file, heading in _links(root / page, (root / page).read_text("utf-8")):
+            if not file.exists() or not file.is_relative_to(root.resolve()):
+                problems.append(f"{page.as_posix()}: broken link {address}")
+            elif heading and file.suffix == ".md":
+                if file not in headings:
+                    headings[file] = _headings(file)
+                if heading not in headings[file]:
+                    problems.append(f"{page.as_posix()}: broken link {address}")
+    return problems
+
+
+def _catalogued_twice(root):
+    seen, problems = {}, []
+    for path in sorted((root / FOLDER).glob("*-*.md")):
+        for row in read_table(path.read_text("utf-8"), COLUMNS):
+            if row["id"] in seen:
+                problems.append(f"{FOLDER.as_posix()}/{path.name}: {row['id']} is catalogued twice, "
+                                f"also in {seen[row['id']]}")
+            seen.setdefault(row["id"], path.name)
+    return problems
+
+
+def _too_many_open(root):
+    most = load_config(root)["max_open_hypotheses"]
+    is_open = 0
+    for path in (root / "hypotheses").glob("*.md"):
+        try:
+            is_open += read_page(path)[0].get("status") == "open"
+        except ValueError:
+            continue  # reported with the page itself
+    return [f"hypotheses: {is_open} are open, and the most is {most}"] if is_open > most else []
+
+
+def final_checks(root, changed):
+    """Problems in the changed pages, and in the knowledge base as a whole."""
+    root, problems = Path(root), []
+    catalogue = load_catalogue(root)
+    for path in sorted(set(map(Path, changed))):
+        if not (root / path).exists():
+            continue
+        found = ["the file name must be lower case letters, digits, dots and dashes"] if _bad_name(path) else []
+        rules = _rules_for(path)
+        if rules:
+            try:
+                meta, body = read_page(root / path)
+                found += rules(root, root / path, meta, _sections(body), catalogue)
+            except ValueError as error:
+                found.append(str(error))
+        problems += [f"{path.as_posix()}: {problem}" for problem in found]
+    return problems + _broken_links(root) + _catalogued_twice(root) + _too_many_open(root)
+
+
+# Index pages
+
+def _cell_link(title, address):
+    return f"[{re.sub(r'[\[\]]', '', title)}]({address})"
+
+
+def _describe(path):
+    """Title and front matter. A page that cannot be read still gets a line."""
+    try:
+        meta, body = read_page(path)
+    except ValueError:
+        return path.stem, {}
+    return _title(body, path), meta
+
+
+def _index_columns(folder):
+    if folder.startswith("sources/"):
+        return ["published", "grade", "topics"]
+    if folder.startswith("hypotheses"):
+        return ["status", "job", "opened"]
+    return ["status", "confidence", "reviewed"]
+
+
+def _folder_index(root, folder):
+    relative = folder.relative_to(root).as_posix()
+    pages = sorted(path for path in folder.glob("*.md") if path.name != "index.md")
+    folders = sorted(path for path in folder.iterdir() if path.is_dir())
+    parts = [f"# {relative.replace('/', ': ').replace('-', ' ').capitalize()}\n\nBuilt by `scripts/run.py`. Do not edit.\n"]
+    if folders:
+        rows = [{"folder": _cell_link(path.name, f"{path.name}/index.md"),
+                 "pages": sum(1 for page in path.rglob("*.md") if page.name != "index.md")} for path in folders]
+        parts.append(table(["folder", "pages"], rows))
+    if relative == FOLDER.as_posix():
+        rows = [{"list": _cell_link(path.stem, path.name),
+                 "items": len(read_table(path.read_text("utf-8"), COLUMNS))} for path in pages]
+        parts.append(table(["list", "items"], rows))
+    elif pages:
+        columns, rows = _index_columns(relative), []
+        for path in pages:
+            title, meta = _describe(path)
+            rows.append({"page": _cell_link(title, path.name), **{name: meta.get(name, "") for name in columns}})
+        parts.append(table(["page", *columns], rows))
+    if len(parts) == 1:
+        parts.append("Nothing here yet.\n")
+    write_text(folder / "index.md", "\n".join(parts))
+
+
+def _coverage(root):
+    rows, counts = [], dict.fromkeys(STATUSES, 0)
+    for name in PAGE_FOLDERS:
+        for path in sorted((root / name).rglob("*.md")):
+            if path.name == "index.md":
+                continue
+            title, meta = _describe(path)
+            status = meta.get("status", "")
+            counts[status] = counts.get(status, 0) + 1
+            rows.append({"page": _cell_link(title, path.relative_to(root).as_posix()), "status": status,
+                         "confidence": meta.get("confidence", ""), "sources": meta.get("independent_sources", ""),
+                         "reviewed": meta.get("reviewed", ""), "next review": meta.get("next_review", "")})
+    totals = table(["Status", "Pages"], [{"Status": name, "Pages": count} for name, count in counts.items() if name])
+    listing = table(["page", "status", "confidence", "sources", "reviewed", "next review"], rows)
+    write_text(root / "coverage.md", "# Coverage\n\nEvery page and how complete it is. Built by `scripts/run.py`. Do not "
+               f"edit.\n\n{totals}\n{listing}")
+
+
+def _ledger_index(root):
+    rows = []
+    for path in sorted((root / RUNS).glob("*.md"), reverse=True):
+        if path.name != "index.md":
+            _, meta = _describe(path)
+            rows.append({"run": _cell_link(path.stem, f"runs/{path.name}"), "task": meta.get("task", ""),
+                         "status": meta.get("status", ""), "started (UTC)": meta.get("started", ""),
+                         "finished (UTC)": meta.get("finished", ""), "items done": len(meta.get("done", []))})
+    write_text(root / "ledger/index.md", "# Runs\n\nNewest first. Built by `scripts/run.py`. Do not edit.\n\n"
+               + table(["run", "task", "status", "started (UTC)", "finished (UTC)", "items done"], rows))
+
+
+def build_indexes(root):
+    root = Path(root)
+    for name in INDEXED:
+        folder = root / name
+        folder.mkdir(parents=True, exist_ok=True)
+        for path in [folder, *sorted(path for path in folder.rglob("*") if path.is_dir())]:
+            _folder_index(root, path)
+    _ledger_index(root)
+    _coverage(root)
