@@ -17,5 +17,6 @@
 | arxiv:2605.23019 | PACE: Two-Timescale Self-Evolution for Small Language Model Agents | 2026-05-21 | https://arxiv.org/abs/2605.23019 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2605.23414 | When Planning Fails Despite Correct Execution: On Epistemic Calibration for LLM-Based Multi-Agent Systems | 2026-05-22 | https://arxiv.org/abs/2605.23414 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.24248 | Attested Tool-Server Admission: A Security Extension to the Model Context Protocol | 2026-05-22 | https://arxiv.org/abs/2605.24248 | tools-and-protocols, safety-and-security | medium | catalogued |
+| arxiv:2605.26144 | VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents | 2026-05-22 | https://arxiv.org/abs/2605.26144 | practice, evaluation | high | noted |
 | arxiv:2605.25200 | GroupTravelBench: Benchmarking LLM Agents on Multi-Person Travel Planning | 2026-05-24 | https://arxiv.org/abs/2605.25200 | evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2605.26165 | Tool-Schema Compression Enables Agentic RAG Under Constrained Context Budgets | 2026-05-24 | https://arxiv.org/abs/2605.26165 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |

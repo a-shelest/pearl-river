@@ -489,7 +489,7 @@
 | arxiv:2612.20437 | InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure? | 2026-12-13 | https://arxiv.org/abs/2612.20437 | operations-and-cost, agentic-software-development | medium | catalogued |
 | arxiv:2612.20439 | Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System | 2026-12-13 | https://arxiv.org/abs/2612.20439 | agentic-software-development, human-oversight, multi-agent-systems | high | noted |
 | arxiv:2612.20481 | Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data | 2026-12-13 | https://arxiv.org/abs/2612.20481 | evaluation | medium | catalogued |
-| arxiv:2612.20489 | SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps | 2026-12-13 | https://arxiv.org/abs/2612.20489 | evaluation, safety-and-security, agentic-software-development | medium | catalogued |
+| arxiv:2612.20489 | SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps | 2026-12-13 | https://arxiv.org/abs/2612.20489 | practice, evaluation | high | noted |
 | arxiv:2612.20492 | Policy-Gated Verifiable Inference for GraphRAG | 2026-12-13 | https://arxiv.org/abs/2612.20492 | retrieval-and-rag, knowledge-graphs, operations-and-cost | medium | catalogued |
 | arxiv:2612.20495 | What It Costs to Remember: The Energy of Cached Context in LLM Agents | 2026-12-13 | https://arxiv.org/abs/2612.20495 | memory, operations-and-cost | medium | catalogued |
 | arxiv:2612.20497 | Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks | 2026-12-13 | https://arxiv.org/abs/2612.20497 |  |  | skipped |

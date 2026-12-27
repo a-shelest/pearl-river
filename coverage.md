@@ -41,15 +41,15 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for command-line tools](practice/languages/command-line-tools.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Language for data and machine learning](practice/languages/data-and-machine-learning.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
 | [Language for infrastructure](practice/languages/infrastructure.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
-| [Language for mobile applications](practice/languages/mobile.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
-| [Language for systems software](practice/languages/systems.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
+| [Language for mobile applications](practice/languages/mobile.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
+| [Language for systems software](practice/languages/systems.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 11 | 2026-12-28 | 2027-03-28 |
-| [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
-| [Architecture](practice/process/architecture.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
-| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 16 | 2026-12-28 | 2027-03-28 |
-| [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 15 | 2026-12-28 | 2027-03-28 |
+| [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
+| [Architecture](practice/process/architecture.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |
+| [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
+| [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 13 | 2026-12-28 | 2027-03-28 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | medium | 25 | 2026-12-28 | 2027-03-28 |
 | [Security in the development process](practice/process/security.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |

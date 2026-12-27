@@ -5,7 +5,7 @@ applies_to: "Code by agents in public projects, checked with automatic tools"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 17
 disagreement: "none found"
 ---
 # Coding and code quality
@@ -31,6 +31,8 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - Two thirds of wrong patches came from a false belief about the code or the task, and correcting it led to a repair in 89% of cases. Look for the wrong assumption before you ask for another try. ([wrong beliefs behind wrong patches](../../sources/papers/2610.32338.md))
 - Of 30 merged speed improvements by agents, 18 kept their promise when tested again. Only 11% came with a speed test. ([speed fixes tested again](../../sources/papers/2609.37985.md), [speed claims without numbers](../../sources/papers/2610.03969.md))
 - Agents ignored clear requests about log messages in 67% of cases. A rule in the build works better than words. ([agents and log messages](../../sources/papers/2604.09409.md))
+- Detailed messages from a type checker helped agents to repair mistakes, more than failing tests alone. ([long error messages help agents](../../sources/papers/2606.01522.md))
+- One platform turned each accepted review comment into a written rule. In 11 sessions those mistakes did not come back, but nothing was compared. ([review comments that become rules](../../sources/papers/2607.13091.md))
 - Writing a part anew from its tests is possible, but nobody has shown that doing so again and again is safe or cheap. ([disposable code](../../sources/papers/2611.04383.md))
 
 ## Approaches compared
@@ -82,3 +84,5 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 - [From Faulty Claims to Incorrect Patches: An Empirical Study of Task-Grounded Reasoning in Coding Agents](../../sources/papers/2610.32338.md), grade B
 - [Coding Agents Don't Know When to Act](../../sources/papers/2605.07769.md), grade B
 - [Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code](../../sources/papers/2612.01056.md), grade B
+- [Type-Error Ablation and AI Coding Agents](../../sources/papers/2606.01522.md), grade B
+- [Self-Improving AI Coding Agents Through Accumulated Behavioral Rules: A Closed-Loop Framework](../../sources/papers/2607.13091.md), grade B

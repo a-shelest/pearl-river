@@ -12,6 +12,7 @@
 | arxiv:2609.30120 | Evaluating Agent Skills for Version-Specific Plugin Migration: A Retrospective Study | 2026-09-24 | https://arxiv.org/abs/2609.30120 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2609.30137 | Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale | 2026-09-24 | https://arxiv.org/abs/2609.30137 | evaluation, industry-finance, industry-customer-service | high | noted |
 | arxiv:2609.30578 | Reinforcement Learning of Communication in a Mesh of Small Language Models | 2026-09-24 | https://arxiv.org/abs/2609.30578 | models-for-agents | medium | catalogued |
+| arxiv:2611.23251 | Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines | 2026-09-24 | https://arxiv.org/abs/2611.23251 | practice, safety-and-security, human-oversight | high | noted |
 | arxiv:2609.30657 | Prompt Injection Detection for Email Agents Through Attack Chain Modeling | 2026-09-25 | https://arxiv.org/abs/2609.30657 | safety-and-security | medium | catalogued |
 | arxiv:2609.30863 | Developing a Roadmap to an AI-first Organization: A Case Study in Embedded Software Development | 2026-09-25 | https://arxiv.org/abs/2609.30863 | agentic-software-development, practice | high | noted |
 | arxiv:2609.32516 | REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers | 2026-09-26 | https://arxiv.org/abs/2609.32516 | industry-cybersecurity, memory | high | noted |

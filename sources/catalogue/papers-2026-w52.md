@@ -16,7 +16,7 @@
 | arxiv:2612.33917 | Route Teams, Not Agents: Team-Value Learning for Multi-Agent Reasoning | 2026-12-21 | https://arxiv.org/abs/2612.33917 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33934 | Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves | 2026-12-21 | https://arxiv.org/abs/2612.33934 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2612.33946 | WorldOPD: On-Policy Distillation for Agents in Teacher-Simulated Worlds | 2026-12-21 | https://arxiv.org/abs/2612.33946 | models-for-agents | medium | catalogued |
-| arxiv:2612.33947 | ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? | 2026-12-21 | https://arxiv.org/abs/2612.33947 | tools-and-protocols, evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2612.33947 | ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? | 2026-12-21 | https://arxiv.org/abs/2612.33947 | evaluation, practice | high | noted |
 | arxiv:2612.33959 | Characterizing Human-Agent Dynamics in Agent-authored Pull Requests | 2026-12-21 | https://arxiv.org/abs/2612.33959 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2612.33962 | MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning | 2026-12-21 | https://arxiv.org/abs/2612.33962 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.33970 | EmoSafe: Specification-Driven Automated Testing of Socio-Emotional Safety in Embodied Agents | 2026-12-21 | https://arxiv.org/abs/2612.33970 |  |  | skipped |

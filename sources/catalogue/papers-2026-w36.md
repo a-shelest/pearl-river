@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2608.30147 | CAST: Critique-Aware Supervision for Training Reliable Long-Horizon Tool-Calling Agents | 2026-08-31 | https://arxiv.org/abs/2608.30147 | tools-and-protocols, operations-and-cost, reasoning-and-planning | medium | catalogued |
+| arxiv:2608.30300 | Update from Hell: Can Coding Agents Survive Hidden Breakage in Dependency Upgrades? | 2026-08-31 | https://arxiv.org/abs/2608.30300 | practice, evaluation, agentic-software-development | high | noted |
 | arxiv:2608.30572 | Practical Implementation Report on Introducing Spec-Driven Development Using AI Agents in Software Development PBL | 2026-08-31 | https://arxiv.org/abs/2608.30572 | agentic-software-development | medium | catalogued |
 | arxiv:2608.30701 | A Phased Workflow for Operating LLM-Based Coding Agents | 2026-08-31 | https://arxiv.org/abs/2608.30701 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2609.00227 | Don't Let the Model Write the YAML: Deterministic, Minimal-Diff GitOps Remediation from LLM-Proposed Field Changes | 2026-08-31 | https://arxiv.org/abs/2609.00227 | operations-and-cost, practice, agentic-software-development | high | noted |

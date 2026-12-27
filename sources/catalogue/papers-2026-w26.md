@@ -9,6 +9,7 @@
 | arxiv:2606.26479 | Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents | 2026-06-25 | https://arxiv.org/abs/2606.26479 | safety-and-security, evaluation | high | noted |
 | arxiv:2606.26793 | MIRROR: Novelty-Constrained Memory-Guided MCTS Red-Teaming for Agentic RAG | 2026-06-25 | https://arxiv.org/abs/2606.26793 | memory, retrieval-and-rag, safety-and-security | medium | catalogued |
 | arxiv:2606.27045 | The Spec Growth Engine: Spec-Anchored, Code-Coupled, Drift-Enforced Architecture for AI-Assisted Software Development | 2026-06-25 | https://arxiv.org/abs/2606.27045 |  |  | catalogued |
+| arxiv:2606.27122 | Mostly Automatic Translation of Language Interpreters from C to Safe Rust | 2026-06-25 | https://arxiv.org/abs/2606.27122 | practice, agentic-software-development | high | noted |
 | web:doi.org/10.1145/3805689.3806728 | The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems | 2026-06-25 | https://doi.org/10.1145/3805689.3806728 | foundations, safety-and-security, frameworks-and-platforms | high | noted |
 | web:doi.org/10.1038/s41591-026-04503-6 | Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial | 2026-06-26 | https://doi.org/10.1038/s41591-026-04503-6 | human-oversight | high | noted |
 | arxiv:2606.28756 | AICID: Unique Identifiers for AI Scientists | 2026-06-27 | https://arxiv.org/abs/2606.28756 | industry-scientific-research | medium | catalogued |

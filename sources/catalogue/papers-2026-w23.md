@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2606.01522 | Type-Error Ablation and AI Coding Agents | 2026-06-01 | https://arxiv.org/abs/2606.01522 | practice, tools-and-protocols | high | noted |
 | arxiv:2606.01613 | TechRAG: Evidence-Gated Multimodal Agentic RAG for Technical Literature Reasoning | 2026-06-01 | https://arxiv.org/abs/2606.01613 | retrieval-and-rag, reasoning-and-planning, foundations | medium | catalogued |
 | arxiv:2606.03152 | Cost-Aware Optimization for Agentic Query Execution | 2026-06-02 | https://arxiv.org/abs/2606.03152 | operations-and-cost | medium | catalogued |
 | arxiv:2606.04220 | Dead Science Walking: Publication Bias and the AI Scientist Pipeline | 2026-06-02 | https://arxiv.org/abs/2606.04220 | workflows-and-orchestration | medium | catalogued |
