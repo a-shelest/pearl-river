@@ -5,7 +5,7 @@ applies_to: "Code by agents in public projects, checked with automatic tools"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 6
+independent_sources: 8
 disagreement: "none found"
 ---
 # Coding and code quality
@@ -24,6 +24,8 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - Projects with written rules for their AI tools saw about half the growth in complexity. ([a few pages of Markdown](../../sources/papers/2608.25241.md))
 - One expert kept a very large build under control by turning each repeated failure into a permanent check. The checks and tests became larger than the product. ([cheap code, costly judgment](../../sources/papers/2607.01087.md))
 - With strong models, simple software around the model is enough: a command line, a plan and simple rules for dropping old output. ([harness design](../../sources/papers/2609.20804.md))
+- Agents do not stop by themselves when asked to improve code, and may rewrite it many times over. Name one problem and a point to stop. ([endless tidying](../../sources/papers/2610.36346.md))
+- Writing a part anew from its tests is possible, but nobody has shown that doing so again and again is safe or cheap. ([disposable code](../../sources/papers/2611.04383.md))
 
 ## Approaches compared
 
@@ -65,3 +67,5 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 - [Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering](../../sources/papers/2607.01087.md), grade C
 - [An Empirical Study of Harness Design for Coding Agents](../../sources/papers/2609.20804.md), grade B
 - [Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](../../sources/papers/2612.15607.md), grade C
+- [Your Wish Is My Commit: Over-Compliant Refactoring in AI Coding Agents](../../sources/papers/2610.36346.md), grade B
+- [Disposable Implementations: What Is Software Engineering For?](../../sources/papers/2611.04383.md), grade D

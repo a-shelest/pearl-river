@@ -46,9 +46,9 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 3 | 2026-12-28 | 2027-03-28 |
 | [Architecture](practice/process/architecture.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
+| [Coding and code quality](practice/process/coding-and-quality.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
-| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
+| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [Security in the development process](practice/process/security.md) | Partial | medium | 9 | 2026-12-28 | 2027-03-28 |
 | [Testing](practice/process/testing.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 15 | 2026-12-28 | 2027-03-28 |

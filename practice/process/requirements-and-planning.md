@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 8
+independent_sources: 9
 disagreement: "none found"
 ---
 # Requirements, planning and dividing work
@@ -36,6 +36,8 @@ Before a larger new feature, write a short specification: what is wanted, why, a
 - One engineer with agents did a project planned for four in half the time. Knowledge of the company was the limit. ([one-person team](../../sources/papers/2605.18461.md))
 - Small changes get accepted. Rejected changes by agents were larger and touched more files, or nobody had asked for them. ([failed pull requests](../../sources/papers/2601.15195.md))
 - For strong models, a written plan inside the agent saves cost and hardly changes the result. For weaker models it helps to get it right. ([harness design](../../sources/papers/2609.20804.md))
+- A bare user story in place of a full description cost 29.7% more tokens in a test with one model, and up to 115% more on some tasks. ([cost of short requests](../../sources/papers/2608.25399.md))
+- One cheap trial run forecast the cost of other settings of the same task within 36%. That is a better start than story points, which nobody has tested for agents in what we read. ([cost of short requests](../../sources/papers/2608.25399.md))
 
 ## Approaches compared
 
@@ -81,3 +83,4 @@ Confidence is low. The advice joins studies of parts and has not been tested as 
 - [One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise](../../sources/papers/2605.18461.md), grade C
 - [Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub](../../sources/papers/2601.15195.md), grade B
 - [An Empirical Study of Harness Design for Coding Agents](../../sources/papers/2609.20804.md), grade B
+- [Can your AI agent be cheaper? Investigating the effects of task specifications on token spend in agentic coding tasks](../../sources/papers/2608.25399.md), grade B
