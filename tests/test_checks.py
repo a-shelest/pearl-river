@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 from scripts.pearl.catalogue import add_items
-from scripts.pearl.checks import build_indexes, final_checks
+from scripts.pearl.checks import build_indexes, final_checks, pages
 from scripts.pearl.files import read_page, write_page
 from tests.helpers import REPO
 
@@ -144,6 +144,12 @@ class Checks(unittest.TestCase):
         self.swap(TOPIC, "#agent-ai", "#robot")
         self.one_problem(TOPIC, "#robot")
 
+    def test_titles_in_tables_that_scripts_write_are_not_links(self):
+        for path in ("sources/catalogue/papers-undated.md", "ledger/queue.md", "ledger/runs/r1.md"):
+            (self.root / path).parent.mkdir(parents=True, exist_ok=True)
+            (self.root / path).write_text("# X\n\nLearning f[x](t) and [a](b.md)\n", "utf-8")
+        self.assertEqual(self.problems(), [])
+
     def test_links_in_code_do_not_count(self):
         self.swap(TOPIC, "- What we do not know yet.", "```\n[x](nowhere.md)\n```\n\n- `[y](nowhere.md)` is an example.")
         self.assertEqual(self.problems(), [])
@@ -195,11 +201,6 @@ class Checks(unittest.TestCase):
         (self.root / TOPIC).write_text("---\nstatus\n---\n# X\n", "utf-8")
         self.one_problem(TOPIC, "colon")
 
-    def test_file_names_that_windows_or_links_would_break(self):
-        shutil.copy(self.root / NOTES[0], self.root / "sources/papers/My Note.md")
-        found = self.problems("sources/papers/My Note.md")
-        self.assertTrue(any("file name" in problem for problem in found), found)
-
     def test_item_catalogued_twice(self):
         page = next((self.root / "sources/catalogue").glob("papers-*.md"))
         shutil.copy(page, page.with_name("papers-undated.md"))
@@ -210,6 +211,10 @@ class Checks(unittest.TestCase):
     def test_deleted_pages_are_skipped(self):
         (self.root / HYPOTHESIS).unlink()
         self.assertEqual(self.problems(), [])
+
+    def test_pages_left_by_an_interrupted_run_are_found(self):
+        self.assertIn(Path(TOPIC), pages(self.root))
+        self.assertIn(Path(NOTES[0]), pages(self.root))
 
     def test_indexes_are_repeatable_and_count_each_status(self):
         self.pointers_page("- [Survey](https://example.org) compares the main ways agents plan.")

@@ -15,6 +15,7 @@ from scripts.pearl.lock import holder
 from scripts.pearl.sources import FetchFailed
 from tests.helpers import REPO, clone, commit, git, make_repo
 
+PAGE = "---\nstatus: Not started\n---\n# {}\n"
 FAKE_KEY = "AKIA" + "ABCDEFGHIJKLMNOP"
 
 
@@ -23,7 +24,7 @@ class Run(unittest.TestCase):
         self.remote, self.alexy = make_repo()
         for number, name in enumerate("ab"):
             put(self.alexy, {"id": name, "reason": 4, "what": f"Topic {name}", "added": f"2026-12-0{number + 1}"})
-        commit(self.alexy, "topics/rag.md", "RAG\n")
+        commit(self.alexy, "topics/rag.md", PAGE.format("RAG"))
         git(self.alexy, "push", "-q")
         self.now = datetime.datetime(2026, 12, 27, 20, 0, tzinfo=datetime.timezone.utc)
         self.one, self.two = clone(self.remote), clone(self.remote)
@@ -54,6 +55,9 @@ class Run(unittest.TestCase):
 
     def queue(self, root):
         git(root, "pull", "-q", "origin", "main")
+        return [entry["id"] for entry in take(root, 99)]
+
+    def queue_here(self, root):
         return [entry["id"] for entry in take(root, 99)]
 
     def page(self, root, path, text):
@@ -114,7 +118,7 @@ class Run(unittest.TestCase):
     def rescued(self):
         """Run one loses the lock to a run that has finished since, and its work goes to a rescue branch."""
         first = self.start(self.one)
-        self.page(self.one, "topics/late.md", "late work\n")
+        self.page(self.one, "topics/late.md", PAGE.format("late work"))
         self.call(self.one, "done", "a", "--result", "Wrote topics/late.md")
         self.call(self.one, "gap", "--reason", "3", "--what", "Missing evidence")
         self.later(31)
@@ -128,7 +132,7 @@ class Run(unittest.TestCase):
         first = self.rescued()
         third = clone(self.remote)
         self.start(third)
-        self.assertEqual(self.on_main("topics/late.md"), "late work")
+        self.assertIn("late work", self.on_main("topics/late.md"))
         self.assertEqual(self.branches(), ["main"])
         self.assertIn("done: [a]", self.on_main(f"ledger/runs/{first}.md"))
         self.assertIn("status: interrupted", self.on_main(f"ledger/runs/{first}.md"))
@@ -146,6 +150,110 @@ class Run(unittest.TestCase):
         hook.chmod(0o755)
         self.assertEqual(self.call(third, "start", "--task", "news", "--minutes", "30"), 5)
         self.assertIn(f"claude/rescue-{first}", self.branches())
+
+    def test_rescue_into_a_shallow_clone(self):
+        self.rescued()
+        commit(self.alexy, "topics/x.md", "x\n")
+        git(self.alexy, "pull", "-q", "--rebase")
+        git(self.alexy, "push", "-q")
+        third = clone(self.remote, "--depth", "1")
+        self.start(third)
+        self.assertIn("late work", self.on_main("topics/late.md"))
+        self.assertEqual(self.branches(), ["main"])
+
+    def test_unrelated_rescue_branch_is_kept(self):
+        git(self.alexy, "checkout", "-q", "--orphan", "claude/rescue-odd")
+        commit(self.alexy, "topics/odd.md", "odd\n")
+        git(self.alexy, "push", "-q", "origin", "claude/rescue-odd")
+        self.start(self.one)
+        self.assertIn("claude/rescue-odd", self.branches())
+        self.assertEqual(self.queue(self.one)[0], "rescue:claude/rescue-odd")
+
+    def test_rescued_page_named_like_an_index_is_kept(self):
+        self.start(self.one)
+        self.page(self.one, "topics/vector-index.md", "about vector indexes\n")
+        self.later(31)
+        self.start(self.two)
+        self.call(self.two, "finish")
+        self.assertEqual(self.call(self.one, "save", "-m", "late"), 5)
+        self.start(clone(self.remote))
+        self.assertEqual(self.on_main("topics/vector-index.md"), "about vector indexes")
+
+    def test_rescue_branch_that_cannot_be_deleted_comes_in_once(self):
+        first = self.rescued()
+        git(self.remote, "config", "receive.denyDeletes", "true")
+        third, fourth = clone(self.remote), clone(self.remote)
+        self.start(third)
+        self.call(third, "done", "b", "--result", "done")
+        gap = next(name for name in self.queue_here(third) if name.startswith("gap:"))
+        self.call(third, "done", gap, "--result", "done")
+        self.assertEqual(self.call(third, "finish"), 0, self.output)
+        self.assertIn(f"claude/rescue-{first}", self.branches())
+        before = self.on_main(f"ledger/runs/{first}.md")
+        self.start(fourth)
+        self.assertNotIn("Brought in", self.output)
+        self.assertNotIn("interrupted", self.output)
+        self.assertEqual(self.on_main(f"ledger/runs/{first}.md"), before)
+        self.assertEqual(self.queue(fourth), [])
+
+    def test_start_that_was_killed_after_taking_the_lock(self):
+        with mock.patch.object(run, "close_dead_runs", side_effect=KeyboardInterrupt), self.assertRaises(KeyboardInterrupt):
+            self.call(self.one, "start", "--task", "learning-loop", "--minutes", "30")
+        self.assertEqual(self.call(self.one, "save", "-m", "x"), 2)
+        name = self.start(self.one)
+        self.assertEqual(holder(self.one)[0], name)
+        self.assertIn("status: running", self.on_main(f"ledger/runs/{name}.md"))
+
+    def test_checks_missed_by_an_interrupted_run(self):
+        self.start(self.one)
+        self.page(self.one, "topics/bad.md", "---\nstatus: Done\n---\n# X\n")
+        self.call(self.one, "save", "-m", "Add a page")
+        self.later(31)
+        self.start(self.two)
+        self.assertEqual(self.call(self.two, "check"), 7)
+        self.assertIn("topics/bad.md", self.output)
+
+    def test_fixed_page_leaves_the_queue(self):
+        self.start(self.one)
+        page = self.one / "topics/bad.md"
+        shutil.copy(REPO / "templates/topic.md", page)
+        self.assertEqual(self.call(self.one, "finish"), 7)
+        self.assertIn("fix:topics/bad.md", self.queue(self.one))
+        self.start(self.one)
+        page.write_text(PAGE.format("X"), "utf-8")
+        self.assertEqual(self.call(self.one, "finish"), 0, self.output)
+        self.assertNotIn("fix:topics/bad.md", self.queue(self.one))
+
+    def test_run_file_names_the_pages_it_changed(self):
+        name = self.start(self.one)
+        self.page(self.one, "topics/new.md", PAGE.format("X"))
+        self.call(self.one, "save", "-m", "Add a page")
+        self.assertEqual(self.call(self.one, "finish"), 0, self.output)
+        text = self.on_main(f"ledger/runs/{name}.md")
+        self.assertIn("## Pages changed\n\n- topics/new.md\n", text)
+        self.assertIn("All checks passed.", text)
+
+    def test_unexpected_error_has_its_own_code(self):
+        self.start(self.one)
+        with mock.patch.object(run, "load_catalogue", side_effect=KeyError("x")), \
+                contextlib.redirect_stderr(io.StringIO()) as errors:
+            self.assertEqual(self.call(self.one, "known", "https://example.org"), 8)
+        self.assertIn("KeyError", errors.getvalue())
+
+    def test_github_pages(self):
+        self.start(self.one)
+        with mock.patch.object(run, "github_search", return_value=[]) as search:
+            self.assertEqual(self.call(self.one, "fetch", "github", "topic:mcp", "--count", "100", "--start", "200"), 0)
+            self.assertEqual(search.call_args.args, ("topic:mcp", 100, 3))
+            self.assertEqual(self.call(self.one, "fetch", "github", "topic:mcp", "--count", "100", "--start", "50"), 2)
+
+    def test_tag_several_items(self):
+        self.start(self.one)
+        for number in (1, 2):
+            self.call(self.one, "add", f"https://arxiv.org/abs/2601.0000{number}", "--title", "Paper")
+        self.assertEqual(self.call(self.one, "tag", "arxiv:2601.00001", "arxiv:2601.00002", "--status", "skipped"), 0)
+        self.call(self.one, "known", "https://arxiv.org/abs/2601.00002")
+        self.assertIn("skipped", self.output)
 
     def test_rescue_branch_that_conflicts_is_queued(self):
         first = self.rescued()

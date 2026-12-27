@@ -51,6 +51,7 @@ def _require_saved(root):
 
 def acquire(root, run_id, now, wait_minutes, sleep=time.sleep, before_push=None):
     """Move this folder to the newest main and take the lock, or raise LockBusy."""
+    fetch(root)
     _require_saved(root)
     failures = 0
     end = now + datetime.timedelta(minutes=wait_minutes)
@@ -61,6 +62,7 @@ def acquire(root, run_id, now, wait_minutes, sleep=time.sleep, before_push=None)
         if run not in (None, run_id) and now < until:
             if now >= end:
                 raise LockBusy(f"{run} is writing until {stamp(until)}")
+            print(f"Waiting for {run}, which is writing.", flush=True)
             sleep(60)
             now += datetime.timedelta(minutes=1)
             continue

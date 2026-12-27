@@ -1,4 +1,6 @@
+import contextlib
 import datetime
+import io
 import unittest
 
 from scripts.pearl.files import read_page
@@ -194,6 +196,23 @@ class LockAndSync(unittest.TestCase):
         with self.assertRaises(Unsafe):
             push_batch(self.a, "run-a", "late", later(40), nosleep)
         self.assertEqual(self.branches(), ["main"])
+
+    def test_folder_that_is_behind_main_can_start(self):
+        single = clone(self.remote, "--depth", "1")
+        git(self.a, "checkout", "-q", "main")
+        commit(self.a, "topics/new.md", "x\n")
+        git(self.a, "push", "-q", str(self.remote), "main")  # this folder does not learn that main moved
+        git(self.a, "update-ref", "refs/remotes/origin/main", "main~1")
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        push_batch(self.a, "run-a", "done", NOW, nosleep, release=True)
+        acquire(single, "run-b", NOW, 0, nosleep)
+
+    def test_waiting_is_visible(self):
+        acquire(self.a, "run-a", NOW, 0, nosleep)
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out), self.assertRaises(LockBusy):
+            acquire(self.b, "run-b", NOW, 2, nosleep)
+        self.assertEqual(out.getvalue().count("Waiting for run-a"), 2)
 
     def test_lock_file_can_be_read_by_people(self):
         acquire(self.a, "run-a", NOW, 0, nosleep)

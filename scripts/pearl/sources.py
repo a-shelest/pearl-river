@@ -1,4 +1,5 @@
 """Polite fetching. A doubtful answer is a failure, never "nothing new"."""
+import http.client
 import json
 import time
 import urllib.error
@@ -37,7 +38,7 @@ def _fetch(url, read, get, sleep):
             if status == 200:
                 return read(body)
             problem = f"answered {status}"
-        except (OSError, ValueError, KeyError, TypeError, ElementTree.ParseError) as error:
+        except (OSError, http.client.HTTPException, ValueError, KeyError, TypeError, ElementTree.ParseError) as error:
             problem = f"{type(error).__name__}: {error}"
         if wait is not None:
             sleep(wait)
@@ -88,8 +89,8 @@ def _read_github(body):
     return items
 
 
-def github_search(query, count, get=http_get, sleep=time.sleep):
-    url = f"{GITHUB}?" + urlencode({"q": query, "sort": "stars", "order": "desc", "per_page": count})
+def github_search(query, count, page=1, get=http_get, sleep=time.sleep):
+    url = f"{GITHUB}?" + urlencode({"q": query, "sort": "stars", "order": "desc", "per_page": count, "page": page})
     items = _fetch(url, _read_github, get, sleep)
     sleep(2)
     return items

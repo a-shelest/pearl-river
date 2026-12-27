@@ -68,6 +68,11 @@ class Catalogue(unittest.TestCase):
         self.assertNotEqual(note_path("github:a-b/c"), note_path("github:a/b-c"))
         self.assertNotEqual(note_path("web:example.com/A"), note_path("web:example.com/a"))
 
+    def test_very_long_repository_names_still_fit(self):
+        first, second = (note_path(f"github:{'o' * 39}/{'n' * 99}{last}") for last in "ab")
+        self.assertLessEqual(len(first.name), 100)
+        self.assertNotEqual(first, second)
+
 
 if __name__ == "__main__":
     unittest.main()

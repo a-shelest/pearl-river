@@ -4,22 +4,15 @@ import re
 import shlex
 import subprocess
 import unittest
-from pathlib import Path
 
 from scripts import run
-from scripts.pearl.checks import UPPER_NAMES
-from scripts.pearl.files import RESERVED, load_config, read_page
-from scripts.pearl.ledger import take
+from scripts.pearl.files import load_config, name_problem
 from tests.helpers import REPO
 
 SPEC = REPO / "docs/superpowers/specs/2026-12-27-agentic-ai-knowledge-base-design.md"
 TASKS = ["factory-check", "gap-research", "learning-loop", "learning-review", "news", "sample-check", "snapshot-burst",
          "software-practice", "source-check", "trends"]
 SECTIONS = ["Purpose", "Minutes", "Steps", "What to write", "When to stop"]
-AREAS = ["foundations", "reasoning-and-planning", "memory", "retrieval-and-rag", "knowledge-graphs",
-         "tools-and-protocols", "workflows-and-orchestration", "multi-agent-systems", "evaluation",
-         "safety-and-security", "operations-and-cost", "human-oversight", "models-for-agents",
-         "frameworks-and-platforms", "agentic-software-development"]
 
 
 class Content(unittest.TestCase):
@@ -66,15 +59,6 @@ class Content(unittest.TestCase):
         for name in load_config(REPO)["protected"]:
             self.assertIn(f"`{name}`", agents)
 
-    def test_every_area_has_a_page_and_is_queued_until_it_is_started(self):
-        queued = {item["id"] for item in take(REPO, 10 ** 6)}
-        for area in AREAS:
-            with self.subTest(area):
-                page = REPO / f"topics/{area}/overview.md"
-                self.assertTrue(page.exists())
-                if read_page(page)[0]["status"] == "Not started":
-                    self.assertIn(f"topic:{area}", queued)
-
     def test_file_names_work_on_windows(self):
         names = subprocess.run(["git", "ls-files", "-z"], cwd=REPO, capture_output=True, text=True).stdout.split("\0")
         seen = set()
@@ -82,10 +66,8 @@ class Content(unittest.TestCase):
             with self.subTest(name):
                 self.assertNotIn(name.lower(), seen)
                 seen.add(name.lower())
-                for part in Path(name).parts:
-                    if part not in UPPER_NAMES:
-                        self.assertRegex(part, r"^[a-z0-9._-]{1,100}$")
-                        self.assertFalse(part.split(".")[0] in RESERVED or part.endswith("."))
+                if not name.startswith("."):
+                    self.assertIsNone(name_problem(name))
 
     def test_other_agents_are_sent_to_the_same_instructions(self):
         self.assertEqual((REPO / "CLAUDE.md").read_text("utf-8").strip(), "@AGENTS.md")

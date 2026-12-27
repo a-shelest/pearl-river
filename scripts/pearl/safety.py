@@ -3,7 +3,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from scripts.pearl.files import parse_page
+from scripts.pearl.files import name_problem, parse_page
 
 ATTACHMENTS = "sources/attachments/"
 OPEN_LICENCES = ("cc0", "cc by", "cc-by", "public domain", "mit", "apache", "bsd")
@@ -28,8 +28,17 @@ def run_git(root, *args, check=True):
     return done.stdout.decode("utf-8", "replace")
 
 
-def is_protected(path, protected):
-    return any(path == rule or (rule.endswith("/") and path.startswith(rule)) for rule in protected)
+def matches(path, rules):
+    return any(path == rule or (rule.endswith("/") and path.startswith(rule)) for rule in rules)
+
+
+def _place_problem(path, writable):
+    """Runs publish knowledge pages, and shared files as attachments. Everything else stays out."""
+    if not matches(path, writable):
+        return "runs do not write here. Keep downloads and drafts outside the repository"
+    if not path.endswith(".md") and not path.startswith(ATTACHMENTS):
+        return f"only .md pages belong here. Link to the file, or use {ATTACHMENTS} if its licence allows sharing"
+    return name_problem(path)
 
 
 def _findings(text):
@@ -39,8 +48,9 @@ def _findings(text):
     return found
 
 
-def changed_files(root, commit):
-    fields = run_git(root, "diff-tree", "-r", "-m", "--root", "--no-renames", "--no-commit-id", "--name-only", "-z", commit)
+def changed_files(root, commit, *options):
+    fields = run_git(root, "diff-tree", "-r", "-m", "--root", "--no-renames", "--no-commit-id", "--name-only", "-z",
+                     *options, commit)
     return sorted({name for name in fields.split("\0") if name})
 
 
@@ -67,19 +77,22 @@ def _licence_problem(root, path):
 
 def check_outgoing(root, base="origin/main"):
     root = Path(root)
-    protected = parse_page(run_git(root, "show", f"{base}:config.md"))[0]["protected"]
+    settings = parse_page(run_git(root, "show", f"{base}:config.md"))[0]
     problems, attachments = [], set()
     for commit in run_git(root, "rev-list", "--reverse", f"{base}..HEAD").split():
         where = f"commit {commit[:7]}"
         details = run_git(root, "show", "-s", "--format=%an <%ae>%n%cn <%ce>%n%B", commit)
         problems += [f"{where} message or author: contains {what}" for what in _findings(details)]
+        written = changed_files(root, commit, "--diff-filter=d")
         suspicious = bool(_findings(_added(root, commit)))
         for path in changed_files(root, commit):
             shown = "a file name" if _findings(path) else path
             if _findings(path):
                 problems.append(f"{where}: a file name contains {_findings(path)[0]}")
-            if is_protected(path, protected):
+            if matches(path, settings["protected"]):
                 problems.append(f"{path} ({where}): protected, change it through a pull request")
+            elif path in written and _place_problem(path, settings["writable"]):
+                problems.append(f"{shown} ({where}): {_place_problem(path, settings['writable'])}")
             if suspicious:
                 found = _findings(_added(root, commit, path))
                 problems += [f"{shown} ({where}): contains {what}" for what in found]

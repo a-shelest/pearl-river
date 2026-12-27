@@ -20,7 +20,7 @@ Decide once a week whether a combination of software type, cloud and way of work
    - the result can be repeated from what was recorded;
    - the advice says which kind of application it applies to.
 5. Update which combinations are covered. A combination is covered when its topics are "Answered" and it has at least one practical example with results.
-6. For the most promising combination, record what is missing: `python3 scripts/run.py gap --reason 3 --what "Web API on Azure needs a measured example"`
+6. For the most promising combination, record what is missing: `python3 scripts/run.py gap --reason 3 --id gap:factory-web-api-azure --what "Web API on Azure needs a measured example"`
 7. List designs that are still waiting for the owner.
 8. `python3 scripts/run.py save -m "Update factory readiness"`
 9. `python3 scripts/run.py check`, fix, then `python3 scripts/run.py finish`.

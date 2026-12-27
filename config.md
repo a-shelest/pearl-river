@@ -6,6 +6,7 @@ closing_minutes: 5
 push_retries: 4
 max_open_hypotheses: 10
 protected: [AGENTS.md, CLAUDE.md, tasks/, config.md, scripts/, .github/, docs/superpowers/]
+writable: [README.md, state-of-play.md, coverage.md, glossary.md, best-fit.md, topics/, hypotheses/, practice/, industries/, projects/, companies/, sources/, ledger/, evaluation/, factory/]
 ---
 # Settings
 
@@ -20,6 +21,7 @@ The values at the top are read by `scripts/run.py`. Runs do not change this file
 | `push_retries` | How often a failed push is tried again |
 | `max_open_hypotheses` | How many hypotheses may be open at once |
 | `protected` | Files that only change through a pull request |
+| `writable` | The only places a run may write. Anything else is refused, so a downloaded file or an agent setting is never published |
 
 ## Run times
 

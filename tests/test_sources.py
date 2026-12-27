@@ -1,4 +1,5 @@
 import unittest
+from http.client import IncompleteRead
 from pathlib import Path
 
 from scripts.pearl.sources import FetchFailed, arxiv_search, github_search
@@ -47,7 +48,7 @@ class Sources(unittest.TestCase):
         self.assertGreater(self.waits[1], self.waits[0])
 
     def test_dropped_connection_is_retried(self):
-        self.assertEqual(len(self.search(Replies(OSError("reset"), TimeoutError(), (200, OK)))), 2)
+        self.assertEqual(len(self.search(Replies(OSError("reset"), TimeoutError(), IncompleteRead(b""), (200, OK)))), 2)
 
     def test_success_with_error_body_is_a_failure(self):
         for body in (ERROR_FEED, b"", b"<html>busy</html>", EMPTY % 40):
@@ -74,6 +75,11 @@ class Sources(unittest.TestCase):
         self.assertIn("396,892 stars", got[0]["summary"])
         self.assertIn("last change 2025-05-27", got[1]["summary"])
         self.assertIn("archived", got[1]["summary"])
+
+    def test_github_page(self):
+        replies = Replies((200, GITHUB))
+        github_search("agents", 5, 3, get=replies, sleep=self.waits.append)
+        self.assertIn("page=3", replies.urls[0])
 
     def test_github_refusal_is_a_failure(self):
         for reply in ((403, b"{}"), (200, b"{}"), (200, b"busy")):

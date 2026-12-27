@@ -1,5 +1,6 @@
 """Save work to main. Nothing reaches main unless this run holds the lock at that moment."""
 import time
+from pathlib import Path
 
 from scripts.pearl.lock import LOCK, WAITS, fetch, holder, write_lock
 from scripts.pearl.safety import check_outgoing, run_git
@@ -73,30 +74,45 @@ def push_batch(root, run_id, message, now, sleep=time.sleep, release=False, befo
 
 
 def rescue_branches(root):
+    """Branches with saved work, and the commit each one points to."""
     listed = run_git(root, "ls-remote", "--heads", "origin", f"refs/heads/{RESCUE}*")
-    return [line.split("refs/heads/", 1)[1] for line in listed.splitlines()]
+    return {name.removeprefix("refs/heads/"): commit for commit, name in map(str.split, listed.splitlines())}
 
 
 def bring_in(root, branch):
     """Add a rescued run's work as one local commit. Returns False, with nothing changed, if a person must look."""
-    run_id = branch.removeprefix(RESCUE)
-    run_git(root, "fetch", "-q", "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}")
     before = run_git(root, "rev-parse", "HEAD").strip()
-    run_git(root, "merge", "--squash", "-q", f"origin/{branch}", check=False)
+    try:
+        _merge(root, branch)
+        if check_outgoing(root):
+            raise RuntimeError("the work is not safe to publish")
+        return True
+    except RuntimeError:
+        run_git(root, "reset", "-q", "--hard", before)
+        return False
+
+
+def _merge(root, branch):
+    run_id = branch.removeprefix(RESCUE)
+    if run_git(root, "rev-parse", "--is-shallow-repository").strip() == "true":
+        run_git(root, "fetch", "-q", "--unshallow", "origin", "+refs/heads/main:refs/remotes/origin/main")
+    run_git(root, "fetch", "-q", "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}")
+    run_git(root, "merge-base", "HEAD", f"origin/{branch}")  # fails when the histories are unrelated
+    try:
+        run_git(root, "merge", "--squash", "-q", f"origin/{branch}")
+    except RuntimeError:
+        if not run_git(root, "ls-files", "--unmerged").strip():
+            raise  # it did not even start, which is not the same as a conflict
     # Main decides on the lock, the queue and the built pages. The branch decides on its own run file.
-    names = run_git(root, "diff", "--name-only", "-z", "HEAD").split("\0")
-    for name in filter(None, names):
-        if name in (LOCK, "ledger/queue.md", "coverage.md") or name.endswith("index.md"):
+    for name in filter(None, run_git(root, "diff", "--name-only", "-z", "HEAD").split("\0")):
+        if name in (LOCK, "ledger/queue.md", "ledger/rescued.md", "coverage.md") or Path(name).name == "index.md":
             _take(root, "HEAD", name)
         elif name == f"ledger/runs/{run_id}.md":
             _take(root, f"origin/{branch}", name)
-    clash = run_git(root, "ls-files", "--unmerged").strip()
-    if not clash and run_git(root, "diff", "--cached", "--name-only"):
+    if run_git(root, "ls-files", "--unmerged").strip():
+        raise RuntimeError("the same lines changed on main")
+    if run_git(root, "diff", "--cached", "--name-only"):
         run_git(root, "commit", "-q", "-m", f"Bring in work from {branch}")
-    if clash or check_outgoing(root):
-        run_git(root, "reset", "-q", "--hard", before)
-        return False
-    return True
 
 
 def _take(root, version, name):
@@ -108,5 +124,5 @@ def _take(root, version, name):
 
 
 def delete_branch(root, branch):
-    """Tidy up. If GitHub refuses, the next run finds nothing new on the branch and tries again."""
+    """Tidy up. GitHub may refuse, so runs also remember which branches they brought in."""
     run_git(root, "push", "-q", "origin", "--delete", branch, check=False)

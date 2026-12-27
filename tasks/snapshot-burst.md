@@ -13,7 +13,7 @@ Build the first snapshot as fast as one usage allowance permits, so that every t
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
 2. `python3 scripts/run.py start --task snapshot-burst --minutes 270 --items 10`
 3. **Catalogue** what is missing, for example `python3 scripts/run.py fetch arxiv "ti:agent" --start 200 --count 100`. Save after each page of results.
-4. **Tag** items in batches of about 50 with topics and importance. Importance considers how directly the item is about agents, the strength of its evidence, citations or real use, and whether it fills a gap.
+4. **Tag** items in batches of about 50 with topics and importance. One `tag` command can take many items that share the same values. Importance considers how directly the item is about agents, the strength of its evidence, citations or real use, and whether it fills a gap.
 5. **Give every topic pointers** before going deep on any of them.
 6. **Read** the most important items in full, best first, and write their notes.
 7. **Update the pages** after each batch of about five notes, not at the end.

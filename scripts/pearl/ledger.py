@@ -6,10 +6,12 @@ import secrets
 import zoneinfo
 from pathlib import Path
 
-from scripts.pearl.files import read_page, read_table, table, write_page, write_text
+from scripts.pearl.files import read_cells, read_page, read_table, safe_name, table, write_page, write_text
 
 RUNS = Path("ledger/runs")
 QUEUE = Path("ledger/queue.md")
+RESCUED = Path("ledger/rescued.md")
+RESCUED_COLUMNS = ["branch", "commit", "brought in"]
 COLUMNS = ["id", "reason", "what", "added"]
 FINAL = ("finished", "stopped", "interrupted")
 QUEUE_HEAD = """# Queue
@@ -41,10 +43,18 @@ def run_file(root, run_id):
 
 
 def _read_queue(root):
+    """People edit this file too, so an odd row is repaired and kept. It never stops a run."""
     path = Path(root) / QUEUE
-    if not path.exists():
-        return {}
-    return {row["id"]: {**row, "reason": int(row["reason"])} for row in read_table(path.read_text("utf-8"), COLUMNS)}
+    text = path.read_text("utf-8") if path.exists() else ""
+    rows = [cells for cells in read_cells(text.partition("| " + " | ".join(COLUMNS) + " |")[2]) if any(cells)]
+    queue = {}
+    for cells in rows:
+        row = dict(zip(COLUMNS, cells)) if len(cells) == len(COLUMNS) else {"what": " ".join(cells)}
+        what = row.get("what") or row.get("id", "")
+        row = {"id": row.get("id") or f"note:{safe_name(what)[:60]}", "what": what, "added": row.get("added", ""),
+               "reason": int(row["reason"]) if row.get("reason") in ("1", "2", "3", "4", "5") else 4}
+        queue[row["id"]] = row
+    return queue
 
 
 def _write_queue(root, queue):
@@ -60,6 +70,10 @@ def put(root, item):
         return
     queue[item["id"]] = {column: item[column] for column in COLUMNS}
     _write_queue(root, queue)
+
+
+def drop(root, names):
+    _write_queue(root, {name: row for name, row in _read_queue(root).items() if name not in names})
 
 
 def take(root, count, kinds=None):
@@ -96,16 +110,12 @@ def log_item(root, run_id, item, result):
         _write_queue(root, queue)
 
 
-def _queue_gap(root, run_id, reason, what, day):
-    # The id comes from the text, so recording the same gap twice makes one entry.
-    digest = hashlib.sha256(what.encode("utf-8")).hexdigest()[:6]
-    put(root, {"id": f"gap:{run_id}-{digest}", "reason": reason, "what": what, "added": day})
-
-
-def note_gap(root, run_id, reason, what, now):
+def note_gap(root, run_id, reason, what, now, name=None):
+    """Without a name, the id comes from the text, so the same gap found by many runs stays one item."""
     what = " ".join(what.split())
-    _queue_gap(root, run_id, reason, what, stamp(now)[:10])
-    _append(root, run_id, f"- **Gap found (reason {reason}):** {what}")
+    name = name or f"gap:{hashlib.sha256(what.lower().encode('utf-8')).hexdigest()[:8]}"
+    put(root, {"id": name, "reason": reason, "what": what, "added": stamp(now)[:10]})
+    _append(root, run_id, f"- **Gap found (reason {reason}, {name}):** {what}")
 
 
 def plan_more(root, run_id, items):
@@ -121,24 +131,46 @@ def replay_run(root, run_id):
     if not path.exists():
         return
     meta, body = read_page(path)
-    _write_queue(root, {name: row for name, row in _read_queue(root).items() if name not in meta["done"]})
-    for reason, what in re.findall(r"^- \*\*Gap found \(reason (\d)\):\*\* (.+)$", body, re.MULTILINE):
-        _queue_gap(root, run_id, int(reason), what, meta["started"][:10])
+    drop(root, meta["done"])
+    for reason, name, what in re.findall(r"^- \*\*Gap found \(reason (\d), (\S+)\):\*\* (.+)$", body, re.MULTILINE):
+        if name not in meta["done"]:
+            put(root, {"id": name, "reason": int(reason), "what": what, "added": meta["started"][:10]})
 
 
-def finish_run(root, run_id, status, next_items, now):
+def rescued(root):
+    """Rescue branches that are already on main, as (branch, commit)."""
+    path = Path(root) / RESCUED
+    rows = read_table(path.read_text("utf-8"), RESCUED_COLUMNS) if path.exists() else []
+    return {(row["branch"], row["commit"]) for row in rows}
+
+
+def remember_rescue(root, branch, commit, now):
+    path = Path(root) / RESCUED
+    rows = read_table(path.read_text("utf-8"), RESCUED_COLUMNS) if path.exists() else []
+    rows.append({"branch": branch, "commit": commit, "brought in": stamp(now)[:10]})
+    write_text(path, "# Rescued work\n\nBranches whose work is already on `main`. Runs skip them if GitHub did not delete "
+               "them.\n\n" + table(RESCUED_COLUMNS, rows))
+
+
+def finish_run(root, run_id, status, next_items, now, changed=None, problems=None):
+    """Items this run did not reach are still in the queue, unless another run finished them."""
     if status not in FINAL:
         raise ValueError(f"status must be one of {FINAL}, not {status!r}")
     meta, _ = read_page(run_file(root, run_id))
-    left = [item for item in meta["planned"] if item not in meta["done"]]
     queued = _read_queue(root)
-    for item in left:
-        if item in queued:
-            continue
-        put(root, {"id": item, "reason": 3, "what": f"Not finished in run {run_id}", "added": stamp(now)[:10]})
-    following = [*(f"- {item} (not finished)" for item in left), *(f"- {item}" for item in next_items)]
-    _append(root, run_id, "\n## What comes next\n\n" + ("\n".join(following) or "Nothing beyond the queue."),
-            status=status, finished=stamp(now))
+    left = [item for item in meta["planned"] if item not in meta["done"] and item in queued]
+    parts = []
+    if changed is not None:
+        parts.append(_section("Pages changed", changed, "None."))
+    if problems is not None:
+        parts.append(_section("Checks", problems, "All checks passed."))
+    parts.append(_section("What comes next", [*(f"{item} (not finished)" for item in left), *next_items],
+                          "Nothing beyond the queue."))
+    _append(root, run_id, "\n" + "\n".join(parts).rstrip("\n"), status=status, finished=stamp(now))
+
+
+def _section(title, lines, otherwise):
+    return f"## {title}\n\n" + ("".join(f"- {line}\n" for line in lines) or f"{otherwise}\n")
 
 
 def close_dead_runs(root, active, now):

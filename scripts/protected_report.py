@@ -7,14 +7,14 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
 from scripts.pearl.files import load_config  # noqa: E402
-from scripts.pearl.safety import changed_files, is_protected  # noqa: E402
+from scripts.pearl.safety import changed_files, matches  # noqa: E402
 
 
 def report(changed, merged_pr):
     if merged_pr:
         return []
     protected = load_config(REPO)["protected"]
-    return [f"{path} changed without a pull request" for path in changed if is_protected(path, protected)]
+    return [f"{path} changed without a pull request" for path in changed if matches(path, protected)]
 
 
 def main():

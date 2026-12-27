@@ -4,8 +4,8 @@ import re
 from pathlib import Path
 
 from scripts.pearl.catalogue import COLUMNS, FOLDER, load_catalogue, note_path
-from scripts.pearl.files import RESERVED, load_config, read_page, read_table, table, write_text
-from scripts.pearl.ledger import RUNS
+from scripts.pearl.files import load_config, name_problem, read_page, read_table, table, write_text
+from scripts.pearl.ledger import QUEUE, RUNS
 
 STATUSES = ["Answered", "Partial", "Pointers only", "Not started"]
 NOTE_FOLDERS = [f"sources/{kind}" for kind in ("papers", "repos", "articles", "courses")]
@@ -18,10 +18,8 @@ TOPIC_FIELDS = ["status", "confidence", "applies_to", "tested", "reviewed", "nex
 TOPIC_SECTIONS = ["Short answer", "What is known", "Open questions", "Sources"]
 HYPOTHESIS_FIELDS = ["status", "job", "opened", "result_expires"]
 HYPOTHESIS_SECTIONS = ["What would disprove it", "Evidence it came from", "Evidence for", "Evidence against", "History"]
-UPPER_NAMES = {"README.md", "AGENTS.md", "CLAUDE.md", "LICENSE"}
 _LINK = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
 _CODE = re.compile(r"^```.*?^```[^\n]*$|`[^`\n]*`", re.MULTILINE | re.DOTALL)
-_NAME = re.compile(r"[a-z0-9._-]{1,100}")
 
 
 # Reading a page
@@ -173,20 +171,27 @@ def _rules_for(path):
 
 # Rules for the whole knowledge base
 
-def _bad_name(path):
-    parts = [part for part in path.parts if part not in UPPER_NAMES and not part.startswith(".")]
-    return any(not _NAME.fullmatch(part) or part.split(".")[0] in RESERVED or part.endswith(".") for part in parts)
+def pages(root):
+    """Every page that has rules, wherever it came from. This also finds what an interrupted run never checked."""
+    return [path for path in _pages(Path(root)) if _rules_for(path)]
 
 
 def _pages(root):
     skipped = {"docs", "templates", "tests", "scripts"}
-    pages = (path.relative_to(root) for path in root.rglob("*.md"))
-    return sorted(path for path in pages if path.parts[0] not in skipped and not path.parts[0].startswith("."))
+    found = (path.relative_to(root) for path in root.rglob("*.md"))
+    return sorted(path for path in found if path.parts[0] not in skipped and not path.parts[0].startswith("."))
+
+
+def _written_by_scripts(path):
+    """These hold titles and results as plain text, where [x](y) may not be a link."""
+    return path.is_relative_to(FOLDER) or path.is_relative_to(RUNS) or path == QUEUE
 
 
 def _broken_links(root):
     problems, headings = [], {}
     for page in _pages(root):
+        if _written_by_scripts(page):
+            continue
         for address, file, heading in _links(root / page, (root / page).read_text("utf-8")):
             if not file.exists() or not file.is_relative_to(root.resolve()):
                 problems.append(f"{page.as_posix()}: broken link {address}")
@@ -220,14 +225,14 @@ def _too_many_open(root):
     return [f"hypotheses: {is_open} are open, and the most is {most}"] if is_open > most else []
 
 
-def final_checks(root, changed):
-    """Problems in the changed pages, and in the knowledge base as a whole."""
+def final_checks(root, paths):
+    """Problems in these files, and in the knowledge base as a whole."""
     root, problems = Path(root), []
     catalogue = load_catalogue(root)
-    for path in sorted(set(map(Path, changed))):
+    for path in sorted(set(map(Path, paths))):
         if not (root / path).exists():
             continue
-        found = ["the file name must be lower case letters, digits, dots and dashes"] if _bad_name(path) else []
+        found = [name_problem(path)] if name_problem(path) else []
         rules = _rules_for(path)
         if rules:
             try:

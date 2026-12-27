@@ -34,12 +34,13 @@ def item_id(url):
 def note_path(item, kind=None):
     source, _, rest = item.partition(":")
     folder = Path("sources") / (kind or KINDS[source])
+    digest = hashlib.sha256(rest.encode("utf-8")).hexdigest()[:6]
     if source == "arxiv":
         return folder / f"{safe_name(rest)}.md"
     if source == "github":
         owner, _, name = rest.partition("/")
-        return folder / f"{safe_name(owner)}--{safe_name(name)}.md"
-    digest = hashlib.sha256(rest.encode("utf-8")).hexdigest()[:6]
+        name = f"{safe_name(owner)}--{safe_name(name)}"
+        return folder / (f"{name}.md" if len(name) <= 90 else f"{name[:80].rstrip('-._')}-{digest}.md")
     return folder / f"{safe_name(rest)[:80].rstrip('-._')}-{digest}.md"
 
 

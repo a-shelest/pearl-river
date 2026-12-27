@@ -19,9 +19,9 @@ def _identity(root):
     git(root, "config", "commit.gpgsign", "false")
 
 
-def clone(remote):
+def clone(remote, *options):
     path = Path(tempfile.mkdtemp(prefix="pearl-clone-"))
-    git(path, "clone", "-q", str(remote), ".")
+    git(path, "clone", "-q", *options, f"file://{remote}", ".")
     _identity(path)
     return path
 
@@ -34,7 +34,7 @@ def make_repo():
     _identity(work)
     git(work, "remote", "add", "origin", str(remote))
     (work / "config.md").write_text((REPO / "config.md").read_text("utf-8"), "utf-8")
-    (work / ".gitignore").write_text(".pearl-run\n", "utf-8")
+    (work / ".gitignore").write_text((REPO / ".gitignore").read_text("utf-8"), "utf-8")
     commit(work, "README.md", "start\n")
     git(work, "push", "-q", "-u", "origin", "main")
     return remote, work

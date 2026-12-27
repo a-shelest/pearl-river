@@ -9,6 +9,8 @@ from pathlib import Path
 
 RESERVED = {"con", "prn", "aux", "nul", *(f"com{n}" for n in range(1, 10)), *(f"lpt{n}" for n in range(1, 10))}
 MAX_NAME = 100
+ROOT_NAMES = {"README.md", "AGENTS.md", "CLAUDE.md", "LICENSE"}
+INSTRUCTIONS = {"agents.md", "claude.md"}  # agents obey files with these names, in any folder and in any case
 _PLAIN = re.compile(r"[A-Za-z][^\"\\\[\],#\n\r]*[^\"\\\[\],#\n\r:\s]|[A-Za-z]")
 _INTEGER = re.compile(r"-?(0|[1-9]\d*)")
 
@@ -109,6 +111,19 @@ def safe_name(text):
     return name
 
 
+def name_problem(path):
+    """Why a file cannot have this name, or None. Names must work on Windows, where capitals do not count."""
+    path = Path(path)
+    if str(path) in ROOT_NAMES:
+        return None
+    if path.name.lower() in INSTRUCTIONS:
+        return "agents would treat a file with this name as instructions, choose another"
+    for part in path.parts:
+        if not re.fullmatch(r"[a-z0-9_-][a-z0-9._-]{0,99}", part) or part.endswith(".") or part.split(".")[0] in RESERVED:
+            return "the name must be lower case letters, digits, dots and dashes, and must not start with a dot"
+    return None
+
+
 def load_config(root):
     return read_page(Path(root) / "config.md")[0]
 
@@ -136,6 +151,12 @@ def _cells(line):
 def table(columns, rows):
     lines = ["| " + " | ".join(_cell(row.get(column, "")) for column in columns) + " |" for row in rows]
     return "\n".join(["| " + " | ".join(columns) + " |", "|" + "---|" * len(columns), *lines, ""])
+
+
+def read_cells(text):
+    """The cells of every table row in the text, whatever their number, without the lines under headings."""
+    rows = [_cells(line) for line in text.splitlines() if line.startswith("|")]
+    return [cells for cells in rows if not all(set(cell) == {"-"} for cell in cells)]
 
 
 def read_table(text, columns):
