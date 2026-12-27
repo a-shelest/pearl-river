@@ -6,7 +6,7 @@ disagreement: "None found"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 8
 ---
 # Construction and building design
 
@@ -29,6 +29,7 @@ Start with questions about documents and existing building models. That works we
 
 - From laser scans the best agent fitted 96% of the surface, but none passed all engineering checks in more than 38% of 128 places. ([from a scan to a building model](../../sources/papers/2611.28197.md))
 - An agent that used design software through the screen finished 32% of its steps, and general agents none. ([drawing buildings on the screen](../../sources/papers/2506.07217.md))
+- On 85 real engineering projects, with folders of files and building codes, the best agents met 51.5% at the end of 2026. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - For the heating of a building, agents with only data and a check did as well as agents with an expert's toolkit. ([agents that model a building's heat](../../sources/papers/2612.04629.md))
 
 ## Approaches compared
@@ -76,3 +77,4 @@ Confidence is low. Most tests are small and by the makers.
 - [From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment](../../sources/papers/2611.28197.md), grade B
 - [BIMgent: Towards Autonomous Building Modeling via Computer-use Agents](../../sources/papers/2506.07217.md), grade B
 - [Agentic System Identification for Buildings: Two Approaches](../../sources/papers/2612.04629.md), grade B
+- [APEX Benchmarks: AI Productivity Index Leaderboards](../../sources/articles/mercor.com-apex-dbfcb7.md), grade B

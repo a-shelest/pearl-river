@@ -54,6 +54,7 @@
 | web:learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | Workload identity federation concepts |  | https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation | practice | high | noted |
 | web:learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices | Azure Retail Prices REST API |  | https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices | practice | high | noted |
 | web:linearb.io/library/software-delivery | Software delivery: find the phase where work stops |  | https://linearb.io/library/software-delivery | agentic-software-development, practice | high | noted |
+| web:mercor.com/apex | APEX Benchmarks: AI Productivity Index Leaderboards |  | https://www.mercor.com/apex/ | evaluation, industry-legal, industry-finance, industry-construction | high | noted |
 | web:oati.com?p=2793 | OATI and California ISO: from AI pilot to production in the control room |  | https://www.oati.com/?p=2793 | industry-energy | high | noted |
 | web:openai.github.io/openai-agents-python | OpenAI Agents SDK |  | https://openai.github.io/openai-agents-python/ | frameworks-and-platforms | high | noted |
 | web:opencode.ai/docs/permissions | OpenCode: Permissions |  | https://opencode.ai/docs/permissions/ | safety-and-security, agentic-software-development | high | noted |

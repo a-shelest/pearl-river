@@ -21,6 +21,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Evidence from scaling agents at Anthropic](anthropic.com-institute-scaling-agents-0b9581.md) | 2026-12-15 | C | multi-agent-systems, operations-and-cost, agentic-software-development |
 | [Migrating our Messages API to Rust](anthropic.com-research-migrating-api-to-rust-9b4519.md) | 2026-11-25 | C | agentic-software-development, practice, evaluation |
 | [The political economy of multi-agent governance](anthropic.com-research-multi-agent-governance-158b1c.md) | 2026-12-09 | C | multi-agent-systems, safety-and-security |
+| [Muse Glimmer: Benchmarks and Analysis](artificialanalysis.ai-articles-muse-glimmer-a640b2.md) | 2026-08-10 | B | companies, models-for-agents |
 | [EU AI Act, Article 14: Human oversight](artificialintelligenceact.eu-article-14-67257f.md) | unknown | C | human-oversight |
 | [Amazon Bedrock AgentCore pricing](aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Zuora closes the agent optimization loop](aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md) | 2026-12-28 | C | models-for-agents, evaluation |
@@ -42,6 +43,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Cloud SQL pricing](cloud.google.com-sql-pricing-f4576b.md) | unknown | C | practice |
 | [Google Cloud Storage pricing](cloud.google.com-storage-pricing-e48160.md) | unknown | C | practice, operations-and-cost |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
+| [DeepSWE leaderboard](deepswe.datacurve.ai-38e36a.md) | 2026-09-22 | B | models-for-agents, operations-and-cost, evaluation |
 | [Engineering Durable AI Agents for Production](devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md) | 2026-12-01 | C | workflows-and-orchestration, frameworks-and-platforms |
 | [Evaluating sandbox agents with Harbor on Gemini platform](developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md) | 2026-12-16 | C | evaluation |
 | [European Commission: AI Act](digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md) | unknown | C | human-oversight |
@@ -77,6 +79,7 @@ Built by `scripts/run.py`. Do not edit.
 | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](engineering.fb.com-2026-11-18-ml-applications-ai-agents-to-scale-ml-innovations-28ddfb.md) | 2026-11-18 | C | multi-agent-systems, operations-and-cost |
 | [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md) | 2026-12-07 | C | operations-and-cost, multi-agent-systems, practice |
 | [Exploring AI-Assisted Privacy Vulnerability Discovery](engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md) | 2026-12-14 | C | safety-and-security, practice |
+| [Benchmark Reviews \| Epoch AI](epoch.ai-benchmarks-reviews-0613ba.md) | 2026-12-24 | B | evaluation, models-for-agents |
 | [Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash](faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md) | unknown | C | agentic-software-development, practice |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
@@ -109,6 +112,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Workload identity federation concepts](learn.microsoft.com-en-us-entra-workload-id-workload-identity-federation-608f12.md) | unknown | C | practice |
 | [Azure Retail Prices REST API](learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md) | unknown | C | practice |
 | [Software delivery: find the phase where work stops](linearb.io-library-software-delivery-c81e2f.md) | unknown | C | agentic-software-development, practice |
+| [APEX Benchmarks: AI Productivity Index Leaderboards](mercor.com-apex-dbfcb7.md) | unknown | B | evaluation, industry-legal, industry-finance, industry-construction |
 | [We are Changing our Developer Productivity Experiment Design](metr.org-blog-2026-02-24-uplift-update-73ea08.md) | 2026-02-24 | B | agentic-software-development, evaluation |
 | [Many SWE-bench-Passing PRs Would Not Be Merged into Main](metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) | 2026-03-10 | B | evaluation, agentic-software-development |
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |

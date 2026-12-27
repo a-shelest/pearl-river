@@ -14,7 +14,7 @@ Which kind of model to use for an agent, and when a small or local one is enough
 
 ## Short answer
 
-Start with one of the strongest models available and get the job working. The model decides whether an agent succeeds far more than the [harness](../../glossary.md#harness) or the framework does. Then try cheaper models on your own test tasks, and keep the cheapest one that still passes. Automatic switching between models has not been shown to pay by anyone independent. Use a small local model for narrow steps, or when data must not leave your computers.
+Start with one of the strongest models available and get the job working. The model decides whether an agent succeeds far more than the [harness](../../glossary.md#harness) or the framework does. Then try cheaper models on your own test tasks, and keep the cheapest one that still passes. In coding this can cut the price to a tenth for a few points less. Automatic switching between models has not been shown to pay by anyone independent. Use a small local model for narrow steps, or when data must not leave your computers.
 
 ## What is known
 
@@ -34,6 +34,7 @@ Start with one of the strongest models available and get the job working. The mo
 - Good skills lift small models most. The newest strong models gain little from them. ([skills lost in a library](../../sources/papers/2612.10543.md))
 - Fitting the instructions and tools to a small model closed the gap to a large one in 7 of 21 business cases. The best reached 89.7% of the result for 4% of the cost. ([small models with a fitted harness](../../sources/papers/2607.08938.md))
 - Open models came close in coding by autumn 2026. On one test with the same harness GLM-5.3 solved 69% for 3.99 dollars a task, Claude Fable 5 70% for 13.41, and the best model 74%. In scientific work the distance stayed large, 13 against 63%. The numbers were collected by a company that lives from open models. ([open models in autumn 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md))
+- Price says little about success in coding. In September 2026 four models shared the top of one test at 73 to 74%, for 2.36 to 11.84 dollars a task. A cheap one solved 67% for 0.61 dollars, and a small open one 63% for 0.24. ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md))
 - Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
 - A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
 - Storing a local model in fewer bits saves energy per token, but can use up to 3.5 times as much per finished task. ([energy per task](../../sources/papers/2610.32417.md))
@@ -45,6 +46,20 @@ Start with one of the strongest models available and get the job working. The mo
 | One strong commercial model | Getting it right, varied tasks | Price per token, data leaves your computers | [agents in production](../../sources/papers/2512.04123.md), [HarnessTax](../../sources/papers/2612.05657.md) |
 | A router over several models | Nothing proven for coding yet | Fewer tasks solved at no lower cost | [routers](../../sources/papers/2612.09311.md) |
 | A small local model | Narrow steps, private data | One run in five may not finish | [small models in finance](../../sources/papers/2604.19299.md), [small coding models](../../sources/papers/2612.30224.md) |
+
+What one test of long coding tasks showed on 22 September 2026, with the same harness for each model ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md)):
+
+| Model | Solved | Dollars for each task |
+|---|---|---|
+| Gemini 3.8 Flash | 74% | 2.36 |
+| GPT-6 Astra | 74% | 4.43 |
+| Claude Opus 5 | 74% | 11.84 |
+| Claude Fable 5 | 70% | 13.41 |
+| GLM-5.3, open | 69% | 3.99 |
+| GPT-5.6 Luna | 67% | 0.61 |
+| GLM-5.3 Flash, open | 63% | 0.24 |
+
+Differences of less than about 5 points mean nothing here. Independent reviewers found mistakes in at least 23 of the 113 tasks, which count some right answers as wrong ([reviews of 37 public tests](../../sources/articles/epoch.ai-benchmarks-reviews-0613ba.md)). Newer models have appeared since, so read the table for the spread of prices and not for a winner.
 
 ## Best choice for each type of job
 

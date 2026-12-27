@@ -12,7 +12,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
 | [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 47 | 2026-12-28 | 2027-03-28 |
-| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 71 | 2026-12-28 | 2027-03-28 |
+| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 73 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Answered | medium | 22 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 35 | 2026-12-28 | 2027-03-28 |
@@ -20,7 +20,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Memory](topics/memory/overview.md) | Answered | medium | 30 | 2026-12-28 | 2027-03-28 |
 | [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 19 | 2026-12-28 | 2027-03-28 |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 36 | 2026-12-28 | 2027-03-28 |
-| [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 35 | 2026-12-28 | 2027-03-28 |
+| [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 36 | 2026-12-28 | 2027-03-28 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 18 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 15 | 2026-12-28 | 2027-03-28 |
@@ -69,19 +69,19 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Google](companies/google.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [Hugging Face](companies/hugging-face.md) | Partial | low | 1 | 2026-12-28 | 2027-03-28 |
 | [LangChain](companies/langchain.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
-| [Meta](companies/meta.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
+| [Meta](companies/meta.md) | Partial | low | 6 | 2026-12-28 | 2027-03-28 |
 | [Microsoft and GitHub](companies/microsoft-and-github.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [OpenAI](companies/openai.md) | Partial | low | 5 | 2026-12-28 | 2027-03-28 |
 | [Agriculture](industries/agriculture/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
-| [Construction and building design](industries/construction/overview.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
+| [Construction and building design](industries/construction/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Customer service](industries/customer-service/overview.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Cybersecurity](industries/cybersecurity/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Answered | high | 11 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
-| [Finance](industries/finance/overview.md) | Partial | low | 17 | 2026-12-28 | 2027-03-28 |
+| [Finance](industries/finance/overview.md) | Partial | low | 18 | 2026-12-28 | 2027-03-28 |
 | [Health and life sciences](industries/health-and-life-sciences/overview.md) | Partial | medium | 28 | 2026-12-28 | 2027-03-28 |
 | [Hiring and human resources](industries/human-resources/overview.md) | Answered | medium | 5 | 2026-12-28 | 2027-03-28 |
-| [Legal](industries/legal/overview.md) | Answered | medium | 7 | 2026-12-28 | 2027-03-28 |
+| [Legal](industries/legal/overview.md) | Answered | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Logistics and supply chains](industries/logistics/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 9 | 2026-12-28 | 2027-03-28 |
 | [Media and marketing](industries/media-and-marketing/overview.md) | Answered | medium | 6 | 2026-12-28 | 2027-03-28 |

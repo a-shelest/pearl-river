@@ -5,7 +5,7 @@ applies_to: "What Meta offers and publishes about agents, at the end of 2026"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 5
+independent_sources: 6
 disagreement: "None found"
 ---
 # Meta
@@ -14,7 +14,7 @@ The company behind the Llama and Muse models. It publishes how it uses agents in
 
 ## Short answer
 
-Read Meta for its engineering reports, and not for a product to build on. Its reports agree on one point: put routing, rules and checks in code, and give each agent only the knowledge it needs. Its newest known model, Muse Spark, is closed. The figures are Meta's own, except where a trial is named.
+Read Meta for its engineering reports, and not for a product to build on. Its reports agree on one point: put routing, rules and checks in code, and give each agent only the knowledge it needs. Its strongest models, called Muse Spark, are closed. Since August 2026 a smaller one, Muse Glimmer, is open and can run on your own computer. The figures are Meta's own, except where a trial is named.
 
 ## What is known
 
@@ -34,6 +34,7 @@ Read Meta for its engineering reports, and not for a product to build on. Its re
 ### Models
 
 - Muse Spark of April 2026 is closed, unlike Llama. Meta said open models would follow. ([Muse Spark is closed](../sources/articles/rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md))
+- In August 2026 Meta released an open model again. Muse Glimmer has 30 billion parameters, the free Apache 2.0 licence, and fits on one graphics card. It uses tools well for its size, but often makes up facts. ([Meta opens a model again](../sources/articles/artificialanalysis.ai-articles-muse-glimmer-a640b2.md))
 
 ## Approaches compared
 
@@ -71,3 +72,4 @@ No default is named on a company page. See [models for agents](../topics/models-
 - [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](../sources/articles/engineering.fb.com-2026-12-07-ml-applications-from-domain-expertise-to-ai-agents-2a0492.md), grade C
 - [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](../sources/articles/engineering.fb.com-2026-11-18-ml-applications-ai-agents-to-scale-ml-innovations-28ddfb.md), grade C
 - [AI-Assisted Fixes to Code Review Comments at Scale](../sources/papers/2507.13499.md), grade C
+- [Muse Glimmer: Benchmarks and Analysis](../sources/articles/artificialanalysis.ai-articles-muse-glimmer-a640b2.md), grade B

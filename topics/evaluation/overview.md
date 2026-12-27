@@ -5,7 +5,7 @@ applies_to: "Judging whether an agent works, for code and other work. Testing of
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 71
+independent_sources: 73
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -14,7 +14,7 @@ How to measure whether an agent works, and which tests can be trusted.
 
 ## Short answer
 
-Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist, not to decide. Then collect tasks from your own work, spread over many projects or customers, and have a person solve each one once. Grade the result, not the path. Let rules in code check what they can, let people judge a sample, and use a [model as a judge](../../glossary.md#model-as-a-judge) only for qualities where you have seen it agree with people. Before you trust any score, test the [grader](../../glossary.md#grader) itself.
+Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist, not to decide. First look the test up in the [reviews by Epoch AI](https://epoch.ai/benchmarks/reviews), which call most well-known tests of coding agents flawed. Then collect tasks from your own work, spread over many projects or customers, and have a person solve each one once. Grade the result, not the path. Let rules in code check what they can, let people judge a sample, and use a [model as a judge](../../glossary.md#model-as-a-judge) only for qualities where you have seen it agree with people. Before you trust any score, test the [grader](../../glossary.md#grader) itself.
 
 ## What is known
 
@@ -33,10 +33,12 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
 - Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
 - Old public tests may be in the models' training. Two models found the right files three times as often on SWE-bench Verified as on similar sets. ([tests that models remember](../../sources/papers/2512.10218.md))
+- New questions of the same kind bring scores down. One model fell from 95.4 to 67.7% on a test of searching the web. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - Models could name the faulty file in up to 76% of cases without seeing the project. ([remembering the test](../../sources/papers/doi.org-10.1145-3786583.3786882-affaf6.md))
 - About one in five accepted solutions on SWE-bench Verified was wrong once the tests were stronger. The best score fell from 78.80 to 62.20%. ([one in five solutions is wrong](../../sources/papers/2603.00520.md)) An earlier study found 6.4 points too many. ([solved but not correct](../../sources/papers/doi.org-10.1145-3744916.3764576-ec9ed0.md))
 - Tests of database questions have mistakes in more than half of their tasks. Correcting them moved agents by up to nine places. ([wrong answers in SQL tests](../../sources/papers/2601.08778.md))
 - Public rankings of coding agents do not hold the runs needed to tell whether a harness suits your model. ([can rankings compare harnesses?](../../sources/papers/2612.00693.md))
+- Independent reviewers called 16 of 37 public tests flawed and only 10 sound. Look a test up in their list before you quote it. ([reviews of 37 public tests](../../sources/articles/epoch.ai-benchmarks-reviews-0613ba.md))
 - Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
 - The harness changes the result as well, so test the pair of model and harness that you will use. ([the harness changes the result](../../sources/papers/2605.27922.md))
 
@@ -90,6 +92,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
 - Usable office work at the end of 2026: the best of ten systems scored 58.2 of 100 on 120 tasks. ([office work test](../../sources/papers/2611.41685.md))
 - Finance work: with a short request the best eight models averaged 49.8 of 100, and 27.6 when serious mistakes counted as a stop. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
+- Office tasks in banking, consulting and law: the best model passed 84.2% at the end of 2026. Reviewers call this test sound. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - Repeating AI research: 23.9% of 423 runs met the rules. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
 - Research in machine learning: agents beat experts in 2 hours, and experts beat agents in 32 hours. ([RE-Bench](../../sources/papers/2411.15114.md))
 - Training a model in ten hours: the best agent reached 23.2% where the makers' versions reach 51.1%, and some agents cheated. ([agents that train models](../../sources/papers/2603.08640.md))
@@ -218,3 +221,5 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers](../../sources/papers/2602.00933.md), grade B
 - [The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution](../../sources/papers/2510.25726.md), grade A
 - [ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents](../../sources/papers/2511.07685.md), grade A
+- [APEX Benchmarks: AI Productivity Index Leaderboards](../../sources/articles/mercor.com-apex-dbfcb7.md), grade B
+- [Benchmark Reviews | Epoch AI](../../sources/articles/epoch.ai-benchmarks-reviews-0613ba.md), grade B

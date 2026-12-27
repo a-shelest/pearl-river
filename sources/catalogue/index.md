@@ -24,9 +24,10 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w24](articles-2026-w24.md) | 1 |
 | [articles-2026-w29](articles-2026-w29.md) | 1 |
 | [articles-2026-w31](articles-2026-w31.md) | 2 |
-| [articles-2026-w33](articles-2026-w33.md) | 1 |
+| [articles-2026-w33](articles-2026-w33.md) | 2 |
 | [articles-2026-w35](articles-2026-w35.md) | 2 |
 | [articles-2026-w36](articles-2026-w36.md) | 1 |
+| [articles-2026-w39](articles-2026-w39.md) | 1 |
 | [articles-2026-w42](articles-2026-w42.md) | 1 |
 | [articles-2026-w43](articles-2026-w43.md) | 1 |
 | [articles-2026-w46](articles-2026-w46.md) | 1 |
@@ -35,9 +36,9 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w49](articles-2026-w49.md) | 4 |
 | [articles-2026-w50](articles-2026-w50.md) | 3 |
 | [articles-2026-w51](articles-2026-w51.md) | 6 |
-| [articles-2026-w52](articles-2026-w52.md) | 6 |
+| [articles-2026-w52](articles-2026-w52.md) | 7 |
 | [articles-2026-w53](articles-2026-w53.md) | 6 |
-| [articles-undated](articles-undated.md) | 59 |
+| [articles-undated](articles-undated.md) | 60 |
 | [papers-2009-w32](papers-2009-w32.md) | 1 |
 | [papers-2015-w19](papers-2015-w19.md) | 1 |
 | [papers-2016-w20](papers-2016-w20.md) | 1 |

@@ -5,7 +5,7 @@ applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 17
+independent_sources: 18
 disagreement: "none found"
 ---
 # Finance
@@ -22,6 +22,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - Great profits of trading agents on past prices vanish once the time after the model's training begins. ([profits from memory](../../sources/papers/2510.07920.md))
 - In live trading most of six models earned poor returns. ([live trading test](../../sources/papers/2512.10971.md))
 - At the end of 2026 no model reached 40 of 100 on 28 long tasks by senior people once serious mistakes counted as a stop. A detailed description of the work added 12.2 to 23.8 points. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
+- Shorter work goes better: the best model passed 72.9% of 100 accounting tasks, and 59.8% of support cases in a bank with 700 linked documents. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - With real, untidy spreadsheets from companies the best system finished 38.4% of the work. ([real spreadsheets](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md))
 - A bank with over 100 million users tested five support agents on customers divided by chance. Satisfaction rose by 4.5 to 40 points against its older agents, and stayed 1.1 to 23.6 points below expert people, lowest with debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
 - A large British bank uses one agent to gather the facts of a complaint. Experts found it as good as or better than earlier work by people in 90% of 187 cases, and the usual time fell from 30 minutes to 23 seconds, before the check by a person. ([complaints at a British bank](../../sources/papers/doi.org-10.18653-2026.emnlp-industry.227-3c02de.md))
@@ -87,3 +88,4 @@ Nothing yet.
 - [Profit Mirage: Revisiting Information Leakage in LLM-based Financial Agents](../../sources/papers/2510.07920.md), grade B
 - [Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md), grade A
 - [AI-Trader: Benchmarking Autonomous Agents in Real-Time Financial Markets](../../sources/papers/2512.10971.md), grade B
+- [APEX Benchmarks: AI Productivity Index Leaderboards](../../sources/articles/mercor.com-apex-dbfcb7.md), grade B
