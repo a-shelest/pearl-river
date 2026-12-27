@@ -4,6 +4,7 @@
 |---|---|---|---|---|---|---|
 | arxiv:2610.16005 | DelegateGuard: Purpose-Bound Capabilities for Delegated LLM Agent Workflows | 2026-10-12 | https://arxiv.org/abs/2610.16005 | workflows-and-orchestration, safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2610.16067 | When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark | 2026-10-12 | https://arxiv.org/abs/2610.16067 | evaluation | high | read |
+| arxiv:2610.16859 | ANCHOR: Assessing Naturalistic Constraint Hierarchies and Ordering in Repository-Grounded Agentic Coding | 2026-10-12 | https://arxiv.org/abs/2610.16859 | evaluation, agentic-software-development | high | noted |
 | arxiv:2610.16870 | SpecGuardBench: Can Coding Agents Construct Reliable Validation Harnesses from Natural Language Specifications? | 2026-10-12 | https://arxiv.org/abs/2610.16870 | workflows-and-orchestration, evaluation, safety-and-security | medium | catalogued |
 | arxiv:2610.18007 | Cost-Efficient Privacy Enforcement for Email-Generating LLM Agents under Strategic Information Requests | 2026-10-13 | https://arxiv.org/abs/2610.18007 | safety-and-security, operations-and-cost | medium | catalogued |
 | arxiv:2610.18052 | Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents | 2026-10-13 | https://arxiv.org/abs/2610.18052 | memory, safety-and-security | high | noted |

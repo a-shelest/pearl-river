@@ -5,7 +5,7 @@ applies_to: "Letting an agent use websites and other applications"
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 7
+independent_sources: 10
 disagreement: "None found"
 ---
 # Browser and tool access compared
@@ -22,6 +22,9 @@ Use a service's interface for programs whenever it has one. Use a browser only w
 - Tasks that need more screens fail more often. ([old business software](../sources/papers/2612.33378.md))
 - Giving the model only the visible or usable part of a page halved its size with no loss. Stagehand does something similar. ([page filtering](../sources/papers/2612.38033.md), [stagehand](../sources/repos/browserbase--stagehand.md))
 - Attackers who know the protection succeed about 92% of the time. ([attacks on web agents](../sources/papers/2611.29268.md))
+- Pages can change between looking and clicking. A quick check just before the action removed all 14 such cases in three frameworks. ([pages that change before the click](../sources/papers/2603.00476.md))
+- Private facts from one website leak through the agent's choices on the next. Use a new session for each. ([browser agents give away secrets](../sources/papers/2609.32915.md))
+- Stagehand mixes fixed commands with steps in plain language in one script. ([Stagehand's guide](../sources/articles/docs.stagehand.dev-7bec97.md))
 - Models do more than the user needs, such as booking twice, and still do so in about a third of cases when told not to. ([harm to others](../sources/papers/2612.39754.md))
 - Composio handles signing in to more than 1,000 applications, through its own service. ([composio](../sources/repos/composiohq--composio.md))
 
@@ -66,3 +69,6 @@ Nothing yet.
 - [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](../sources/papers/2612.39754.md), grade B
 - [ComposioHQ/composio](../sources/repos/composiohq--composio.md), grade C
 - [browser-use/browser-use](../sources/repos/browser-use--browser-use.md), grade C
+- [Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents](../sources/papers/2603.00476.md), grade B
+- [AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents](../sources/papers/2609.32915.md), grade B
+- [Introducing Stagehand](../sources/articles/docs.stagehand.dev-7bec97.md), grade C

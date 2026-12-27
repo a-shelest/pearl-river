@@ -5,7 +5,7 @@ applies_to: "Choosing a library in code for building an agent, at the end of 202
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 15
+independent_sources: 17
 disagreement: "None found"
 ---
 # Agent frameworks compared
@@ -21,6 +21,8 @@ Try plain code first. If you need a library, take LangGraph for Python or TypeSc
 - On the same model, four libraries nearly always solved the same simple tasks. CrewAI used 10 to 20 times the tokens of AutoGen. ([framework test](../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - LangGraph scored best of ten on 14 good practices, and projects built on it were most often kept up to date. ([framework practices](../sources/papers/2612.36371.md))
 - The bugs of five libraries look alike, and most are in the part that connects to models. ([framework bugs](../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
+- For answers in a fixed form PydanticAI, LangGraph and DSPy did best in 5,400 runs. CrewAI, Agno and the plain library of the model's maker did much worse in the versions used. ([six ways to get structured answers](../sources/papers/2611.27106.md))
+- LangGraph's simple store loses everything at a restart. Use the PostgreSQL store in real use, and delete old states. ([saving progress in LangGraph](../sources/articles/docs.langchain.com-oss-python-langgraph-durable-execution-841fce.md))
 - The leading libraries are growing alike. LangGraph, Google ADK, Microsoft Agent Framework and CrewAI all offer fixed workflows, waiting for people and records of runs. ([langgraph](../sources/repos/langchain-ai--langgraph.md), [adk-python](../sources/repos/google--adk-python.md), [agent-framework](../sources/repos/microsoft--agent-framework.md), [crewAI](../sources/repos/crewaiinc--crewai.md))
 - MetaGPT has been quiet since January 2026. ([MetaGPT](../sources/repos/foundationagents--metagpt.md))
 - DeerFlow was rewritten completely, and Eliza is being rebuilt. ([deer-flow](../sources/repos/bytedance--deer-flow.md), [eliza](../sources/repos/elizaos--eliza.md))
@@ -85,3 +87,5 @@ The evidence for LangGraph is one study of practices and one survey of use. The 
 - [agno-agi/agno](../sources/repos/agno-agi--agno.md), grade C
 - [camel-ai/camel](../sources/repos/camel-ai--camel.md), grade C
 - [Measuring Agents in Production](../sources/papers/2512.04123.md), grade A
+- [Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations](../sources/papers/2611.27106.md), grade B
+- [LangGraph: Persistence](../sources/articles/docs.langchain.com-oss-python-langgraph-durable-execution-841fce.md), grade C

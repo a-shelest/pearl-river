@@ -7,6 +7,7 @@
 | arxiv:2602.21806 | Where Agent Frameworks Fall Short | 2026-02-25 | https://arxiv.org/abs/2602.21806 | frameworks-and-platforms | high | noted |
 | arxiv:2602.22406 | Towards Autonomous Memory Agents | 2026-02-25 | https://arxiv.org/abs/2602.22406 | memory | medium | catalogued |
 | arxiv:2603.00214 | Agentic Scientific Simulation: Execution-Grounded Model Construction and Reconstruction | 2026-02-27 | https://arxiv.org/abs/2603.00214 | industry-scientific-research | low | catalogued |
+| arxiv:2603.00476 | Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents | 2026-02-28 | https://arxiv.org/abs/2603.00476 | tools-and-protocols, safety-and-security | high | noted |
 | arxiv:2603.00532 | DenoiseFlow: Uncertainty-Aware Denoising for Reliable LLM Agentic Workflows | 2026-02-28 | https://arxiv.org/abs/2603.00532 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2603.00846 | Tiny-Critic RAG: Empowering Agentic Fallback with Parameter-Efficient Small Language Models | 2026-03-01 | https://arxiv.org/abs/2603.00846 | retrieval-and-rag, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2603.00902 | Clawdrain: Exploiting Tool-Calling Chains for Stealthy Token Exhaustion in OpenClaw Agents | 2026-03-01 | https://arxiv.org/abs/2603.00902 | tools-and-protocols, operations-and-cost | medium | catalogued |

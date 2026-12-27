@@ -5,7 +5,7 @@ applies_to: "Chat support for consumers, where an agent handles simple cases and
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 5
+independent_sources: 6
 disagreement: "none found"
 ---
 # Customer service
@@ -23,6 +23,7 @@ Agents make support faster, and customers can like it less. In the best study re
 - Workers gave more attention to the other chats, which became better. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - A tool that suggests answers let 5,172 support workers solve 15% more issues an hour. New workers gained most, and the best became slightly worse. ([help for support workers](../../sources/papers/2304.11771.md))
 - A second trial, at Alibaba, found the same pattern: faster answers and better ratings, most for the weakest staff, and worse results for the best. ([assistant for support staff](../../sources/papers/2603.29888.md))
+- Voice agents that interviewed 70,000 applicants for jobs led to 12% more offers and longer stays, while people made each decision. ([interviews by voice agents](../../sources/papers/2607.28222.md))
 - Sorting requests by kind and giving each kind its own design did best in a test made from the logs of an Indonesian company, with 73% success. ([customer service routes](../../sources/papers/2612.30753.md))
 - An agent that has failed once in a conversation is more likely to fail again. That comes from a study of a game companion and not of customer service. ([deployed AI teammate](../../sources/papers/2612.17122.md))
 
@@ -61,3 +62,4 @@ Agents make support faster, and customers can like it less. In the best study re
 - [Generative AI at Work](../../sources/papers/2304.11771.md), grade A
 - [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](../../sources/papers/2612.30753.md), grade B
 - [Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations](../../sources/papers/2603.29888.md), grade B
+- [Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews](../../sources/papers/2607.28222.md), grade B

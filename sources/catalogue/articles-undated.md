@@ -27,7 +27,9 @@
 | web:docs.cloud.google.com/sql/docs/introduction | Cloud SQL overview |  | https://docs.cloud.google.com/sql/docs/introduction | practice | high | noted |
 | web:docs.github.com/en/actions/concepts/security/openid-connect | OpenID Connect in GitHub Actions |  | https://docs.github.com/en/actions/concepts/security/openid-connect | practice | high | noted |
 | web:docs.github.com/en/actions/reference/security/secure-use | Secure use reference for GitHub Actions |  | https://docs.github.com/en/actions/reference/security/secure-use | practice | high | noted |
+| web:docs.langchain.com/oss/python/langgraph/durable-execution | LangGraph: Persistence |  | https://docs.langchain.com/oss/python/langgraph/durable-execution | frameworks-and-platforms, memory | high | noted |
 | web:docs.langchain.com/oss/python/langgraph/overview | LangGraph overview |  | https://docs.langchain.com/oss/python/langgraph/overview | frameworks-and-platforms, workflows-and-orchestration | high | noted |
+| web:docs.stagehand.dev | Introducing Stagehand |  | https://docs.stagehand.dev/ | tools-and-protocols | high | noted |
 | web:dora.dev/capabilities/continuous-delivery | Continuous delivery |  | https://dora.dev/capabilities/continuous-delivery/ | practice | high | noted |
 | web:huggingface.co/docs/smolagents/index | smolagents documentation |  | https://huggingface.co/docs/smolagents/index | frameworks-and-platforms | high | noted |
 | web:langchain.com/pricing | LangSmith plans and pricing |  | https://www.langchain.com/pricing | operations-and-cost | high | noted |
@@ -42,6 +44,7 @@
 | web:learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices | Azure Retail Prices REST API |  | https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices | practice | high | noted |
 | web:oati.com?p=2793 | OATI and California ISO: from AI pilot to production in the control room |  | https://www.oati.com/?p=2793 | industry-energy | high | noted |
 | web:openai.github.io/openai-agents-python | OpenAI Agents SDK |  | https://openai.github.io/openai-agents-python/ | frameworks-and-platforms | high | noted |
+| web:opencode.ai/docs/permissions | OpenCode: Permissions |  | https://opencode.ai/docs/permissions/ | safety-and-security, agentic-software-development | high | noted |
 | web:scrum.org/node/110627 | Empiricism at Machine Speed Part 3: The Agentic Case Study |  | https://www.scrum.org/node/110627 | practice, multi-agent-systems | high | noted |
 | web:strandsagents.com | Strands Agents |  | https://strandsagents.com/ | frameworks-and-platforms | high | noted |
 | web:survey.stackoverflow.co/2026/technology | Stack Overflow Developer Survey 2026: technology |  | https://survey.stackoverflow.co/2026/technology | practice | high | noted |

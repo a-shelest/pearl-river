@@ -5,7 +5,7 @@ applies_to: "Code libraries for building your own agent, in 2026. Visual builder
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 12
+independent_sources: 13
 disagreement: "Sources differ on whether to use a framework at all. See What is known"
 ---
 # Frameworks and platforms
@@ -25,6 +25,7 @@ Write the first version as plain code that calls the model directly. The core is
 - LangGraph scored best of ten frameworks on 14 good practices, and projects built on it were most often kept up to date. ([framework practices](../../sources/papers/2612.36371.md))
 - 97% of projects built on frameworks still show at least one weak practice. ([framework practices](../../sources/papers/2612.36371.md))
 - Most reported bugs give a wrong result, not a crash. ([bug reports](../../sources/papers/2602.21806.md))
+- An answer in the right form can still be wrong. With one model three frameworks did better than the plain library at fixed forms, so test this part. ([six ways to get structured answers](../../sources/papers/2611.27106.md))
 - The part that connects to models has the most bugs, and all five frameworks studied fail in similar ways. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
 - In a finished product such as Claude Code the loop is simple. Most of the code handles permissions, context and recovery. ([inside Claude Code](../../sources/papers/2604.14228.md))
 - A general coding agent did as well as or better than agents built for one purpose on 17 of 20 tests outside coding, with the same model. ([coding agent for other work](../../sources/papers/2612.33016.md))
@@ -82,3 +83,4 @@ Nothing yet. Notes on single projects will be linked from [projects](../../proje
 - [HarnessTax: How Much Does the Harness Matter for Coding Agents?](../../sources/papers/2612.05657.md), grade B
 - [Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents](../../sources/papers/2612.33016.md), grade B
 - [How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems](../../sources/papers/2612.08565.md), grade B
+- [Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations](../../sources/papers/2611.27106.md), grade B

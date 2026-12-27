@@ -11,10 +11,10 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 23 | 2026-12-28 | 2027-03-28 |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Partial | low | 26 | 2026-12-28 | 2027-03-28 |
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 29 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Partial | medium | 22 | 2026-12-28 | 2027-03-28 |
-| [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 12 | 2026-12-28 | 2027-03-28 |
+| [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
 | [Human oversight](topics/human-oversight/overview.md) | Partial | medium | 20 | 2026-12-28 | 2027-03-28 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
 | [Memory](topics/memory/overview.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
@@ -23,7 +23,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 21 | 2026-12-28 | 2027-03-28 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 12 | 2026-12-28 | 2027-03-28 |
-| [Safety and security](topics/safety-and-security/overview.md) | Partial | medium | 37 | 2026-12-28 | 2027-03-28 |
+| [Safety and security](topics/safety-and-security/overview.md) | Partial | medium | 41 | 2026-12-28 | 2027-03-28 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 37 | 2026-12-28 | 2027-03-28 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
@@ -54,10 +54,10 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Partial | low | 12 | 2026-12-28 | 2027-03-28 |
 | [Security in the development process](practice/process/security.md) | Partial | medium | 9 | 2026-12-28 | 2027-03-28 |
 | [Testing](practice/process/testing.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 15 | 2026-12-28 | 2027-03-28 |
+| [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Tools to monitor agents compared](projects/agent-monitoring.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
-| [Browser and tool access compared](projects/browser-and-tool-access.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
-| [Coding agents compared](projects/coding-agents.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
+| [Browser and tool access compared](projects/browser-and-tool-access.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
+| [Coding agents compared](projects/coding-agents.md) | Partial | medium | 18 | 2026-12-28 | 2027-03-28 |
 | [Memory and document tools compared](projects/memory-documents-and-retrieval.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Personal assistants compared](projects/personal-assistants.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Visual builders compared](projects/visual-workflow-builders.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
@@ -70,7 +70,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Meta](companies/meta.md) | Partial | low | 2 | 2026-12-28 | 2027-03-28 |
 | [Microsoft and GitHub](companies/microsoft-and-github.md) | Partial | low | 7 | 2026-12-28 | 2027-03-28 |
 | [OpenAI](companies/openai.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
-| [Customer service](industries/customer-service/overview.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
+| [Customer service](industries/customer-service/overview.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Education](industries/education/overview.md) | Partial | high | 6 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Partial | low | 4 | 2026-12-28 | 2027-03-28 |
 | [Finance](industries/finance/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |

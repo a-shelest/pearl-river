@@ -11,6 +11,7 @@
 | arxiv:2607.00911 | From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained | 2026-07-01 | https://arxiv.org/abs/2607.00911 | tools-and-protocols, agentic-software-development | medium | catalogued |
 | arxiv:2607.01087 | Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering | 2026-07-01 | https://arxiv.org/abs/2607.01087 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2607.01904 | AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise 2x Mandate | 2026-07-02 | https://arxiv.org/abs/2607.01904 | agentic-software-development | high | read |
+| arxiv:2607.02294 | Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions | 2026-07-02 | https://arxiv.org/abs/2607.02294 | agentic-software-development, safety-and-security | high | noted |
 | arxiv:2607.03048 | Shortening agent skills leaves LLM agent cost unchanged | 2026-07-03 | https://arxiv.org/abs/2607.03048 | tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2608.21375 | SchemaRouter: Field-Aware Tool Routing for Efficient Heterogeneous Agentic RAG | 2026-07-03 | https://arxiv.org/abs/2608.21375 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |
 | arxiv:2607.03821 | DualView: Preventing Indirect Prompt Injection in Personal AI Agents | 2026-07-04 | https://arxiv.org/abs/2607.03821 | safety-and-security | medium | catalogued |

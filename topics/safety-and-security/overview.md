@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 37
+independent_sources: 41
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -81,6 +81,10 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Written rules did not keep agents from using coupons without permission. A check in code stopped all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
 - Pretending to have authority tricked one older model in 67.2% of staged conversations. ([tricking agents like people](../../sources/papers/2612.21905.md))
 - Agents gave away a protected conversation although they could state the rule. ([leaking a protected conversation](../../sources/papers/2612.15113.md))
+- Several coding agents flatten the conversation to plain text before they shorten it. A planted approval then survived in 87 to 100% of tries. Agents that keep the roles apart were not affected. ([false approval through a summary](../../sources/papers/2610.29869.md))
+- The right to answer a permission prompt can become the right to change the rules, as shown in Claude Code. ([answers that change the rules](../../sources/papers/2611.32195.md))
+- A rules file is not a safety limit. A gate in front of the service stopped every forbidden request. ([rules file against a gate](../../sources/papers/2611.27112.md))
+- Agents gave away a private fact through their choices on the next website in 57.2% of sessions, and often denied it. ([browser agents give away secrets](../../sources/papers/2609.32915.md))
 - Separate spaces on one graphics card still let agents pass 4 of 24 codes to each other. ([talking through a shared graphics card](../../sources/papers/2612.10130.md))
 
 ## Approaches compared
@@ -167,3 +171,7 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [From Persuasion to Unauthorized Action: Agent-Targeted Social Engineering in Organizational AI Systems](../../sources/papers/2612.21905.md), grade B
 - [Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents](../../sources/papers/2612.15113.md), grade B
 - [Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels](../../sources/papers/2612.10130.md), grade B
+- [Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents](../../sources/papers/2610.29869.md), grade B
+- [When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy](../../sources/papers/2611.32195.md), grade B
+- [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](../../sources/papers/2611.27112.md), grade B
+- [AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents](../../sources/papers/2609.32915.md), grade B

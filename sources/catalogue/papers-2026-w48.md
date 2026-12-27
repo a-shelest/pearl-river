@@ -7,6 +7,7 @@
 | arxiv:2611.30916 | TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions | 2026-11-23 | https://arxiv.org/abs/2611.30916 | industry-health-and-life-sciences, reasoning-and-planning | high | noted |
 | arxiv:2611.31316 | Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review | 2026-11-23 | https://arxiv.org/abs/2611.31316 | agentic-software-development, evaluation | high | noted |
 | arxiv:2611.31460 | Below the Stopwatch: Checking the Performance Claims of Coding Agents in the Kernel | 2026-11-23 | https://arxiv.org/abs/2611.31460 | agentic-software-development | medium | catalogued |
+| arxiv:2611.32195 | When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy | 2026-11-24 | https://arxiv.org/abs/2611.32195 | safety-and-security, human-oversight | high | noted |
 | arxiv:2611.32649 | ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds | 2026-11-24 | https://arxiv.org/abs/2611.32649 | evaluation | medium | catalogued |
 | arxiv:2611.32973 | SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers | 2026-11-24 | https://arxiv.org/abs/2611.32973 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2611.33318 | What Must LLM Agents Communicate? From Information Loss to Communication Failures | 2026-11-24 | https://arxiv.org/abs/2611.33318 | operations-and-cost | medium | catalogued |

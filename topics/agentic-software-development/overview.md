@@ -5,7 +5,7 @@ applies_to: Teams whose agents open changes that people review before merging. L
 tested: no
 reviewed: "2026-12-28"
 next_review: "2027-03-28"
-independent_sources: 23
+independent_sources: 26
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -41,6 +41,9 @@ This page covers output, review and merging. Other parts have their own pages: [
 - A fixed process of finding the place, repairing and checking beat the free open source agents of 2024 on one test, for 0.70 dollars a problem. ([Agentless](../../sources/papers/2407.01489.md))
 - An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
 - When wishes change along the way, only 15.4% of failed stages were repaired within two corrections. ([requests that change](../../sources/papers/2610.35488.md))
+- Unclear requests on servers and pipelines make agents guess. 55.8 to 67.8% of runs went past a limit. Name the exact target. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
+- Agents break some of the conditions that developers set. The best setup kept all of them in 19.0% of tasks. ([keeping to conditions](../../sources/papers/2610.16859.md))
+- Agents read documentation in one or two requests, so let one page answer a question by itself. ([how agents read documentation](../../sources/papers/2604.02544.md))
 - About 30% of real runs at one company went wrong. A second program that watches and gives a hint repaired most of the simple cases. ([putting agents back on track](../../sources/papers/2602.17037.md))
 - For very rare languages, strong agents write a Python program that produces the code. Without that way out they did much worse. ([unfamiliar languages](../../sources/papers/2606.10933.md))
 - Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. ([when agents claim to be done](../../sources/papers/2612.31933.md))
@@ -122,3 +125,6 @@ Only the abstracts of these papers were read.
 - [Benchmarking Coding Agents under Evolving Requirements](../../sources/papers/2610.35488.md), grade B
 - [Wink: Recovering from Misbehaviors in Coding Agents](../../sources/papers/2602.17037.md), grade B
 - [Frontier Coding Agents Use Metaprogramming to Adapt to Unfamiliar Programming Languages](../../sources/papers/2606.10933.md), grade B
+- [Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions](../../sources/papers/2607.02294.md), grade B
+- [ANCHOR: Assessing Naturalistic Constraint Hierarchies and Ordering in Repository-Grounded Agentic Coding](../../sources/papers/2610.16859.md), grade B
+- [Developer Experience with AI Coding Agents: HTTP Behavioral Signatures in Documentation Portals](../../sources/papers/2604.02544.md), grade B

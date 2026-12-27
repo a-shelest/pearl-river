@@ -41,7 +41,9 @@ Built by `scripts/run.py`. Do not edit.
 | [Cloud SQL overview](docs.cloud.google.com-sql-docs-introduction-ba3cb5.md) | unknown | C | practice |
 | [OpenID Connect in GitHub Actions](docs.github.com-en-actions-concepts-security-openid-connect-44d818.md) | unknown | C | practice |
 | [Secure use reference for GitHub Actions](docs.github.com-en-actions-reference-security-secure-use-03b05e.md) | unknown | C | practice |
+| [LangGraph: Persistence](docs.langchain.com-oss-python-langgraph-durable-execution-841fce.md) | unknown | C | frameworks-and-platforms, memory |
 | [LangGraph overview](docs.langchain.com-oss-python-langgraph-overview-2c25b7.md) | unknown | C | frameworks-and-platforms, workflows-and-orchestration |
+| [Introducing Stagehand](docs.stagehand.dev-7bec97.md) | unknown | C | tools-and-protocols |
 | [Continuous delivery](dora.dev-capabilities-continuous-delivery-6a600d.md) | unknown | C | practice |
 | [Capacity Efficiency at Meta: How Unified AI Agents Optimize Performance at Hyperscale](engineering.fb.com-2026-04-16-developer-tools-capacity-efficiency-at-meta-how-un-44a040.md) | 2026-04-16 | C | operations-and-cost, tools-and-protocols |
 | [An Organizational Second Brain: Building an AI That Learns From Experts](engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md) | 2026-09-02 | C | memory, retrieval-and-rag, human-oversight |
@@ -77,6 +79,7 @@ Built by `scripts/run.py`. Do not edit.
 | [OATI and California ISO: from AI pilot to production in the control room](oati.com-p-2793-ad08c5.md) | unknown | C | industry-energy |
 | [OpenAI: The Hugging Face incident and the road ahead](openai.com-index-hugging-face-incident-and-the-road-ahead-190084.md) | 2026-08-26 | C | safety-and-security, multi-agent-systems, human-oversight |
 | [OpenAI Agents SDK](openai.github.io-openai-agents-python-ed2670.md) | unknown | C | frameworks-and-platforms |
+| [OpenCode: Permissions](opencode.ai-docs-permissions-62e2b4.md) | unknown | C | safety-and-security, agentic-software-development |
 | [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md) | 2026-04-09 | D | models-for-agents |
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
 | [Strands Agents](strandsagents.com-457960.md) | unknown | C | frameworks-and-platforms |
