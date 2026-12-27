@@ -15,6 +15,8 @@ The software factory is one application of the knowledge base. Separate schedule
 - Cover academic research, industry practice and practical open source work on agentic AI, in every field and not only software.
 - Know every topic. Give each one a page early, even if the page only points to trusted sources.
 - Name the best choice for each type of job, with the evidence for it.
+- Cover the software development process, cloud services and programming languages, with their best uses and example applications.
+- Store enough to answer a question, with pointers to the sources for more.
 - Keep knowledge in indexed .md files with source references.
 - Make every run auditable, and let the next run continue where the last one stopped.
 - Find gaps and choose the next work without being told.
@@ -61,11 +63,11 @@ The loop is Alexy's. The last column is Claude's mapping of it to tasks **(call)
 
 | Step | What happens | Task |
 |---|---|---|
-| 1. Collect | Find papers, projects, news and case studies | News, gap research, snapshot bursts |
+| 1. Collect | Find papers, projects, news and case studies | News, gap research, software practice, snapshot bursts |
 | 2. Classify and store | Tag, grade the evidence, write the note | Every run that collects |
 | 3. Find duplicates and gaps | Skip what is known, record what is missing | Every run, and weekly trends and coverage |
 | 4. Save current interests | Keep the queue of gaps and open questions | Every run |
-| 5. Test against hypotheses | Look for evidence for and against each open one | Gap research |
+| 5. Test against hypotheses | Look for evidence for and against each open one | Gap research, software practice |
 | 6. Build hypotheses | Form new ones from what was found | Weekly learning review |
 | 7. Test in practice | Build a validated sample when reading cannot settle it | Daily sample check, then sample build |
 | 8. Explain the results | Say what was learned and update the pages that relied on it | Weekly learning review |
@@ -102,6 +104,26 @@ The test questions are partly replaced each month. Otherwise the system would le
 
 The first hypotheses come from Alexy's original questions. For example: "When agents write the code, build and test speed matter more than ease of writing when choosing a language."
 
+## Software practice research
+
+Alexy asked for research on the software development process, cloud services and languages: their best uses, with example applications. The organisation below is Claude's proposal.
+
+| Track | Organised by | Covers |
+|---|---|---|
+| Development process | Stage | Requirements, architecture, security, planning, dividing work, coding, review, testing, CI/CD, release, monitoring, gardening |
+| Cloud services | The job they do | Running code, containers and Kubernetes, databases, storage, messaging, identity, secrets, monitoring, AI models and agent hosting, networking, delivery pipelines. Compared across AWS, Azure, Google Cloud, Alibaba Cloud and open source |
+| Languages | The job they do | Web APIs, web front ends, data and machine learning, command-line tools, systems, mobile, infrastructure, agents. Covers TypeScript, JavaScript, Python, Go, Rust, Java, Kotlin, C#, Swift, C++, PHP, Ruby and SQL |
+
+**Why by job.** People ask "what should I use for this?", not "what does this service do?". It also keeps the work possible: on 2026-12-27 AWS alone listed 358 products and Microsoft's catalogue listed 136 for Azure. Every service gets a catalogue line with its job and official page. In-depth comparison goes to the services that compete for the same job.
+
+**Each comparison says:** the best choice and when it changes, when to avoid each option, at least one real application with its source, how pricing works, main limits, how hard it is to leave, and how well agents can work with it. Prices and limits change often, so pages explain how they work and link to the official page for current numbers.
+
+### What "enough" means
+
+A page holds enough when a reader can make the choice without opening a source, and can open one to verify it or go deeper. A page that only summarises its sources, without answering the question, does not pass. Pages marked "Pointers only" are the exception, and they say so at the top.
+
+The 30 test questions include some from each track, so the weekly test shows whether the pages hold enough.
+
 ## Structure
 
 ```
@@ -112,6 +134,7 @@ coverage.md          every topic and its status
 best-fit.md          the best choice for each type of job, with evidence
 topics/              one folder per area, one page per topic
 hypotheses/          one file per hypothesis, with evidence and history
+practice/            development process, cloud services and languages, by job
 industries/          one folder per industry, one page per use case
 projects/            open source projects compared by kind, and what each teaches
 companies/           one page per major player: news, direction, case studies, learning
@@ -176,6 +199,7 @@ A and B count as strong. Official documentation is reliable for what a product d
 | arXiv, last 30 days | 2,336 papers with "agent" in the title | Catalogue all |
 | Earlier landmark papers and surveys | Not counted | Find by citations through OpenAlex and by survey reference lists |
 | GitHub over 1,000 stars | 978 "ai-agents", 984 "mcp", 352 "rag", overlapping | Catalogue all. Study Alexy's list first, then others up to about 100 |
+| Cloud services | AWS lists 358, Azure 136; Google Cloud and Alibaba Cloud not counted | Catalogue all by job, then compare the main ones |
 | Microsoft Learn | 289 modules, 64 learning paths mentioning agents | Catalogue all, notes on the best |
 | Claude Academy | Reachable, not counted | Catalogue all, notes on the best |
 | Major players' news, research, case studies and examples | Reachable, not counted | One page per company, and one per use case with a measurable result |
@@ -203,15 +227,18 @@ The snapshot is done when the catalogue is complete, every topic has at least po
 | Task | When | Length |
 |---|---|---|
 | News: new papers, releases, articles | Daily, about 6am | 30 minutes |
-| Gap research: top of the queue in depth, including evidence for and against open hypotheses | Daily, evening | 60 to 90 minutes |
+| Gap research: top of the queue in depth, including evidence for and against open hypotheses | Four evenings a week | 60 to 90 minutes |
+| Software practice: development process, cloud services and languages | Three evenings a week | 60 to 90 minutes |
 | Trends and coverage: state of play, duplicates, stale pages, the 30-question test | Weekly | 60 minutes |
 | Learning review: judge open hypotheses, explain results, form new ones, review how well the system itself is learning | Weekly | 60 minutes |
-| Sample check: is there enough data to design a sample prototype | Daily, after gap research | About 5 minutes if nothing relevant changed, up to 30 if it did |
+| Sample check: is there enough data to design a sample prototype | Daily, after the evening research | About 5 minutes if nothing relevant changed, up to 30 if it did |
 | Sample build: build and measure one validated sample | Only after a human validates its design | Set in the design |
 | Factory check: use readiness and sample results to decide on a factory snapshot | Weekly | 60 minutes |
 | Source check: are sources still good, are there new ones | Monthly | 60 minutes |
 
-If usage is short, gap research is shortened first.
+Gap research and software practice share the evenings, so the new task adds no usage. The cost is that agentic AI gaps get four evenings instead of seven. The learning review can propose a different split.
+
+If usage is short, the evening research is shortened first.
 
 Each scheduled task has a short prompt that says to follow its file in `tasks/`. Changing how a run works is a normal commit. Changing its time means changing the scheduled task, and `config.md` records the current times.
 
@@ -262,13 +289,15 @@ The knowledge base tracks combinations of software type, cloud and methodology. 
 
 Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: a temporary Kubernetes cluster inside GitHub Actions, with no paid cloud account. A daily sample check decides when there is enough data to start one (below). How samples are built belongs to the factory design.
 
+The first eight samples are defined in [first practical samples](2026-12-27-first-samples.md).
+
 ### Daily sample check
 
 This is its own scheduled task. It runs every day from the first snapshot day, and there is no fixed start date for samples.
 
 1. A script lists what changed since the last check in the topics a sample depends on. If nothing changed, the run writes one ledger line and stops.
 2. Otherwise it checks each candidate sample against the test below and records a verdict for each point, with links.
-3. If a candidate fails, the missing pieces go to the queue, so the next gap research works on them.
+3. If a candidate fails, the missing pieces go to the queue, so the next evening research works on them.
 4. If a candidate passes, the run writes its design in `factory/samples/`: what it sets up, the choices and their evidence, and how success is measured.
 5. It then asks Alexy to validate the design. Nothing is built until a human has validated it, and this applies to every sample. The request says what will be built, why, and what to look at.
 
