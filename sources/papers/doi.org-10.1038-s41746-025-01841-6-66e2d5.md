@@ -1,0 +1,21 @@
+---
+id: web:doi.org/10.1038/s41746-025-01841-6
+url: https://doi.org/10.1038/s41746-025-01841-6
+published: "2025-08-04"
+read: "2026-12-28"
+grade: A
+topics: [industry-health,industry-education]
+---
+# A large language model digital patient system enhances ophthalmology history taking skills
+
+## What the source says
+
+- In a trial with 84 medical students, those who practised with a talking artificial patient scored 10.5 points higher in asking about an illness than those taught as usual. They also showed more empathy.
+
+## What we conclude
+
+- Practice conversations are a good use of a model in teaching.
+
+## Limits
+
+- One centre and one subject, by the makers. Published in npj Digital Medicine. The summary was read.

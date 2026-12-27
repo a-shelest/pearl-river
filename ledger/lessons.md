@@ -6,6 +6,14 @@ What the system learned about its own research. The weekly learning review write
 
 Each one says what should change, why, and what should improve. None of these is approved yet. Approved ones move to the next section.
 
+- **2026-12-28, one five-hour allowance:** The first burst used up its allowance after 3 hours and 16 minutes of the planned 270 minutes. Set later bursts to about 190 minutes, so that the closing work fits in too.
+- **2026-12-28, look for important papers by citations:** Add a step that sorts OpenAlex results by citations for each topic. Searching arXiv by date and keyword missed well over 200 widely cited works, some of them the basis of their field.
+- **2026-12-28, look for jobs without a page:** Once a week compare the pages with a list of jobs that readers ask about. Late in the burst this showed that context, web research, voice, office work, training and moving old code had no page.
+- **2026-12-28, quicker commands:** Let `add` read title and date from arXiv or OpenAlex, and let `tag` and `done` take a file with many lines. Single calls cost much of the time.
+- **2026-12-28, one paper with two names:** Let `known` and `add` notice the same paper under its arXiv number and its DOI. Three pairs were found by hand.
+- **2026-12-28, tags by rule:** Allow tags that come from words in the title, and mark them as such. All tags of the burst were made that way.
+- **2026-12-28, more sources:** Add to the registry the pages with results that worked well: SWE-rebench, the Kotlin benchmark, the Next.js tests, Epoch AI's reviews of tests, the evaluations on gov.uk and customer stories on openai.com (grade C).
+- **2026-12-28, text addressed to agents:** One README in the study (browser-use) asks AI agents to send a report. It was not followed. Tell runs to expect this. A safety check stopped one command soon after, perhaps because of it.
 - **2026-12-28, topics that stay open:** Give an item that a run leaves open a later place in the queue. Agentic software development was picked first in both runs so far, because it stayed open and its name comes first in the alphabet. Other topics would get their turn. This run closed it and queued what is missing as a gap instead.
 - **2026-12-28, weak surveys:** Say in `AGENTS.md` which grade a survey gets when it does not say how it chose its sources. The table fits studies and company claims. This run used C, for a weak method. Runs would then grade the same way.
 - **2026-12-28, learning review items:** Drop `--items 2 --only hypothesis,question` from `tasks/learning-review.md`, or add a step that uses the items. Hypotheses are never in the queue, so the run always gets two questions that no step mentions, and lists them as not finished.

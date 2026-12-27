@@ -1,0 +1,69 @@
+---
+status: Partial
+confidence: low
+applies_to: "Small programs and scripts that run in a terminal"
+tested: no
+reviewed: "2026-12-28"
+next_review: "2027-03-28"
+independent_sources: 5
+disagreement: "None found"
+---
+# Language for command-line tools
+
+What to write a script or a command-line tool in.
+
+## Short answer
+
+Python for scripts that your own team runs. Go for a tool that you give to others, because it is one file with nothing to install first. Use shell only for a few lines. Beware of an agent's own choice here, because it takes Python from habit.
+
+Confidence is low. The cost of writing and the habit were measured, but only with small programs.
+
+## What is known
+
+- The same small problems cost GPT-5.5 about 1.3 times the tokens in Java, and 1.36 times in Rust, compared with Python. Go was not measured. ([languages and tokens](../../sources/papers/2607.22807.md))
+- In another test Go was measured. One agent wrote a small copy of Git, itself a command-line tool, 20 times in each language: 0.38 dollars in Python, 0.50 in Go and 0.54 in Rust. All runs passed in Python and Go, and 38 of 40 in Rust. ([one program in 15 set-ups](../../sources/repos/mame--ai-coding-lang-bench.md))
+- Seven models built 94 real command-line tools from an empty folder. The best solved 43.8%, and most put everything into one large file. ([tools built from nothing](../../sources/papers/2604.06742.md))
+- Models pick Python mostly from habit. In one test they used it in 35.3% of projects where it fits badly, and recommended it in 10.7%. So name the language yourself. ([language habits](../../sources/papers/2608.06041.md))
+- Shell is used by 51.3% of people in a large survey, and Python by 58.0%. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
+
+## Approaches compared
+
+| Language | For | Against |
+|---|---|---|
+| Python | Fewest tokens, quick to change | The user needs Python and the right packages |
+| Go | One file, quick to start, easy to build for each system. Every run passed in one test | About a third dearer to write than Python |
+| Rust | One file, very fast, strict | About 40% dearer to write, and a few runs failed |
+| Shell | Already there | Mistakes with spaces and errors are easy, and hard to test |
+
+The rows without a link are general knowledge of the languages, and nothing in them was measured for agents.
+
+## Best choice for each type of job
+
+Starting point: **Python inside the team, Go for others**.
+
+| If this matters most | Change the starting point like this |
+|---|---|
+| Speed over large files | Rust or Go |
+| The tool belongs to a TypeScript project | TypeScript, so that there is one set of tools |
+| Fewer than about 20 lines | Shell |
+
+## Practical examples
+
+Nothing yet.
+
+## Open questions
+
+- Does the picture change for tools with thousands of lines?
+- Do agents write safer shell scripts when a checker gives them feedback?
+
+## Where to look next
+
+- [LangChoiceBench](https://arxiv.org/abs/2608.06041) lists projects where Python fits badly, with better choices for each.
+
+## Sources
+
+- [The Best Programming Language for Tokenmaxxing: An Investigation of Coding Agent Behavior Across Programming Languages](../../sources/papers/2607.22807.md), grade B
+- [LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs](../../sources/papers/2608.06041.md), grade B
+- [Stack Overflow Developer Survey 2026: technology](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md), grade C
+- [Which Programming Language Is Best for AI Coding Agents?](../../sources/repos/mame--ai-coding-lang-bench.md), grade B
+- [Evaluating LLM-Based 0-to-1 Software Generation in End-to-End CLI Tool Scenarios](../../sources/papers/2604.06742.md), grade B

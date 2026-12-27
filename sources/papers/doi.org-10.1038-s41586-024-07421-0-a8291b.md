@@ -1,0 +1,21 @@
+---
+id: web:doi.org/10.1038/s41586-024-07421-0
+url: https://doi.org/10.1038/s41586-024-07421-0
+published: "2024-06-19"
+read: "2026-12-28"
+grade: A
+topics: [evaluation,foundations]
+---
+# Detecting hallucinations in large language models using semantic entropy
+
+## What the source says
+
+- Ask the same question several times and see whether the meaning of the answers differs. This finds answers that the model made up, without knowledge of the subject.
+
+## What we conclude
+
+- A cheap check where no source exists: ask several times, and pass on to a person when the answers differ in meaning.
+
+## Limits
+
+- It misses mistakes that the model repeats every time. Published in Nature. The summary was read in part.

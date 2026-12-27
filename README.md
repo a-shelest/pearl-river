@@ -4,7 +4,7 @@ A knowledge base on agentic AI, open to anybody. Ask it a question and it gives 
 
 It covers academic research, industry practice and open source work, in every field and not only software. Scheduled AI agents do the research. They keep a public record of what they read, what they concluded and what they still do not know.
 
-**Where we are:** the learning engine is built and is being tested with a dry run. A few topics have a first, low-confidence page. Most have nothing yet.
+**Where we are:** the first snapshot was taken on 2026-12-28. It has 88 pages on topics, industries, companies, projects and software practice, built on about 1,200 notes. 39 pages answer their main questions, and 49 answer some of them. Most notes rest on summaries and not on the full text. [Coverage](coverage.md) says how far each one is.
 
 ## Find something
 

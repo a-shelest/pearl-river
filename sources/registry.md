@@ -1,6 +1,6 @@
 # Source registry
 
-Where runs look first, and why each source can be trusted. The addresses were tried on 2026-12-27, but the sources themselves are not reviewed yet. That is the first source check.
+Where runs look first, and why each source can be trusted. All were checked by 2026-12-28. The start page of each was opened and its newest item noted. Single articles were judged only where a note says so.
 
 - **Why we trust it** says for what. A company's documentation is reliable for what its product does, not for how well it works.
 - **Failures** counts runs in a row that could not reach it. Three failures put it in the next source check.
@@ -8,59 +8,59 @@ Where runs look first, and why each source can be trusted. The addresses were tr
 
 | source | kind | why we trust it, and for what | limits | last checked | failures |
 |---|---|---|---|---|---|
-| [Anthropic: News](https://www.anthropic.com/news) | news | Not reviewed yet |  | never | 0 |
-| [Anthropic: Articles](https://claude.com/blog) | news | Not reviewed yet |  | never | 0 |
-| [Anthropic: Research](https://www.anthropic.com/research) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Anthropic: News](https://www.anthropic.com/news) | news | First-hand news on Claude models, rules and partners. Good for what was released and when | A company on its own products. Newest item seen: 2026-12-22 | 2026-12-28 | 0 |
+| [Anthropic: Articles](https://claude.com/blog) | news | Practical articles on using Claude for work and code | Marketing and advice mixed. Newest item seen: 2026-12-21 | 2026-12-28 | 0 |
+| [Anthropic: Research](https://www.anthropic.com/research) | research and engineering | Papers and reports by its researchers, often with methods. Good for safety and for studies of real use | It studies its own models. Newest item seen: 2026-12-15 | 2026-12-28 | 0 |
 | [Anthropic: Engineering](https://www.anthropic.com/engineering) | research and engineering | First-hand accounts by the people who build Claude and Claude Code. Good for how those products work and which designs they tried | A company writing about its own products, so grade C for how well they work. Not an independent test | 2026-12-28 | 0 |
-| [Anthropic: Customers](https://claude.com/customers) | case studies | Not reviewed yet |  | never | 0 |
-| [Anthropic: Claude Academy](https://academy.claude.com) | learning and examples | Not reviewed yet |  | never | 0 |
-| [Anthropic: Claude Code docs](https://code.claude.com/docs/llms.txt) | learning and examples | Not reviewed yet |  | never | 0 |
-| [OpenAI: News](https://openai.com/news/) | news | Not reviewed yet |  | never | 0 |
-| [OpenAI: Developer blog](https://developers.openai.com/blog) | news | Not reviewed yet |  | never | 0 |
-| [OpenAI: Research](https://openai.com/research/) | research and engineering | Not reviewed yet |  | never | 0 |
-| [OpenAI: Stories](https://openai.com/stories/) | case studies | Not reviewed yet |  | never | 0 |
-| [OpenAI: Academy](https://academy.openai.com) | learning and examples | Not reviewed yet |  | never | 0 |
-| [OpenAI: Cookbook](https://developers.openai.com/cookbook) | learning and examples | Not reviewed yet |  | never | 0 |
-| [OpenAI: Codex docs](https://developers.openai.com/codex) | learning and examples | Not reviewed yet |  | never | 0 |
-| [Microsoft and GitHub: Azure blog](https://azure.microsoft.com/en-us/blog/) | news | Not reviewed yet |  | never | 0 |
-| [Microsoft and GitHub: GitHub AI blog](https://github.blog/ai-and-ml/) | news | Not reviewed yet |  | never | 0 |
-| [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | research and engineering | Not reviewed yet |  | never | 0 |
-| [Microsoft and GitHub: Agent Framework blog](https://devblogs.microsoft.com/agent-framework/) | research and engineering | Not reviewed yet |  | never | 0 |
-| [Microsoft and GitHub: Customers](https://www.microsoft.com/en-us/customers/) | case studies | Not reviewed yet |  | never | 0 |
-| [Microsoft Learn](https://learn.microsoft.com/en-us/training/) | learning and examples | Not reviewed yet |  | never | 0 |
-| [Microsoft and GitHub: Azure AI architectures](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/) | learning and examples | Not reviewed yet |  | never | 0 |
-| [Google: AI blog](https://blog.google/technology/ai/) | news | Not reviewed yet |  | never | 0 |
-| [Google: DeepMind](https://deepmind.google/discover/blog/) | research and engineering | Not reviewed yet |  | never | 0 |
-| [Google: Use cases](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders) | case studies | Not reviewed yet |  | never | 0 |
-| [Google: ADK docs](https://google.github.io/adk-docs/) | learning and examples | Not reviewed yet |  | never | 0 |
-| [AWS: Machine learning blog](https://aws.amazon.com/blogs/machine-learning/) | news | Not reviewed yet |  | never | 0 |
-| [Meta: AI blog](https://ai.meta.com/blog/) | news | Not reviewed yet |  | never | 0 |
-| [Alibaba Cloud: Blog](https://www.alibabacloud.com/blog) | news | Not reviewed yet |  | never | 0 |
-| [LangChain: Blog](https://www.langchain.com/blog) | news | Not reviewed yet |  | never | 0 |
-| [Hugging Face: Blog](https://huggingface.co/blog) | news | Not reviewed yet |  | never | 0 |
-| [Hugging Face: Papers](https://huggingface.co/papers) | research and engineering | Not reviewed yet |  | never | 0 |
+| [Anthropic: Customers](https://claude.com/customers) | case studies | Names companies that use Claude and for what. Good for finding real uses to look up elsewhere | Chosen success stories, grade C. Look for who measured the result | 2026-12-28 | 0 |
+| [Anthropic: Claude Academy](https://academy.claude.com) | learning and examples | Free courses by the maker. Good for learning Claude, its interface and Claude Code | Teaches one supplier's tools. The page shows no dates | 2026-12-28 | 0 |
+| [Anthropic: Claude Code docs](https://code.claude.com/docs/llms.txt) | learning and examples | The official index of the documentation, as plain text for agents. Reliable for what the product does | No dates, and it changes often | 2026-12-28 | 0 |
+| [OpenAI: News](https://openai.com/news/) | news | First-hand news on OpenAI's models and products | A company on its own products. Newest item seen: 2026-12-23 | 2026-12-28 | 0 |
+| [OpenAI: Developer blog](https://developers.openai.com/blog) | news | Technical articles by the people who build the interface and Codex | A company on its own products. The page shows no dates | 2026-12-28 | 0 |
+| [OpenAI: Research](https://openai.com/research/) | research and engineering | Papers and system cards, with test results and known weaknesses | It tests its own models, so look for outside repeats. Newest item seen: 2026-12-11 | 2026-12-28 | 0 |
+| [OpenAI: Stories](https://openai.com/stories/) | case studies | Names companies that use its products and for what | Chosen success stories, grade C | 2026-12-28 | 0 |
+| [OpenAI: Academy](https://academy.openai.com) | learning and examples | Free courses and recorded talks | Teaches one supplier's tools. Newest item seen: 2026-12-18 | 2026-12-28 | 0 |
+| [OpenAI: Cookbook](https://developers.openai.com/cookbook) | learning and examples | Worked examples with code. Good for seeing how a method is built | Examples and not tested products. Do not run them in a research run. Newest item seen: 2026-12-24 | 2026-12-28 | 0 |
+| [OpenAI: Codex docs](https://developers.openai.com/codex) | learning and examples | Official documentation of Codex. Reliable for what it does | The page now redirects to a wider learning site. Look for the Codex part | 2026-12-28 | 0 |
+| [Microsoft and GitHub: Azure blog](https://azure.microsoft.com/en-us/blog/) | news | First-hand news on Azure services | Mostly announcements. Newest item seen: 2026-12-22 | 2026-12-28 | 0 |
+| [Microsoft and GitHub: GitHub AI blog](https://github.blog/ai-and-ml/) | news | First-hand accounts of Copilot, sometimes with measured results | GitHub measures itself, grade C. Newest item seen: 2026-12-22 | 2026-12-28 | 0 |
+| [Microsoft Research](https://www.microsoft.com/en-us/research/blog/) | research and engineering | Articles by researchers with links to papers | Read the paper and not only the article. Newest item seen: 2026-12-14 | 2026-12-28 | 0 |
+| [Microsoft and GitHub: Agent Framework blog](https://devblogs.microsoft.com/agent-framework/) | research and engineering | First-hand news on the Agent Framework, for C# and Python | One product. Newest item seen: 2026-12-10 | 2026-12-28 | 0 |
+| [Microsoft and GitHub: Customers](https://www.microsoft.com/en-us/customers/) | case studies | Names companies that use Microsoft products and for what | Chosen success stories, grade C. Look for who measured the result | 2026-12-28 | 0 |
+| [Microsoft Learn](https://learn.microsoft.com/en-us/training/) | learning and examples | Free modules and learning paths. Its catalogue can be searched by programs | Teaches Microsoft's tools. The start page shows no dates, single modules do | 2026-12-28 | 0 |
+| [Microsoft and GitHub: Azure AI architectures](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/) | learning and examples | Official reference designs with reasons. Good for how parts fit on Azure | A supplier's view, without measured comparisons. Updated 2026-12-08 | 2026-12-28 | 0 |
+| [Google: AI blog](https://blog.google/technology/ai/) | news | First-hand news on Gemini and Google's products | Mostly announcements. Newest item seen: 2026-12-17 | 2026-12-28 | 0 |
+| [Google: DeepMind](https://deepmind.google/discover/blog/) | research and engineering | News on research with links to papers | It reports its own successes. The page shows no dates | 2026-12-28 | 0 |
+| [Google: Use cases](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders) | case studies | A very long list of companies and what they use. Good for finding examples by industry | One or two sentences each, by the supplier, mostly without measures. Grade C | 2026-12-28 | 0 |
+| [Google: ADK docs](https://google.github.io/adk-docs/) | learning and examples | Official documentation of the Agent Development Kit in five languages | One product. It also lives at adk.dev. Updated 2026-12-17 | 2026-12-28 | 0 |
+| [AWS: Machine learning blog](https://aws.amazon.com/blogs/machine-learning/) | news | Articles by AWS staff and customers, often with a full design. Good for how services fit together | A supplier's blog, grade C. Newest item seen: 2026-12-23 | 2026-12-28 | 0 |
+| [Meta: AI blog](https://ai.meta.com/blog/) | news | News on Meta's open models and research | The page shows no dates. Reports on Meta's own agents are at engineering.fb.com | 2026-12-28 | 0 |
+| [Alibaba Cloud: Blog](https://www.alibabacloud.com/blog) | news | News and articles on Alibaba Cloud and Qwen in English | Anyone in its community can write, so quality differs. Newest item seen: 2026-12-15 | 2026-12-28 | 0 |
+| [LangChain: Blog](https://www.langchain.com/blog) | news | First-hand accounts of LangGraph and LangSmith, and a yearly survey of builders | It sells a product for agents, grade C. Newest item seen: 2026-12-26 | 2026-12-28 | 0 |
+| [Hugging Face: Blog](https://huggingface.co/blog) | news | News on open models and data, by its staff and by outside groups | Anyone can publish, so look at the author. Newest item seen: 2026-12-27 | 2026-12-28 | 0 |
+| [Hugging Face: Papers](https://huggingface.co/papers) | research and engineering | Shows each day which papers people talk about. Good for finding leads fast | Votes show interest and not quality. New papers every day | 2026-12-28 | 0 |
 | [arXiv](https://arxiv.org) | papers | Moderators check that a paper is on topic, scholarly in form and not copied. Good for finding new research early, often months before a journal | Not peer review, and arXiv says so. A paper here starts at grade B at best, and most licences do not allow copying the text. Its search interface refuses calls made too quickly | 2026-12-28 | 0 |
-| [OpenAlex](https://openalex.org) | papers | Not reviewed yet |  | never | 0 |
+| [OpenAlex](https://openalex.org) | papers | Open catalogue of research works, also behind closed journals. It gave dates, journals and summaries for this repository | Automatic data, so check the date and the journal at the source. Some summaries are missing | 2026-12-28 | 0 |
 | [OpenReview](https://openreview.net/) | papers | Nonprofit platform where conferences such as ICLR run peer review, with the reviews often public. Good for seeing if a paper was accepted and what reviewers doubted | Being listed does not mean accepted, so look for the decision. Refuses automated reading here: conference pages load in a browser, and the API and PDFs answered 403 with a check for robots. Read the paper on arXiv instead | 2026-12-28 | 1 |
-| [ACL Anthology](https://aclanthology.org/) | papers | Not reviewed yet |  | never | 0 |
-| [ACM](https://dl.acm.org/) | papers | Not reviewed yet | Refuses automated reading. Find its papers through OpenAlex and read the author's free copy | never | 0 |
-| [IEEE](https://ieeexplore.ieee.org/) | papers | Not reviewed yet | Refuses automated reading. Find its papers through OpenAlex and read the author's free copy | never | 0 |
-| [MCP](https://modelcontextprotocol.io/specification) | standards and security | Not reviewed yet |  | never | 0 |
-| [A2A](https://a2a-protocol.org/latest/) | standards and security | Not reviewed yet |  | never | 0 |
+| [ACL Anthology](https://aclanthology.org/) | papers | All papers of the main conferences on language technology, free and peer reviewed | Main tracks, industry tracks and workshops have different standards | 2026-12-28 | 0 |
+| [ACM](https://dl.acm.org/) | papers | Publisher of peer-reviewed conferences on software and people | Refuses automated reading. Find its papers through OpenAlex and read the author's free copy | 2026-12-28 | 0 |
+| [IEEE](https://ieeexplore.ieee.org/) | papers | Publisher of peer-reviewed work on engineering and energy | Refuses automated reading. Find its papers through OpenAlex and read the author's free copy | 2026-12-28 | 0 |
+| [MCP](https://modelcontextprotocol.io/specification) | standards and security | The official text of the protocol. Reliable for what it says | It does not say how well it works or how safe servers are. Updated 2026-11-24 | 2026-12-28 | 0 |
+| [A2A](https://a2a-protocol.org/latest/) | standards and security | The official text of the protocol for agents that talk to each other | No independent measurement of it was found. The page shows no dates | 2026-12-28 | 0 |
 | [OWASP GenAI](https://genai.owasp.org/) | standards and security | Open community project, about 30,000 members by its own count, with published governance rules. Good for shared names of security risks, including a top 10 for agents (2026) and quarterly summaries of real incidents | Expert agreement, not measured tests of how often a risk occurs. Paid for by sponsors, some of whom sell AI security products. Lists change each year, so name the edition. Readable from here | 2026-12-28 | 0 |
 | [SWE-bench](https://www.swebench.com/) | independent tests | Run by the academic team that built the test, and it publishes the code to repeat it. Good for what each version contains and for comparing models in one shared setup (the bash-only view) | It shows whether a change passes the tests, not whether a maintainer would merge it. OpenAI stopped using the Verified set in February 2026 because of faulty tests and leaked answers. OpenAI helped build that set, and AI companies support the project | 2026-12-28 | 0 |
 | [Terminal-Bench](https://www.tbench.ai/) | independent tests | Hosted by Stanford, Harbor and the Laude Institute. Shows the 95% error range, cost and tokens beside each score. Good for agents that work in a terminal | The scores load in a browser, so a run that only reads the page text sees none. Scores belong to one version (4.1 on this date). Who checks submitted results was not found | 2026-12-28 | 0 |
 | [METR](https://metr.org/) | independent tests | Nonprofit funded by donations that publishes its methods, error ranges and conflict of interest policy. Good for measured studies of what agents can do and how benchmark scores compare with real work | Its notes get less review than its research posts, and it says so. AI companies give it access and tokens. Samples are often small, and results are about the models of that time | 2026-12-28 | 0 |
 | [Stanford AI Index](https://hai.stanford.edu/ai-index) | industry surveys | Yearly report from Stanford's HAI institute, steered by a group from universities and industry, with its data public. Good for wide trends in adoption, investment, performance and policy | Collects others' data, so follow a number to its first source before you grade it. The steering group includes a co-founder of Anthropic. The 2026 edition covers up to early 2026 and reports SWE-bench Verified near 100%, a test that OpenAI stopped using because of faults. Report page is readable from here, the full report was not opened | 2026-12-28 | 0 |
 | [DORA](https://dora.dev/) | industry surveys | Yearly research on software delivery since 2014, with its questions and definitions published. Good for how teams work and which practices go with better delivery | Run by Google Cloud, which sells related services. Mostly surveys, so it shows links between things and not causes | 2026-12-28 | 0 |
-| [Superpowers](https://github.com/obra/superpowers) | agent development methods | Not reviewed yet |  | never | 0 |
+| [Superpowers](https://github.com/obra/superpowers) | agent development methods | One of the most used sets of written methods for coding agents | No measured result was found. The page cannot be read from a run, the raw files can | 2026-12-28 | 0 |
 | [Spec Kit](https://github.com/github/spec-kit) | agent development methods | GitHub's own open-source toolkit for writing a specification before the code. Good for how that method is meant to work, step by step | The project page gives no measured results, only links to articles by others. Its many stars show interest, not that it works. Add-ons from the community are listed without being checked | 2026-12-28 | 0 |
 | [Martin Fowler](https://martinfowler.com/) | engineering practice | Signed articles by experienced engineers, mostly from Thoughtworks, with a long series on coding with AI. Good for clear explanations and honest accounts of what went wrong | Experience and opinion, so grade D unless an article measures something. The AI series calls its own impressions possibly incomplete and tentative. Thoughtworks sells consulting | 2026-12-28 | 0 |
 | [Thoughtworks Radar](https://www.thoughtworks.com/radar) | engineering practice | Twice a year about 18 senior technologists rate tools and methods they met in client work, from Adopt to Caution. Good for spotting what teams really use and what to be careful with | The opinion of one consulting firm, so grade D. It says it does not try to cover the whole market, and old entries are not updated | 2026-12-28 | 0 |
-| [Google SRE](https://sre.google/) | engineering practice | Not reviewed yet |  | never | 0 |
-| [Software Engineering Institute](https://www.sei.cmu.edu/) | engineering practice | Not reviewed yet |  | never | 0 |
-| [ACM SIGSOFT](https://www2.sigsoft.org/) | engineering practice | Not reviewed yet |  | never | 0 |
-| [CNCF](https://www.cncf.io/) | cloud, security and governance | Not reviewed yet |  | never | 0 |
-| [OpenSSF](https://openssf.org/) | cloud, security and governance | Not reviewed yet |  | never | 0 |
+| [Google SRE](https://sre.google/) | engineering practice | Free books by the people who run Google's services. Good for limits on failure, alerts and learning from faults | Written for very large services, and mostly before agents | 2026-12-28 | 0 |
+| [Software Engineering Institute](https://www.sei.cmu.edu/) | engineering practice | Research centre at Carnegie Mellon that is funded by the US government. Good for security, architecture and risk | Slow and formal. Newest item seen: 2026-12-23 | 2026-12-28 | 0 |
+| [ACM SIGSOFT](https://www2.sigsoft.org/) | engineering practice | The scientific society behind the main conferences on software engineering | News of the society and few results. Find the papers through OpenAlex | 2026-12-28 | 0 |
+| [CNCF](https://www.cncf.io/) | cloud, security and governance | The foundation behind Kubernetes and OpenTelemetry, with yearly surveys | Members sell the tools, and its surveys ask people who use them. Newest item seen: 2026-12-25 | 2026-12-28 | 0 |
+| [OpenSSF](https://openssf.org/) | cloud, security and governance | Foundation for the security of open source, with free guides and checks | Advice by experts, mostly not measured. Newest item seen: 2026-12-14 | 2026-12-28 | 0 |
 | [NIST](https://www.nist.gov/artificial-intelligence) | cloud, security and governance | The US government's measurement and standards institute. Good for shared terms and for its risk framework, which is free and not tied to a vendor | Its guidance is voluntary. The overview page says little about agents. A second version of the risk framework is a draft open for comments until 2027-02-08, so the 2023 version still stands | 2026-12-28 | 0 |
-| [agentic.ai](https://agentic.ai) | leads only | Not reviewed yet | A directory of tools. Helps find things, never counts as evidence | never | 0 |
+| [agentic.ai](https://agentic.ai) | leads only | A list of tools by job. Good for names to look up | A directory of tools. Helps find things, never counts as evidence | 2026-12-28 | 0 |
