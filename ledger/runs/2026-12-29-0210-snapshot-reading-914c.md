@@ -4,8 +4,8 @@ task: snapshot-reading
 status: running
 started: "2026-12-28T16:10:43Z"
 minutes: 60
-planned: [gap:factory-web-api-azure, gap:unreviewed-changes-evidence, gap:central-agents-against-people, gap:modules-or-services-for-agents, gap:blocked-papers, gap:review-against-release, gap:industry-independent-measurement, gap:subjects-without-page, gap:blocked-papers-2, gap:blocked-papers-3]
-done: [gap:read-4-08-topics-evaluation, gap:read-4-11-topics-retrieval-and-rag-questions-to-databases, gap:read-4-12-topics-retrieval-and-rag, gap:read-4-15-topics-foundations, gap:blocked-papers-9, gap:blocked-papers-2, gap:blocked-papers-3, gap:blocked-papers-4, gap:blocked-papers-5, gap:blocked-papers-6, gap:blocked-papers-7, gap:blocked-papers-8]
+planned: [gap:factory-web-api-azure, gap:unreviewed-changes-evidence, gap:central-agents-against-people, gap:modules-or-services-for-agents, gap:blocked-papers, gap:review-against-release, gap:industry-independent-measurement, gap:subjects-without-page, gap:blocked-papers-2, gap:blocked-papers-3, gap:no-free-copy]
+done: [gap:read-4-08-topics-evaluation, gap:read-4-11-topics-retrieval-and-rag-questions-to-databases, gap:read-4-12-topics-retrieval-and-rag, gap:read-4-15-topics-foundations, gap:blocked-papers-9, gap:blocked-papers-2, gap:blocked-papers-3, gap:blocked-papers-4, gap:blocked-papers-5, gap:blocked-papers-6, gap:blocked-papers-7, gap:blocked-papers-8, arxiv:2605.22534, arxiv:2605.02273]
 ---
 # Run 2026-12-29-0210-snapshot-reading-914c
 
@@ -27,3 +27,5 @@ done: [gap:read-4-08-topics-evaluation, gap:read-4-11-topics-retrieval-and-rag-q
 - **gap:blocked-papers-6:** Read where a free copy exists. What is left is listed in gap:no-free-copy.
 - **gap:blocked-papers-7:** Read where a free copy exists. What is left is listed in gap:no-free-copy.
 - **gap:blocked-papers-8:** Read where a free copy exists. What is left is listed in gap:no-free-copy.
+- **arxiv:2605.22534:** Note written.
+- **arxiv:2605.02273:** Note written.

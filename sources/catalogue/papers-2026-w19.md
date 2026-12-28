@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2605.02273 | These Aren't the Reviews You're Looking For How Humans Review AI-Generated Pull Requests | 2026-05-04 | https://arxiv.org/abs/2605.02273 | agentic-software-development, human-oversight | high | catalogued |
 | arxiv:2605.02363 | When Correct Isn't Usable: Improving Structured Output Reliability in Small Language Models | 2026-05-04 | https://arxiv.org/abs/2605.02363 | operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2605.02584 | Beyond State Machines: Executing Network Procedures with Agentic Tool-Calling Sequences | 2026-05-04 | https://arxiv.org/abs/2605.02584 | tools-and-protocols | medium | catalogued |
 | arxiv:2605.02592 | Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges | 2026-05-04 | https://arxiv.org/abs/2605.02592 | frameworks-and-platforms, industry-manufacturing | high | noted |

@@ -388,6 +388,7 @@ Built by `scripts/run.py`. Do not edit.
 | [In-Context Prompting Obsoletes Agent Orchestration for Procedural Tasks](2604.27891.md) | 2026-04-30 | B | workflows-and-orchestration, industry-service |
 | [LLM Ghostbusters: Surgical Package Hallucination Suppression via Adaptive Unlearning](2605.01047.md) | 2026-05-01 | B | practice, safety-and-security |
 | [The Productivity-Reliability Paradox: Specification-Driven Governance for AI-Augmented Software Development](2605.01160.md) | 2026-05-01 | B | agentic-software-development, practice |
+| [These Aren't the Reviews You're Looking For: How Humans Review AI-Generated Pull Requests](2605.02273.md) | 2026-05-04 | A | agentic-software-development, human-oversight |
 | [Foundation-Model-Based Agents in Industrial Automation: Purposes, Capabilities, and Open Challenges](2605.02592.md) | 2026-05-04 | B | frameworks-and-platforms, industry-manufacturing |
 | [Beyond Similarity Search: A Unified Data Layer for Production RAG Systems](2605.03275.md) | 2026-05-05 | C | retrieval-and-rag, safety-and-security, practice |
 | [To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study](2605.06464.md) | 2026-05-07 | B | agentic-software-development, practice |
@@ -416,6 +417,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents?](2605.19196.md) | 2026-05-18 | B | evaluation, industry-scientific-research |
 | [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](2605.21027.md) | 2026-05-20 | C | tools-and-protocols, practice |
 | [SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents](2605.21384.md) | 2026-05-20 | B | evaluation, agentic-software-development |
+| [Why Are Agentic Pull Requests Merged or Rejected? An Empirical Study](2605.22534.md) | 2026-05-21 | A | agentic-software-development, human-oversight |
 | [Deep-Research Agents Can Be Poisoned via User-Generated Content](2605.24245.md) | 2026-05-22 | B | safety-and-security, retrieval-and-rag |
 | [An Interactive Paradigm for Deep Research](2605.24266.md) | 2026-05-22 | B | human-oversight, retrieval-and-rag |
 | [VISTA: An End-to-End Benchmark for Visual Spec-to-Web-App Coding Agents](2605.26144.md) | 2026-05-22 | B | practice, evaluation |

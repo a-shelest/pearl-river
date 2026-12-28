@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2601.19636 | Who Said CVE? How Vulnerability Identifiers Are Mentioned by Humans, Bots, and Agents in Pull Requests | 2026-01-27 | https://arxiv.org/abs/2601.19636 |  |  | catalogued |
 | arxiv:2601.20106 | Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers Use of Coding Agents | 2026-01-27 | https://arxiv.org/abs/2601.20106 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2601.20245 | How AI Impacts Skill Formation | 2026-01-28 | https://arxiv.org/abs/2601.20245 | tools-and-protocols | medium | catalogued |
 | arxiv:2601.20323 | ECG-Agent: On-Device Tool-Calling Agent for ECG Multi-Turn Dialogue | 2026-01-28 | https://arxiv.org/abs/2601.20323 | tools-and-protocols | medium | catalogued |

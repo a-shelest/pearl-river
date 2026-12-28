@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 63
+independent_sources: 64
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -50,7 +50,8 @@ This page covers output, review and merging, and gives [one way of working from 
 - In 456,000 requests by five agents, their changes were simpler than those of people and were accepted 15 to 40 points less often, in the middle of 2025. ([456,000 requests by agents](../../sources/papers/2507.15003.md))
 - Studies of public projects can point either way, depending on how the data are cut. ([what decides the effect on review](../../sources/papers/2607.07980.md))
 - A small model trained on your own project can find most changes that will need much review at the moment they are opened. ([which changes need much review](../../sources/papers/2601.00753.md))
-- A merge in public does not show that somebody checked. 73.4% of 325,523 public pull requests by agents had no visible review or comment from anyone but the author. For people's changes it was nearly the same. ([public pull requests](../../sources/papers/2612.33959.md))
+- A merge in public does not show that somebody checked. 73.4% of 325,523 public pull requests by agents had no visible review or comment from anyone but the author. For people's changes it was nearly the same. ([public pull requests](../../sources/papers/2612.33959.md)) In projects with both kinds, only 8.1% of the reviewed changes by agents were reviewed by people alone, against 25.2% for changes by people. ([who reviews](../../sources/papers/2605.02273.md))
+- The share of merged changes is a poor measure of an agent. Of 353 changes that were turned down, 35.7% had a clear fault of the agent. ([why changes are turned down](../../sources/papers/2605.22534.md))
 - Refusals of changes by agents became rarer over time. 84.2% of the refused ones were closed without a comment in the code. ([why changes by agents are refused](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md))
 - Of 567 changes made with Claude Code in 157 public projects, 83.8% were accepted, against 91.0% for changes by people. People revised about half of the accepted ones first. ([Claude Code in 157 projects](../../sources/papers/doi.org-10.1145-3798166-cb6848.md))
 - Two large companies let chosen low-risk changes merge without a person. At Meta these changes spent 35% less time in review at the median, and were reverted at a third of the usual rate. They were picked for being low risk, so this does not show what skipping review does to other changes. ([Meta](../../sources/papers/2605.30208.md), [Roblox](../../sources/papers/2612.17494.md))
@@ -175,6 +176,8 @@ Only the abstracts of these papers were read.
 - [Measuring the Post-Merge Fate of Agentic Code](../../sources/papers/2607.09902.md), grade B
 - [Benchmarking Code Review Agents on Bug Detection](../../sources/papers/2610.13668.md), grade B
 - [Characterizing Human-Agent Dynamics in Agent-authored Pull Requests](../../sources/papers/2612.33959.md), grade B
+- [These Aren't the Reviews You're Looking For: How Humans Review AI-Generated Pull Requests](../../sources/papers/2605.02273.md), grade A
+- [Why Are Agentic Pull Requests Merged or Rejected? An Empirical Study](../../sources/papers/2605.22534.md), grade A
 - [Automating Low-Risk Code Review at Meta](../../sources/papers/2605.30208.md), grade C
 - [Scaling Engineering Judgment at Roblox](../../sources/papers/2612.17494.md), grade C
 - [We are Changing our Developer Productivity Experiment Design](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md), grade B

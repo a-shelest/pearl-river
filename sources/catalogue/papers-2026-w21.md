@@ -18,6 +18,7 @@
 | arxiv:2605.21384 | SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents | 2026-05-20 | https://arxiv.org/abs/2605.21384 | evaluation, agentic-software-development | high | noted |
 | arxiv:2605.21994 | Ex-GraphRAG: Interpretable Evidence Routing for Graph-Augmented LLMs | 2026-05-21 | https://arxiv.org/abs/2605.21994 | retrieval-and-rag, knowledge-graphs, models-for-agents | medium | catalogued |
 | arxiv:2605.22154 | IdleSpec: Exploiting Idle Time via Speculative Planning for LLM Agents | 2026-05-21 | https://arxiv.org/abs/2605.22154 | reasoning-and-planning | medium | catalogued |
+| arxiv:2605.22534 | Why Are Agentic Pull Requests Merged or Rejected? An Empirical Study | 2026-05-21 | https://arxiv.org/abs/2605.22534 | agentic-software-development, human-oversight | high | catalogued |
 | arxiv:2605.22566 | GraphFlow: A Graph-Based Workflow Management for Efficient LLM-Agent Serving | 2026-05-21 | https://arxiv.org/abs/2605.22566 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2605.23019 | PACE: Two-Timescale Self-Evolution for Small Language Model Agents | 2026-05-21 | https://arxiv.org/abs/2605.23019 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2605.23414 | When Planning Fails Despite Correct Execution: On Epistemic Calibration for LLM-Based Multi-Agent Systems | 2026-05-22 | https://arxiv.org/abs/2605.23414 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
