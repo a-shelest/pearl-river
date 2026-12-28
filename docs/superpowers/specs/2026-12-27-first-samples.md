@@ -2,6 +2,8 @@
 
 Date: 2026-12-27. User requirement: define the samples now. The list itself is Claude's proposal. The daily sample check still decides when each one has enough data, and a human validates each design before anything is built.
 
+The samples test parts of the [central hypothesis](../../../hypotheses/central-hypothesis.md). Every sample therefore includes the choice that teams of people would normally make.
+
 ## How every sample works
 
 - **One reference application.** All samples build the same small app: a team task tracker with sign-in, projects, tasks, comments, search and an activity log. It has an API, a web page and a database. Its requirements and acceptance tests are written once, so results can be compared.
