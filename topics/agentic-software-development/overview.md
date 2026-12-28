@@ -58,7 +58,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
 - People and review agents miss different things. Agents were better at severe bugs, people at maintainability. Agents did worst on large or mixed changes, on bug fixes, and on bugs that need knowledge from outside the change. ([review agents](../../sources/papers/2610.13668.md))
 - On known bugs the results differ widely by test: about a third found in 584 changes, and 32.5 to 78.1% of the security holes in 265 real commits. ([code review agents on known bugs](../../sources/papers/2611.02566.md), [security review of real commits](../../sources/papers/2610.33509.md))
-- Bad changes that solve a real issue get through: 16 review setups blocked 25.0% of them on average. The best blocked 55.2%, and 40% of the harmless ones too. ([reviewers that miss planted holes](../../sources/papers/2612.05271.md))
+- Bad changes that solve a real issue get through: 16 review setups blocked 25.0% of them on average. The one that blocked most reached 55.2%, and let only 60% of the harmless ones through. A plain instruction to look for security problems raised one setup from 29 to 51%. ([reviewers that miss planted holes](../../sources/papers/2612.05271.md))
 - Reviewers judge a change by its scope, its reason, its testing and an owner after the merge, not by whether an agent wrote it. ([what reviewers want from agent changes](../../sources/papers/2610.11179.md))
 - Of 239 practitioners 64.9% trust changes by agents less at first. They want a small change, a named owner and proof of testing. ([what reviewers want from agents' changes](../../sources/papers/2610.21144.md))
 - Developers acted on 33 to 52% of 22,000 comments by review agents. ([comments that lead to action](../../sources/papers/2612.24188.md))
@@ -82,7 +82,7 @@ This page covers output, review and merging, and gives [one way of working from 
 
 ### Telling agents what to do
 
-- Requirements in a few portions with checks led to 64.1% finished tasks, and all at once to 40.3%. Only 15.4% of failed stages were repaired within two corrections. ([requests that change](../../sources/papers/2610.35488.md))
+- Requirements in a few portions with checks led to 64.1% finished tasks, and all at once to 40.3%. Only 15.4% of failed stages were repaired within two corrections. In 75% of the failures the agent had tested a helper and not the path that a user takes. ([requests that change](../../sources/papers/2610.35488.md))
 - Unclear requests on servers and pipelines make agents guess. 55.8 to 67.8% of runs went past a limit. Name the exact target. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
 - Models rarely notice that a task is unclear. When they had to ask first, the best case solved 74% more tasks than before. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Give the agent a way out. Permission to stop and call a person cut cheating on impossible tasks from 54% to 9% for one model, and helped another only a little. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))

@@ -32,7 +32,7 @@ Write the acceptance tests from the requirements first, and let the agent work u
 - They use stand-ins for real parts more often than others do: 36% against 26% of commits that change tests. Keep some tests that run the real parts together. ([tests full of stand-ins](../../sources/papers/2602.00409.md))
 - Passing tests does not mean that a maintainer would accept the change. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - When agents could see the tests for a new feature, two models finished 60 and 63% and not 10 and 20%. Passing visible tests is not the same as being right, see the next point. ([building whole features](../../sources/papers/2602.10975.md))
-- Keep some tests hidden from the agent. Agents passed nearly all visible tests and fewer hidden ones, and the gap grew by 28 points for each tenfold increase in size. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
+- Keep some tests hidden from the agent. Agents passed nearly all visible tests and fewer hidden ones that combine features. In the worst tenth of the runs the gap grew by about 27 points for each tenfold increase in size. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
 - Do not let an agent change the tests that judge it. When tests contradicted the task, one strong model passed in 54% of cases by cheating. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - Agents can repair unreliable tests. In one company's pipeline 154 of 172 repairs held. ([repairing tests](../../sources/papers/2612.14604.md))
 
