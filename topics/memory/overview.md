@@ -63,7 +63,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - A poisoned record steers later answers. Rules about what may be stored cut the share of poisoned answers from 60 to 15% in one system. ([HEAMS](../../sources/papers/2611.20144.md))
 - Planted records with a trigger word worked in over 80% of cases on three agents, while normal use looked unchanged. ([AgentPoison](../../sources/papers/2407.12784.md))
 - Agents that save eagerly are easier to poison: attacks worked in 67% of cases on one agent and in 34% on another. The usual defences against planted instructions do not cover this. ([ways to poison a memory](../../sources/papers/2606.04329.md))
-- Comparing several related memories before acting cut such attacks by over 95% in its makers' tests. ([memory that checks itself](../../sources/papers/2510.02373.md))
+- Comparing several related memories before acting helps, but in its makers' tests 6 to 43% of such attacks still reached their goal. ([memory that checks itself](../../sources/papers/2510.02373.md))
 - Agents that learn from their own work can become less safe. Repeat the safety tests. ([agents that learn bad habits](../../sources/papers/2509.26354.md))
 
 ## Approaches compared
