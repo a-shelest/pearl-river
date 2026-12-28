@@ -47,7 +47,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - In 280 public projects the receiving project decided more about how long a change by an agent waits than the agent did, and more than for people's changes. ([the project matters](../../sources/papers/2606.28235.md))
 - In 1.02 million reviewed changes, reviews with agents were faster and not better. ([three generations of review](../../sources/papers/2607.13196.md))
 - Changes by agents mostly wait for somebody to start: 17.6 hours against 3.4 for others. Once started, they are read faster although they are larger, which is a warning sign. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
-- In 456,000 requests by five agents, their changes were simpler than those of people and were accepted less often. ([456,000 requests by agents](../../sources/papers/2507.15003.md))
+- In 456,000 requests by five agents, their changes were simpler than those of people and were accepted 15 to 40 points less often, in the middle of 2025. ([456,000 requests by agents](../../sources/papers/2507.15003.md))
 - Studies of public projects can point either way, depending on how the data are cut. ([what decides the effect on review](../../sources/papers/2607.07980.md))
 - A small model trained on your own project can find most changes that will need much review at the moment they are opened. ([which changes need much review](../../sources/papers/2601.00753.md))
 - A merge in public does not show that somebody checked. 73.4% of 325,523 public pull requests by agents had no visible review or comment from anyone but the author. For people's changes it was nearly the same. ([public pull requests](../../sources/papers/2612.33959.md))
@@ -57,7 +57,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Review agents now find many bugs, but not all. The best one found 72% of known bugs in open-source projects, and results were up to 25.5% lower in one company's private code. ([review agents](../../sources/papers/2610.13668.md))
 - People and review agents miss different things. Agents were better at severe bugs, people at maintainability. Agents did worst on large or mixed changes, on bug fixes, and on bugs that need knowledge from outside the change. ([review agents](../../sources/papers/2610.13668.md))
 - On known bugs the results differ widely by test: about a third found in 584 changes, and 32.5 to 78.1% of the security holes in 265 real commits. ([code review agents on known bugs](../../sources/papers/2611.02566.md), [security review of real commits](../../sources/papers/2610.33509.md))
-- Bad changes that solve a real issue get through: 16 review setups blocked 25.0% of them on average. ([reviewers that miss planted holes](../../sources/papers/2612.05271.md))
+- Bad changes that solve a real issue get through: 16 review setups blocked 25.0% of them on average. The best blocked 55.2%, and 40% of the harmless ones too. ([reviewers that miss planted holes](../../sources/papers/2612.05271.md))
 - Reviewers judge a change by its scope, its reason, its testing and an owner after the merge, not by whether an agent wrote it. ([what reviewers want from agent changes](../../sources/papers/2610.11179.md))
 - Of 239 practitioners 64.9% trust changes by agents less at first. They want a small change, a named owner and proof of testing. ([what reviewers want from agents' changes](../../sources/papers/2610.21144.md))
 - Developers acted on 33 to 52% of 22,000 comments by review agents. ([comments that lead to action](../../sources/papers/2612.24188.md))
@@ -181,7 +181,7 @@ Only the abstracts of these papers were read.
 - [AI IDEs or Autonomous Agents?](../../sources/papers/2601.13597.md), grade B
 - [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](../../sources/papers/2507.09089.md), grade B
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../../sources/papers/2612.31933.md), grade B
-- [Specification-first convergence with an AI coding agent: a case study of dismantling a core architectural invariant across 189 files in a 717k-line codebase with no test oracle and no human code review](../../sources/papers/2608.12440.md), grade B
+- [Specification-first convergence with an AI coding agent: a case study of dismantling a core architectural invariant across 189 files in a 717k-line codebase with no test oracle and no human code review](../../sources/papers/2608.12440.md), grade C
 - [The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding](../../sources/papers/2612.41096.md), grade B
 - [Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](../../sources/papers/2606.26289.md), grade B
 - [From Open Source to Industry: An Experience Report on Actionability Prediction for Agentic Code Reviews](../../sources/papers/2612.24188.md), grade B
