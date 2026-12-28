@@ -24,12 +24,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:1-13-industries-public-sector | 4 | For the default choice on industries/public-sector/overview.md, read beyond the summary: arxiv:2611.01836 | 2026-12-28 |
-| read:1-14-practice-process-monitoring-and-gardening | 4 | For the default choice on practice/process/monitoring-and-gardening.md, read beyond the summary: web:doi.org/10.1145/3832783.3834335 | 2026-12-28 |
-| read:1-15-industries-scientific-research | 4 | For the default choice on industries/scientific-research/overview.md, read beyond the summary: web:doi.org/10.1145/3769733.3769747, arxiv:2610.17331 | 2026-12-28 |
-| read:1-16-industries-finance | 4 | For the default choice on industries/finance/overview.md, read beyond the summary: web:doi.org/10.3390/fi18090465, arxiv:2612.04538 | 2026-12-28 |
-| read:1-17-industries-travel | 4 | For the default choice on industries/travel/overview.md, read beyond the summary: arxiv:2612.39379, arxiv:2607.26977 | 2026-12-28 |
-| read:1-18-industries-media-and-marketing | 4 | For the default choice on industries/media-and-marketing/overview.md, read beyond the summary: arxiv:2612.22656, arxiv:2503.18238 | 2026-12-28 |
 | read:1-19-industries-retail | 4 | For the default choice on industries/retail/overview.md, read beyond the summary: web:doi.org/10.1145/3805712.3808592, web:doi.org/10.1609/aaai.v40i39.40640 | 2026-12-28 |
 | read:1-20-industries-logistics | 4 | For the default choice on industries/logistics/overview.md, read beyond the summary: web:doi.org/10.1145/3690624.3709425, arxiv:2611.23613 | 2026-12-28 |
 | read:1-21-industries-agriculture | 4 | For the default choice on industries/agriculture/overview.md, read beyond the summary: arxiv:2601.11537 | 2026-12-28 |

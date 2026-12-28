@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Software in use that agents help to look after"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 18
 disagreement: "None found"
 ---
@@ -33,7 +33,7 @@ Give the upkeep to agents as many small, named tasks, and never as an open reque
 
 ### Failures in use
 
-- An agent that knows which service depends on which finds the cause more often than one with logs alone, on test systems. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
+- An agent that knows which service depends on which finds the cause more often than other agents, on test systems: 74 and 73% of planted failures, against 48% for the best other agent. Simple statistical methods without a model already found 67%, some of them in under a second. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
 - A team of agents named the fault and its service exactly in 47.91% of 455 cases with a cheap model. ([how a fault spreads](../../sources/papers/2612.30905.md))
 - An agent that starts with the alarm gives engineers at WhatsApp a first analysis in about five minutes. It named the exact cause for 41% and misled for 4%. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
 - ByteDance lets a rule close a case: it says what proves that a data job is repaired. In 462 of 492 cases that could be checked, the job then worked. ([proof of a repaired job](../../sources/papers/2612.10222.md))
@@ -62,12 +62,12 @@ This division is our own proposal from the notes above. It was not tested as a w
 | Correctness | No tidying without tests around the code first |
 | An old system that few people understand | Let the agent write tests and explain first, and change nothing |
 
-**Finding why a service fails.** Default: an agent that starts with each alarm, may only read, and gives its evidence and a suggested cause to the engineer on duty. Medium confidence that it helps, from companies' own measurements. Low that it can repair alone.
+**Finding why a service fails.** Default: a simple statistical method ranks the likely services, and an agent that starts with each alarm and may only read adds its evidence and a suggested cause for the engineer on duty. Medium confidence that it helps, from companies' own measurements. Low that it can repair alone. The step with statistics was added on 2026-12-29, because it found nearly as many causes on two test systems at almost no cost.
 
 | If this matters most | Change the default like this |
 |---|---|
 | Speed on small, known faults | Let the agent run a repair from an approved list that can be undone |
-| Few alarms | No agent. Send the alarm with links to the right measures and logs |
+| Few alarms, or low cost | No agent. Send the alarm with the ranking and links to the right measures and logs |
 
 ## Practical examples
 

@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Government offices and services for citizens, mostly British, up to the end of 2026. No measured agent that decides or acts was found"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 10
 disagreement: "None found"
 ---
@@ -27,7 +27,7 @@ Expect small savings of time from assistants in office work, and measure them pr
 - Agents can find mistakes in public rules. In seven building codes, engineers judged 82% of 292 reported contradictions as real. ([mistakes in building codes](../../sources/papers/2612.40338.md))
 - Without a named country, models answer by the language: 74.5% of English answers used rules of the USA. ([laws of the wrong country](../../sources/papers/2606.00333.md))
 - A model that explains a refusal often names one of several reasons, so the person fails again. Take all reasons from the rules in code. ([reasons for a refusal](../../sources/papers/2611.21545.md))
-- A service desk for residents in a large East Asian city uses an agent every day. An expert gave its answers 7.74 of 10, and 5.86 before it was trained to promise only what the desk can keep. ([service desk for residents](../../sources/papers/2611.01836.md))
+- A service desk for residents in a large East Asian city uses an agent every day. An expert gave its answers 7.74 of 10, and 5.86 before it was trained to promise only what the desk can keep. None of 200 answers with access to documents or records broke a serious rule, against 8 to 14% without. ([service desk for residents](../../sources/papers/2611.01836.md))
 
 ## Approaches compared
 

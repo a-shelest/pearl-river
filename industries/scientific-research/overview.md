@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Agents that propose experiments, run laboratory instruments or analyse data"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 35
 disagreement: "The makers of the AI Scientist and outside testers judged its papers very differently"
 ---
@@ -39,13 +39,13 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - A coding agent by Google worked on 67 open problems in mathematics. It mostly found the best known answer, and a better one for several. ([AlphaEvolve on 67 problems](../../sources/papers/doi.org-10.1073-pnas.2536158123-ef748a.md))
 - The same kind of agent found better ways to plan work in Google's data centres and proven new algorithms. It needs a program that scores each try. ([AlphaEvolve](../../sources/papers/2506.13131.md))
 - A paper can be turned into tools that an agent calls. In case studies such tools repeated the results of three papers. ([papers that answer questions](../../sources/papers/doi.org-10.1038-s41586-026-11044-y-34106d.md))
-- An outside test of that system found that 5 of 12 experiments failed, that known ideas were called new, and that some numbers were invented. ([outside test of the AI Scientist](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md))
+- An outside test of that system found that 5 of 12 experiments failed, that known ideas were called new, and that some numbers were invented. A paper cost 6 to 15 dollars and 3.5 hours of a person's time. ([outside test of the AI Scientist](../../sources/papers/doi.org-10.1145-3769733.3769747-9e2f50.md))
 - Agents that must reach a known finding by their own experiments stayed under 50 of 100 points. ([finding known results again](../../sources/papers/2602.02905.md)) The best agent could add an experiment to a published study in about 33% of cases. ([extending published research](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.745-7d3152.md))
 - Typical failures: drifting from the plan, forgetting, choosing weak experiments, and calling a failure a success. ([four tries at automatic research](../../sources/papers/2601.03315.md))
 - At the end of 2026 agents could repeat published AI experiments properly in 23.9% of 423 runs. ([agents that repeat AI research](../../sources/papers/2612.03381.md))
 - Of 24 systems that do research by themselves, none showed an outside check of its results. ([checking AI scientists](../../sources/papers/2608.05179.md))
 - On real data four coding agents did the analysis well but mostly left out controls and tests of robustness. ([agents that look for findings](../../sources/papers/2609.05079.md))
-- In mathematics a plain agent with a proof checker solved all 12 problems of a hard contest for 1.28 dollars each. ([proofs with a plain agent](../../sources/papers/2610.17331.md))
+- In mathematics a plain agent with a proof checker solved all 12 problems of a hard contest for 1.28 dollars each with the best model. A model of a year before solved none for 5 dollars, and the answers may have been in the training data. ([proofs with a plain agent](../../sources/papers/2610.17331.md))
 - In chemistry a plain agent beat a special search program by 16 to 29 points at a quarter of the cost, when both planned how to make new molecules. ([simple agent plans chemistry](../../sources/papers/2612.38860.md))
 - Written skills carry over. A small model rose from 72.8 to 96.6% on tasks in chemistry and materials with skills written by a strong one. ([skills that build up](../../sources/papers/doi.org-10.1038-s42256-026-01350-5-d6386d.md))
 - Passing the proof checker is not enough. People had to correct what some statements meant in proofs made from 20 papers. ([papers to checked proofs](../../sources/papers/2611.26272.md))

@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "News, advertising and marketing texts, up to the end of 2026"
 disagreement: "None found"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 6
 ---
 # Media and marketing
@@ -14,7 +14,7 @@ Where agents help to make news and advertisements, and what has been measured.
 
 ## Short answer
 
-Use agents to draft, vary and search, with a person who chooses and signs. People with an agent make more advertisements of better quality, but the results look more alike. Do not let a model retell the news without a check against the article: 45% of such answers had a serious problem. Agents also deliver marketing plans that look finished but contain poor decisions.
+Use agents to draft, vary and search, with a person who chooses and signs. People with an agent make more advertisements than two people together, for each person. The texts are better and the pictures worse, customers click about as often, and the results look more alike. Do not let a model retell the news without a check against the article: 45% of such answers had a serious problem. Agents also deliver marketing plans that look finished but contain poor decisions.
 
 ## What is known
 
@@ -26,15 +26,15 @@ Use agents to draft, vary and search, with a person who chooses and signs. Peopl
 
 ### Marketing
 
-- In an experiment with 2,234 people, pairs with an agent made 50% more advertisements for each worker, with better text and more similar results. ([people paired with agents](../../sources/papers/2503.18238.md))
-- 13 systems nearly always delivered a marketing file, but scored 0.13 to 0.23 for their decisions, against 0.99 for an expert. ([judgement in marketing](../../sources/papers/2612.22656.md))
+- In an experiment with 2,234 people, pairs with an agent made 50% more advertisements for each worker than pairs of people, with better text, worse pictures and more similar results. Shown on X, both kinds got about the same clicks. Nobody worked alone, so we do not know the gain over one person. ([people paired with agents](../../sources/papers/2503.18238.md))
+- 13 systems nearly always delivered a marketing file, but scored 0.13 to 0.23 for their decisions, against 0.99 for the reference work of experts. Most points were lost on numbers that did not agree and on missing steps. ([judgement in marketing](../../sources/papers/2612.22656.md))
 - A tourist website got better visitors from AI assistants than from search. ([visitors sent by assistants](../../sources/papers/doi.org-10.3390-tourhosp7040107-61e24d.md))
 
 ## Approaches compared
 
 | Work | Agent alone | Agent with a person |
 |---|---|---|
-| Text for advertisements | Fast and alike | More and better, in an experiment |
+| Text for advertisements | Not measured | More for each person, better text, no more clicks |
 | Marketing decisions | Far below an expert | Not measured |
 | Summary of news | Often wrong or badly sourced | A check against the article is needed each time |
 
