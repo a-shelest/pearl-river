@@ -42,7 +42,7 @@ If the limits are different, the best choices may be different too. Or they may 
 |---|---|
 | Short, flexible languages such as Python and JavaScript save typing, and give up some safety for it | Longer code costs an agent little, so strict types, memory safety and formal proofs win: Rust, strict TypeScript or Lean. The compiler finds mistakes before a person looks |
 
-**So far, mixed:** checking with the compiler while the agent writes gave up to 11% more passed tests. ([compiler inside the agent](sources/papers/2605.15238.md)) But Python leads several tests of agents ([languages for web services](practice/languages/web-apis.md)), and longer code is not free: one model used 1.36 times the tokens in Rust. ([languages and tokens](sources/papers/2607.22807.md)) Types help people as well: they would have caught 15% of the public bugs in one study. ([to type or not to type](sources/papers/doi.org-10.1109-icse.2017.75-714af0.md))
+**So far, mixed:** checking with the compiler while the agent writes gave 3 to 11% more passed tests, most with the weakest model, and no clear rise in solved tasks. ([compiler inside the agent](sources/papers/2605.15238.md)) But Python leads several tests of agents ([languages for web services](practice/languages/web-apis.md)), and longer code is not free: one model used 1.36 times the tokens in Rust. ([languages and tokens](sources/papers/2607.22807.md)) Types help people as well: they would have caught 15% of the public bugs in one study. ([to type or not to type](sources/papers/doi.org-10.1109-icse.2017.75-714af0.md))
 
 ### Tools
 
