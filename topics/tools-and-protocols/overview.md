@@ -166,7 +166,7 @@ Choose something else when:
 - [How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts](../../sources/papers/2612.36540.md), grade B
 - [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade A
 - [Executable Code Actions Elicit Better LLM Agents](../../sources/papers/2402.01030.md), grade A
-- [Gorilla: Large Language Model Connected with Massive APIs](../../sources/papers/2305.15334.md), grade B
+- [Gorilla: Large Language Model Connected with Massive APIs](../../sources/papers/2305.15334.md), grade A
 - [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../sources/papers/2612.21445.md), grade C
 - [Completeness and Cost of Retrieval Structures for Multi-Tool Requests in LLM Agents](../../sources/papers/2610.41905.md), grade B
 - [When Single-Agent with Skills Replace Multi-Agent Systems and When They Fail](../../sources/papers/2601.04748.md), grade B
@@ -186,4 +186,4 @@ Choose something else when:
 - [MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md), grade A
 - [Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents](../../sources/papers/2608.11888.md), grade B
 - [GPT-4V(ision) is a Generalist Web Agent, if Grounded](../../sources/papers/2401.01614.md), grade A
-- [A Survey of AI Agent Protocols](../../sources/papers/2504.16736.md), grade B
+- [A Survey of AI Agent Protocols](../../sources/papers/2504.16736.md), grade C
