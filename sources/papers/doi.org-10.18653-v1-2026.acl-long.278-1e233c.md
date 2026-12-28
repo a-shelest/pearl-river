@@ -2,8 +2,8 @@
 id: web:doi.org/10.18653/v1/2026.acl-long.278
 url: https://doi.org/10.18653/v1/2026.acl-long.278
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [tools-and-protocols,evaluation]
 ---
@@ -19,4 +19,4 @@ topics: [tools-and-protocols,evaluation]
 
 ## Limits
 
-- Models of the end of 2025. Published at ACL 2026. The summary was read.
+Models of the end of 2025. No test for chance. Published at ACL 2026. The free version on arXiv was read.

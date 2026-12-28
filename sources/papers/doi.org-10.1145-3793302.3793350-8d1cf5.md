@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3793302.3793350
 url: https://doi.org/10.1145/3793302.3793350
 published: "2026-04-13"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [agentic-software-development,practice]
 ---
@@ -19,4 +19,4 @@ topics: [agentic-software-development,practice]
 
 ## Limits
 
-- It describes and does not measure effects. Published at MSR 2026. The summary was read.
+It describes and does not measure effects. Only projects that share their files. Published at MSR 2026. The free version on arXiv was read.

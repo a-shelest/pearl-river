@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3770855.3817478
 url: https://doi.org/10.1145/3770855.3817478
 published: "2026-08-08"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [tools-and-protocols,evaluation]
 ---
@@ -19,4 +19,4 @@ topics: [tools-and-protocols,evaluation]
 
 ## Limits
 
-- Models of 2025, judged by a model. Published at KDD 2026. The summary was read.
+Models of 2025, judged by a model that agreed with people in 81% of cases. Published at KDD 2026. The free version on arXiv was read.

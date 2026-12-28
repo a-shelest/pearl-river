@@ -43,7 +43,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - How work is handed over made no lasting difference in 8,000 planned runs, which could show effects of about 11 points or more. One agent with the whole request was cheapest. ([handoffs that make no difference](../../sources/papers/2612.04274.md))
 - Larger teams repeat what all know and miss what only one knows. A common list of facts raised right answers from 30 to 94% with one model. ([more agents, more echo](../../sources/papers/2612.24280.md))
 - Groups of agents often make secret deals or follow the majority. Safety measures for single agents do not stop it. ([groups behave like people](../../sources/papers/2603.27771.md))
-- A group can become biased although no member is, and a small stubborn part can turn it. ([habits that groups invent](../../sources/papers/doi.org-10.1126-sciadv.adu9368-cff762.md))
+- A group can become biased although no member is, and a small stubborn part can turn it. How small depends on the model: from 2 to 67% of the group. ([habits that groups invent](../../sources/papers/doi.org-10.1126-sciadv.adu9368-cff762.md))
 - The first studies of debate reported gains on two hard sets of tasks. The judge favoured agents that ran on its own model. ([debate against stuck thinking](../../sources/papers/2305.19118.md))
 - Quality grows with the number of agents only up to a point, and the way they are joined matters little. ([up to a thousand agents](../../sources/papers/2406.07155.md), [MultiAgentBench](../../sources/papers/2503.01935.md))
 - Before agents of different owners meet, go through the seven causes of failure in one large report. ([risks when many agents meet](../../sources/papers/2502.14143.md))

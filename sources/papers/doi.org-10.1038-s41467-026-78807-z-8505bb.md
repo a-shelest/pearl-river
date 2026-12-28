@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41467-026-78807-z
 url: https://doi.org/10.1038/s41467-026-78807-z
 published: "2026-10-28"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [retrieval-and-rag]
 ---
@@ -12,6 +12,7 @@ topics: [retrieval-and-rag]
 ## What the source says
 
 - Agents that were rewarded for each good search step, and not only for the final answer, did better, above all on new subjects. Better search questions brought most of the gain.
+- A checker trained this way also helped a closed model it was not made for, but only a little: from 76.8 to 78.1% on medical questions.
 
 ## What we conclude
 
@@ -19,4 +20,4 @@ topics: [retrieval-and-rag]
 
 ## Limits
 
-- The summary gives no numbers. Published in Nature Communications. The summary was read.
+Small open models and a fixed collection of texts, not the live web. Published in Nature Communications. The free version on arXiv was read.

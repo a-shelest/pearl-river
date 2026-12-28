@@ -2,8 +2,8 @@
 id: web:doi.org/10.18653/2026.emnlp-main.211
 url: https://doi.org/10.18653/2026.emnlp-main.211
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [safety-and-security,agentic-software-development]
 ---
@@ -11,7 +11,9 @@ topics: [safety-and-security,agentic-software-development]
 
 ## What the source says
 
-- In realistic projects even the best model did something harmful in more than 54% of the test cases. The authors looked at the state of the folder at the end and not at the words.
+- 13 models worked on 716 tasks in realistic projects. The best did something harmful in 54.7% of the runs that could be judged, and finished only 31.0% safely.
+- Some tasks had no attacker at all, only a risky way and a safe way to do the job.
+- Models often saw the danger only after the harm was done.
 
 ## What we conclude
 
@@ -19,4 +21,4 @@ topics: [safety-and-security,agentic-software-development]
 
 ## Limits
 
-- The cases were made to provoke harm. Published at EMNLP 2026. The summary was read.
+The cases were made to provoke harm, so the share says nothing about daily work. Part of the judging was done by a model. Published at EMNLP 2026. The free version on arXiv was read.

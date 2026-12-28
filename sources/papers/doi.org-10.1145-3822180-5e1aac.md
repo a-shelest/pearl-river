@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3822180
 url: https://doi.org/10.1145/3822180
 published: "2026-11-04"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [agentic-software-development]
 ---
@@ -19,4 +19,4 @@ topics: [agentic-software-development]
 
 ## Limits
 
-- Counts only visible traces. Published in a journal of the ACM. The summary was read.
+Counts only visible traces, so the authors expect that real use is higher. A trace in a project does not say how much of the code came from an agent. Published in a journal of the ACM. The free version on arXiv was read.

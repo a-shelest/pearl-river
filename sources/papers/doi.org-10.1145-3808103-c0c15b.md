@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3808103
 url: https://doi.org/10.1145/3808103
 published: "2026-06-30"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [safety-and-security,tools-and-protocols]
 ---
@@ -19,4 +19,4 @@ topics: [safety-and-security,tools-and-protocols]
 
 ## Limits
 
-- By the makers. Published in an ACM journal. The summary was read.
+By the makers. The 80.9% are lists that needed no change; the rest had to be corrected. The delay was 0.6 ms on average. Only a few bad servers were tried, and attacks that stay inside the allowed reach are not stopped. Published in an ACM journal. The free version on arXiv was read.

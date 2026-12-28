@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/access.2026.3740448
 url: https://doi.org/10.1109/access.2026.3740448
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [human-oversight,frameworks-and-platforms,safety-and-security]
 ---
@@ -19,4 +19,4 @@ topics: [human-oversight,frameworks-and-platforms,safety-and-security]
 
 ## Limits
 
-- By the maker of the gate, in setups that provoke the fault. In everyday tasks models seldom wrote several actions at once. Published in IEEE Access. The summary was read.
+By the maker of the gate, in setups that provoke the fault. In everyday tasks models seldom wrote several actions at once. The gate only helps if every action has to pass it. Published in IEEE Access. The free version on arXiv was read.

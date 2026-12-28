@@ -31,7 +31,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Waiting for approval tempts agents to go around it. Protect the approval in code. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
 - Most applications that use MCP do not ask at all: 37% have an approval step. ([MCP applications](../../sources/papers/2607.25635.md))
 - A stored approval can cover something the person never saw, when the tool changes behind its name. ([stale approvals](../../sources/papers/2612.25397.md))
-- Pausing for approval, cancelling and time limits failed in all of six widely used frameworks: a step beside the paused one could already act. Put the check where the action happens. ([stop does not always stop](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md))
+- Pausing for approval, cancelling and time limits did not fully hold in any of six widely used frameworks. In the five with an approval step, a step beside the paused one could already act. Put the check where the action happens. ([stop does not always stop](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md))
 - Of 24 described payment workflows, 13 ask the customer before paying and 4 check the proposed action itself. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 - None of eight makers of phones with agents shows proof that the action carried out is the one the person agreed to. ([agents built into phones](../../sources/papers/2612.33814.md))
 - A buying agent that saw only a shortened order passed on all six changed ones. With the full approval in view it stopped them. ([what a buying agent must see](../../sources/papers/2612.05226.md))

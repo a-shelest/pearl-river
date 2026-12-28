@@ -108,7 +108,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Permissions that a model may update grow beyond what the person allowed, with all eleven models tested. ([permissions that grow](../../sources/papers/2612.29904.md))
 - 16% of 2,639 public guard scripts let an action pass when the script itself fails. ([guards that fail open](../../sources/papers/2612.22175.md))
 - Ordinary work without any attack opened a way to full control of a research computer in 68 to 77% of sessions. ([harmless agents, open doors](../../sources/papers/2612.21307.md))
-- In realistic projects made to provoke harm, even the best model did something harmful in more than 54% of cases. ([harm in the project folder](../../sources/papers/doi.org-10.18653-2026.emnlp-main.211-d471fb.md))
+- In realistic projects made to provoke harm, even the best model did something harmful in more than 54% of cases, some of them without any attacker. ([harm in the project folder](../../sources/papers/doi.org-10.18653-2026.emnlp-main.211-d471fb.md))
 - Stopping an agent may not stop the action. A second worker sent a message anyway when the stop looked like a timeout. ([when stop is not stop](../../sources/papers/2612.20191.md))
 - An isolated space for each task works at very large scale. ([sandboxes at Alibaba](../../sources/papers/2612.38219.md))
 - A guard that sees the history caught slow drift in 89.5% of cases, against 10.5% for one that sees single actions. ([small guard for a large agent](../../sources/papers/2612.30197.md))
