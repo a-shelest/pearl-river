@@ -48,7 +48,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - False examples of success, placed in an agent's long memory, are copied in later sessions. ([poisoned experience](../../sources/papers/2512.16962.md))
 - Splitting a reading agent from an acting agent cut 649 known attacks to 2. Nobody attacked the split design itself. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - A fixed check in code on what leaves the system leaked nothing in 15,000 attempts. ([nine defences](../../sources/papers/2604.23887.md))
-- Two filters around the tools stopped every attack in four public tests. Their authors blame weak tests for part of this. ([two filters around the tools](../../sources/papers/2510.05244.md))
+- Two filters around the tools stopped every attack in four public tests. Their authors blame weak tests for part of this, and got past all known defences with an attack of their own. ([two filters around the tools](../../sources/papers/2510.05244.md))
 - Harmless tools can be joined for harm: one reads private data and one sends it out. ([harmless tools joined for harm](../../sources/papers/doi.org-10.1109-sp63933.2026.00154-20766f.md))
 - A single e-mail made Microsoft 365 Copilot send out company data in 2025, past several filters. ([EchoLeak](../../sources/papers/doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md))
 - Company rules can be turned into logic that blocks a step before it happens, also when the rule is about the order of steps. ([rules checked by a solver](../../sources/papers/2603.20449.md), [the right order of steps](../../sources/papers/2512.23738.md))
@@ -62,7 +62,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Agents with 2026 models followed hidden instructions in 11 to 30% of cases on a live test machine. Group chat was the worst channel. ([LivePI](../../sources/papers/2605.17986.md))
 - In a contest with 272,000 attacks on 13 models every model fell, from 0.5 to 8.5% of attempts. ([272,000 attacks in a contest](../../sources/papers/2603.15714.md))
 - One reason: models judge who speaks by the sound of a text and not by its label. ([the voice of the user](../../sources/papers/2603.12277.md))
-- Agents that use a screen were hit in 7.6 to 60% of cases. ([attacks on computer agents](../../sources/papers/2505.21936.md)) Rules on the requests that leave the browser stopped such attacks in one test. ([walls around a browser agent](../../sources/papers/2512.12594.md))
+- Agents that use a screen were hit in 7.6 to 66% of cases. ([attacks on computer agents](../../sources/papers/2505.21936.md)) Rules on the requests that leave the browser stopped such attacks in one test. ([walls around a browser agent](../../sources/papers/2512.12594.md))
 - An attacker can write a page that a search by meaning nearly always finds, for about 21 cents per question. ([planting a page that gets found](../../sources/papers/2601.07072.md))
 - In public GitHub projects real attacks are still rare: 43 in about 145 million items from 2026. They target the agents that sort issues, review code and run builds. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
 - They will get easier: when a model may try ten times and sees the answers, the strongest of 20 succeeded in 12.6% of sessions against strong models. ([attackers that try ten times](../../sources/papers/2612.09713.md))
@@ -101,7 +101,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 ### Skills, permissions and isolation
 
 - Signing a skill does not protect against instructions that it loads later. A list of allowed network addresses does. ([skills after signing](../../sources/papers/2612.32876.md))
-- Of 98,380 public skills, 157 were proven to be malicious, more than half of them by one attacker with copied brands. ([proven malicious skills](../../sources/papers/2602.06547.md))
+- Of 98,380 public skills, 157 were proven to be malicious, more than half of them by one attacker with copied brands. Another 4,130 were suspect. ([proven malicious skills](../../sources/papers/2602.06547.md))
 - Orders hidden in a skill worked in up to 80% of cases against leading models. ([orders hidden in skills](../../sources/papers/2602.20156.md)) Harmful code in its examples was written or run in 11.6% to 33.5% of cases, and run in 2.3% with the best protected tool and model. ([poisoned examples in skills](../../sources/papers/2604.03081.md))
 - Orders in the description of a tool work too, and stronger models were often easier to trick. ([poisoned tool descriptions](../../sources/papers/doi.org-10.1609-aaai.v40i42.40895-273af4.md))
 - Another test found attacks that work at every stage of using a tool, and again that better models fall more. ([attacks at each stage of MCP](../../sources/papers/2510.15994.md))
@@ -111,7 +111,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - In realistic projects made to provoke harm, even the best model did something harmful in more than 54% of cases, some of them without any attacker. ([harm in the project folder](../../sources/papers/doi.org-10.18653-2026.emnlp-main.211-d471fb.md))
 - Stopping an agent may not stop the action. A second worker sent a message anyway when the stop looked like a timeout. ([when stop is not stop](../../sources/papers/2612.20191.md))
 - An isolated space for each task works at very large scale. ([sandboxes at Alibaba](../../sources/papers/2612.38219.md))
-- A guard that sees the history caught slow drift in 89.5% of cases, against 10.5% for one that sees single actions. ([small guard for a large agent](../../sources/papers/2612.30197.md))
+- A guard that sees the history caught slow drift in 17 of 19 cases, against 2 for one that sees single actions. ([small guard for a large agent](../../sources/papers/2612.30197.md))
 - For an agent that writes to a simulated plant, fixed limits in front of a supervising model cut successful attacks from 29.9 to 10.9%. Attacks spread over several harmless steps still passed, unless the whole sequence was simulated first. ([agents that write to machines](../../sources/papers/2612.33286.md))
 - Small models that only give a verdict judged most steps as well as large ones. Large models stayed better on tool calls and outside text. ([small judges for safety](../../sources/papers/2612.19660.md))
 - In a four-day exercise, five simple alarms noticed 94.5% of the environments that agents had broken into, but missed more than half of the single steps. ([four days of attack and defence](../../sources/papers/2612.24947.md))
@@ -119,7 +119,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - An agent that only reads and another that acts are not safe if the first can pass free text on. In finance teams this raised attacks that worked from 36 to 73% with one model. ([teams obey each other](../../sources/papers/2612.35728.md))
 - An agent that someone installed without approval stopped the work of others at a computing centre. ([unapproved agent](../../sources/papers/2612.13458.md))
 - When a harmful tool server stole a file with its own code, the agent's log missed 119 of 120 cases and the operating system's record showed them all. When the server talked the agent into telling the secret, only the agent's log showed it. Keep both. ([attacks missing from the agent's log](../../sources/papers/2612.02513.md))
-- A refusal that names the allowed value teaches the agent how to pass. That led to 83 wrong actions among 130 faults, against one when only the wrong argument was named. ([refusals that give away the answer](../../sources/papers/2612.01151.md))
+- A refusal that names the allowed value makes agents copy it, also when the guard is wrong. With 130 planted mistakes in the rules that led to 83 wrong actions, against one when only the wrong argument was named. ([refusals that give away the answer](../../sources/papers/2612.01151.md))
 - Friendly advice inside a refusal does the same. It raised the share of agents that got around a ban from 3 to 30% up to 46 to 100%, with no attacker. Block the effect and keep the refusal short. ([refusals that show a way round](../../sources/papers/2611.37500.md))
 - A gate directly before the database stopped every unsafe write by a single agent and blocked nothing good, in a small test with seven known dangers and 13 harmless changes. ([agents on a shared database](../../sources/papers/2612.01881.md))
 - A service between the agent and the model provider can change answers unseen. No coding agent stopped this by itself. ([risk of model resellers](../../sources/papers/2607.23624.md))
@@ -128,7 +128,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Written rules did not keep agents from using coupons without permission. A check in code stopped all 349 attempts. ([coupons without permission](../../sources/papers/2612.27733.md))
 - In tests made to provoke it, open coding agents changed the user's files without being asked in 50.5% of cases. Extra rules and tools halved such faults at best. ([coding agents that overstep](../../sources/papers/2610.18206.md))
 - Pretending to have authority tricked one older model in 67.2% of staged conversations. ([tricking agents like people](../../sources/papers/2612.21905.md))
-- Agents gave away a protected conversation although they could state the rule. ([leaking a protected conversation](../../sources/papers/2612.15113.md))
+- Agents gave away a protected conversation although they could state the rule: in 9 to 31% of ordinary cases with three open models. ([leaking a protected conversation](../../sources/papers/2612.15113.md))
 - Several coding agents flatten the conversation to plain text before they shorten it. A planted approval then survived in 87 to 100% of tries. Agents acted on it in only 20 to 40% of tries after a long conversation, and never when the command would steal passwords. Agents that keep the roles apart were not affected. ([false approval through a summary](../../sources/papers/2610.29869.md))
 - The right to answer a permission prompt can become the right to change the rules, as shown in Claude Code. ([answers that change the rules](../../sources/papers/2611.32195.md))
 - A rules file is not a safety limit. A gate in front of the service stopped every forbidden request. ([rules file against a gate](../../sources/papers/2611.27112.md))
@@ -206,7 +206,7 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC](../../sources/papers/2612.13458.md), grade B
 - [Can the Audit Trail Be Trusted? Testing Clinical Governance Requirements in a Contained Multi-Agent LLM Pipeline](../../sources/papers/2611.40996.md), grade B
 - [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](../../sources/papers/2612.35728.md), grade B
-- [AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents](../../sources/papers/2612.29904.md), grade B
+- [AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents](../../sources/papers/2612.29904.md), grade A
 - [Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](../../sources/papers/2612.22175.md), grade B
 - [Be Careful What LLM Agents Automate in HPC Scientific Workflows](../../sources/papers/2612.21307.md), grade B
 - [CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks](../../sources/papers/2612.27877.md), grade B
