@@ -40,7 +40,7 @@ Use one session for each task. When the history gets long, first drop old tool o
 - Managing the history gave 36 points with 32,000 tokens of space, and under 3 with 128,000. Dropping old output by rules first, then summarising, was the most efficient way. ([parts of a coding harness](../../sources/papers/2609.20804.md))
 - Dropping old messages without care cut success from 56.7 to 22.0%, and repeating the plan hardly helped. Goal, limits, results and open points belong together. ([plans fade](../../sources/papers/2606.22953.md))
 - Shortened histories turn open questions into apparent conclusions. ([what is lost when history is shortened](../../sources/papers/2611.25673.md))
-- After a summary an agent left its chosen solution for a workaround. ([direction lost in summaries](../../sources/papers/2611.38421.md))
+- After a summary an agent often left its chosen solution for a workaround: in 11 to 23 of 35 runs, depending on the kind of summary. ([direction lost in summaries](../../sources/papers/2611.38421.md))
 - No method kept more than about two thirds of the facts in prose, so keep the original too. On long records of a coding agent, keeping the start and the end saved 88% of the evidence, and a summary by a model 25% or less. ([what summaries keep](../../sources/papers/2612.22551.md))
 - After several summaries 97.2% of firm stops had lost their force. Let code check them. ([rules lost in handoffs](../../sources/papers/2608.24569.md))
 - In some agents planted text passed a summary as if the user had approved it. ([false approval through a summary](../../sources/papers/2610.29869.md))
