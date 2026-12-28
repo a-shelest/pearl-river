@@ -28,7 +28,7 @@ Do not let an agent that reads web pages or emails move a robot near people.
 ### How well it works
 
 - An open model on one workstation finished 30 of 45 new toy tasks, in 3.4 to 67.5 minutes. ([a local model drives a robot arm](../../sources/papers/2609.26499.md))
-- On a cheap real arm the results depended much on the task, and shaky movement was the main cause of failure. ([robot models on a cheap arm](../../sources/papers/2606.08881.md))
+- On a cheap real arm the best model finished 56% of the trials, from 10 to 95% depending on the task. Shaky movement was the main cause of failure. ([robot models on a cheap arm](../../sources/papers/2606.08881.md))
 - Nearly 100% in a well-known simulated test says little, because that test always starts from a tidy scene. ([robots that recover from a mistake](../../sources/papers/2609.05178.md))
 - Agents that trained and tested by themselves on real robots reached 99% on a few hard tasks in a laboratory. ([agents that train a robot](../../sources/papers/2606.19980.md))
 - Solutions by agents in a simulation became examples for a model that then worked on a real robot. ([examples made by agents](../../sources/papers/2609.27308.md))

@@ -2,8 +2,8 @@
 id: web:doi.org/10.18653/v1/2026.acl-long.27
 url: https://doi.org/10.18653/v1/2026.acl-long.27
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [memory]
 ---
@@ -20,4 +20,4 @@ topics: [memory]
 
 ## Limits
 
-- Published at ACL 2026. The summary was read, and it gives no numbers.
+Published at ACL 2026. A few kinds of tasks.
