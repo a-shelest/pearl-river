@@ -1,13 +1,12 @@
-# Decides what may go into main. Both events use this file and the scripts from main, so a branch cannot change its own
-# check. The code of the branch is fetched and read, never run.
+# Decides what may go into main. The event workflow_run always uses this file and the scripts from main, so a branch
+# cannot change its own check. The code of the branch is fetched and read, never run. A pull request wakes it through
+# Checks, a research run through Save. GitHub blocks the other fitting event, pull_request_target, in public repositories.
 name: Gate
 
 on:
   workflow_run:
-    workflows: [Save]
+    workflows: [Save, Checks]
     types: [requested]
-  pull_request_target:
-    branches: [main]
 
 permissions:
   contents: read
@@ -16,12 +15,14 @@ permissions:
 env:
   GH_TOKEN: ${{ github.token }}
   REPO: ${{ github.repository }}
-  COMMIT: ${{ github.event.pull_request.head.sha || github.event.workflow_run.head_sha }}
+  COMMIT: ${{ github.event.workflow_run.head_sha }}
   RUN_PAGE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
 jobs:
   look:
-    if: github.event_name == 'pull_request_target' || github.event.workflow_run.head_repository.full_name == github.repository
+    if: >-
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      (github.event.workflow_run.name == 'Save' || github.event.workflow_run.event == 'pull_request')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -50,7 +51,7 @@ jobs:
   owner:
     name: The owner approves
     needs: look
-    if: github.event_name == 'pull_request_target' && needs.look.outputs.result == 'owner'
+    if: github.event.workflow_run.event == 'pull_request' && needs.look.outputs.result == 'owner'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     environment: protected-files
