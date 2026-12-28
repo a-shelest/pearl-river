@@ -21,6 +21,11 @@ Each one says what should change, why, and what should improve. None of these is
 - **2026-12-28, sample and factory checks:** Say in both task files that their `start` command normally offers nothing, and that gap research works on their gaps. They look for `sample` and `factory`, but save gaps as `gap:sample-` and `gap:factory-`.
 - **2026-12-28, what a sample result means:** Say in the sample list what we would advise after each possible result. The check asks for it, so no sample can pass today.
 - **2026-12-28, question test:** Say in `tasks/trends.md` that "honestly unknown" also goes to the queue, and whether a link counts as "sent to a checked source" when only the abstract was read. This run queued the unknown ones and counted the abstract.
+- **2026-12-29, publishers that refuse programs:** ACM, INFORMS, SAGE, Taylor and Francis and parts of ScienceDirect ask for a check that the reader is a person. Look for an open copy first, through the lists of OpenAlex, arXiv and Europe PMC. Eleven papers stayed closed and wait as `gap:blocked-papers` items. A person could open them in a browser.
+- **2026-12-29, what summaries leave out:** Reading further changed a number or conclusion in about one of six notes. Mostly the summary hid what the comparison was, that a gain was a share of a low start, or that a difference could be chance. Say in the note template that these three must be named.
+- **2026-12-29, versions:** Earlier versions of preprints often have other numbers than the published ones, and one paper had been withdrawn by its authors. Let `known` show the latest version and whether a paper was withdrawn.
+- **2026-12-29, search for the hypothesis and not the topic:** General searches on the web found two of the best sources of this run, a study of 655 firms and a test of four guided processes. Neither is on arXiv. Let gap research search the web first and arXiv second.
+- **2026-12-29, text addressed to agents:** The start page of ModulithBench tells AI agents to stop reading, run its tasks and hand in results. It was not followed.
 
 ## Approved changes, and whether they worked
 

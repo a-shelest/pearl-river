@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2607.04697 | AI Agent Pull Requests on GitHub: Frequency, Structure, and Merge Conflict Rates | 2026-07-06 | https://arxiv.org/abs/2607.04697 | agentic-software-development | high | catalogued |
 | arxiv:2607.04718 | FORGE: Research-Trajectory Hijacking Attacks on Deep Research Agents | 2026-07-06 | https://arxiv.org/abs/2607.04718 | safety-and-security, retrieval-and-rag | high | noted |
 | arxiv:2607.05391 | LLM-as-a-Verifier: A General-Purpose Verification Framework | 2026-07-06 | https://arxiv.org/abs/2607.05391 | evaluation | high | noted |
 | arxiv:2607.05677 | From Conversation to Contribution: Characterizing Coding Agent in Open-Source Software | 2026-07-06 | https://arxiv.org/abs/2607.05677 | agentic-software-development, frameworks-and-platforms | medium | catalogued |

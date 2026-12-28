@@ -3,9 +3,9 @@ status: Partial
 confidence: medium
 applies_to: "Documents in software projects that both people and agents use"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
-independent_sources: 8
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
+independent_sources: 10
 disagreement: "None found"
 ---
 # Documents for people and agents
@@ -14,7 +14,9 @@ How to write and keep documents so that agents can use them and people still can
 
 ## Short answer
 
-Keep one set of plain Markdown files beside the code. Put the few things an agent must know into one short instruction file that points to the rest. Remove what is out of date, because agents believe it and a warning does not stop them. Turn facts that can be counted into automatic checks. A special copy for agents, such as llms.txt, has no proven use.
+Keep one set of plain Markdown files beside the code. Put the few things an agent must know into one short instruction file that points to the rest. Remove what is out of date, because agents believe it, also when they notice that the code says something else. Add one sentence to your own instruction file: when text and code disagree, the existing code comes first. Turn facts that can be counted into automatic checks. A special copy for agents, such as llms.txt, has no proven use.
+
+Changed on 2026-12-29: this page said that a warning does not stop agents from believing old text. A warning in the old file may not, but one general sentence in the user's own file does.
 
 ## What is known
 - For contracts, one company lets an agent fill a table overnight and mark unusual terms with the reason and source. People confirm. ([contracts read overnight at OpenAI](../../sources/articles/openai.com-index-openai-contract-data-agent-8b6346.md))
@@ -29,10 +31,13 @@ Keep one set of plain Markdown files beside the code. Put the few things an agen
 - Old, wrong statements were the largest group of failures in one person's record: 48 of 118. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
 - A monthly check by a model found about half of the known old statements. What it reported was right in at least 93% of cases. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
 - Agents opened outdated files in up to 33% of tasks without being asked. A warning helped two agents, and pointed the third to the file. ([old files mislead agents](../../sources/papers/2612.34047.md))
+- With an outdated instruction file two agents followed the file and not the code in 90.1% of their choices, even after pointing out the conflict. ([outdated instruction files](../../sources/papers/2610.30571.md))
 - Around 70% of specifications that no longer matched were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
 
 ### What helps
 
+- One sentence that puts existing code before the text raised choices that follow the code from 4.2 to 91.4%. ([outdated instruction files](../../sources/papers/2610.30571.md))
+- An instruction file did not make two agents solve more of 17 real tasks. An effect above 10 to 15 points can be ruled out. Use it for rules and habits. ([do instruction files help](../../sources/papers/2607.27250.md))
 - A rule that runs as a check stopped the failure every time in one small test. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
 - Instruction files help when a person writes them and keeps them short. See [requirements and planning](requirements-and-planning.md). ([a few pages of Markdown](../../sources/papers/2608.25241.md))
 - Scientists already mark which files are meant for people, each in their own way. One researcher advises agreeing on it. ([marks for human readers](../../sources/papers/2607.25975.md))
@@ -69,6 +74,8 @@ The first two rows are partly our judgement.
 
 ## Sources
 
+- [Stale Instruction Files Override the Code in Coding Agents](../../sources/papers/2610.30571.md), grade B
+- [Do Context Files Help Coding Agents?](../../sources/papers/2607.27250.md), grade B
 - [From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study of How Coding Agents Discover, Read, and Write Technical Documentation](../../sources/papers/2608.20195.md), grade B
 - [Manifest-Assisted Retrieval in Artificial Intelligence Search: Evidence Gaps and a Security Evaluation](../../sources/papers/2610.38361.md), grade B
 - [Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents](../../sources/papers/2610.32578.md), grade B

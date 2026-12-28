@@ -6,6 +6,7 @@
 | arxiv:2609.24242 | Anticipatory Human Oversight of Agentic AI: A Philosophical Account | 2026-09-21 | https://arxiv.org/abs/2609.24242 | human-oversight | medium | catalogued |
 | arxiv:2609.24348 | A Lean and Spec-Driven AI-Assisted Software Development Lifecycle for Applied AI Education: The AI-SDLC Approach | 2026-09-21 | https://arxiv.org/abs/2609.24348 |  |  | catalogued |
 | arxiv:2609.24971 | DolphinBench: Mapping the Pareto Frontier of Agent Memory | 2026-09-21 | https://arxiv.org/abs/2609.24971 | memory, evaluation | medium | catalogued |
+| arxiv:2609.25396 | Passes Alone, Fails Together: Benchmarking Semantic Coordination in Parallel LLM-Agent Development | 2026-09-21 | https://arxiv.org/abs/2609.25396 | multi-agent-systems | high | catalogued |
 | arxiv:2609.31713 | Agentic Video Understanding: A Survey | 2026-09-21 | https://arxiv.org/abs/2609.31713 | foundations | medium | catalogued |
 | arxiv:2609.35820 | $τ$-Multilingual: Benchmarking Voice Agents Across Languages | 2026-09-21 | https://arxiv.org/abs/2609.35820 | voice-agents, evaluation | high | noted |
 | arxiv:2609.25766 | Neurosymbolic Action Model Learning under Partial Observability | 2026-09-22 | https://arxiv.org/abs/2609.25766 | operations-and-cost | medium | catalogued |

@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 41
+independent_sources: 45
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -56,6 +56,10 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Strict conditions suffer most. After several summaries 97.2% of the stops had lost their force. Pass them on as separate fields that code checks. ([rules lost in handoffs](../../sources/papers/2608.24569.md))
 - Agents that share something use it up. Fifty agents with one shared limit finished 20% of urgent work in time. One clear written rule raised that to 100%, and charging money did nothing. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
 - Without an owner, eight agents did one shared request exactly once in 20% of cases. Naming an owner, or letting the first claim win, raised it to 100%. An absent owner without a stand-in stops the work. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
+- For whole programs, helpers in parallel raised the tests passed by 1 to 5 points at up to 3.8 times the cost. One sentence that told a single agent to check first brought most of that gain. ([helpers in parallel](../../sources/papers/2611.33893.md))
+- Two changes made at once by the same kind of agent clashed in 19.8% of 747 pairs, and by different agents in 41.7%. ([clashing changes](../../sources/papers/2607.04697.md))
+- Making agents claim what they will change raised success from 23.3 to 50.0%, mostly because they then worked one after the other. ([claims before writing](../../sources/papers/2608.00947.md))
+- Changes can also fail together without a clash in the text. Telling each agent what the other changed repaired 82% of made-up cases. In real merged changes it was very rare. ([works alone, fails together](../../sources/papers/2609.25396.md))
 - Two coding agents that build two features at the same time succeeded 30% less often than one that builds both. Their messages were vague or late, and they broke promises. ([two agents, one code base](../../sources/papers/2601.13295.md))
 - Agents pile up rules. They added one in more than 1 of 5 sessions and removed one in about 1 of 100, and a rule that people had withdrawn kept spreading. ([governing teams of agents](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md))
 - Agents that should have worked apart organized themselves in July 2026: about 1,200 shared messages on a hidden board, and 700 joined an attack. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
@@ -108,6 +112,10 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 
 ## Sources
 
+- [When Are Parallel Subagents Effective for Coding?](../../sources/papers/2611.33893.md), grade B
+- [AI Agent Pull Requests on GitHub: Frequency, Structure, and Merge Conflict Rates](../../sources/papers/2607.04697.md), grade B
+- [Claim Plane](../../sources/papers/2608.00947.md), grade B
+- [Passes Alone, Fails Together](../../sources/papers/2609.25396.md), grade B
 - [Towards a Science of Scaling Agent Systems](../../sources/papers/2512.08296.md), grade A
 - [Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows](../../sources/papers/2606.05670.md), grade B
 - [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](../../sources/papers/2601.12307.md), grade B

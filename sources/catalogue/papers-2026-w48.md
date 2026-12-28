@@ -16,6 +16,7 @@
 | arxiv:2611.33314 | Building a Unified Inline Code Editing Model for GitHub Copilot | 2026-11-24 | https://arxiv.org/abs/2611.33314 |  |  | catalogued |
 | arxiv:2611.33318 | What Must LLM Agents Communicate? From Information Loss to Communication Failures | 2026-11-24 | https://arxiv.org/abs/2611.33318 | operations-and-cost | medium | catalogued |
 | arxiv:2611.33470 | Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion | 2026-11-24 | https://arxiv.org/abs/2611.33470 | industry-cybersecurity, human-oversight, safety-and-security | high | noted |
+| arxiv:2611.33893 | When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction | 2026-11-25 | https://arxiv.org/abs/2611.33893 | multi-agent-systems | high | catalogued |
 | arxiv:2611.34875 | How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches | 2026-11-25 | https://arxiv.org/abs/2611.34875 | agentic-software-development | high | noted |
 | web:doi.org/10.1093/pnasnexus/pgag371 | Generative AI as backup production under labor constraints: System-level gains despite inferior task performance | 2026-11-25 | https://doi.org/10.1093/pnasnexus/pgag371 | industry-service, industry-finance | high | noted |
 | arxiv:2611.35585 | Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development | 2026-11-26 | https://arxiv.org/abs/2611.35585 | agentic-software-development | medium | catalogued |

@@ -9,6 +9,7 @@
 | arxiv:2610.28611 | Semantic Observability for Autonomous Systems Diagnostics | 2026-10-20 | https://arxiv.org/abs/2610.28611 | evaluation, operations-and-cost | medium | catalogued |
 | arxiv:2610.29695 | Benchmarking Coding Agents for System-Level Performance Optimization | 2026-10-21 | https://arxiv.org/abs/2610.29695 | practice, evaluation, operations-and-cost | high | noted |
 | arxiv:2610.29869 | Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents | 2026-10-21 | https://arxiv.org/abs/2610.29869 | safety-and-security, memory, agentic-software-development | high | noted |
+| arxiv:2610.30571 | Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix | 2026-10-22 | https://arxiv.org/abs/2610.30571 | agentic-software-development | high | catalogued |
 | arxiv:2610.30635 | What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks | 2026-10-22 | https://arxiv.org/abs/2610.30635 | evaluation | high | noted |
 | arxiv:2610.30945 | Metacognitive Scaffolds Create Productive Friction for AI-Assisted Knowledge Work | 2026-10-22 | https://arxiv.org/abs/2610.30945 | human-oversight, industry-office-work, industry-education | high | noted |
 | arxiv:2610.31003 | Agri-SCHOLAR: Simulation-Grounded In-Season Rolling Advisories for Agricultural Crops Using LLM-Bounded Optimization | 2026-10-22 | https://arxiv.org/abs/2610.31003 | industry-agriculture, reasoning-and-planning | high | noted |

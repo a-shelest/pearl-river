@@ -24,7 +24,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Law and liability](topics/law/overview.md) | Partial | medium | 9 | 2026-12-29 | 2027-03-29 |
 | [Memory](topics/memory/overview.md) | Answered | medium | 38 | 2026-12-28 | 2027-03-28 |
 | [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 2026-12-28 | 2027-03-28 |
-| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 41 | 2026-12-29 | 2027-03-29 |
+| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 45 | 2026-12-29 | 2027-03-29 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 40 | 2026-12-29 | 2027-03-29 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Partial | medium | 28 | 2026-12-29 | 2027-03-29 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 2026-12-29 | 2027-03-29 |
@@ -59,7 +59,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Architecture](practice/process/architecture.md) | Partial | medium | 14 | 2026-12-29 | 2027-03-29 |
 | [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 22 | 2026-12-29 | 2027-03-29 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Answered | medium | 27 | 2026-12-28 | 2027-03-28 |
-| [Documents for people and agents](practice/process/documents.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
+| [Documents for people and agents](practice/process/documents.md) | Partial | medium | 10 | 2026-12-29 | 2027-03-29 |
 | [Introducing agents](practice/process/introducing-agents.md) | Partial | low | 10 | 2026-12-29 | 2027-03-29 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 18 | 2026-12-29 | 2027-03-29 |
 | [Moving old code](practice/process/moving-old-code.md) | Partial | medium | 13 | 2026-12-29 | 2027-03-29 |
