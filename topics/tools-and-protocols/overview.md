@@ -82,7 +82,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Finding the right place to click was the hard part from the start. The picture together with the structure of the page worked best. ([SeeAct](../../sources/papers/2401.01614.md))
 - Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
 - Agents that see old screens click where a button used to be. Send only the current screen for the click. ([clicking on the past](../../sources/papers/2612.33907.md))
-- Typed commands beat the screen where they exist. On phones the best agent reached 55.7% with both. ([commands on the phone](../../sources/papers/2612.37049.md))
+- Typed commands beat the screen where they exist. On phones the best agent rose from 7.4 to 55.7% with them. ([commands on the phone](../../sources/papers/2612.37049.md))
 - On long tasks across 20 phone applications the best system finished 51.7%. ([tasks on a phone](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md))
 - On desktop computers tools helped a weaker model from 8.3 to 20.4% and a stronger one from 40.1 to 43.3%. ([tools beside the screen](../../sources/papers/2510.24563.md))
 - Trying a task several times and choosing the best run reached the level of people on one older test, at a higher cost. ([try several times and choose](../../sources/papers/2510.02250.md))
