@@ -24,7 +24,7 @@ Agents make support faster, and customers can like it less. In the best study re
 - At a Norwegian insurance company a language model gave more fitting answers than a chatbot with fixed answers, 83 against 62%. It passed on 19% of customers, against 42%. ([fixed or free answers in service](../../sources/papers/doi.org-10.1080-10447318.2026.2774635-958865.md))
 - At a large bank, five agents pleased customers more than their older versions did, and still less than expert people: by 1.1 points for cards and 23.6 for debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
 - Testing on simulated customers first foretold how versions did with real ones. ([simulated customers before real ones](../../sources/papers/2609.30137.md))
-- A tool that suggests answers let 5,172 support workers solve 15% more issues an hour. New workers gained most, and the best became slightly worse. ([help for support workers](../../sources/papers/2304.11771.md))
+- A tool that suggests answers let 5,172 support workers solve 15% more issues an hour. The least skilled fifth gained 36%, and the best solved no more and got slightly worse ratings. ([help for support workers](../../sources/papers/2304.11771.md))
 - Suggestions also worked for chat staff at a company that delivers meals. They helped least with repeated complaints that came from faults in the company itself. ([suggestions for chat staff](../../sources/papers/doi.org-10.1287-mnsc.2022.03920-86f272.md))
 - A second trial, at Alibaba, found the same pattern: faster answers and better ratings, most for the weakest staff, and worse results for the best. ([assistant for support staff](../../sources/papers/2603.29888.md))
 - Voice agents that interviewed 70,000 applicants for jobs led to 12% more offers and longer stays, while people made each decision. ([interviews by voice agents](../../sources/papers/2607.28222.md))
@@ -63,7 +63,7 @@ Agents make support faster, and customers can like it less. In the best study re
 ## Where to look next
 
 - [Voice agents](../../topics/voice-agents/overview.md) covers how agents do on the phone and how to test them.
-- [Generative AI at Work](https://arxiv.org/abs/2304.11771) measured a tool that suggests answers to 5,000 support workers. They solved about 15% more issues per hour. Only a summary was read.
+
 - [tau-bench and its faults](../../topics/evaluation/overview.md) are covered on the evaluation page. It is a common test for service agents.
 
 ## Sources

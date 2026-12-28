@@ -24,7 +24,7 @@ Use one session for each task. When the history gets long, first drop old tool o
 
 - 18 models became less reliable with more text around the same easy task. ([longer text, worse answers](../../sources/articles/research.trychroma.com-context-rot-fb9bfe.md))
 - Facts in the middle of a long text are found least often. ([lost in the middle](../../sources/papers/2307.03172.md))
-- In long searches strong models gave up long before their space was full. Helpers with their own context were the best remedy for strong models, and a shorter history for weaker ones. ([giving up before the space is full](../../sources/papers/2606.29718.md))
+- In long searches strong models gave up long before their space was full. Telling them to go on did not help. Helpers with their own context, or a history that is shortened, raised right answers by about 9 to 11 points, for up to four times the calls. ([giving up before the space is full](../../sources/papers/2606.29718.md))
 - Work on several unfinished tasks in one session lowered results by 11.5 points. ([switching between unfinished tasks](../../sources/papers/2611.02017.md))
 
 ### Instructions
