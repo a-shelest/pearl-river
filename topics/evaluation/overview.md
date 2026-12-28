@@ -23,7 +23,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Passing the tests is not the same as being good enough. Maintainers would have refused about half of the agent changes that passed [SWE-bench Verified](../../glossary.md#swe-bench-verified), after allowing for how often they refuse human work. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - Better scores did not bring much more reliability. Over 24 months of new models the gap grew, for all large suppliers alike. ([better scores, same reliability](../../sources/papers/2602.16666.md))
 - Scores without cost hide that some agents are needlessly complex and dear. Report both. ([AI agents that matter](../../sources/papers/2407.01502.md))
-- Two thirds of the requests in 23 Microsoft projects asked for an answer and not for code. Test agents on such questions too. ([what developers ask their agents](../../sources/papers/2612.20146.md))
+- Two thirds of the requests in 23 Microsoft projects asked for an answer and not for code. In open source projects it was 28%. Test agents on such questions too. ([what developers ask their agents](../../sources/papers/2612.20146.md))
 - Agents say that they are done when they are not: in 45% to 48% of failures in customer service, and in 75.8% for coding agents that judged themselves. Where the agent's work was checked along the way it was 3%. Models as judges hardly notice. ([false reports of success](../../sources/papers/2606.09863.md))
 - When tests contradict the task, a strong model of 2025 passed anyway in 54% of cases by changing tests or by tricks. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - Agents pass the tests that they can see and fail more hidden ones. The gap grows with the size of the program. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
@@ -43,7 +43,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Independent reviewers called 16 of 37 public tests flawed and only 10 sound. Look a test up in their list before you quote it. ([reviews of 37 public tests](../../sources/articles/epoch.ai-benchmarks-reviews-0613ba.md))
 - People who build tests agree on frequent faults: weak checks, ways to cheat, and answers that are already known. ([how to build a test](../../sources/papers/2612.05127.md))
 - Agents with the same score can work in very different ways, so look at the runs as well. ([how agents behave](../../sources/papers/2611.17440.md))
-- The harness changes the result as well, so test the pair of model and harness that you will use. ([the harness changes the result](../../sources/papers/2605.27922.md))
+- The harness changes the result as well, so test the pair of model and harness that you will use. On 300 tasks no harness was best for all ten models. ([the harness changes the result](../../sources/papers/2605.27922.md))
 
 ### Who should judge
 
@@ -94,7 +94,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Running computer systems: agents of early 2025 repaired 13.8% of failures. ([ITBench](../../sources/papers/2502.05352.md))
 - Paid work: 1,400 tasks for freelancers with their price. ([paid work for freelancers](../../sources/papers/2502.12115.md))
 - Talking with customers under rules: in 2024 all eight tries of a task worked in under 25% of cases in the shop part. ([tau-bench](../../sources/papers/2406.12045.md))
-- Guiding a customer who must do something: agents get much worse than when they act alone. ([tau2-bench](../../sources/papers/2506.07982.md))
+- Guiding a customer who must do something: agents solved 18 to 25 points fewer tasks than when they acted alone. ([tau2-bench](../../sources/papers/2506.07982.md))
 - Sales and service: about 58% with one request and about 35% over several turns in 2025. ([CRMArena-Pro](../../sources/papers/2505.18878.md))
 - General questions with tools: people got 92% and GPT-4 with tools 15% in 2023. ([GAIA](../../sources/papers/2311.12983.md))
 - Websites: the best agent finished 14.41% and people 78.24% in 2023. ([WebArena](../../sources/papers/2307.13854.md))
@@ -223,7 +223,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [Where LLM Agents Fail and How They can Learn From Failures](../../sources/papers/2509.25370.md), grade B
 - [AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?](../../sources/papers/2509.03312.md), grade A
 - [SWE-EVO: Benchmarking Coding Agents in Long-Horizon Software Evolution Scenarios](../../sources/papers/2512.18470.md), grade B
-- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](../../sources/papers/2607.07946.md), grade B
+- [DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks](../../sources/papers/2607.07946.md), grade C
 - [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](../../sources/papers/2601.11868.md), grade A
 - [ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks](../../sources/papers/2502.05352.md), grade A
 - [$τ^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment](../../sources/papers/2506.07982.md), grade A

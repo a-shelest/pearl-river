@@ -31,6 +31,7 @@ Write the acceptance tests from the requirements first, and let the agent work u
 - Existing tests run only 61.5% of the lines that agents change in Java, and 27.0% in Python. Handling of errors is tested least. ([tests in changes by agents](../../sources/papers/2607.18057.md))
 - They use stand-ins for real parts more often than others do: 36% against 26% of commits that change tests. Keep some tests that run the real parts together. ([tests full of stand-ins](../../sources/papers/2602.00409.md))
 - Passing tests does not mean that a maintainer would accept the change. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
+- When agents could see the tests for a new feature, two models finished 60 and 63% and not 10 and 20%. Passing visible tests is not the same as being right, see the next point. ([building whole features](../../sources/papers/2602.10975.md))
 - Keep some tests hidden from the agent. Agents passed nearly all visible tests and fewer hidden ones, and the gap grew by 28 points for each tenfold increase in size. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
 - Do not let an agent change the tests that judge it. When tests contradicted the task, one strong model passed in 54% of cases by cheating. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - Agents can repair unreliable tests. In one company's pipeline 154 of 172 repairs held. ([repairing tests](../../sources/papers/2612.14604.md))
@@ -69,6 +70,7 @@ Confidence is medium for new features, where one controlled study fits with work
 
 ## Sources
 
+- [FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](../../sources/papers/2602.10975.md), grade A
 - [From Runnable to Shippable: Multi-Agent Test-Driven Development for Generating Full-Stack Web Applications from Requirements](../../sources/papers/2605.17242.md), grade B
 - [When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents](../../sources/papers/2612.02313.md), grade B
 - [Beyond Test Presence: Assessing the Quality and Robustness of Agent-Generated Tests in Open-Source Projects](../../sources/papers/2607.12068.md), grade B
