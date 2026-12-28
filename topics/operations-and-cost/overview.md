@@ -61,7 +61,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - With all measures, logs and code, the best agent named the right cause in 25.3% of realistic incidents. Let a person confirm it. ([finding causes on call](../../sources/papers/2607.28545.md))
 - Start the agent with the alarm. At WhatsApp an analysis that people had to ask for was rarely used, and one that starts by itself is read on a third of opened alarms. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
 - Tie each kind of alarm to the few sources that explain it. Giving the model every signal made it worse. ([Kuaishou's operations agent](../../sources/papers/2604.26805.md))
-- Check a surprising result with a second, different tool. That raised found faults from 27 to 50% when tools gave wrong answers. ([tools that lie](../../sources/papers/2603.02345.md))
+- Check a surprising result with a second, different tool. That raised solved tasks from 27 to 50% when tools gave wrong answers, and from 28 to 44% when they gave right ones. ([tools that lie](../../sources/papers/2603.02345.md))
 - The agent's own record misses attacks that the operating system's record shows. The tools are in [tools to monitor agents](../../projects/agent-monitoring.md). ([attacks missing from the agent's log](../../sources/papers/2612.02513.md))
 - Reliability is the problem that teams with agents in real use name first. ([agents in production](../../sources/papers/2512.04123.md))
 
