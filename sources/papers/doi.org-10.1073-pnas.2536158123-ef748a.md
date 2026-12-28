@@ -2,8 +2,8 @@
 id: web:doi.org/10.1073/pnas.2536158123
 url: https://doi.org/10.1073/pnas.2536158123
 published: "2026-09-30"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-science]
 ---
@@ -19,4 +19,4 @@ topics: [industry-science]
 
 ## Limits
 
-- By Google and partners, with much computing. Published in PNAS. The summary was read.
+- By Google and partners, with much computing. The authors chose the problems. Advice from an expert in the prompt nearly always gave much better results, and some records were beaten only with it. Published in PNAS, read in its open version.

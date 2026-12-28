@@ -24,14 +24,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:3-17-practice-process-moving-old-code | 4 | For the page on practice/process/moving-old-code.md, read beyond the summary: web:doi.org/10.1145/3744916.3773259, web:doi.org/10.1109/saner67736.2026.00050, arxiv:2610.41313 | 2026-12-28 |
-| read:3-18-industries-retail | 4 | For the page on industries/retail/overview.md, read beyond the summary: web:doi.org/10.18653/v1/2026.acl-long.1009, arxiv:2612.27733, arxiv:2612.05226 | 2026-12-28 |
-| read:3-19-industries-energy | 4 | For the page on industries/energy/overview.md, read beyond the summary: web:doi.org/10.1016/j.nexus.2026.100870, arxiv:2612.37185, arxiv:2612.16954 | 2026-12-28 |
-| read:3-20-industries-agriculture | 4 | For the page on industries/agriculture/overview.md, read beyond the summary: web:doi.org/10.1016/j.atech.2025.101640, arxiv:2612.03395, arxiv:2610.31003 | 2026-12-28 |
-| read:3-21-industries-construction | 4 | For the page on industries/construction/overview.md, read beyond the summary: web:doi.org/10.3390/electronics14112146, arxiv:2612.04629, arxiv:2611.28197 | 2026-12-28 |
-| read:3-22-industries-travel | 4 | For the page on industries/travel/overview.md, read beyond the summary: arxiv:2402.01622, arxiv:2509.14259 | 2026-12-28 |
-| read:3-23-industries-scientific-research | 4 | For the page on industries/scientific-research/overview.md, read beyond the summary: web:doi.org/10.1038/s42256-026-01350-5, web:doi.org/10.1073/pnas.2536158123 | 2026-12-28 |
-| read:3-24-projects-coding-agents | 4 | For the page on projects/coding-agents.md, read beyond the summary: arxiv:2611.32195, arxiv:2611.27112 | 2026-12-28 |
 | read:3-25-projects-guided-development | 4 | For the page on projects/guided-development.md, read beyond the summary: arxiv:2612.40537, arxiv:2609.23270 | 2026-12-28 |
 | read:3-26-practice-languages-web-front-ends | 4 | For the page on practice/languages/web-front-ends.md, read beyond the summary: web:doi.org/10.1145/3793302.3793371, web:doi.org/10.1145/3744916.3773142 | 2026-12-28 |
 | read:3-27-projects-agent-monitoring | 4 | For the page on projects/agent-monitoring.md, read beyond the summary: web:doi.org/10.18653/2026.findings-emnlp.598, arxiv:2607.28545 | 2026-12-28 |
@@ -52,4 +44,5 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | read:3-42-practice-process-documents | 4 | For the page on practice/process/documents.md, read beyond the summary: arxiv:2610.38361 | 2026-12-28 |
 | gap:blocked-papers-2 | 4 | Could not be read beyond the summary: doi.org/10.1038/s41586-026-10742-x (Nature), doi.org/10.5281/zenodo.21300359 (Zenodo refused), doi.org/10.1016/j.array.2026.101213 (ScienceDirect), doi.org/10.1287/msom.2024.1459 (not open) | 2026-12-29 |
 | gap:blocked-papers-3 | 4 | Could not be read beyond the summary: doi.org/10.1287/mnsc.2024.07027 (INFORMS asks for a check that the reader is a person) | 2026-12-29 |
+| gap:blocked-papers-4 | 4 | Could not be read beyond the summary: doi.org/10.1109/saner67736.2026.00050 (IEEE, not open), doi.org/10.1016/j.nexus.2026.100870 and doi.org/10.1016/j.atech.2025.101640 (ScienceDirect) | 2026-12-29 |
 | gap:alibaba-cloud-prices | 5 | Prices of containers and databases on Alibaba Cloud for a small system | 2026-12-28 |

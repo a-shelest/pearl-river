@@ -22,7 +22,7 @@ Start with questions about documents and existing building models. That works we
 
 - An agent answered about 96% of 30 questions about each of three building models correctly, with a table store for properties and a graph for positions. Open models that run on your own machines did as well as a paid one. ([asking a building model](../../sources/papers/2605.13236.md))
 - On 679 questions about fire rules a system scored 84.3%, and 80.7% on whether a part of the building meets the rule. One agent with good tools reached 75.7%. ([fire rules in building models](../../sources/papers/2606.12065.md))
-- Models that write small checking programs found broken rules in a house and an office project faster than people did by hand. ([checking building rules](../../sources/papers/doi.org-10.3390-electronics14112146-1c5e0b.md))
+- Models that write small checking programs found broken rules in a house and an office project, with 12 rules. A person had to run and repair the programs, and the gain in time was not properly measured. ([checking building rules](../../sources/papers/doi.org-10.3390-electronics14112146-1c5e0b.md))
 - The builder Haskell cut a check of suppliers' documents from a week to ten minutes, according to the seller of the software. ([document checks at Haskell](../../sources/articles/procore.com-casestudies-haskell-83059d.md))
 
 ### Making models
@@ -30,7 +30,7 @@ Start with questions about documents and existing building models. That works we
 - From laser scans the best agent fitted 96% of the surface, but none passed all engineering checks in more than 38% of 128 places. ([from a scan to a building model](../../sources/papers/2611.28197.md))
 - An agent that used design software through the screen finished 32% of its steps, and general agents none. ([drawing buildings on the screen](../../sources/papers/2506.07217.md))
 - On 85 real engineering projects, with folders of files and building codes, the best agents met 51.5% at the end of 2026. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
-- For the heating of a building, agents with only data and a check did as well as agents with an expert's toolkit. ([agents that model a building's heat](../../sources/papers/2612.04629.md))
+- For the heating of a building, agents with only data and a check had about 20% less error than agents with an expert's toolkit, and cost five times as much. ([agents that model a building's heat](../../sources/papers/2612.04629.md))
 
 ## Approaches compared
 
@@ -72,7 +72,7 @@ Confidence is low. Most tests are small and by the makers.
 
 - [IfcLLM: Natural Language Querying of IFC Models through Complementary Relational and Graph Representations](../../sources/papers/2605.13236.md), grade B
 - [Automating Geometry-Intensive Compliance Checking in BIM: Graph-Based Semantic Reasoning Framework](../../sources/papers/2606.12065.md), grade B
-- [Large Language Model-Driven Code Compliance Checking in Building Information Modeling](../../sources/papers/doi.org-10.3390-electronics14112146-1c5e0b.md), grade A
+- [Large Language Model-Driven Code Compliance Checking in Building Information Modeling](../../sources/papers/doi.org-10.3390-electronics14112146-1c5e0b.md), grade B
 - [Procore customer story: Haskell](../../sources/articles/procore.com-casestudies-haskell-83059d.md), grade C
 - [From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment](../../sources/papers/2611.28197.md), grade B
 - [BIMgent: Towards Autonomous Building Modeling via Computer-use Agents](../../sources/papers/2506.07217.md), grade B
