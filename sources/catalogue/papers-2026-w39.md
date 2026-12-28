@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2609.24115 | EDGEGEN: Improving Tool-Calling Agents Beyond Happy Paths with Synthetic Edge Case Generation | 2026-09-21 | https://arxiv.org/abs/2609.24115 | tools-and-protocols | medium | catalogued |
+| arxiv:2609.24181 | Firm Valuation When AI Shapes the Business Model: A Milestone-Based Real-Options Framework for the AI Valuation Uncertainty Problem | 2026-09-21 | https://arxiv.org/abs/2609.24181 |  |  | catalogued |
 | arxiv:2609.24242 | Anticipatory Human Oversight of Agentic AI: A Philosophical Account | 2026-09-21 | https://arxiv.org/abs/2609.24242 | human-oversight | medium | catalogued |
 | arxiv:2609.24348 | A Lean and Spec-Driven AI-Assisted Software Development Lifecycle for Applied AI Education: The AI-SDLC Approach | 2026-09-21 | https://arxiv.org/abs/2609.24348 |  |  | catalogued |
 | arxiv:2609.24971 | DolphinBench: Mapping the Pareto Frontier of Agent Memory | 2026-09-21 | https://arxiv.org/abs/2609.24971 | memory, evaluation | medium | catalogued |

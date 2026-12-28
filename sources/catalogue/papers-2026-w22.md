@@ -6,6 +6,7 @@
 | web:doi.org/10.1145/3817608 | IaC Generation with LLMs: An Error Taxonomy and A Study on Configuration Knowledge Injection | 2026-05-25 | https://doi.org/10.1145/3817608 | languages, cloud, retrieval-and-rag | high | noted |
 | arxiv:2605.26457 | Verus-SpecGym: An Agentic Environment for Evaluating Specification Autoformalization | 2026-05-26 | https://arxiv.org/abs/2605.26457 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2605.27123 | Rethinking Agentic RAG: Toward LLM-Driven Logical Retrieval Beyond Embeddings | 2026-05-26 | https://arxiv.org/abs/2605.27123 | retrieval-and-rag | medium | catalogued |
+| arxiv:2605.27827 | Operational AI Deployment Assurance: Governance-State Orchestration Under Threshold-Sensitive Deployment Conditions -- A Governance Framework for High-Stakes AI Systems | 2026-05-27 | https://arxiv.org/abs/2605.27827 |  |  | catalogued |
 | arxiv:2605.27922 | Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows | 2026-05-27 | https://arxiv.org/abs/2605.27922 | evaluation, frameworks-and-platforms | high | noted |
 | arxiv:2605.28004 | Beyond Chunk-Local Extraction: Cross-Chunk Graph Augmentation for GraphRAG | 2026-05-27 | https://arxiv.org/abs/2605.28004 | retrieval-and-rag, knowledge-graphs | medium | catalogued |
 | arxiv:2605.28046 | MemCog: From Memory-as-Tool to Memory-as-Cognition in Conversational Agents | 2026-05-27 | https://arxiv.org/abs/2605.28046 | memory, tools-and-protocols | medium | catalogued |

@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2610.25603 | When Better Opportunities Backfire: Service Worker Responses to Parallel AI Deployment in Customer Acquisition | 2026-10-19 | https://arxiv.org/abs/2610.25603 | industry-customer-service, effects-on-jobs | high | catalogued |
 | arxiv:2610.25916 | Secure Agentic Coding through Counterexample-Grounded Feedback | 2026-10-19 | https://arxiv.org/abs/2610.25916 | practice, safety-and-security | high | noted |
 | arxiv:2610.27032 | M-Plan: Comprehensive Planning For LLM Agents with Memory Arrangement | 2026-10-19 | https://arxiv.org/abs/2610.27032 | memory, reasoning-and-planning | medium | catalogued |
 | arxiv:2610.27272 | Certifying Repeatable Entry-Replay Witnesses for COBOL-to-Java Migration | 2026-10-19 | https://arxiv.org/abs/2610.27272 | practice-testing, practice-coding | high | noted |

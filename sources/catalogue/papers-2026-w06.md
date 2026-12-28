@@ -17,5 +17,6 @@
 | arxiv:2603.29875 | UnWeaving the knots of GraphRAG -- turns out VectorRAG is almost enough | 2026-02-06 | https://arxiv.org/abs/2603.29875 | retrieval-and-rag, knowledge-graphs | high | noted |
 | web:doi.org/10.1038/s44360-025-00007-8 | Large language model diagnostic assistance for physicians in a lower-middle-income country: a randomized controlled trial | 2026-02-06 | https://doi.org/10.1038/s44360-025-00007-8 | industry-health | high | noted |
 | arxiv:2602.07359 | W&D:Scaling Parallel Tool Calling for Efficient Deep Research Agents | 2026-02-07 | https://arxiv.org/abs/2602.07359 | retrieval-and-rag, tools-and-protocols, operations-and-cost | medium | catalogued |
+| arxiv:2602.07455 | RustCompCert: A Verified and Verifying Compiler for a Sequential Subset of Rust | 2026-02-07 | https://arxiv.org/abs/2602.07455 |  |  | catalogued |
 | arxiv:2602.10133 | AgentTrace: A Structured Logging Framework for Agent System Observability | 2026-02-07 | https://arxiv.org/abs/2602.10133 | operations-and-cost, frameworks-and-platforms | medium | catalogued |
 | arxiv:2603.29888 | Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations | 2026-02-08 | https://arxiv.org/abs/2603.29888 | industry-customer-service, human-oversight | high | noted |

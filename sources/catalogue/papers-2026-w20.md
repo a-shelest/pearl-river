@@ -30,3 +30,4 @@
 | arxiv:2605.17242 | From Runnable to Shippable: Multi-Agent Test-Driven Development for Generating Full-Stack Web Applications from Requirements | 2026-05-17 | https://arxiv.org/abs/2605.17242 | agentic-software-development, evaluation | high | noted |
 | arxiv:2605.17548 | Rethinking Code Review in the Age of AI: A Vision for Agentic Code Review | 2026-05-17 | https://arxiv.org/abs/2605.17548 | agentic-software-development | medium | catalogued |
 | arxiv:2605.17634 | AI Agents May Always Fall for Prompt Injections | 2026-05-17 | https://arxiv.org/abs/2605.17634 | safety-and-security | medium | catalogued |
+| arxiv:2605.23989 | Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security | 2026-05-17 | https://arxiv.org/abs/2605.23989 |  |  | catalogued |

@@ -8,6 +8,7 @@
 | arxiv:2510.11977 | Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation | 2025-10-13 | https://arxiv.org/abs/2510.11977 | evaluation, operations-and-cost | high | noted |
 | arxiv:2510.12049 | Generative AI and Sales Productivity: Field Experiments in Online Retail | 2025-10-14 | https://arxiv.org/abs/2510.12049 | industry-retail, industry-customer-service | high | noted |
 | arxiv:2510.12080 | Evaluating the Quality of Randomness and Entropy in Tasks Supported by Large Language Models | 2025-10-14 | https://arxiv.org/abs/2510.12080 | evaluation | medium | catalogued |
+| arxiv:2510.12582 | GUPPY: Pythonic Quantum-Classical Programming | 2025-10-14 | https://arxiv.org/abs/2510.12582 |  |  | catalogued |
 | arxiv:2510.15994 | MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents | 2025-10-14 | https://arxiv.org/abs/2510.15994 | safety-and-security, tools-and-protocols | high | noted |
 | web:doi.org/10.1038/s41467-025-64105-7 | Evaluating large language model agents for automation of atomic force microscopy | 2025-10-14 | https://doi.org/10.1038/s41467-025-64105-7 | tools-and-protocols, evaluation, multi-agent-systems | high | noted |
 | arxiv:2510.13467 | NetMCP: Network-Aware Model Context Protocol Platform for LLM Capability Extension | 2025-10-15 | https://arxiv.org/abs/2510.13467 | tools-and-protocols, frameworks-and-platforms | medium | catalogued |

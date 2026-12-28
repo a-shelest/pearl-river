@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2609.08040 | VEX-Bench: Benchmarking LLM Agents for Assessing Exploitability of Software Supply Chain Vulnerabilities | 2026-09-07 | https://arxiv.org/abs/2609.08040 | industry-cybersecurity, agentic-software-development | high | noted |
+| arxiv:2609.08485 | AI Innovation and Firm Performance in the Medical Device Industry | 2026-09-08 | https://arxiv.org/abs/2609.08485 |  |  | catalogued |
 | arxiv:2609.08887 | Q2D-Web: A Large-Scale Benchmark for Retrieval in Agentic RAG Systems | 2026-09-08 | https://arxiv.org/abs/2609.08887 | retrieval-and-rag, evaluation | medium | catalogued |
 | arxiv:2610.00093 | Safety in Self-Evolving Agents: A Survey | 2026-09-08 | https://arxiv.org/abs/2610.00093 | safety-and-security, reasoning-and-planning, foundations | medium | catalogued |
 | arxiv:2609.09754 | LexAgentHallu: A Hierarchical Benchmark for Profiling Hallucinations in Legal Agents | 2026-09-09 | https://arxiv.org/abs/2609.09754 | industry-legal, evaluation | high | noted |

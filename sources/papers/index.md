@@ -612,6 +612,7 @@ Built by `scripts/run.py`. Do not edit.
 | [CodeHealth Predicts the Token Cost of Agentic Code Review: A Pre-Registered Study of 465 Agent-Authored Pull Requests](2610.21914.md) | 2026-10-15 | B | practice, operations-and-cost |
 | [Where Does the Performance Go? Understanding and Recovering Performance Regressions in C-to-Rust Translation](2610.23044.md) | 2026-10-16 | B | practice, agentic-software-development |
 | [Selling in the Wild: Benchmark and Randomized Field Evidence for a Sales Agent Trained on Commercial Conversations](2610.25461.md) | 2026-10-18 | C | industry-retail, models-for-agents |
+| [When Better Opportunities Backfire: Service Worker Responses to Parallel AI Deployment in Customer Acquisition](2610.25603.md) | 2026-10-19 | B | industry-customer-service, effects-on-jobs |
 | [Secure Agentic Coding through Counterexample-Grounded Feedback](2610.25916.md) | 2026-10-19 | B | practice, safety-and-security |
 | [Certifying Repeatable Entry-Replay Witnesses for COBOL-to-Java Migration](2610.27272.md) | 2026-10-19 | B | practice-testing, practice-coding |
 | [Benchmarking Coding Agents for System-Level Performance Optimization](2610.29695.md) | 2026-10-21 | B | practice, evaluation, operations-and-cost |

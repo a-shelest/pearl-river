@@ -8,3 +8,4 @@
 | arxiv:2503.09648 | A Survey on Trustworthy LLM Agents: Threats and Countermeasures | 2025-03-12 | https://arxiv.org/abs/2503.09648 | evaluation, safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2503.10613 | CoSTA$\\ast$: Cost-Sensitive Toolpath Agent for Multi-turn Image Editing | 2025-03-13 | https://arxiv.org/abs/2503.10613 | operations-and-cost | medium | catalogued |
 | arxiv:2504.01963 | LLMs Working in Harmony: A Survey on the Technological Aspects of Building Effective LLM-Based Multi Agent Systems | 2025-03-13 | https://arxiv.org/abs/2504.01963 | safety-and-security, foundations | medium | catalogued |
+| arxiv:2503.12687 | AI Agents: Evolution, Architecture, and Real-World Applications | 2025-03-16 | https://arxiv.org/abs/2503.12687 |  |  | catalogued |

@@ -22,6 +22,7 @@
 | arxiv:2605.22566 | GraphFlow: A Graph-Based Workflow Management for Efficient LLM-Agent Serving | 2026-05-21 | https://arxiv.org/abs/2605.22566 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
 | arxiv:2605.23019 | PACE: Two-Timescale Self-Evolution for Small Language Model Agents | 2026-05-21 | https://arxiv.org/abs/2605.23019 | reasoning-and-planning, models-for-agents | medium | catalogued |
 | arxiv:2605.23414 | When Planning Fails Despite Correct Execution: On Epistemic Calibration for LLM-Based Multi-Agent Systems | 2026-05-22 | https://arxiv.org/abs/2605.23414 | multi-agent-systems, reasoning-and-planning | medium | catalogued |
+| arxiv:2605.23490 | MISRust: Mapping MISRA-C++ Coding Guidelines to the Rust Programming Language | 2026-05-22 | https://arxiv.org/abs/2605.23490 |  |  | catalogued |
 | arxiv:2605.24245 | Deep-Research Agents Can Be Poisoned via User-Generated Content | 2026-05-22 | https://arxiv.org/abs/2605.24245 | safety-and-security, retrieval-and-rag | high | noted |
 | arxiv:2605.24248 | Attested Tool-Server Admission: A Security Extension to the Model Context Protocol | 2026-05-22 | https://arxiv.org/abs/2605.24248 | tools-and-protocols, safety-and-security | medium | catalogued |
 | arxiv:2605.24266 | An Interactive Paradigm for Deep Research | 2026-05-22 | https://arxiv.org/abs/2605.24266 | human-oversight, retrieval-and-rag | high | noted |

@@ -18,4 +18,5 @@
 | arxiv:2608.20485 | Terminal Agents: A Survey of AI Agents in Command-Line Environments | 2026-08-20 | https://arxiv.org/abs/2608.20485 | foundations | medium | catalogued |
 | arxiv:2608.21747 | Architecture as Capability Equalizer for Coding Agents | 2026-08-22 | https://arxiv.org/abs/2608.21747 | agentic-software-development, practice | high | noted |
 | arxiv:2608.22529 | Benchmarking the Titans: A Multi-Dimensional Empirical Evaluation of LLM Code Generation Quality in the .NET Ecosystem | 2026-08-23 | https://arxiv.org/abs/2608.22529 | practice-languages, practice-coding | high | noted |
+| arxiv:2608.22624 | Rust for Secure Backend Development: A Critical Review and Extended Vulnerability Comparison with Node.js and Django | 2026-08-23 | https://arxiv.org/abs/2608.22624 |  |  | catalogued |
 | arxiv:2608.23635 | ToolRobustBench: Stage-Wise Perturbation Evaluation and Failure Diagnosis for Tool-Calling Agents | 2026-08-23 | https://arxiv.org/abs/2608.23635 | tools-and-protocols, evaluation, operations-and-cost | medium | catalogued |
