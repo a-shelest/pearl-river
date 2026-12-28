@@ -15,7 +15,7 @@ Once a week, judge the open hypotheses, explain what was learned, and look at ho
 3. **Judge first.** For each open hypothesis, weigh the evidence that was added after it was opened. Mark it supported or rejected if its own test is met, otherwise leave it open. Write why under "History". A rejected one stays on record.
 4. Reopen supported results that have expired.
 5. **Explain.** Update the pages that relied on each result, with a dated line when a conclusion changes.
-6. **Then add.** Open new hypotheses from the week's findings, up to ten open in total. Prefer the ones whose answer would change advice.
+6. **Then add.** Open new hypotheses from the week's findings, up to ten open in total. Prefer the ones whose answer would change advice, above all the parts of [the central hypothesis](../hypotheses/central-hypothesis.md) that have none yet. Update the states in its table.
 7. Check that nothing in `factory/feedback/` is stuck between a result and the advice it affects.
 8. **Review the system.** From the run files, find which sources led to useful findings, which runs were cut off or wasted, and which questions keep failing. Write it in [lessons](../ledger/lessons.md).
 9. The queue order and how often a source is read can change now. Changes to instructions, scripts, settings, run times or grading are only proposed there, with what each should improve. Check whether earlier approved changes worked.

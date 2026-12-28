@@ -9,6 +9,26 @@ It does not just collect knowledge. It is designed to apply it, measure how well
 
 The feedback loop between them is what makes the whole more valuable over time.
 
+## The central hypothesis
+
+> Software engineering methods, architectures, programming languages and tools that were best for development led by people may no longer be best when AI agents do a large share of the work.
+
+Software engineering grew around human limits: communication, coding speed, how much one person can keep in mind, coordination of teams and special knowledge. Agents change those limits. Coding becomes cheaper and faster, and other things may matter more:
+
+- managing context, and clear requirements
+- speed of verification and testing
+- delivering units of work independently
+- firm feedback from compilers and tools
+- integration and merge conflicts
+- consistent architecture
+- security and correctness
+- the effort of human approval
+- the cost of running agents
+
+**This is a question to investigate, not a proven fact.** Traditional technologies and methods stay candidates wherever the evidence supports them. It guides the research on software, the samples and later the factory. [The hypothesis page](hypotheses/central-hypothesis.md) splits it into parts, says what would disprove each one, and shows where the evidence stands.
+
+## How the parts fit together
+
 ![The overarching vision: sources feed the research engine, the knowledge repository, the factory and real projects, and feedback from those projects returns to the research engine](docs/images/vision.svg)
 
 **What exists today:** the research system and the knowledge base, which is the main product. The parts with dashed borders are planned. The factory starts once there is enough evidence for it, and [readiness](factory/readiness.md) shows how far that is.

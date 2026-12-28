@@ -13,6 +13,7 @@ The software factory is one application of the knowledge base. Separate schedule
 ## User requirements, 2026-12-27
 
 - **The knowledge base is the main product.** The software factory is one application of it.
+- **One central hypothesis guides the work on software** (added 2026-12-28): methods, architectures, languages and tools that were best for development led by people may no longer be best when agents do a large share of the work. The research investigates it and does not assume it. Traditional choices stay candidates wherever evidence supports them. See [the hypothesis](../../../hypotheses/central-hypothesis.md).
 - **It knows every topic,** and answers or sends people to a trusted source. It does not try to out-collect anyone.
 - **There is a best choice for each type of job,** not necessarily one overall winner. Each job has one default, plus the priorities that would change it.
 - **No early factory.** The first version waits for evidence. Samples test ideas in practice before that.
@@ -132,7 +133,7 @@ The first hypotheses come from the original user requirements. For example: "Whe
 
 ### Starting questions that challenge old habits **(review)**
 
-Many software practices were built around human limits. Runs also study the established research behind each practice, because we can't judge whether it is outdated without knowing why it exists. These questions ask whether each one still helps when agents write most of the code. "Yes, it still helps" is an acceptable answer. They start in the queue, and the weekly review picks which become hypotheses, within the limit of ten.
+These questions break the [central hypothesis](../../../hypotheses/central-hypothesis.md) down by practice. Many software practices were built around human limits. Runs also study the established research behind each practice, because we can't judge whether it is outdated without knowing why it exists. These questions ask whether each one still helps when agents write most of the code. "Yes, it still helps" is an acceptable answer. They start in the queue, and the weekly review picks which become hypotheses, within the limit of ten.
 
 | Practice | Question |
 |---|---|
