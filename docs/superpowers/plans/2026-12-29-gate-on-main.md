@@ -18,12 +18,12 @@ The gate uses the workflow and the script from `main`, never those of the branch
 
 ## What the owner switches on
 
-Do this once, after the pull request with the gate is merged. It takes about five minutes on a computer. Do step 1 first: without it, nothing waits for the approval.
+Do this once, after the pull request with the gate is merged. It takes about five minutes on a computer. Do step 1 first: without it, nobody can approve anything, and no such pull request can go in.
 
 **1. The approval**
 
 1. Open [Environments](https://github.com/a-shelest/pearl-river/settings/environments) and press **New environment**.
-2. Name it exactly `protected-files` and press **Configure environment**. If it is already in the list, open it.
+2. Name it exactly `protected-files` and press **Configure environment**.
 3. Tick **Required reviewers** and choose your own account.
 4. Leave **Prevent self-review** off, because pull requests are opened in your name.
 5. Untick **Allow administrators to bypass configured protection rules**.

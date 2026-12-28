@@ -9,6 +9,7 @@ on:
     types: [requested]
 
 permissions:
+  actions: read
   contents: read
   statuses: write
 
@@ -43,7 +44,12 @@ jobs:
             gh api "repos/$REPO/statuses/$COMMIT" -f state=success -f context=gate -f target_url="$RUN_PAGE" \
               -f description="Only knowledge pages"
           else
-            echo "result=owner" >> "$GITHUB_OUTPUT"
+            # Without a required reviewer the next job would not wait for anybody, so it must not start then.
+            if gh api "repos/$REPO/environments/protected-files" --jq '.protection_rules[].type' | grep -qx required_reviewers; then
+              echo "result=owner" >> "$GITHUB_OUTPUT"
+            else
+              echo "Nobody can approve this yet: the environment protected-files has no required reviewer." | tee -a "$GITHUB_STEP_SUMMARY"
+            fi
             gh api "repos/$REPO/statuses/$COMMIT" -f state=pending -f context=gate -f target_url="$RUN_PAGE" \
               -f description="Needs the owner: see the list on this page"
           fi
