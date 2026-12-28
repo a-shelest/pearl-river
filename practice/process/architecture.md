@@ -20,7 +20,7 @@ Build one program with strict modules, and split off a service only when you can
 
 ### One program or many services
 
-- Some teams went back from many services to one program. The reasons were cost, complexity, scaling, speed and organization. ([back to one program](../../sources/papers/doi.org-10.3390-electronics13081452-8a5d63.md))
+- Four known teams went back from many services to one program. The reasons were cost, complexity, scaling, speed and organization. They told mostly of gains, and nobody counted how many teams stayed with services. ([back to one program](../../sources/papers/doi.org-10.3390-electronics13081452-8a5d63.md))
 - One program with strict modules is seen by practitioners as another way, or as a step before services. ([one program in modules](../../sources/papers/doi.org-10.1145-3643657.3643911-445620.md))
 - Agents find it hard to speed up systems made of many services. The best setup won back 42.0% of planted slowness, mostly because agents missed the real tight spot. ([slow services made faster](../../sources/papers/2610.29695.md))
 - Setup code by agents is as clean as that of people in one measure, but their changes are four times larger. More services mean more of it. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
@@ -29,7 +29,7 @@ Build one program with strict modules, and split off a service only when you can
 ### Keeping the structure
 
 - A few design rules in the request gave most of the gain in structure in a test with small programs. ([design rules in the request](../../sources/papers/doi.org-10.32604-cmc.2026.086004-b40fba.md))
-- In a nine-month build with agents, rules were broken most in the middle of long sessions. Checks in the build found this, and clear messages let the agent repair 38 of 41 cases within two tries. ([nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md))
+- In a nine-month build with agents, 89% of rules were kept at the start of a session and 45% in steps 41 to 60. Checks in the build stopped 41 of 128 tasks, and clear messages let the agent repair 38 of them within two tries. It is one project without a fair comparison. ([nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md))
 - Faults between files, such as a missing setting or a route without its check for sign-in, pass types and tests. ([patchwork faults](../../sources/papers/2607.08981.md))
 - Tidier code costs fewer tokens to review, mostly because its files are smaller. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
 - Agents are worst at keeping dependencies in order: 4.3% of such cases were solved. Of all results 13.3% passed every test and still broke the structure. ([structure that lasts](../../sources/papers/2603.27745.md))
@@ -80,7 +80,7 @@ Our own view on ACID, without a source: it is a promise of the database, so choo
 
 ## Sources
 
-- [From Microservice to Monolith: A Multivocal Literature Review](../../sources/papers/doi.org-10.3390-electronics13081452-8a5d63.md), grade A
+- [From Microservice to Monolith: A Multivocal Literature Review](../../sources/papers/doi.org-10.3390-electronics13081452-8a5d63.md), grade B
 - [Modular Monolith: Is This the Trend in Software Architecture?](../../sources/papers/doi.org-10.1145-3643657.3643911-445620.md), grade A
 - [Do AI Coding Agents Write Infrastructure as Code Like Humans? An Empirical Study of GitHub Pull Requests](../../sources/papers/2610.34613.md), grade B
 - [From Prompts to Patterns: How Architectural Constraints Improve LLM-Generated Code](../../sources/papers/doi.org-10.32604-cmc.2026.086004-b40fba.md), grade A

@@ -141,7 +141,7 @@ Default: one agent reviews every change, and a person approves everything except
 
 - A software company with several hundred engineers gave 84% of changes an automated review and let some merge without a person's approval. Waiting times came down in 2026 mainly because more changes skipped human review, not because review got faster. ([enterprise study](../../sources/papers/2607.01904.md))
 
-- Meta merged 331,720 changes without a person's review. Each had to pass fixed rules, a risk score, an AI reviewer and tests. ([Meta](../../sources/papers/2605.30208.md))
+- Meta merged 331,720 changes without waiting for a person. Most had to pass fixed rules, a risk score, an AI reviewer and tests. Mechanical rewrites were approved once as a group, and some changes by people were still reviewed after the merge. ([Meta](../../sources/papers/2605.30208.md))
 - Roblox let its review agent merge more than 15,000 changes in five months, only in projects whose owners chose it. ([Roblox](../../sources/papers/2612.17494.md))
 
 ## Open questions

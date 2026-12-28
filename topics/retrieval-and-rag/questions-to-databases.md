@@ -35,7 +35,7 @@ Do not give managers numbers that nobody checked. With the tables alone, strong 
 
 - Choosing from defined measures was right in 98.2% and 100% of runs, and free SQL on the same tables in 84.1% and 90.0%. The seller of such a layer ran this test, with 11 questions. ([approved measures or free SQL](../../sources/articles/docs.getdbt.com-blog-semantic-layer-vs-text-to-sql-2026-1259d7.md))
 - A document of 4 KB about the meaning of the data raised three models from about 47% to 68%. The choice of model made no clear difference. Another seller ran this test. ([four pages of meaning](../../sources/papers/2604.25149.md))
-- A look-up from business words to column names beat a tool that writes the SQL, in all eight settings. ([dictionary beats translator](../../sources/papers/2611.41327.md))
+- A look-up from business words to column names beat a tool that writes the SQL, in all eight settings. With a strong model the gain was 8 points on small databases and 18 on large ones. A weak model did better when it saw whole tables. ([dictionary beats translator](../../sources/papers/2611.41327.md))
 - A graph with the business meaning raised an old model from 16% to 54%. ([company questions through a graph](../../sources/papers/2311.07509.md))
 - An agent that asks for the tables it needs used up to 87% fewer tokens than one that gets them all. ([ask for the tables you need](../../sources/papers/2510.14808.md))
 - Company interfaces with fixed rules can take the place of free SQL. One system was tested on 90 real cases. ([questions to approved interfaces](../../sources/papers/2605.21027.md))

@@ -23,12 +23,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:1-01-topics-agentic-software-development | 4 | For the default choice on topics/agentic-software-development/overview.md, read beyond the summary: arxiv:2610.13668, arxiv:2607.09902, arxiv:2607.01904, arxiv:2612.17494, arxiv:2605.30208 | 2026-12-28 |
-| read:1-02-topics-multi-agent-systems | 4 | For the default choice on topics/multi-agent-systems/overview.md, read beyond the summary: arxiv:2612.28759 | 2026-12-28 |
-| read:1-03-projects-guided-development | 4 | For the default choice on projects/guided-development.md, read beyond the summary: arxiv:2611.05094, arxiv:2606.04967 | 2026-12-28 |
-| read:1-04-industries-customer-service | 4 | For the default choice on industries/customer-service/overview.md, read beyond the summary: web:doi.org/10.1093/pnasnexus/pgag371 | 2026-12-28 |
-| read:1-05-practice-process-architecture | 4 | For the default choice on practice/process/architecture.md, read beyond the summary: web:doi.org/10.3390/electronics13081452, web:doi.org/10.5281/zenodo.23134431 | 2026-12-28 |
-| read:1-06-topics-retrieval-and-rag-questions-to-databases | 4 | For the default choice on topics/retrieval-and-rag/questions-to-databases.md, read beyond the summary: arxiv:2611.41327 | 2026-12-28 |
 | read:1-07-industries-health-and-life-sciences | 4 | For the default choice on industries/health-and-life-sciences/overview.md, read beyond the summary: web:doi.org/10.1038/s41591-025-04176-7, web:doi.org/10.1056/aioa2500945, web:doi.org/10.1056/aioa2501000 | 2026-12-28 |
 | read:1-08-practice-process-moving-old-code | 4 | For the default choice on practice/process/moving-old-code.md, read beyond the summary: web:doi.org/10.1109/tse.2025.3641486, arxiv:2610.27272, arxiv:2605.09894, arxiv:2504.09691, arxiv:2612.06202 | 2026-12-28 |
 | read:1-09-practice-process-ci-cd-and-release | 4 | For the default choice on practice/process/ci-cd-and-release.md, read beyond the summary: web:doi.org/10.1145/3793302.3793585, web:doi.org/10.5281/zenodo.24935905 | 2026-12-28 |

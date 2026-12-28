@@ -23,11 +23,11 @@ Confidence is medium that writing down the wish first helps an agent with larger
 - People who use such tools report more reliable agents, and pay with more tokens and more reading. One team wrote on Reddit that it measured up to three times the tokens and about twice the time of a direct request. ([specifications in practice](../sources/papers/2608.25202.md))
 - They use them for new features and mostly not for small tasks, repairs or scripts. ([specifications in practice](../sources/papers/2608.25202.md))
 - OpenSpec and Spec Kit account for 85% of use in a sample of public projects. ([specifications in practice](../sources/papers/2608.25202.md))
-- By the documents alone BMAD covers the most of the process, and OpenSpec and Get Shit Done the least. The tools that work with many agents check least. ([six process tools compared](../sources/papers/2606.04967.md))
+- One author scored the tools from their documents. BMAD covers the most of the process with 10 of 12 points, Spec Kit got 8, OpenSpec 6 and Get Shit Done 4. The author made one of the six tools compared, so treat this as an opinion. ([six process tools compared](../sources/papers/2606.04967.md))
 - Specifications go out of date. In projects with OpenSpec, three models found that about 10% of the examples whose test was edited later no longer agreed with that test. By hand 61% of these reports were right. ([specifications that go stale](../sources/papers/2612.40537.md))
 - The claim that written specifications lead to fewer bugs did not hold in 100,247 changes of 119 public projects. ([do specifications prevent bugs](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
 - Short exact rules did help: violations of the named rules fell from 148 to 23 over five models. ([a short frame of rules before the task](../sources/papers/2609.23270.md))
-- A strict process kept the agent to its files, but the agent that led the work judged its own checks too kindly. ([gated process on nine features](../sources/papers/2611.05094.md))
+- In a strict process the agent mostly stayed within its files, but the agent that led the work judged its own checks too kindly, and once added work to an approved plan. More than half of the nine pieces of work were texts and not software. ([gated process on nine features](../sources/papers/2611.05094.md))
 - Projects with the best specifications spent 11.8% of commits on bug fixes, and those with the worst 20.4%. The better ones also had more contributors, so this does not prove a cause. ([what good specifications contain](../sources/papers/2610.07534.md))
 - Naming the requirement beside each piece of code let a program find most invented parts. Spec Kit and OpenSpec have no such check. ([marking code with requirements](../sources/papers/2606.30689.md))
 - Security rules written for the application lowered failed tests of a server from 50 to 36 of 221. ([security in specifications](../sources/papers/2606.00167.md))
@@ -75,7 +75,7 @@ With any of them, do three things that the tools leave to you: name an owner for
 ## Sources
 
 - [Spec-Driven Development as Prescribed and as Practiced](../sources/papers/2608.25202.md), grade B
-- [From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents](../sources/papers/2606.04967.md), grade B
+- [From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents](../sources/papers/2606.04967.md), grade C
 - [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../sources/papers/2612.40537.md), grade B
 - [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](../sources/papers/2611.05094.md), grade B
 - [The EPIC Framework for Spec-Driven Development](../sources/papers/2610.07534.md), grade B
