@@ -66,8 +66,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - More different projects help more than more tasks from the same project. ([real progress](../../sources/papers/2612.36344.md))
 - The same agent scored up to 7.7 points apart in three runs on the same questions. A change tested once can look better and be worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - A study with 60,000 runs agrees: 2.2 to 6.0 points from run to run, also without any chance settings. ([noise in agent scores](../../sources/papers/2602.07150.md))
-- More thinking lowered accuracy in most of 21,730 runs with nine models. ([Holistic Agent Leaderboard](../../sources/papers/2510.11977.md))
-- To find the cause of a failure, look for the first wrong step. ([where agents fail](../../sources/papers/2509.25370.md)) In teams of agents, strong models named the guilty step in under 10% of cases. ([who caused the failure?](../../sources/papers/2509.03312.md))
+- More thinking by the model gave equal or lower accuracy in 21 of 36 comparisons with four models. (Corrected on 2026-12-29: this line said that it lowered accuracy in most of 21,730 runs.) ([Holistic Agent Leaderboard](../../sources/papers/2510.11977.md))
+- To find the cause of a failure, look for the first wrong step. ([where agents fail](../../sources/papers/2509.25370.md)) In teams of agents, strong models named the guilty step in 2 to 31% of cases, and the guilty agent in about half. ([who caused the failure?](../../sources/papers/2509.03312.md))
 - The best coding agent was ready to merge at least once on 20 of 50 tasks, and in all three runs on 6. ([ready to merge](../../sources/papers/2612.02506.md))
 
 ### Checking the test itself
@@ -193,7 +193,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](../../sources/papers/2310.06770.md), grade A
 - [tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](../../sources/papers/2406.12045.md), grade B
 - [GAIA: a benchmark for General AI Assistants](../../sources/papers/2311.12983.md), grade B
-- [WebArena: A Realistic Web Environment for Building Autonomous Agents](../../sources/papers/2307.13854.md), grade B
+- [WebArena: A Realistic Web Environment for Building Autonomous Agents](../../sources/papers/2307.13854.md), grade A
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](../../sources/papers/2404.07972.md), grade B
 - [TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](../../sources/papers/2412.14161.md), grade B
 - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](../../sources/papers/2406.13352.md), grade B
