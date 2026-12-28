@@ -3,6 +3,7 @@ id: web:doi.org/10.1073/pnas.2518075122
 url: https://doi.org/10.1073/pnas.2518075122
 published: "2025-11-20"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-science]
 ---

@@ -3,6 +3,7 @@ id: web:doi.org/10.1093/pnasnexus/pgag371
 url: https://doi.org/10.1093/pnasnexus/pgag371
 published: "2026-11-25"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-service,industry-finance]
 ---

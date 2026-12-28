@@ -3,6 +3,7 @@ id: web:learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/lo
 url: https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/load-balancing-overview
 published: "2025-11-12"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

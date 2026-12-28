@@ -11,7 +11,8 @@ STATUSES = ["Answered", "Partial", "Pointers only", "Not started"]
 NOTE_FOLDERS = [f"sources/{kind}" for kind in ("papers", "repos", "articles", "courses")]
 PAGE_FOLDERS = ["topics", "practice", "projects", "companies", "industries"]
 INDEXED = [*PAGE_FOLDERS, "hypotheses", *NOTE_FOLDERS, str(FOLDER)]
-NOTE_FIELDS = ["id", "url", "published", "read", "grade", "topics"]
+NOTE_FIELDS = ["id", "url", "published", "read", "depth", "grade", "topics"]
+DEPTHS = ["summary", "main", "full"]
 NOTE_SECTIONS = ["What the source says", "What we conclude", "Limits"]
 TOPIC_FIELDS = ["status", "confidence", "applies_to", "tested", "reviewed", "next_review", "independent_sources",
                 "disagreement"]
@@ -94,7 +95,7 @@ def _one_of(meta, field, allowed):
 
 def _check_note(root, path, meta, sections, catalogue):
     problems = _basics(meta, sections, NOTE_FIELDS, NOTE_SECTIONS)
-    problems += _one_of(meta, "grade", ["A", "B", "C", "D"])
+    problems += _one_of(meta, "grade", ["A", "B", "C", "D"]) + _one_of(meta, "depth", DEPTHS)
     problems += _dates(meta, "published", "read", other=("unknown",))
     if meta.get("url") and not re.match(r"https?://\S+$", str(meta["url"])):
         problems.append("url must be a full web address")
@@ -123,8 +124,12 @@ def _check_topic(root, path, meta, sections, catalogue):
         problems.append(f"independent_sources is {independent}, but the page links to {len(notes)} notes")
     elif status == "Answered" and independent < 3:
         problems.append("Answered needs at least three independent sources")
-    elif status == "Answered" and not any(_grade(note) in ("A", "B") for note in notes):
-        problems.append("Answered needs at least one strong source, graded A or B")
+    elif status == "Answered":
+        read = [meta for meta in map(_meta, notes) if meta.get("depth") in ("main", "full")]
+        if len(read) < 3:
+            problems.append(f"Answered needs at least three sources read beyond the summary, not {len(read)}")
+        elif not any(meta.get("grade") in ("A", "B") for meta in read):
+            problems.append("Answered needs at least one strong source, graded A or B and read beyond the summary")
     if status == "Pointers only":
         pointers = [claim for claim in _claims(look) if _LINK.search(claim)]
         if not pointers:
@@ -135,11 +140,11 @@ def _check_topic(root, path, meta, sections, catalogue):
     return problems
 
 
-def _grade(note):
+def _meta(note):
     try:
-        return read_page(note)[0].get("grade")
+        return read_page(note)[0]
     except (OSError, ValueError):
-        return None
+        return {}
 
 
 def _check_hypothesis(root, path, meta, sections, catalogue):

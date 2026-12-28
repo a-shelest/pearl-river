@@ -3,6 +3,7 @@ id: github:langfuse/langfuse
 url: https://github.com/langfuse/langfuse
 published: "2023-05-18"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [operations-and-cost, evaluation]
 ---

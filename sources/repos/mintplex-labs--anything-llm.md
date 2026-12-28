@@ -3,6 +3,7 @@ id: github:mintplex-labs/anything-llm
 url: https://github.com/Mintplex-Labs/anything-llm
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [memory-documents-and-retrieval]
 ---

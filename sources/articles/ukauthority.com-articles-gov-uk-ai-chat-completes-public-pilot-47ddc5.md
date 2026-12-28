@@ -3,6 +3,7 @@ id: web:ukauthority.com/articles/gov-uk-ai-chat-completes-public-pilot
 url: https://www.ukauthority.com/articles/gov-uk-ai-chat-completes-public-pilot
 published: "2026-03-25"
 read: "2026-12-28"
+depth: full
 grade: C
 topics: [industry-public-sector,retrieval-and-rag]
 ---

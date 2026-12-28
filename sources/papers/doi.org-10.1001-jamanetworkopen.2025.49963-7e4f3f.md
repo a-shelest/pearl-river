@@ -3,6 +3,7 @@ id: web:doi.org/10.1001/jamanetworkopen.2025.49963
 url: https://doi.org/10.1001/jamanetworkopen.2025.49963
 published: "2025-12-19"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-health,safety-and-security]
 ---

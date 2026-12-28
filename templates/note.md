@@ -3,6 +3,7 @@ id: arxiv:2601.00001
 url: https://arxiv.org/abs/2601.00001
 published: "2026-01-01"
 read: "2026-01-02"
+depth: summary
 grade: B
 topics: [memory]
 ---

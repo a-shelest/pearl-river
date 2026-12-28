@@ -3,6 +3,7 @@ id: github:continuedev/continue
 url: https://github.com/continuedev/continue
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [coding-agents]
 ---

@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3808103
 url: https://doi.org/10.1145/3808103
 published: "2026-06-30"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [safety-and-security,tools-and-protocols]
 ---

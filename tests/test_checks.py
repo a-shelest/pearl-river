@@ -56,7 +56,7 @@ class Checks(unittest.TestCase):
         links = "\n".join(f"- [Paper](../../{path}), grade {grade}" for path, grade in zip(NOTES, grades))
         self.swap(TOPIC, "- [Title of the source](../../sources/papers/2601.00001.md), grade B", links)
         for path, grade in zip(NOTES, grades):
-            self.meta(path, grade=grade)
+            self.meta(path, grade=grade, depth="main")
         self.meta(TOPIC, status="Answered", independent_sources=len(grades))
 
     def test_the_templates_are_valid(self):
@@ -67,6 +67,12 @@ class Checks(unittest.TestCase):
         self.one_problem(NOTES[0], "grade")
         self.meta(NOTES[0], grade="E")
         self.one_problem(NOTES[0], "grade")
+
+    def test_note_says_how_far_the_source_was_read(self):
+        self.meta(NOTES[0], depth=None)
+        self.one_problem(NOTES[0], "depth")
+        self.meta(NOTES[0], depth="skimmed")
+        self.one_problem(NOTES[0], "depth")
 
     def test_note_needs_its_sections(self):
         self.swap(NOTES[0], "## Limits", "## Other")
@@ -87,6 +93,18 @@ class Checks(unittest.TestCase):
     def test_answered_with_enough_strong_evidence(self):
         self.answered("BCC")
         self.assertEqual(self.problems(), [])
+
+    def test_answered_with_sources_read_only_as_a_summary(self):
+        self.answered("ABBC")
+        self.meta(NOTES[0], depth="summary")
+        self.assertEqual(self.problems(), [])
+        self.meta(NOTES[1], depth="summary")
+        self.one_problem(TOPIC, "read beyond the summary, not 2")
+
+    def test_answered_needs_a_strong_source_that_was_read(self):
+        self.answered("ACCC")
+        self.meta(NOTES[0], depth="summary")
+        self.one_problem(TOPIC, "strong")
 
     def test_answered_with_two_sources(self):
         self.answered("AB")

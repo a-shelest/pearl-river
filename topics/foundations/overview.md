@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Anyone deciding whether to build an agent and how much freedom to give it. How language models work inside is not covered"
 tested: no

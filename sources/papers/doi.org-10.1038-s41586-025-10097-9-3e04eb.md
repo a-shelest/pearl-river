@@ -3,6 +3,7 @@ id: web:doi.org/10.1038/s41586-025-10097-9
 url: https://doi.org/10.1038/s41586-025-10097-9
 published: "2026-02-18"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-health,retrieval-and-rag]
 ---

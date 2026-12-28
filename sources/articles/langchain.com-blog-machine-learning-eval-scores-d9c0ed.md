@@ -3,6 +3,7 @@ id: web:langchain.com/blog/machine-learning-eval-scores
 url: https://www.langchain.com/blog/machine-learning-eval-scores
 published: "2026-12-21"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [evaluation]
 ---

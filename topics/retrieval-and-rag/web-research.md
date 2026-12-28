@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Agents that search the web and write a report with sources, up to the end of 2026"
 disagreement: "None found. Tests agree that reports look better than they are"

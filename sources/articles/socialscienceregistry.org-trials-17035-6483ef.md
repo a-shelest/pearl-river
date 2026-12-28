@@ -3,6 +3,7 @@ id: web:socialscienceregistry.org/trials/17035
 url: https://www.socialscienceregistry.org/trials/17035
 published: "2026-07-27"
 read: "2026-12-28"
+depth: full
 grade: C
 topics: [industry-agriculture]
 ---

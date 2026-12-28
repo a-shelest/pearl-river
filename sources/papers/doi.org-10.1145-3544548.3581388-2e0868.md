@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3544548.3581388
 url: https://doi.org/10.1145/3544548.3581388
 published: "2023-04-19"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [human-oversight]
 ---

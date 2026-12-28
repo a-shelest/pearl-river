@@ -3,6 +3,7 @@ id: web:doi.org/10.1037/apl0001296
 url: https://doi.org/10.1037/apl0001296
 published: "2025-12-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [human-oversight]
 ---

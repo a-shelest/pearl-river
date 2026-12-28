@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Freight, parcels, stock and supply chains, up to the end of 2026. Many studies are simulations"
 disagreement: "None found on order sizes. The value of a language model during disruptions is unclear"

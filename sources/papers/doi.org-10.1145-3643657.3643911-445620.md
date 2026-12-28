@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3643657.3643911
 url: https://doi.org/10.1145/3643657.3643911
 published: "2024-04-14"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [practice]
 ---

@@ -3,6 +3,7 @@ id: web:cloud.google.com/sql/pricing
 url: https://cloud.google.com/sql/pricing
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

@@ -3,6 +3,7 @@ id: web:docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-basics.html
 url: https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-basics.html
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

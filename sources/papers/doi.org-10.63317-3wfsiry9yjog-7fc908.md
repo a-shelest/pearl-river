@@ -3,6 +3,7 @@ id: web:doi.org/10.63317/3wfsiry9yjog
 url: https://doi.org/10.63317/3wfsiry9yjog
 published: "2026-05-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [retrieval-and-rag,operations-and-cost]
 ---

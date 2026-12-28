@@ -3,6 +3,7 @@ id: web:anthropic.com/research/migrating-api-to-rust
 url: https://www.anthropic.com/research/migrating-api-to-rust
 published: "2026-11-25"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [agentic-software-development,practice,evaluation]
 ---

@@ -3,6 +3,7 @@ id: web:doi.org/10.1126/science.adh2586
 url: https://doi.org/10.1126/science.adh2586
 published: "2023-07-13"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [practice-adoption]
 ---

@@ -10,7 +10,7 @@ from scripts.pearl.files import load_config, name_problem
 from tests.helpers import REPO
 
 SPEC = REPO / "docs/superpowers/specs/2026-12-27-agentic-ai-knowledge-base-design.md"
-TASKS = ["factory-check", "gap-research", "learning-loop", "learning-review", "news", "sample-check", "snapshot-burst",
+TASKS = ["factory-check", "gap-research", "learning-loop", "learning-review", "news", "sample-check", "snapshot-burst", "snapshot-reading",
          "software-practice", "source-check", "trends"]
 SECTIONS = ["Purpose", "Minutes", "Steps", "What to write", "When to stop"]
 

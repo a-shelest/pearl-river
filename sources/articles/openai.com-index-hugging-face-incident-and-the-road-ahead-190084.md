@@ -3,6 +3,7 @@ id: web:openai.com/index/hugging-face-incident-and-the-road-ahead
 url: https://openai.com/index/hugging-face-incident-and-the-road-ahead/
 published: "2026-08-26"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [safety-and-security, multi-agent-systems, human-oversight]
 ---

@@ -3,6 +3,7 @@ id: github:aaif-goose/goose
 url: https://github.com/aaif-goose/goose
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [personal-assistants,coding-agents]
 ---

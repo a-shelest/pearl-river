@@ -3,6 +3,7 @@ id: web:doi.org/10.5281/zenodo.23134431
 url: https://doi.org/10.5281/zenodo.23134431
 published: "2026-10-04"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [practice, agentic-software-development]
 ---

@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Large online shops, with uses from 2023 to 2026. Agents that buy were only tested in made-up or copied shops"
 tested: no

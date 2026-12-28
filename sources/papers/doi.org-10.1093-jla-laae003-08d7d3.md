@@ -3,6 +3,7 @@ id: web:doi.org/10.1093/jla/laae003
 url: https://doi.org/10.1093/jla/laae003
 published: "2024-01-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-legal]
 ---

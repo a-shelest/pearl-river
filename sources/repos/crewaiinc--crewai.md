@@ -3,6 +3,7 @@ id: github:crewaiinc/crewai
 url: https://github.com/crewAIInc/crewAI
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [agent-frameworks]
 ---

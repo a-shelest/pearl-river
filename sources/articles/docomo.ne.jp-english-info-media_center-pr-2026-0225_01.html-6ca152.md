@@ -3,6 +3,7 @@ id: web:docomo.ne.jp/english/info/media_center/pr/2026/0225_01.html
 url: https://www.docomo.ne.jp/english/info/media_center/pr/2026/0225_01.html
 published: "2026-02-25"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [industry-telecoms, multi-agent-systems]
 ---

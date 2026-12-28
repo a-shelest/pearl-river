@@ -3,6 +3,7 @@ id: web:doi.org/10.3386/w35620
 url: https://doi.org/10.3386/w35620
 published: "2026-08-01"
 read: "2026-12-28"
+depth: summary
 grade: B
 topics: [industry-education]
 ---

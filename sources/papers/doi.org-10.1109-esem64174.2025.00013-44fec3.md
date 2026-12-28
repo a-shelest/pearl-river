@@ -3,6 +3,7 @@ id: web:doi.org/10.1109/esem64174.2025.00013
 url: https://doi.org/10.1109/esem64174.2025.00013
 published: "2025-10-02"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [agentic-software-development,practice]
 ---

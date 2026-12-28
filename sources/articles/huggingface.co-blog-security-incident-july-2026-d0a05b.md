@@ -3,6 +3,7 @@ id: web:huggingface.co/blog/security-incident-july-2026
 url: https://huggingface.co/blog/security-incident-july-2026
 published: "2026-07-16"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [safety-and-security]
 ---

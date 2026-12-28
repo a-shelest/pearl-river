@@ -3,6 +3,7 @@ id: web:docs.aws.amazon.com/decision-guides/latest/databases-on-aws-how-to-choos
 url: https://docs.aws.amazon.com/decision-guides/latest/databases-on-aws-how-to-choose/databases-on-aws-how-to-choose.html
 published: "2026-12-17"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

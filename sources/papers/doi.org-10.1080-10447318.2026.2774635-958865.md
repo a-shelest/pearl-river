@@ -3,6 +3,7 @@ id: web:doi.org/10.1080/10447318.2026.2774635
 url: https://doi.org/10.1080/10447318.2026.2774635
 published: "2026-12-22"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-customer-service]
 ---

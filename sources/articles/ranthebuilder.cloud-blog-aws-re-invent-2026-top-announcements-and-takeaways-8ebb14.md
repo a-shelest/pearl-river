@@ -3,6 +3,7 @@ id: web:ranthebuilder.cloud/blog/aws-re-invent-2026-top-announcements-and-takeaw
 url: https://ranthebuilder.cloud/blog/aws-re-invent-2026-top-announcements-and-takeaways/
 published: "2026-12-04"
 read: "2026-12-28"
+depth: main
 grade: D
 topics: [practice,frameworks-and-platforms]
 ---

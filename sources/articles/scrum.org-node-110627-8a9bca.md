@@ -3,6 +3,7 @@ id: web:scrum.org/node/110627
 url: https://www.scrum.org/node/110627
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: D
 topics: [practice, multi-agent-systems]
 ---

@@ -3,6 +3,7 @@ id: web:docs.aws.amazon.com/decision-guides/latest/monitoring-on-aws-how-to-choo
 url: https://docs.aws.amazon.com/decision-guides/latest/monitoring-on-aws-how-to-choose/monitoring-on-aws-how-to-choose.html
 published: "2026-11-20"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

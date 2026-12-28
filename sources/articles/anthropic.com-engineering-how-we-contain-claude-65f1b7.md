@@ -3,6 +3,7 @@ id: web:anthropic.com/engineering/how-we-contain-claude
 url: https://www.anthropic.com/engineering/how-we-contain-claude
 published: "2026-05-25"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [safety-and-security,human-oversight]
 ---

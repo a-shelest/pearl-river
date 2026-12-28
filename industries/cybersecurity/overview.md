@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Work of security teams: alarms, weaknesses and repairs, up to the end of 2026"
 disagreement: "How safely alarms can be closed without a person"

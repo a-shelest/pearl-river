@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Agents that move old programs to a new language, framework or version, up to the end of 2026"
 disagreement: "None found. Results differ a lot by the size and age of the program"

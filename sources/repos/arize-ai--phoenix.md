@@ -3,6 +3,7 @@ id: github:arize-ai/phoenix
 url: https://github.com/Arize-ai/phoenix
 published: "2022-11-09"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [operations-and-cost, evaluation]
 ---

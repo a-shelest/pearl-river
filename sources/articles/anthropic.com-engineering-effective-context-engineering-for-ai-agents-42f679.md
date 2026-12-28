@@ -3,6 +3,7 @@ id: web:anthropic.com/engineering/effective-context-engineering-for-ai-agents
 url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
 published: "2025-09-29"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [context,foundations]
 ---

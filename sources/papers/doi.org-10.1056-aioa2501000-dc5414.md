@@ -3,6 +3,7 @@ id: web:doi.org/10.1056/aioa2501000
 url: https://doi.org/10.1056/aioa2501000
 published: "2025-11-26"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-health]
 ---

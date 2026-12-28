@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3817608
 url: https://doi.org/10.1145/3817608
 published: "2026-05-25"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [languages,cloud,retrieval-and-rag]
 ---

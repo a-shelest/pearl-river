@@ -3,6 +3,7 @@ id: web:alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-fun
 url: https://www.alibabacloud.com/help/en/functioncompute/fc/product-overview/what-is-function-compute
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

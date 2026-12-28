@@ -3,6 +3,7 @@ id: web:doi.org/10.1287/orsc.2025.21838
 url: https://doi.org/10.1287/orsc.2025.21838
 published: "2026-03-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [human-oversight,practice-adoption]
 ---

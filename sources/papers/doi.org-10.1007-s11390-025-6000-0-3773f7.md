@@ -3,6 +3,7 @@ id: web:doi.org/10.1007/s11390-025-6000-0
 url: https://doi.org/10.1007/s11390-025-6000-0
 published: "2026-01-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-education,multi-agent-systems]
 ---

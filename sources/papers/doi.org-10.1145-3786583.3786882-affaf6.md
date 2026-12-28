@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3786583.3786882
 url: https://doi.org/10.1145/3786583.3786882
 published: "2026-04-12"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [evaluation,models-for-agents]
 ---

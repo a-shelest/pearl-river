@@ -3,6 +3,7 @@ id: web:doi.org/10.18653/2026.emnlp-industry.227
 url: https://doi.org/10.18653/2026.emnlp-industry.227
 published: "2026-01-01"
 read: "2026-12-28"
+depth: main
 grade: A
 topics: [industry-finance,industry-customer-service,tools-and-protocols]
 ---

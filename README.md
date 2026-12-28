@@ -35,7 +35,7 @@ Software engineering grew around human limits: communication, coding speed, how 
 
 **What exists today:** the research system and the knowledge base, which is the main product. The parts with dashed borders are planned. The factory starts once there is enough evidence for it, and [readiness](factory/readiness.md) shows how far that is.
 
-**Where we are:** the first snapshot was taken on 2026-12-28. It has 88 pages on topics, industries, companies, projects and software practice, built on about 1,200 notes. 39 pages answer their main questions, and 49 answer some of them. Most notes rest on summaries and not on the full text. [Coverage](coverage.md) says how far each one is.
+**Where we are:** the first snapshot was taken on 2026-12-28. It has 88 pages on topics, industries, companies, projects and software practice, built on about 1,200 notes. 26 pages answer their main questions, and 62 answer some of them. About three quarters of the notes rest on summaries. Since 2026-12-28 a page counts as answered only if at least three of its sources were read further than that, which moved 13 pages back. Reading runs now work through the most important sources. [Coverage](coverage.md) says how far each one is.
 
 ## Find something
 

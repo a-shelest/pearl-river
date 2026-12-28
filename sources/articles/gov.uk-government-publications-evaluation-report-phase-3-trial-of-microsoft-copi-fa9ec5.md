@@ -3,6 +3,7 @@ id: web:gov.uk/government/publications/evaluation-report-phase-3-trial-of-micros
 url: https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc
 published: "2026-07-09"
 read: "2026-12-28"
+depth: main
 grade: B
 topics: [industry-office-work,industry-public-sector]
 ---

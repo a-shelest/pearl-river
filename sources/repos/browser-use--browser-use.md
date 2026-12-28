@@ -3,6 +3,7 @@ id: github:browser-use/browser-use
 url: https://github.com/browser-use/browser-use
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [browser-and-tool-access]
 ---

@@ -3,6 +3,7 @@ id: web:dora.dev/research/2025/dora-report
 url: https://dora.dev/research/2025/dora-report/
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [practice, agentic-software-development]
 ---

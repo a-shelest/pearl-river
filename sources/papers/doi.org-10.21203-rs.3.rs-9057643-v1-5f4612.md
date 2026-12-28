@@ -3,6 +3,7 @@ id: web:doi.org/10.21203/rs.3.rs-9057643/v1
 url: https://doi.org/10.21203/rs.3.rs-9057643/v1
 published: "2026-03-10"
 read: "2026-12-28"
+depth: summary
 grade: B
 topics: [simulating-people]
 ---

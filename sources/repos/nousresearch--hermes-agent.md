@@ -3,6 +3,7 @@ id: github:nousresearch/hermes-agent
 url: https://github.com/NousResearch/hermes-agent
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [personal-assistants,memory]
 ---

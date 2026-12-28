@@ -3,6 +3,7 @@ id: web:anthropic.com/research/multi-agent-governance
 url: https://www.anthropic.com/research/multi-agent-governance
 published: "2026-12-09"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [multi-agent-systems,safety-and-security]
 ---

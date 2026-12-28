@@ -3,6 +3,7 @@ id: web:aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimizatio
 url: https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/
 published: "2026-12-28"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [models-for-agents,evaluation]
 ---

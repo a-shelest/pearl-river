@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Hiring, up to the end of 2026. Little on other work of personnel departments"
 disagreement: "AI scoring was fairer than people in one study and unfair in others"

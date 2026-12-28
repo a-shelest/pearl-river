@@ -3,6 +3,7 @@ id: web:artificialintelligenceact.eu/article/14
 url: https://artificialintelligenceact.eu/article/14/
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [human-oversight]
 ---

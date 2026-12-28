@@ -3,6 +3,7 @@ id: web:learn.microsoft.com/en-us/azure/service-bus-messaging/compare-messaging-
 url: https://learn.microsoft.com/en-us/azure/service-bus-messaging/compare-messaging-services
 published: "2026-06-12"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

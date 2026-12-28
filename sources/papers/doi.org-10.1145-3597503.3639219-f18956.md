@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3597503.3639219
 url: https://doi.org/10.1145/3597503.3639219
 published: "2024-04-12"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [evaluation,practice-coding]
 ---

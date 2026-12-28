@@ -4,8 +4,8 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 39 |
-| Partial | 49 |
+| Answered | 26 |
+| Partial | 62 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -14,7 +14,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 59 | 2026-12-28 | 2027-03-28 |
 | [Context](topics/context/overview.md) | Answered | medium | 21 | 2026-12-28 | 2027-03-28 |
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 2026-12-28 | 2027-03-28 |
-| [Foundations](topics/foundations/overview.md) | Answered | medium | 25 | 2026-12-28 | 2027-03-28 |
+| [Foundations](topics/foundations/overview.md) | Partial | medium | 25 | 2026-12-28 | 2027-03-28 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |
 | [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 48 | 2026-12-28 | 2027-03-28 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 11 | 2026-12-28 | 2027-03-28 |
@@ -22,16 +22,16 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 2026-12-28 | 2027-03-28 |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 41 | 2026-12-28 | 2027-03-28 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 40 | 2026-12-28 | 2027-03-28 |
-| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 2026-12-28 | 2027-03-28 |
+| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Partial | medium | 28 | 2026-12-28 | 2027-03-28 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 2026-12-28 | 2027-03-28 |
 | [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 2026-12-28 | 2027-03-28 |
-| [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Web research and reports](topics/retrieval-and-rag/web-research.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
 | [Robots](topics/robots/overview.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 2026-12-28 | 2027-03-28 |
-| [Simulating people](topics/simulating-people/overview.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
+| [Simulating people](topics/simulating-people/overview.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 2026-12-28 | 2027-03-28 |
-| [Training agents](topics/training-agents/overview.md) | Answered | medium | 17 | 2026-12-28 | 2027-03-28 |
-| [Voice agents](topics/voice-agents/overview.md) | Answered | medium | 15 | 2026-12-28 | 2027-03-28 |
+| [Training agents](topics/training-agents/overview.md) | Partial | medium | 17 | 2026-12-28 | 2027-03-28 |
+| [Voice agents](topics/voice-agents/overview.md) | Partial | medium | 15 | 2026-12-28 | 2027-03-28 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 24 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Databases](practice/cloud/databases.md) | Partial | medium | 7 | 2026-12-28 | 2027-03-28 |
@@ -57,7 +57,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Coding and code quality](practice/process/coding-and-quality.md) | Answered | medium | 25 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 18 | 2026-12-28 | 2027-03-28 |
-| [Moving old code](practice/process/moving-old-code.md) | Answered | medium | 13 | 2026-12-28 | 2027-03-28 |
+| [Moving old code](practice/process/moving-old-code.md) | Partial | medium | 13 | 2026-12-28 | 2027-03-28 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
 | [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Answered | medium | 32 | 2026-12-28 | 2027-03-28 |
 | [Security in the development process](practice/process/security.md) | Answered | medium | 21 | 2026-12-28 | 2027-03-28 |
@@ -82,19 +82,19 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Agriculture](industries/agriculture/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Construction and building design](industries/construction/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |
 | [Customer service](industries/customer-service/overview.md) | Answered | medium | 12 | 2026-12-28 | 2027-03-28 |
-| [Cybersecurity](industries/cybersecurity/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
-| [Education](industries/education/overview.md) | Answered | high | 15 | 2026-12-28 | 2027-03-28 |
+| [Cybersecurity](industries/cybersecurity/overview.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |
+| [Education](industries/education/overview.md) | Partial | high | 15 | 2026-12-28 | 2027-03-28 |
 | [Energy](industries/energy/overview.md) | Partial | low | 11 | 2026-12-28 | 2027-03-28 |
 | [Finance](industries/finance/overview.md) | Partial | low | 25 | 2026-12-28 | 2027-03-28 |
 | [Health and life sciences](industries/health-and-life-sciences/overview.md) | Answered | medium | 44 | 2026-12-28 | 2027-03-28 |
-| [Hiring and human resources](industries/human-resources/overview.md) | Answered | medium | 5 | 2026-12-28 | 2027-03-28 |
+| [Hiring and human resources](industries/human-resources/overview.md) | Partial | medium | 5 | 2026-12-28 | 2027-03-28 |
 | [Legal](industries/legal/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
-| [Logistics and supply chains](industries/logistics/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
+| [Logistics and supply chains](industries/logistics/overview.md) | Partial | medium | 10 | 2026-12-28 | 2027-03-28 |
 | [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
-| [Media and marketing](industries/media-and-marketing/overview.md) | Answered | medium | 6 | 2026-12-28 | 2027-03-28 |
+| [Media and marketing](industries/media-and-marketing/overview.md) | Partial | medium | 6 | 2026-12-28 | 2027-03-28 |
 | [Office work](industries/office-work/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |
 | [Public sector](industries/public-sector/overview.md) | Answered | medium | 10 | 2026-12-28 | 2027-03-28 |
-| [Retail](industries/retail/overview.md) | Answered | medium | 14 | 2026-12-28 | 2027-03-28 |
+| [Retail](industries/retail/overview.md) | Partial | medium | 14 | 2026-12-28 | 2027-03-28 |
 | [Scientific research](industries/scientific-research/overview.md) | Answered | medium | 35 | 2026-12-28 | 2027-03-28 |
 | [Software and IT](industries/software/overview.md) | Partial | medium | 12 | 2026-12-28 | 2027-03-28 |
 | [Telecoms](industries/telecoms/overview.md) | Partial | low | 8 | 2026-12-28 | 2027-03-28 |

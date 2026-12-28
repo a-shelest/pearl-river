@@ -3,6 +3,7 @@ id: web:vals.ai/vlair
 url: https://www.vals.ai/vlair
 published: "2025-02-27"
 read: "2026-12-28"
+depth: main
 grade: B
 topics: [industry-legal,evaluation]
 ---

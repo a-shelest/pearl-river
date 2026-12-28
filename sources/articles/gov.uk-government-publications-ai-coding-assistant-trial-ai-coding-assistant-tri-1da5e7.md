@@ -3,6 +3,7 @@ id: web:gov.uk/government/publications/ai-coding-assistant-trial/ai-coding-assis
 url: https://www.gov.uk/government/publications/ai-coding-assistant-trial/ai-coding-assistant-trial-uk-public-sector-findings-report
 published: "2025-09-12"
 read: "2026-12-28"
+depth: main
 grade: B
 topics: [industry-public-sector, agentic-software-development]
 ---

@@ -3,6 +3,7 @@ id: web:alibabacloud.com/en/product/function-compute/pricing
 url: https://www.alibabacloud.com/en/product/function-compute/pricing
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

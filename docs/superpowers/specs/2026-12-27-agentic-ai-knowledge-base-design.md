@@ -268,7 +268,7 @@ User requirement: a dictionary of agentic AI jargon. It is one file, `glossary.m
 
 | Status | Meaning |
 |---|---|
-| Answered | Main questions answered by at least three independent sources, one of them strong |
+| Answered | Main questions answered by at least three independent sources. At least three were read beyond their summary, one of them strong (changed 2026-12-28) |
 | Partial | Some main questions answered |
 | Pointers only | Links to trusted sources that have the answer, with a line on what each one answers |
 | Not started | Listed, nothing collected |

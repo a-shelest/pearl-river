@@ -3,6 +3,7 @@ id: web:doi.org/10.1109/tse.2025.3641486
 url: https://doi.org/10.1109/tse.2025.3641486
 published: "2025-12-09"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [practice-languages,practice-coding]
 ---

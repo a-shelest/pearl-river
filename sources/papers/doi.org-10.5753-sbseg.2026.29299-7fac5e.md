@@ -3,6 +3,7 @@ id: web:doi.org/10.5753/sbseg.2026.29299
 url: https://doi.org/10.5753/sbseg.2026.29299
 published: "2026-09-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [practice, safety-and-security]
 ---

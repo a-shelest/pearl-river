@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Agents that talk with people on the phone or by a microphone, up to the end of 2026"
 disagreement: "Field trials report gains in simple calls, while tests with harder calls find many failures. The jobs differ"

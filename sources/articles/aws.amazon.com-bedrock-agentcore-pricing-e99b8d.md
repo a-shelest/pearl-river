@@ -3,6 +3,7 @@ id: web:aws.amazon.com/bedrock/agentcore/pricing
 url: https://aws.amazon.com/bedrock/agentcore/pricing/
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [cloud-models-and-agent-hosting,operations-and-cost]
 ---
