@@ -119,6 +119,10 @@ User requirement, 2026-12-28: hypotheses are tested by experiments. Each one cha
 
 Published studies are evidence too. Where a question cannot be tested here, runs look for studies that worked this way, and grade them by how well they did. [First practical samples](2026-12-27-first-samples.md) says how many runs an experiment needs, and what stands in for a group of people.
 
+### Research agenda
+
+User requirements, 2026-12-28: [the research agenda](../../../research-agenda.md) is the long-term plan for research on agentic software engineering. It has 22 proposed hypotheses over the whole life of software. It does not replace the wider knowledge base, and the limit of ten active hypotheses stays. The system keeps choosing, refining, splitting, judging and revisiting them. Options are judged by the total cost over the life of the software, within required standards, and not by the speed of writing code. [The mission](../../../mission.md) holds the principles.
+
 ### A self-learning system
 
 User requirement: this is a self-learning system. It learns about agentic AI, and it also learns how to research better.

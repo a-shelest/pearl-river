@@ -24,7 +24,7 @@ The option that others are compared with. For the central hypothesis it is what 
 
 ## What is measured
 
-One main measure that decides the result, and how it is measured. Other measures are listed too, but they only raise new questions.
+One main measure that decides the result, and how it is measured. Other measures are listed too, but they only raise new questions. Say which parts of [the cost over the whole life](../mission.md#what-counts-as-better) this experiment sees, and which it does not.
 
 ## What stays the same
 

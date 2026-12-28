@@ -136,7 +136,7 @@ Source: [note](sources/articles/docs.aws.amazon.com-decision-guides-latest-decis
 ### Language server
 
 A program that knows the structure of the code and answers questions about it, such as where something is defined and what is wrong. Editors use it for people, and agents can use it too. Also called: LSP, after the protocol it speaks. Label: common.
-Source: [note](sources/papers/2612.29124.md). More: [our mission](mission.md#tools).
+Source: [note](sources/papers/2612.29124.md). More: [the research agenda](research-agenda.md#the-first-three-made-precise).
 
 ### Model as a judge
 
@@ -211,7 +211,7 @@ Source: [note](sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing
 ### Syntax tree
 
 The structure of code as a program sees it: functions, conditions and values in place of lines of text. Comparing two trees shows what changed in the structure, and ignores layout. Also called: abstract syntax tree, AST. Label: common.
-Source: [Python documentation](https://docs.python.org/3/library/ast.html). More: [our mission](mission.md#candidate-hypotheses).
+Source: [Python documentation](https://docs.python.org/3/library/ast.html). More: [the research agenda](research-agenda.md#the-first-three-made-precise).
 
 ### Token
 
