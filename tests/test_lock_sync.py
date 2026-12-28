@@ -22,9 +22,9 @@ def nosleep(seconds):
 
 class LockAndSync(unittest.TestCase):
     def setUp(self):
-        self.remote, self.alexy = make_repo()
-        commit(self.alexy, "topics/rag.md", "first line\nsecond line\n")
-        git(self.alexy, "push", "-q")
+        self.remote, self.owner = make_repo()
+        commit(self.owner, "topics/rag.md", "first line\nsecond line\n")
+        git(self.owner, "push", "-q")
         self.a, self.b = clone(self.remote), clone(self.remote)
 
     def main(self):
@@ -154,25 +154,25 @@ class LockAndSync(unittest.TestCase):
         self.assertIsNone(rescued.exception.branch)
         self.assertIn("could not be saved", str(rescued.exception))
 
-    def test_keeps_alexys_changes(self):
+    def test_keeps_the_owners_changes(self):
         acquire(self.a, "run-a", NOW, 0, nosleep)
-        git(self.alexy, "pull", "-q")
-        commit(self.alexy, "topics/alexy.md", "from Alexy\n")
-        git(self.alexy, "push", "-q")
+        git(self.owner, "pull", "-q")
+        commit(self.owner, "topics/owner.md", "from the owner\n")
+        git(self.owner, "push", "-q")
         self.write(self.a, "topics/run.md", "from the run\n")
         push_batch(self.a, "run-a", "work", later(5), nosleep)
-        self.assertEqual(self.on_main("topics/alexy.md"), "from Alexy")
+        self.assertEqual(self.on_main("topics/owner.md"), "from the owner")
         self.assertEqual(self.on_main("topics/run.md"), "from the run")
 
     def test_same_line_conflict_is_rescued(self):
         acquire(self.a, "run-a", NOW, 0, nosleep)
-        git(self.alexy, "pull", "-q")
-        commit(self.alexy, "topics/rag.md", "Alexy's line\nsecond line\n")
-        git(self.alexy, "push", "-q")
+        git(self.owner, "pull", "-q")
+        commit(self.owner, "topics/rag.md", "The owner's line\nsecond line\n")
+        git(self.owner, "push", "-q")
         self.write(self.a, "topics/rag.md", "the run's line\nsecond line\n")
         with self.assertRaises(Rescued) as rescued:
             push_batch(self.a, "run-a", "work", later(5), nosleep)
-        self.assertEqual(self.on_main("topics/rag.md"), "Alexy's line\nsecond line")
+        self.assertEqual(self.on_main("topics/rag.md"), "The owner's line\nsecond line")
         self.assertIn("the run's line", git(self.remote, "show", f"{rescued.exception.branch}:topics/rag.md"))
         self.assertEqual(git(self.a, "status", "--porcelain"), "")
 

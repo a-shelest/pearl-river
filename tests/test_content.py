@@ -69,6 +69,16 @@ class Content(unittest.TestCase):
                 if not name.startswith("."):
                     self.assertIsNone(name_problem(name))
 
+    def test_owner_is_named_only_in_the_licence(self):
+        owner = re.search(r"Copyright \(c\) \d+ (\w+)", (REPO / "LICENSE").read_text("utf-8")).group(1)
+        names = subprocess.run(["git", "ls-files", "-z", "*.md", "*.py", "*.yml", "*.svg"], cwd=REPO, capture_output=True,
+                               text=True).stdout.split("\0")
+        for name in filter(None, names):
+            if name.startswith("sources/"):  # a source may have an author with the same name
+                continue
+            with self.subTest(name):
+                self.assertNotRegex((REPO / name).read_text("utf-8"), rf"(?i)\b{owner}")
+
     def test_other_agents_are_sent_to_the_same_instructions(self):
         self.assertEqual((REPO / "CLAUDE.md").read_text("utf-8").strip(), "@AGENTS.md")
 

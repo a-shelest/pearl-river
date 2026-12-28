@@ -14,7 +14,7 @@
 
 This plan covers steps 1 and 2 of the spec's build order: the learning engine and the dry run. The snapshot, the full schedule, the samples and the factory each get their own plan. What the dry run measures decides the snapshot plan.
 
-**Nothing in this plan starts until Alexy approves it.** Merging to `main` and creating scheduled tasks are marked **ALEXY** where they need Alexy.
+**Nothing in this plan starts until the owner approves it.** Merging to `main` and creating scheduled tasks are marked **OWNER** where they need the owner.
 
 ## Global Constraints
 
@@ -28,12 +28,12 @@ This plan covers steps 1 and 2 of the spec's build order: the learning engine an
 - At most 10 hypotheses are open at once.
 - Evidence grades A, B, C, D and page statuses Answered, Partial, Pointers only, Not started, exactly as the spec defines them.
 - Times are stored in UTC and shown in `Australia/Brisbane`.
-- File names must work on Windows, because Alexy pulls to `D:\git\pearl-river`: lower case, only `a-z 0-9 . - _`, 100 characters or fewer, no reserved names such as `con`.
+- File names must work on Windows, because the local copy is on a Windows computer: lower case, only `a-z 0-9 . - _`, 100 characters or fewer, no reserved names such as `con`.
 - Instructions in `AGENTS.md` and `tasks/` name no vendor. Anything specific to Claude goes in the `runtime` section of `config.md`.
 
 ## Review Focus
 
-1. **Alexy pushes to `main` during a run.** The run keeps both sets of changes. If both changed the same lines, the run saves its work to its own branch and says so. (Task 6)
+1. **The owner pushes to `main` during a run.** The run keeps both sets of changes. If both changed the same lines, the run saves its work to its own branch and says so. (Task 6)
 2. **A run is cut off halfway through writing a file.** The old file or the new one survives, never half of one. (Task 1)
 3. **arXiv answers "success" with an error message or an empty list.** This counts as a failed fetch, not as "no new papers". (Task 3)
 4. **A title contains `|`, a line break or a link.** The catalogue table still reads back correctly. (Task 2)
@@ -273,8 +273,8 @@ def test_woken_run_cannot_write_to_main(self):
 def test_lock_lost_between_retries(self): ...
     # the first push fails for another reason, run-b takes over during the wait -> LostLock, main unchanged by run-a
 
-def test_keeps_alexys_changes(self): ...      # Alexy pushes another file mid-run -> both are on main
-def test_same_line_conflict_is_rescued(self): ...  # Alexy changes the same line -> Rescued, Alexy's text is on main
+def test_keeps_the_owners_changes(self): ...      # the owner pushes another file mid-run -> both are on main
+def test_same_line_conflict_is_rescued(self): ...  # the owner changes the same line -> Rescued, the owner's text is on main
 def test_secret_is_never_pushed(self): ...    # Unsafe raised, no branch on the remote contains the commit
 def test_push_renews_the_lock(self): ...      # expiry moves to now + 30 minutes
 ```
@@ -358,7 +358,7 @@ Required front matter:
 
 **Files:** Create `.github/workflows/checks.yml`, `scripts/protected_report.py`, `tests/test_protected_report.py`.
 
-**Produces:** a workflow that runs all tests on every pull request and push to `main`. On a push to `main` it also runs `protected_report.py`, which fails when a commit changes a protected path without belonging to a merged pull request. A failed run emails Alexy through GitHub's normal notifications.
+**Produces:** a workflow that runs all tests on every pull request and push to `main`. On a push to `main` it also runs `protected_report.py`, which fails when a commit changes a protected path without belonging to a merged pull request. A failed run emails the owner through GitHub's normal notifications.
 
 - [ ] **Step 1: Write the failing test**
 
@@ -381,21 +381,21 @@ def test_report(self):
 - `AGENTS.md` has two parts: how to find an answer here, and the rules for runs. The rules include the spec's Safety section word for word.
 - Each task file has the same sections: Purpose, Minutes, Steps, What to write, When to stop. Every step that writes uses a `scripts/run.py` command.
 - The queue starts with every topic in the spec's First map, the 13 starting questions, and the seed sources.
-- `evaluation/fixed.md` starts with five questions. `evaluation/independent.md` explains how Alexy adds questions, and starts empty.
+- `evaluation/fixed.md` starts with five questions. `evaluation/independent.md` explains how the owner adds questions, and starts empty.
 - `factory/readiness.md` says there is not enough information yet.
 
 - [ ] **Step 1: Write the failing tests:** every command named in `tasks/` exists in `run.py`; every task file has the five sections; `AGENTS.md` and `tasks/` contain none of "Claude", "Codex", "GPT" or "Gemini" except inside links; every topic in the First map is in the queue; no file name breaks the Windows rule.
 - [ ] **Step 2:** Run. Expected: FAIL. Write the content.
 - [ ] **Step 3:** Run all tests. Expected: PASS. Commit.
-- [ ] **Step 4:** Open a pull request with a short summary. **ALEXY** merges it, because a scheduled run starts from `main`.
+- [ ] **Step 4:** Open a pull request with a short summary. **OWNER** merges it, because a scheduled run starts from `main`.
 
 ### Task 11: Dry run in the cloud
 
 **Consumes:** everything above, merged to `main`.
 
-**ALEXY** first checks that usage credits are off in Settings > Usage, unless extra cost is wanted.
+**OWNER** first checks that usage credits are off in Settings > Usage, unless extra cost is wanted.
 
-- [ ] **Step 1:** Create the scheduled task "Learning loop dry run" as a new session in the pearl-river cloud environment, with no connectors. Its prompt says: follow `tasks/learning-loop.md` in this repository, and push to `main` through `scripts/run.py`. It runs once, at a time agreed with Alexy, by itself.
+- [ ] **Step 1:** Create the scheduled task "Learning loop dry run" as a new session in the pearl-river cloud environment, with no connectors. Its prompt says: follow `tasks/learning-loop.md` in this repository, and push to `main` through `scripts/run.py`. It runs once, at a time agreed with the owner, by itself.
 - [ ] **Step 2:** Check each line below against GitHub and the ledger, and record the evidence in `ledger/dry-run.md`:
 
 | # | Check | Passes when |
@@ -409,7 +409,7 @@ def test_report(self):
 | 7 | Hypothesis | One is open, with what would disprove it |
 | 8 | Gap | One is in the queue with a reason |
 | 9 | Ledger and push | The run file is complete and its commits are on `main` |
-| 10 | Local copy | **ALEXY** pulls to `D:\git\pearl-river` without errors |
+| 10 | Local copy | **OWNER** pulls to the local copy without errors |
 | 11 | Interrupted run | A second run is stopped on purpose. The third continues, repeats nothing and loses nothing |
 | 12 | Two at once | Two runs start together, and only one writes |
 | 13 | Expired lock | A run whose lock was taken over cannot write to `main` |
@@ -424,23 +424,23 @@ Checks 13 and 14 run in a throwaway clone with a throwaway branch in place of `m
 
 ### Task 12: Measure one burst, then stop
 
-- [ ] **Step 1:** Run one snapshot burst alone, with nothing else scheduled. **ALEXY** notes the five-hour and weekly bars in Settings > Usage just before and after, because a run cannot read them.
+- [ ] **Step 1:** Run one snapshot burst alone, with nothing else scheduled. **OWNER** notes the five-hour and weekly bars in Settings > Usage just before and after, because a run cannot read them.
 - [ ] **Step 2:** Record in `ledger/dry-run.md`: minutes until the limit, items catalogued, notes, full reads, pages changed, conclusions that passed the checks, and the share of each bar used.
-- [ ] **Step 3:** Write the snapshot plan from these numbers. No further bursts are scheduled until **ALEXY** agrees to it.
+- [ ] **Step 3:** Write the snapshot plan from these numbers. No further bursts are scheduled until **OWNER** agrees to it.
 
 ---
 
 ## Decision after the dry run: a stronger barrier
 
-Today, runs push as Alexy, so protected files are guarded by our own script and a report afterwards. A web page that tricks an agent into skipping the script could get past that. Checked on 2026-12-27:
+Today, runs push as the owner, so protected files are guarded by our own script and a report afterwards. A web page that tricks an agent into skipping the script could get past that. Checked on 2026-12-27:
 
-| Option | What Alexy sets up | Effect |
+| Option | What the owner sets up | Effect |
 |---|---|---|
 | **1. A gate on `main` (recommended)** | One GitHub ruleset on `main`, with nobody on the bypass list. It requires a pull request and a passing check | Runs save to their own branch. A check that runs from `main`, which the branch cannot change, refuses protected files. Knowledge changes then merge by themselves. `main` updates once per run instead of every ten minutes |
-| **2. A separate GitHub account for runs** | A second free account, invited to pearl-river with write access and not admin, then connected to Claude in place of Alexy's | The runs themselves have fewer rights. Claude has one GitHub connection for each Claude account, so all of Alexy's Claude work would use it |
-| **3. A limited token in the cloud settings** | A token for this repository only | Not enough by itself. Alexy's normal connection stays available to the run |
+| **2. A separate GitHub account for runs** | A second free account, invited to pearl-river with write access and not admin, then connected to Claude in place of the owner's | The runs themselves have fewer rights. Claude has one GitHub connection for each Claude account, so all of the owner's Claude work would use it |
+| **3. A limited token in the cloud settings** | A token for this repository only | Not enough by itself. The owner's normal connection stays available to the run |
 
 - GitHub rulesets are [free for public repositories](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets). Blocking pushes by file path is not available for them, which is why option 1 uses a check.
 - GitHub [allows one free machine account](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) beside a personal one.
 - Scheduled runs [act as the connected GitHub user](https://code.claude.com/docs/en/web-scheduled-tasks), and there is no setting for a separate identity for each task.
-- With option 1, Alexy's connection is still an administrator's. Whether a run could edit the ruleset has to be tested, and if it can, option 2 is added.
+- With option 1, the owner's connection is still an administrator's. Whether a run could edit the ruleset has to be tested, and if it can, option 2 is added.

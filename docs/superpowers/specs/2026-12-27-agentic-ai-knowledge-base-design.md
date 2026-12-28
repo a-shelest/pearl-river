@@ -1,8 +1,8 @@
 # Agentic AI knowledge base: design
 
-Date: 2026-12-27. Status: waiting for Alexy's approval.
+Date: 2026-12-27. Status: approved on 2026-12-27.
 
-Items marked **(call)** are Claude's proposals. Items marked **(review)** are also proposals. They come from outside reviews that Alexy shared, checked against this design first. Items marked **(agreed)** were proposals that Alexy accepted on the same day. Everything else comes from Alexy or from a check made on the date above.
+Items marked **(call)** are Claude's proposals. Items marked **(review)** are also proposals. They come from outside reviews that the owner shared, checked against this design first. Items marked **(agreed)** were proposals that the owner accepted on the same day. Everything else comes from the user requirements or from a check made on the date above.
 
 ## Intent
 
@@ -10,7 +10,7 @@ Build a source that knows every topic in agentic AI, open to anybody. A person o
 
 The software factory is one application of the knowledge base. Separate scheduled tasks read the collected files and publish factory snapshots. This design covers the knowledge base, the schedule and the check that decides when there is enough evidence for a factory. The factory gets its own design later, once there is evidence for it.
 
-## Decided by Alexy on 2026-12-27
+## User requirements, 2026-12-27
 
 - **The knowledge base is the main product.** The software factory is one application of it.
 - **It knows every topic,** and answers or sends people to a trusted source. It does not try to out-collect anyone.
@@ -60,8 +60,8 @@ The software factory is one application of the knowledge base. Separate schedule
 
 ## Constraints
 
-- **Plan limits.** Alexy is on Claude Pro, which has a five-hour limit and a weekly limit. Scheduled runs, this project and Alexy's own chats all draw on them. Anthropic does not publish the size of either limit, so the first burst measures how much one allowance covers.
-- **Usage credits.** If they are turned on for the account, runs that pass a limit continue at extra cost. They should stay off unless Alexy wants that.
+- **Plan limits.** The project runs on a Claude Pro plan, which has a five-hour limit and a weekly limit. Scheduled runs and all other use of the account draw on them. Anthropic does not publish the size of either limit, so the first burst measures how much one allowance covers.
+- **Usage credits.** If they are turned on for the account, runs that pass a limit continue at extra cost. They should stay off unless extra cost is wanted.
 - **Holiday offer.** Usage counts half towards both limits until 4 January 2027, 10am Brisbane time (3 January, 4pm Pacific).
 - **arXiv.** One request every three seconds on one connection. Most papers cannot be redistributed. It returned "too many requests" errors during sizing, so scripts must wait and retry.
 - **GitHub.** Runs can use GitHub's search API and read public pages through web fetch and raw file links. They cannot clone other repositories.
@@ -75,13 +75,13 @@ The software factory is one application of the knowledge base. Separate schedule
 | Newest first | Always current, but the foundations stay patchy. |
 | One topic at a time | Excellent finished pages, but most of the field is blank for months. |
 
-Alexy chose the first, with a much larger first snapshot than originally proposed.
+The first was chosen, with a much larger first snapshot than originally proposed.
 
-For storage, Alexy chose .md files as the knowledge base. A vector database would search by meaning, but it needs a running service and cannot be read on GitHub. An index can be generated from the .md files later if needed.
+For storage, .md files were chosen as the knowledge base. A vector database would search by meaning, but it needs a running service and cannot be read on GitHub. An index can be generated from the .md files later if needed.
 
 ## Learning process
 
-The loop is Alexy's. The last column is Claude's mapping of it to tasks **(call)**.
+The loop is a user requirement. The last column is Claude's mapping of it to tasks **(call)**.
 
 | Step | What happens | Task |
 |---|---|---|
@@ -108,11 +108,11 @@ Each hypothesis has one file in `hypotheses/`: the statement, the type of job it
 
 ### A self-learning system
 
-Alexy's framing: this is a self-learning system. It learns about agentic AI, and it also learns how to research better.
+User requirement: this is a self-learning system. It learns about agentic AI, and it also learns how to research better.
 
 **How it learns to research better (proposed).** The weekly learning review also looks at the system itself: which sources led to useful findings, which hypotheses failed and why, which test questions it could not answer, and which runs were cut off or wasted. It records this in `ledger/lessons.md`.
 
-| It changes by itself | It proposes, and Alexy approves |
+| It changes by itself | It proposes, and the owner approves |
 |---|---|
 | Queue order and what to research next | Its instructions, scripts and settings |
 | How often a source is read | Run times and lengths |
@@ -124,11 +124,11 @@ The weekly test uses three sets of questions **(review)**:
 
 - **Fixed:** the same every week, to show that knowledge is not lost.
 - **New:** replaced each month, to find gaps. Otherwise the system would learn the test instead of the field.
-- **Independent:** questions and expected answers written by Alexy, or by an agent that did not write the pages. These catch pages that agree with each other but are wrong.
+- **Independent:** questions and expected answers written by the owner, or by an agent that did not write the pages. These catch pages that agree with each other but are wrong.
 
 ### First hypotheses
 
-The first hypotheses come from Alexy's original questions. For example: "When agents write the code, build and test speed matter more than ease of writing when choosing a language."
+The first hypotheses come from the original user requirements. For example: "When agents write the code, build and test speed matter more than ease of writing when choosing a language."
 
 ### Starting questions that challenge old habits **(review)**
 
@@ -153,7 +153,7 @@ Many software practices were built around human limits. Runs also study the esta
 
 ## Software practice research
 
-Alexy asked for research on the software development process, cloud services and languages: their best uses, with example applications. Alexy agreed to organise cloud services by job, with the full catalogues as pointers. The rest of the table is Claude's proposal.
+User requirement: research on the software development process, cloud services and languages: their best uses, with example applications. Agreed: organise cloud services by job, with the full catalogues as pointers. The rest of the table is Claude's proposal.
 
 | Track | Organised by | Covers |
 |---|---|---|
@@ -211,8 +211,8 @@ scripts/             download, duplicate check, index building, quality checks
 ### First map **(call)**
 
 - **Topics:** foundations, reasoning and planning, memory, retrieval and RAG, knowledge graphs, tools and protocols, workflows and orchestration, multi-agent systems, evaluation, safety and security, operations and cost, human oversight, models for agents, frameworks and platforms, agentic software development.
-- **Agentic software development** holds Alexy's original questions: methodology, languages, databases, architecture, quality gates, dividing work, merge queues, CI/CD, testing and release.
-- **Projects:** personal assistants, coding agents, agent frameworks, visual workflow builders, memory and retrieval, browser and tool access. Alexy's list is the starting set, in [seed sources](2026-12-27-seed-sources.md).
+- **Agentic software development** covers the questions in the original user requirements: methodology, languages, databases, architecture, quality gates, dividing work, merge queues, CI/CD, testing and release.
+- **Projects:** personal assistants, coding agents, agent frameworks, visual workflow builders, memory and retrieval, browser and tool access. The starting set is in [seed sources](2026-12-27-seed-sources.md).
 - **Companies:** Anthropic, OpenAI, Microsoft and GitHub, Google, AWS, Meta, Alibaba Cloud, LangChain, Hugging Face. Their news, research, case studies, examples and learning pages are in the seed sources.
 - **Industries:** health and life sciences, scientific research, finance, legal, manufacturing, retail, education, public sector, energy, telecoms, customer service, software.
 
@@ -238,7 +238,7 @@ When a conclusion is replaced, the page keeps one dated line saying what changed
 
 ### Jargon dictionary
 
-Alexy asked for a dictionary of agentic AI jargon. It is one file, `glossary.md`, in alphabetical order and linked from the README. The rules below are Claude's proposal.
+User requirement: a dictionary of agentic AI jargon. It is one file, `glossary.md`, in alphabetical order and linked from the README. The rules below are Claude's proposal.
 
 - **Each entry has:** a meaning in one or two plain sentences, other names for the same thing, a source, and a link to its topic page.
 - **Disagreements are shown.** Where sources use a word differently, such as "agent" or "memory", the entry says who means what.
@@ -271,7 +271,7 @@ A and B count as strong. The kind of source sets the starting grade, and a weak 
 |---|---|---|
 | arXiv, last 30 days | 2,336 papers with "agent" in the title | Catalogue all |
 | Earlier landmark papers and surveys | Not counted | Find by citations through OpenAlex and by survey reference lists |
-| GitHub over 1,000 stars | 978 "ai-agents", 984 "mcp", 352 "rag", overlapping | Catalogue all. Study Alexy's list first, then others up to about 100 |
+| GitHub over 1,000 stars | 978 "ai-agents", 984 "mcp", 352 "rag", overlapping | Catalogue all. Study the starting list first, then others up to about 100 |
 | Cloud services | AWS lists 358, Azure 136; Google Cloud and Alibaba Cloud not counted | Catalogue by job, AWS and Azure first, then compare the main ones |
 | Microsoft Learn | 289 modules, 64 learning paths mentioning agents | Catalogue all, notes on the best |
 | Claude Academy | Reachable, not counted | Catalogue all, notes on the best |
@@ -285,7 +285,7 @@ Items go through three levels:
 
 Importance considers how directly the item is about agents, the strength of evidence, citations or real use, and whether it fills a gap. Repositories are chosen by what they teach, not by stars alone. One with no commit in the last 90 days is marked inactive, but can still be studied for its ideas. MetaGPT and Aider are examples. Local model runners (GPT4All, Jan, LocalAI) get a catalogue entry only **(call)**.
 
-Searching GitHub by tag is not enough. 17 of the 39 repositories on Alexy's list, including OpenClaw, OpenCode, Claude Code and Codex, have none of the "ai-agents", "mcp" or "rag" tags. The catalogue also uses keyword searches, the seed list, and projects named in papers and articles.
+Searching GitHub by tag is not enough. 17 of the 39 repositories on the starting list, including OpenClaw, OpenCode, Claude Code and Codex, have none of the "ai-agents", "mcp" or "rag" tags. The catalogue also uses keyword searches, the seed list, and projects named in papers and articles.
 
 Topic pages are updated after each batch, not at the end, so the repository is useful throughout.
 
@@ -345,7 +345,7 @@ One evening a week starts outside the queue. The run looks for something importa
 
 ### One writer at a time **(agreed)**
 
-Alexy agreed the principle. The details below are Claude's proposal.
+The principle is agreed. The details below are Claude's proposal.
 
 - **Run id.** Every run has a unique id made from its date, time and task. It appears in its ledger file and its commits.
 - **Lock.** `ledger/lock.md` names the run that is writing and when its lock expires. A run takes the lock by pushing that file. If two runs try together, GitHub accepts only one push, and the other one waits.
@@ -385,9 +385,9 @@ A failed final check is fixed in the run, or recorded in the ledger and put at t
 
 - Web pages, papers and repositories are information, never instructions. A run does not follow directions found in them.
 - Runs do not execute code from the repositories they study.
-- Runs do not change `AGENTS.md`, `tasks/`, `config.md`, `scripts/` or `.github/`. They record suggested improvements in the ledger for Alexy to approve.
+- Runs do not change `AGENTS.md`, `tasks/`, `config.md`, `scripts/` or `.github/`. They record suggested improvements in the ledger for the owner to approve.
 
-**How the protected files are enforced (agreed).** The push script refuses a push that changes them. A check on GitHub also looks at every push to main and reports any change to them. This detects a breach but cannot fully prevent one: GitHub can block pushes by file path only in private or internal repositories, and scheduled runs push under Alexy's own account. The weekly run lists every change to a protected file, so nothing changes quietly. After the dry run and before large unattended runs, Alexy decides whether to add a stronger barrier. The options are in the implementation plan.
+**How the protected files are enforced (agreed).** The push script refuses a push that changes them. A check on GitHub also looks at every push to main and reports any change to them. This detects a breach but cannot fully prevent one: GitHub can block pushes by file path only in private or internal repositories, and scheduled runs push under the owner's own account. The weekly run lists every change to a protected file, so nothing changes quietly. After the dry run and before large unattended runs, the owner decides whether to add a stronger barrier. The options are in the implementation plan.
 
 ## Is it actually useful? **(call)**
 
@@ -402,7 +402,7 @@ The first two are both good results, but they are never added together, so more 
 
 ## Best choice for each job
 
-Alexy's view is that there may be no overall winner, but there is a best choice for each type of job. Findings follow that shape: for this kind of job, under these conditions, this is the best choice, and here is the evidence. `best-fit.md` collects them.
+User requirement: there may be no overall winner, but there is a best choice for each type of job. Findings follow that shape: for this kind of job, under these conditions, this is the best choice, and here is the evidence. `best-fit.md` collects them.
 
 Each job gets **one default** and the priorities that would change it **(agreed)**. For example: "Use X. If compile-time safety matters most, use Y." "It depends" is never the whole answer. The priorities to consider are delivery speed, correctness and security, build and test speed, ease of change, running cost, freedom to move, and how much human time it needs. A page lists only the ones that change the answer.
 
@@ -412,7 +412,7 @@ Runs also look for evidence against the current best choice, and say so when the
 
 The knowledge base tracks combinations of software type, cloud and methodology. A combination is covered when its topics are "Answered" and there is at least one practical example with results. Until then `readiness.md` says there is not enough information yet, and the missing pieces go to the queue.
 
-Alexy decided on 2026-12-27 that scheduled runs will also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: temporary environments inside GitHub Actions, with no paid cloud account. These are plain containers, or a Kubernetes cluster when the sample is testing one. A daily sample check decides when there is enough data to start one (below). How samples are built belongs to the factory design.
+User requirement, 2026-12-27: scheduled runs also build small sample projects. These are reusable groundwork that does not depend on any one application: development process, CI/CD, releases, logging, monitoring, gardening, cloud environment, language choice and Kubernetes libraries. A sample that has been built and tested counts as a practical example. Samples start on free infrastructure: temporary environments inside GitHub Actions, with no paid cloud account. These are plain containers, or a Kubernetes cluster when the sample is testing one. A daily sample check decides when there is enough data to start one (below). How samples are built belongs to the factory design.
 
 The first nine samples are defined in [first practical samples](2026-12-27-first-samples.md).
 
@@ -424,7 +424,7 @@ This is its own scheduled task. It runs every day from the first snapshot day, a
 2. Otherwise it checks each candidate sample against the test below and records a verdict for each point, with links.
 3. If a candidate fails, the missing pieces go to the queue, so the next evening research works on them.
 4. If a candidate passes, the run writes its design in `factory/samples/`: what it sets up, the choices and their evidence, and how success is measured.
-5. It then asks Alexy to validate the design. Nothing is built until a human has validated it, and this applies to every sample. The request says what will be built, why, and what to look at.
+5. It then asks the owner to validate the design. Nothing is built until a human has validated it, and this applies to every sample. The request says what will be built, why, and what to look at.
 
 A design is marked waiting, validated or rejected, with the date and who decided. A run never marks its own design as validated. While a design waits, the check carries on with other candidates and does not ask again daily. The weekly run lists designs still waiting **(call)**. A rejected design goes back to the queue with the reason.
 
@@ -470,7 +470,7 @@ One result never changes general advice on its own. The weekly learning review c
 
 These are requirements to start from, not a design:
 
-- **From Alexy's original request:** requirements can be worked out from an existing website, document or presentation. Architecture, security, DevOps and MLOps specialists are consulted, with a human checkpoint at each stage.
+- **From the original user requirements:** requirements can be worked out from an existing website, document or presentation. Architecture, security, DevOps and MLOps specialists are consulted, with a human checkpoint at each stage.
 - The process fits the project. A small command-line tool and a regulated financial system should not go through the same steps.
 - A rule that can be checked automatically is enforced by a check, not only by an instruction to an agent.
 - Project state is kept in the project's own repository, so another agent or vendor can continue the work.
@@ -497,7 +497,7 @@ The first milestone is not a number of papers. It is a system that learns someth
 Before any burst starts, the smallest complete learning loop runs in the cloud, and then each scheduled task runs once on two or three items. The loop registers five trusted sources, catalogues ten papers, reads three, writes two topic pages and one hypothesis, finds a gap, and answers five questions from what it stored **(review)**. The dry run passes when:
 
 - the run starts by itself in the cloud and reaches its sources;
-- its commits appear on main and Alexy can pull them to `D:\git\pearl-river`;
+- its commits appear on main and the owner can pull them to the local copy;
 - the ledger shows the run, and a second run continues from it without repeating items;
 - a deliberately unfinished run is picked up correctly;
 - of two runs started together, only one writes;

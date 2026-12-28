@@ -10,7 +10,7 @@ writable: [README.md, state-of-play.md, coverage.md, glossary.md, best-fit.md, t
 ---
 # Settings
 
-The values at the top are read by `scripts/run.py`. Runs do not change this file. Alexy approves every change.
+The values at the top are read by `scripts/run.py`. Runs do not change this file. The owner approves every change.
 
 | Setting | Meaning |
 |---|---|

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 664" width="640" height="664" role="img" aria-labelledby="t d" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title id="t">The overarching vision</title>
+<desc id="d">External knowledge sources feed a continuous research engine, which feeds a living knowledge repository, which feeds an agentic software development factory, which serves real software projects. Practical evaluation and feedback from those projects goes back to the research engine. The factory, the projects and the feedback are planned and not built yet.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="#475569" stroke-width="1.6"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="#d97706" stroke-width="1.8"/></marker></defs>
+<rect x="1" y="1" width="638" height="662" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="70" y="30" width="460" height="74" rx="10" fill="#eceef2" stroke="#64748b" stroke-width="1.6"/>
+<text x="300.0" y="62" text-anchor="middle" font-size="19" font-weight="600" fill="#0f172a">External knowledge sources</text>
+<text x="300.0" y="85" text-anchor="middle" font-size="14" fill="#334155">Academia · Industry · Open source</text>
+<path d="M300.0 106V133" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="70" y="136" width="460" height="74" rx="10" fill="#eaf1ff" stroke="#3b82f6" stroke-width="1.6"/>
+<text x="300.0" y="168" text-anchor="middle" font-size="19" font-weight="600" fill="#0f172a">Continuous research engine</text>
+<text x="300.0" y="191" text-anchor="middle" font-size="14" fill="#334155">Discover · Analyse · Validate · Prioritise</text>
+<path d="M300.0 212V239" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="70" y="242" width="460" height="74" rx="10" fill="#f3eeff" stroke="#8b5cf6" stroke-width="1.6"/>
+<text x="300.0" y="274" text-anchor="middle" font-size="19" font-weight="600" fill="#0f172a">Living knowledge repository</text>
+<text x="300.0" y="297" text-anchor="middle" font-size="14" fill="#334155">Evidence · Trends · Gaps · State of play</text>
+<path d="M300.0 318V345" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="70" y="348" width="460" height="74" rx="10" fill="#e6f4f2" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="300.0" y="380" text-anchor="middle" font-size="19" font-weight="600" fill="#0f172a">Agentic software development factory</text>
+<text x="300.0" y="403" text-anchor="middle" font-size="14" fill="#334155">Versioned workflows · Skills · Templates</text>
+<text x="518" y="413" text-anchor="end" font-size="11" font-weight="600" fill="#475569">planned</text>
+<path d="M300.0 424V451" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="70" y="454" width="460" height="74" rx="10" fill="#eceef2" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="300.0" y="486" text-anchor="middle" font-size="19" font-weight="600" fill="#0f172a">Real software projects</text>
+<text x="300.0" y="509" text-anchor="middle" font-size="14" fill="#334155">Developer in the loop</text>
+<text x="518" y="519" text-anchor="end" font-size="11" font-weight="600" fill="#475569">planned</text>
+<path d="M300.0 530V557" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+<rect x="70" y="560" width="460" height="74" rx="10" fill="#fdf1e6" stroke="#d97706" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="300.0" y="592" text-anchor="middle" font-size="19" font-weight="600" fill="#0f172a">Practical evaluation and feedback</text>
+<text x="300.0" y="615" text-anchor="middle" font-size="14" fill="#334155">Outcomes · Failures · Metrics · New questions</text>
+<text x="518" y="625" text-anchor="end" font-size="11" font-weight="600" fill="#475569">planned</text>
+<path d="M532 597.0H574V173.0H534" fill="none" stroke="#d97706" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#b)"/>
+</svg>

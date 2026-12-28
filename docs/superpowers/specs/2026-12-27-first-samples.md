@@ -1,6 +1,6 @@
 # First practical samples
 
-Date: 2026-12-27. Alexy asked for the samples to be defined now. The list itself is Claude's proposal. The daily sample check still decides when each one has enough data, and a human validates each design before anything is built.
+Date: 2026-12-27. User requirement: define the samples now. The list itself is Claude's proposal. The daily sample check still decides when each one has enough data, and a human validates each design before anything is built.
 
 ## How every sample works
 

@@ -21,11 +21,11 @@ FAKE_KEY = "AKIA" + "ABCDEFGHIJKLMNOP"
 
 class Run(unittest.TestCase):
     def setUp(self):
-        self.remote, self.alexy = make_repo()
+        self.remote, self.owner = make_repo()
         for number, name in enumerate("ab"):
-            put(self.alexy, {"id": name, "reason": 4, "what": f"Topic {name}", "added": f"2026-12-0{number + 1}"})
-        commit(self.alexy, "topics/rag.md", PAGE.format("RAG"))
-        git(self.alexy, "push", "-q")
+            put(self.owner, {"id": name, "reason": 4, "what": f"Topic {name}", "added": f"2026-12-0{number + 1}"})
+        commit(self.owner, "topics/rag.md", PAGE.format("RAG"))
+        git(self.owner, "push", "-q")
         self.now = datetime.datetime(2026, 12, 27, 20, 0, tzinfo=datetime.timezone.utc)
         self.one, self.two = clone(self.remote), clone(self.remote)
 
@@ -89,10 +89,10 @@ class Run(unittest.TestCase):
     def test_cut_off_work_is_offered_first_even_if_another_task_ran_in_between(self):
         first = self.start(self.one, "--items", "1")
         self.later(31)
-        git(self.alexy, "pull", "-q", "origin", "main")
-        put(self.alexy, {"id": "z", "reason": 2, "what": "Topic z", "added": "2026-12-01"})
-        commit(self.alexy, "ledger/note.md", "a test question failed\n")
-        git(self.alexy, "push", "-q", "origin", "HEAD:main")
+        git(self.owner, "pull", "-q", "origin", "main")
+        put(self.owner, {"id": "z", "reason": 2, "what": "Topic z", "added": "2026-12-01"})
+        commit(self.owner, "ledger/note.md", "a test question failed\n")
+        git(self.owner, "push", "-q", "origin", "HEAD:main")
         self.assertEqual(self.call(self.two, "start", "--task", "trends", "--minutes", "10", "--items", "1"), 0)
         self.assertIn("Topic z", self.output)
         self.assertEqual(self.call(self.two, "finish"), 0)
@@ -167,18 +167,18 @@ class Run(unittest.TestCase):
 
     def test_rescue_into_a_shallow_clone(self):
         self.rescued()
-        commit(self.alexy, "topics/x.md", "x\n")
-        git(self.alexy, "pull", "-q", "--rebase")
-        git(self.alexy, "push", "-q")
+        commit(self.owner, "topics/x.md", "x\n")
+        git(self.owner, "pull", "-q", "--rebase")
+        git(self.owner, "push", "-q")
         third = clone(self.remote, "--depth", "1")
         self.start(third)
         self.assertIn("late work", self.on_main("topics/late.md"))
         self.assertEqual(self.branches(), ["main"])
 
     def test_unrelated_rescue_branch_is_kept(self):
-        git(self.alexy, "checkout", "-q", "--orphan", "claude/rescue-odd")
-        commit(self.alexy, "topics/odd.md", "odd\n")
-        git(self.alexy, "push", "-q", "origin", "claude/rescue-odd")
+        git(self.owner, "checkout", "-q", "--orphan", "claude/rescue-odd")
+        commit(self.owner, "topics/odd.md", "odd\n")
+        git(self.owner, "push", "-q", "origin", "claude/rescue-odd")
         self.start(self.one)
         self.assertIn("claude/rescue-odd", self.branches())
         self.assertEqual(self.queue(self.one)[0], "rescue:claude/rescue-odd")
@@ -249,9 +249,9 @@ class Run(unittest.TestCase):
 
     def test_run_file_leaves_out_what_others_changed_meanwhile(self):
         name = self.start(self.one)
-        git(self.alexy, "pull", "-q")
-        commit(self.alexy, "tasks/news.md", "Alexy's change\n")
-        git(self.alexy, "push", "-q")
+        git(self.owner, "pull", "-q")
+        commit(self.owner, "tasks/news.md", "The owner's change\n")
+        git(self.owner, "push", "-q")
         self.page(self.one, "topics/first.md", PAGE.format("First"))
         self.call(self.one, "save", "-m", "Add a page")
         self.page(self.one, "topics/last.md", PAGE.format("Last"))
@@ -282,12 +282,12 @@ class Run(unittest.TestCase):
 
     def test_rescue_branch_that_conflicts_is_queued(self):
         first = self.rescued()
-        git(self.alexy, "pull", "-q")
-        commit(self.alexy, "topics/late.md", "Alexy wrote this page\n")
-        git(self.alexy, "push", "-q")
+        git(self.owner, "pull", "-q")
+        commit(self.owner, "topics/late.md", "The owner wrote this page\n")
+        git(self.owner, "push", "-q")
         third = clone(self.remote)
         self.start(third)
-        self.assertEqual(self.on_main("topics/late.md"), "Alexy wrote this page")
+        self.assertEqual(self.on_main("topics/late.md"), "The owner wrote this page")
         self.assertIn(f"claude/rescue-{first}", self.branches())
         self.assertEqual(self.queue(third)[0], f"rescue:claude/rescue-{first}")
         self.assertEqual(self.call(third, "done", f"rescue:claude/rescue-{first}", "--result", "Merged by hand"), 0)
@@ -296,9 +296,9 @@ class Run(unittest.TestCase):
         self.assertEqual(self.branches(), ["main"])
 
     def test_rescue_branch_with_a_protected_change_is_not_brought_in(self):
-        git(self.alexy, "checkout", "-q", "-b", "claude/rescue-bad")
-        commit(self.alexy, "tasks/news.md", "new rules")
-        git(self.alexy, "push", "-q", "origin", "claude/rescue-bad")
+        git(self.owner, "checkout", "-q", "-b", "claude/rescue-bad")
+        commit(self.owner, "tasks/news.md", "new rules")
+        git(self.owner, "push", "-q", "origin", "claude/rescue-bad")
         self.start(self.one)
         self.assertEqual(self.queue(self.one)[0], "rescue:claude/rescue-bad")
         self.assertNotIn("tasks", git(self.remote, "ls-tree", "--name-only", "main"))
@@ -398,9 +398,9 @@ class Run(unittest.TestCase):
 
     def test_only_some_kinds_of_items(self):
         for name in ("topic:rag", "practice:ci"):
-            put(self.alexy, {"id": name, "reason": 4, "what": f"Look at {name}", "added": "2026-12-01"})
-        commit(self.alexy, "topics/x.md", "x\n")
-        git(self.alexy, "push", "-q")
+            put(self.owner, {"id": name, "reason": 4, "what": f"Look at {name}", "added": "2026-12-01"})
+        commit(self.owner, "topics/x.md", "x\n")
+        git(self.owner, "push", "-q")
         self.start(self.one, "--only", "topic")
         self.assertIn("topic:rag", self.output)
         self.assertNotIn("practice:ci", self.output)

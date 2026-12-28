@@ -1,6 +1,6 @@
 # Seed sources
 
-Date: 2026-12-27. The repositories are Alexy's list. Stars, last push and licence were read from GitHub on that date. The grouping is Claude's proposal.
+Date: 2026-12-27. The repositories are the starting list from the user requirements. Stars, last push and licence were read from GitHub on that date. The grouping is Claude's proposal.
 
 "Other" means GitHub did not recognise a standard licence, so a run must read the licence file.
 
@@ -80,7 +80,7 @@ Date: 2026-12-27. The repositories are Alexy's list. Stars, last push and licenc
 | [janhq/jan](https://github.com/janhq/jan) | 46,915 | 2026-11-23 | Other |
 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 51,165 | 2026-12-27 | MIT |
 
-GitHub shows 516 stars for microsoft/agent-framework, against 14.7k in Alexy's list. The reason is unknown. It stays on the list.
+GitHub shows 516 stars for microsoft/agent-framework, against 14.7k in the starting list. The reason is unknown. It stays on the list.
 
 ## Major players
 
