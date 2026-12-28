@@ -87,7 +87,7 @@ All tests of defined measures that we found come from companies that sell them. 
 
 ## Sources
 
-- [Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows](../../sources/papers/2411.07763.md), grade B
+- [Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows](../../sources/papers/2411.07763.md), grade A
 - [ProSPy: A Profiling-Driven SQL-Python Agentic Framework for Enterprise Text-to-SQL](../../sources/papers/2606.05836.md), grade B
 - [Text-to-SQL for Enterprise Data Analytics](../../sources/papers/2507.14372.md), grade C
 - [BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation for Large Language Models via Lens of Dynamic Interactions](../../sources/papers/2510.05318.md), grade B
