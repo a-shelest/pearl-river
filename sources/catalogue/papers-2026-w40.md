@@ -12,11 +12,13 @@
 | arxiv:2609.36121 | Render Before Reading: Visual Rendering as a Prompt Injection Defense | 2026-09-28 | https://arxiv.org/abs/2609.36121 | safety-and-security | medium | catalogued |
 | arxiv:2609.36344 | DeepRewind: Predicting and Repairing Premature Commitments in Deep Research Agents | 2026-09-28 | https://arxiv.org/abs/2609.36344 | retrieval-and-rag, reasoning-and-planning | high | noted |
 | arxiv:2609.36829 | The Default Trap: Rethinking Plan Evaluation in Tool-Using LLM Agents | 2026-09-29 | https://arxiv.org/abs/2609.36829 | reasoning-and-planning, evaluation | high | noted |
+| arxiv:2609.37315 | Do Agent Benchmarks Do What They Say? An Executable-Contract Audit of Tool-Using Agent Environments | 2026-09-29 | https://arxiv.org/abs/2609.37315 |  |  | catalogued |
 | arxiv:2609.37985 | Merged, Not Measured: An Empirical Study of Performance Issues Fixed by Coding Agents | 2026-09-29 | https://arxiv.org/abs/2609.37985 | agentic-software-development, evaluation | high | noted |
 | arxiv:2609.38108 | Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution | 2026-09-29 | https://arxiv.org/abs/2609.38108 | reasoning-and-planning, workflows-and-orchestration | high | noted |
 | arxiv:2609.38262 | When Does Randomized Oversight Align AI Agents That Can Conceal? | 2026-09-29 | https://arxiv.org/abs/2609.38262 | human-oversight | medium | catalogued |
 | arxiv:2609.38761 | Where Do Multi-Agent Systems Fail? Evidence-Grounded Diagnosis of Collective Mechanisms | 2026-09-30 | https://arxiv.org/abs/2609.38761 | multi-agent-systems | medium | catalogued |
 | arxiv:2609.38782 | Persona and Persuasive Framing in AI Voice Agents: A $2\\times2$ Field Experiment with Children | 2026-09-30 | https://arxiv.org/abs/2609.38782 | voice-agents, safety-and-security | high | noted |
+| arxiv:2609.39081 | Coding Agents for Coding Theory | 2026-09-30 | https://arxiv.org/abs/2609.39081 |  |  | catalogued |
 | arxiv:2609.39302 | SQD-Agent: LLM-driven agentic framework for Quantum Chemistry workflows | 2026-09-30 | https://arxiv.org/abs/2609.39302 | workflows-and-orchestration, frameworks-and-platforms | medium | catalogued |
 | arxiv:2609.39564 | A2Z GameSpec-Bench: How Faithfully Can Coding Agents Generate Games from Game Design Specifications? | 2026-09-30 | https://arxiv.org/abs/2609.39564 | evaluation, agentic-software-development | medium | catalogued |
 | arxiv:2609.40143 | From DNA Design to DNA Slimming: Auditable Agentic Discovery of a Deletion-Only Designer | 2026-09-30 | https://arxiv.org/abs/2609.40143 |  |  | skipped |

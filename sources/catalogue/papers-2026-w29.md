@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2607.12057 | Predicting Acceptance and Review Effort in Human and Agent Pull Requests | 2026-07-13 | https://arxiv.org/abs/2607.12057 |  |  | catalogued |
 | arxiv:2607.12068 | Beyond Test Presence: Assessing the Quality and Robustness of Agent-Generated Tests in Open-Source Projects | 2026-07-13 | https://arxiv.org/abs/2607.12068 | agentic-software-development, evaluation | high | noted |
 | arxiv:2607.13091 | Self-Improving AI Coding Agents Through Accumulated Behavioral Rules: A Closed-Loop Framework | 2026-07-13 | https://arxiv.org/abs/2607.13091 | practice, agentic-software-development, memory | high | noted |
 | arxiv:2607.12428 | Trust but Verify? Uncovering the Security Debt of Autonomous Coding Agents | 2026-07-14 | https://arxiv.org/abs/2607.12428 | safety-and-security, practice | high | noted |

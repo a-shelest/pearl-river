@@ -7,5 +7,6 @@
 | arxiv:2305.14627 | Enabling Large Language Models to Generate Text with Citations | 2023-05-24 | https://arxiv.org/abs/2305.14627 | retrieval-and-rag, evaluation | high | noted |
 | arxiv:2305.14992 | Reasoning with Language Model is Planning with World Model | 2023-05-24 | https://arxiv.org/abs/2305.14992 | reasoning-and-planning | high | noted |
 | arxiv:2305.15334 | Gorilla: Large Language Model Connected with Massive APIs | 2023-05-24 | https://arxiv.org/abs/2305.15334 | tools-and-protocols | high | noted |
+| arxiv:2305.15678 | Revisiting non-English Text Simplification: A Unified Multilingual Benchmark | 2023-05-25 | https://arxiv.org/abs/2305.15678 |  |  | catalogued |
 | arxiv:2305.15771 | On the Planning Abilities of Large Language Models : A Critical Investigation | 2023-05-25 | https://arxiv.org/abs/2305.15771 | reasoning-and-planning | high | noted |
 | arxiv:2305.16291 | Voyager: An Open-Ended Embodied Agent with Large Language Models | 2023-05-25 | https://arxiv.org/abs/2305.16291 | memory, tools-and-protocols | high | noted |

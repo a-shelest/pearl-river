@@ -52,6 +52,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Cognitive Architectures for Language Agents](2309.02427.md) | 2023-09-05 | D | foundations, memory |
 | [Ragas: Automated Evaluation of Retrieval Augmented Generation](2309.15217.md) | 2023-09-26 | C | retrieval-and-rag, evaluation |
 | [Identifying the Risks of LM Agents with an LM-Emulated Sandbox](2309.15817.md) | 2023-09-25 | A | safety-and-security, evaluation |
+| [All Languages Matter: On the Multilingual Safety of Large Language Models](2310.00905.md) | 2023-10-02 | B | human-languages |
 | [Large Language Models Cannot Self-Correct Reasoning Yet](2310.01798.md) | 2023-10-03 | A | reasoning-and-planning, evaluation |
 | [DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](2310.03714.md) | 2023-10-05 | A | prompting-and-context, workflows-and-orchestration |
 | [Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models](2310.04406.md) | 2023-10-06 | B | reasoning-and-planning |
@@ -170,6 +171,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Reasoning Models Don't Always Say What They Think](2505.05410.md) | 2025-05-08 | B | reasoning-and-planning, human-oversight |
 | [EffiBench-X: A Multi-Language Benchmark for Measuring Efficiency of LLM-Generated Code](2505.13004.md) | 2025-05-19 | B | languages |
 | [Robin: A multi-agent system for automating scientific discovery](2505.13400.md) | 2025-05-19 | A | multi-agent-systems, reasoning-and-planning |
+| [MAPS: A Multilingual Benchmark for Agent Performance and Security](2505.15935.md) | 2025-05-21 | B | human-languages |
 | [Single-agent or Multi-agent Systems? Why Not Both?](2505.18286.md) | 2025-05-23 | B | multi-agent-systems, operations-and-cost |
 | [A Critical Evaluation of Defenses against Prompt Injection Attacks](2505.18333.md) | 2025-05-23 | B | safety-and-security, evaluation |
 | [CRMArena-Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions](2505.18878.md) | 2025-05-24 | A | evaluation, industry-customer-service, industry-retail |
@@ -337,6 +339,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Prompt Injection as Role Confusion](2603.12277.md) | 2026-02-22 | A | safety-and-security, foundations |
 | [Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection](2603.13424.md) | 2026-03-13 | C | safety-and-security, multi-agent-systems |
 | [$τ$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains](2603.13686.md) | 2026-03-14 | B | voice-agents, evaluation, industry-customer-service |
+| [Do AI Agents Really Improve Code Readability?](2603.13723.md) | 2026-03-14 | B | agentic-software-development |
 | [SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?](2603.15401.md) | 2026-03-16 | B | tools-and-protocols, agentic-software-development, evaluation |
 | [How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition](2603.15714.md) | 2026-03-16 | B | safety-and-security, evaluation |
 | [When the Specification Emerges: Benchmarking Faithfulness Loss in Long-Horizon Coding Agents](2603.17104.md) | 2026-03-17 | B | agentic-software-development, practice |
@@ -451,6 +454,7 @@ Built by `scripts/run.py`. Do not edit.
 | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](2606.19980.md) | 2026-06-18 | B | robots, training-agents |
 | [NRT-Bench: Benchmarking Multi-Turn Red-Teaming of LLM Operator Agents in Safety-Critical Control Rooms](2606.20408.md) | 2026-06-18 | B | industry-energy, safety-and-security |
 | [Who Checks the Citations? Benchmarking Legal Hallucination Detection](2606.21155.md) | 2026-06-19 | B | industry-legal, evaluation |
+| [Is Agent Code Less Maintainable Than Human Code?](2606.21804.md) | 2026-06-19 | B | agentic-software-development |
 | [Plans Fade Fast: Why Context Management Is Load-Bearing for LLM Agents](2606.22953.md) | 2026-06-22 | B | memory, reasoning-and-planning |
 | [Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](2606.26289.md) | 2026-06-24 | B | agentic-software-development |
 | [Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents](2606.26479.md) | 2026-06-25 | C | safety-and-security, evaluation |
@@ -505,6 +509,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](2608.05179.md) | 2026-06-29 | B | industry-scientific-research, evaluation |
 | [LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs](2608.06041.md) | 2026-08-06 | B | practice, models-for-agents |
 | [When LLM Agents Negotiate: Private Information and Dynamic Bargaining in Supply Chains](2608.07538.md) | 2026-07-29 | B | industry-logistics, evaluation, industry-finance |
+| [OmnilingualGAIA2: Evaluating the Multilingual Gap in Frontier AI Agents](2608.08775.md) | 2026-08-09 | B | human-languages |
 | [A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents](2608.09072.md) | 2026-08-10 | B | agentic-software-development, evaluation, practice |
 | [SpecPath: Testing Coding Agents Across Contract-Equivalent Specification Histories](2608.09799.md) | 2026-08-10 | B | agentic-software-development, practice |
 | [SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring](2608.09802.md) | 2026-08-10 | B | agentic-software-development, evaluation |

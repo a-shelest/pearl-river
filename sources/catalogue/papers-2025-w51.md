@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2512.13564 | Memory in the Age of AI Agents | 2025-12-15 | https://arxiv.org/abs/2512.13564 | memory | medium | catalogued |
+| arxiv:2512.16152 | Pulsar Science with the SKA Observatory | 2025-12-18 | https://arxiv.org/abs/2512.16152 |  |  | catalogued |
 | arxiv:2512.16307 | Beyond the Benchmark: Innovative Defenses Against Prompt Injection Attacks | 2025-12-18 | https://arxiv.org/abs/2512.16307 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2512.16962 | MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval | 2025-12-18 | https://arxiv.org/abs/2512.16962 | safety-and-security, memory | high | noted |
 | arxiv:2512.17462 | Behavioural Effects of Agentic Messaging: A Case Study on a Financial Service Application | 2025-12-19 | https://arxiv.org/abs/2512.17462 | industry-finance, industry-customer-service | high | noted |

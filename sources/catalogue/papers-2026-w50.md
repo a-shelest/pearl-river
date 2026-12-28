@@ -348,6 +348,7 @@
 | arxiv:2612.16981 | Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents | 2026-12-10 | https://arxiv.org/abs/2612.16981 | evaluation, safety-and-security | medium | catalogued |
 | arxiv:2612.16984 | Can Coding Agents Build Search Engines? | 2026-12-10 | https://arxiv.org/abs/2612.16984 | agentic-software-development | medium | catalogued |
 | arxiv:2612.16988 | AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics | 2026-12-10 | https://arxiv.org/abs/2612.16988 | workflows-and-orchestration | medium | catalogued |
+| arxiv:2612.16993 | From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM | 2026-12-10 | https://arxiv.org/abs/2612.16993 |  |  | catalogued |
 | arxiv:2612.17010 | CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance | 2026-12-10 | https://arxiv.org/abs/2612.17010 | human-oversight | medium | catalogued |
 | arxiv:2612.17039 | A Ray-Tracing GPU Simulator Calibrated Through LLM Agents | 2026-12-10 | https://arxiv.org/abs/2612.17039 | operations-and-cost | medium | catalogued |
 | arxiv:2612.17044 | An Autonomous AI Agent for Validating External Attack-Surface Exploitability | 2026-12-10 | https://arxiv.org/abs/2612.17044 | safety-and-security | medium | catalogued |

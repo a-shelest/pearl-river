@@ -16,6 +16,7 @@
 | arxiv:2603.13424 | Agent Privilege Separation in OpenClaw: A Structural Defense Against Prompt Injection | 2026-03-13 | https://arxiv.org/abs/2603.13424 | safety-and-security, multi-agent-systems | high | noted |
 | arxiv:2605.00827 | Separating Intelligence from Execution: A Workflow Engine for the Model Context Protocol | 2026-03-13 | https://arxiv.org/abs/2605.00827 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |
 | arxiv:2603.13686 | $τ$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains | 2026-03-14 | https://arxiv.org/abs/2603.13686 | voice-agents, evaluation, industry-customer-service | high | noted |
+| arxiv:2603.13723 | Do AI Agents Really Improve Code Readability? | 2026-03-14 | https://arxiv.org/abs/2603.13723 | agentic-software-development | high | catalogued |
 | web:doi.org/10.1038/s41746-026-02517-5 | The role of agentic artificial intelligence in healthcare: a scoping review | 2026-03-14 | https://doi.org/10.1038/s41746-026-02517-5 | industry-health | high | noted |
 | web:doi.org/10.1609/aaai.v40i39.40640 | ShoppingBench: A Real-World Intent-Grounded Shopping Benchmark for LLM-based Agents | 2026-03-14 | https://doi.org/10.1609/aaai.v40i39.40640 | industry-retail, evaluation | high | noted |
 | web:doi.org/10.1609/aaai.v40i42.40895 | MCPTox: A Benchmark for Tool Poisoning on Real-World MCP Servers | 2026-03-14 | https://doi.org/10.1609/aaai.v40i42.40895 | safety-and-security, tools-and-protocols | high | noted |

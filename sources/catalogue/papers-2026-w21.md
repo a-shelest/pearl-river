@@ -8,6 +8,7 @@
 | arxiv:2605.18143 | Generative AI and the Productivity Divide: Human-AI Complementarities in Education and Knowledge Work | 2026-05-18 | https://arxiv.org/abs/2605.18143 | introducing-agents | high | catalogued |
 | arxiv:2605.18461 | One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise | 2026-05-18 | https://arxiv.org/abs/2605.18461 | agentic-software-development | high | noted |
 | arxiv:2605.18684 | Reversa: A Reverse Documentation Engineering Framework for Converting Legacy Software into Operational Specifications for AI Agents | 2026-05-18 | https://arxiv.org/abs/2605.18684 | practice-requirements, practice-coding | high | noted |
+| arxiv:2605.18747 | Code as Agent Harness | 2026-05-18 | https://arxiv.org/abs/2605.18747 |  |  | catalogued |
 | arxiv:2605.18918 | ESLD (External Surrogate Latent Defense): A Latent-Space Architecture for Faster, Stronger Prompt-Injection Defense | 2026-05-18 | https://arxiv.org/abs/2605.18918 | safety-and-security | medium | catalogued |
 | arxiv:2605.19194 | MMoA: An AI-Agent framework with recurrence for Memoried Mixure-of-Agent | 2026-05-18 | https://arxiv.org/abs/2605.19194 | frameworks-and-platforms | medium | catalogued |
 | arxiv:2605.19196 | Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents? | 2026-05-18 | https://arxiv.org/abs/2605.19196 | evaluation, industry-scientific-research | high | noted |

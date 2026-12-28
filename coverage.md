@@ -5,7 +5,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 26 |
-| Partial | 65 |
+| Partial | 66 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -17,6 +17,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Partial | medium | 25 | 2026-12-29 | 2027-03-29 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 16 | 2026-12-28 | 2027-03-28 |
+| [Agents in languages other than English](topics/human-languages/overview.md) | Partial | medium | 4 | 2026-12-29 | 2027-03-29 |
 | [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 48 | 2026-12-28 | 2027-03-28 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 11 | 2026-12-29 | 2027-03-29 |
 | [Law and liability](topics/law/overview.md) | Partial | medium | 9 | 2026-12-29 | 2027-03-29 |
@@ -56,7 +57,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 12 | 2026-12-29 | 2027-03-29 |
 | [Architecture](practice/process/architecture.md) | Partial | medium | 14 | 2026-12-29 | 2027-03-29 |
 | [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 22 | 2026-12-29 | 2027-03-29 |
-| [Coding and code quality](practice/process/coding-and-quality.md) | Answered | medium | 25 | 2026-12-28 | 2027-03-28 |
+| [Coding and code quality](practice/process/coding-and-quality.md) | Answered | medium | 27 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
 | [Introducing agents](practice/process/introducing-agents.md) | Partial | low | 10 | 2026-12-29 | 2027-03-29 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 18 | 2026-12-29 | 2027-03-29 |

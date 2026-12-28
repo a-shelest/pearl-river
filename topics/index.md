@@ -10,6 +10,7 @@ Built by `scripts/run.py`. Do not edit.
 | [evaluation](evaluation/index.md) | 1 |
 | [foundations](foundations/index.md) | 1 |
 | [frameworks-and-platforms](frameworks-and-platforms/index.md) | 1 |
+| [human-languages](human-languages/index.md) | 1 |
 | [human-oversight](human-oversight/index.md) | 1 |
 | [knowledge-graphs](knowledge-graphs/index.md) | 1 |
 | [law](law/index.md) | 1 |

@@ -69,3 +69,4 @@ Nothing yet.
 
 - 2026-12-28: opened as the central hypothesis. The idea was already in the [design](../docs/superpowers/specs/2026-12-27-agentic-ai-knowledge-base-design.md) as a list of questions about old habits.
 - 2026-12-28: four smaller hypotheses written the same day were removed before any testing. They were on full specifications, fast checks, small changes and strict languages. As worded they could hold for people just as well, so they did not test this one.
+- 2026-12-29: a [controlled study](../sources/papers/2606.21804.md) found that the usual measures of code that is easy to maintain do not explain when agents fail on it. It counts for neither side, because no person did the same second task. It does suggest a test: do these measures still help people and not agents?

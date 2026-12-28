@@ -5,6 +5,7 @@
 | arxiv:2602.09447 | SWE-AGI: Benchmarking Specification-Driven Software Construction with MoonBit in the Era of Autonomous Agents | 2026-02-10 | https://arxiv.org/abs/2602.09447 |  |  | catalogued |
 | arxiv:2602.10090 | Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning | 2026-02-10 | https://arxiv.org/abs/2602.10090 | training-agents, evaluation | high | noted |
 | arxiv:2602.10163 | Beyond SMILES: Evaluating Agentic Systems for Drug Discovery | 2026-02-10 | https://arxiv.org/abs/2602.10163 |  |  | skipped |
+| arxiv:2603.03329 | AutoHarness: improving LLM agents by automatically synthesizing a code harness | 2026-02-10 | https://arxiv.org/abs/2603.03329 |  |  | catalogued |
 | web:doi.org/10.1371/journal.pone.0342182 | Artificial intelligence agents in healthcare research: A scoping review | 2026-02-10 | https://doi.org/10.1371/journal.pone.0342182 | industry-health | high | noted |
 | arxiv:2602.10869 | Agentic Knowledge Distillation: Autonomous Training of Small Language Models for SMS Threat Detection | 2026-02-11 | https://arxiv.org/abs/2602.10869 | safety-and-security, models-for-agents | medium | catalogued |
 | arxiv:2602.10975 | FeatureBench: Benchmarking Agentic Coding for Complex Feature Development | 2026-02-11 | https://arxiv.org/abs/2602.10975 | evaluation, agentic-software-development | high | noted |

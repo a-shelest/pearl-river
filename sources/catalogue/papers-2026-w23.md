@@ -18,6 +18,7 @@
 | arxiv:2606.05249 | SWE-InfraBench: Evaluating Language Models on Cloud Infrastructure Code | 2026-06-03 | https://arxiv.org/abs/2606.05249 | practice-languages, cloud-delivery, evaluation | high | noted |
 | arxiv:2606.05339 | A Taxonomy of Runtime Faults in Model Context Protocol Servers | 2026-06-03 | https://arxiv.org/abs/2606.05339 | tools-and-protocols | high | noted |
 | arxiv:2606.05391 | Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents | 2026-06-03 | https://arxiv.org/abs/2606.05391 | human-oversight, agentic-software-development | high | noted |
+| arxiv:2606.05647 | Coding with the Enemy: Can Human Developers Detect AI Agent Sabotage? | 2026-06-04 | https://arxiv.org/abs/2606.05647 |  |  | catalogued |
 | arxiv:2606.05670 | Do More Agents Help? Evaluating Accuracy and Cost in LLM Multi-Agent Workflows | 2026-06-04 | https://arxiv.org/abs/2606.05670 | multi-agent-systems, evaluation, operations-and-cost | high | noted |
 | arxiv:2606.05836 | ProSPy: A Profiling-Driven SQL-Python Agentic Framework for Enterprise Text-to-SQL | 2026-06-04 | https://arxiv.org/abs/2606.05836 | retrieval-and-rag | high | noted |
 | arxiv:2606.05872 | Entropy-Based Observability for AI Agent Behavior | 2026-06-04 | https://arxiv.org/abs/2606.05872 | operations-and-cost | medium | catalogued |

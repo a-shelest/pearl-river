@@ -10,6 +10,7 @@
 | arxiv:2611.13426 | BioMem: Agentic Memory for Biomedical LLM Agents | 2026-11-10 | https://arxiv.org/abs/2611.13426 | memory | medium | catalogued |
 | arxiv:2611.14952 | JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts | 2026-11-11 | https://arxiv.org/abs/2611.14952 | agentic-software-development, evaluation, practice | high | noted |
 | arxiv:2611.14963 | GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells | 2026-11-11 | https://arxiv.org/abs/2611.14963 | practice, safety-and-security | medium | noted |
+| arxiv:2611.15372 | LLMRunner: Closed Workload Model Performance Testing Framework for LLM Servings | 2026-11-11 | https://arxiv.org/abs/2611.15372 |  |  | catalogued |
 | arxiv:2611.15436 | AgentTorrent: A Dataset of Context and Harness Engineering Artifacts on GitHub | 2026-11-11 | https://arxiv.org/abs/2611.15436 | workflows-and-orchestration, agentic-software-development | medium | catalogued |
 | arxiv:2611.15680 | SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol | 2026-11-11 | https://arxiv.org/abs/2611.15680 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2611.15920 | Spec-Driven PBT: Deriving Semantic Invariants from Code Specifications for Agentic Property-based Testing | 2026-11-11 | https://arxiv.org/abs/2611.15920 | agentic-software-development, evaluation, practice | high | noted |
@@ -24,5 +25,6 @@
 | arxiv:2611.18939 | Level Up! AI-Driven Challenges and Adaptations to Code Review Practices | 2026-11-13 | https://arxiv.org/abs/2611.18939 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2611.19029 | SurveyWeave: An Agentic Framework for Automated Survey Generation | 2026-11-14 | https://arxiv.org/abs/2611.19029 | foundations, frameworks-and-platforms | medium | catalogued |
 | arxiv:2611.19275 | Beyond Clumsy Agentic Tool Calling: How Cueing and Spotting Make the Difference | 2026-11-14 | https://arxiv.org/abs/2611.19275 | tools-and-protocols | medium | catalogued |
+| arxiv:2611.19549 | Beyond Prompts: Runtime Contracts for Coding Agents | 2026-11-14 | https://arxiv.org/abs/2611.19549 |  |  | catalogued |
 | arxiv:2611.19982 | Autonomous Multi-modal Agents for ITOps Observability | 2026-11-15 | https://arxiv.org/abs/2611.19982 | operations-and-cost | medium | catalogued |
 | arxiv:2611.20144 | HEAMS: Holistic Evaluation of Agent Memory Systems | 2026-11-15 | https://arxiv.org/abs/2611.20144 | memory, safety-and-security, evaluation | high | noted |

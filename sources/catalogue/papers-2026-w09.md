@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2602.19439 | OptiRepair: Closed-Loop Diagnosis and Repair of Supply Chain Optimization Models with LLM Agents | 2026-02-23 | https://arxiv.org/abs/2602.19439 | industry-logistics, reasoning-and-planning, models-for-agents | high | noted |
+| arxiv:2602.19441 | When AI Teammates Meet Code Review: Collaboration Signals Shaping the Integration of Agent-Authored Pull Requests | 2026-02-23 | https://arxiv.org/abs/2602.19441 |  |  | catalogued |
 | arxiv:2602.20021 | Agents of Chaos | 2026-02-23 | https://arxiv.org/abs/2602.20021 | safety-and-security, human-oversight | high | noted |
 | arxiv:2602.20156 | Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks | 2026-02-23 | https://arxiv.org/abs/2602.20156 | safety-and-security, tools-and-protocols | high | noted |
 | arxiv:2603.00123 | CT-Flow: Orchestrating CT Interpretation Workflow with Model Context Protocol Servers | 2026-02-23 | https://arxiv.org/abs/2603.00123 | tools-and-protocols, workflows-and-orchestration | medium | catalogued |
@@ -12,6 +13,7 @@
 | arxiv:2602.21806 | Where Agent Frameworks Fall Short | 2026-02-25 | https://arxiv.org/abs/2602.21806 | frameworks-and-platforms | high | noted |
 | arxiv:2602.22124 | SWE-Protégé: Learning to Selectively Collaborate With an Expert Unlocks Small Language Models as Software Engineering Agents | 2026-02-25 | https://arxiv.org/abs/2602.22124 | training-agents, models-for-agents, operations-and-cost | high | noted |
 | arxiv:2602.22406 | Towards Autonomous Memory Agents | 2026-02-25 | https://arxiv.org/abs/2602.22406 | memory | medium | catalogued |
+| arxiv:2603.13258 | Your Code Agent Can Grow Alongside You with Structured Memory | 2026-02-25 | https://arxiv.org/abs/2603.13258 |  |  | catalogued |
 | web:doi.org/10.1109/tse.2026.3667895 | Agents4PLC: Automating Closed-Loop PLC Code Generation and Verification in Industrial Control Systems Using LLM-Based Agents | 2026-02-25 | https://doi.org/10.1109/tse.2026.3667895 | industry-manufacturing, multi-agent-systems | high | noted |
 | arxiv:2602.22953 | General Agent Evaluation | 2026-02-26 | https://arxiv.org/abs/2602.22953 | frameworks-and-platforms, models-for-agents, evaluation | high | noted |
 | arxiv:2603.00214 | Agentic Scientific Simulation: Execution-Grounded Model Construction and Reconstruction | 2026-02-27 | https://arxiv.org/abs/2603.00214 | industry-scientific-research | low | catalogued |

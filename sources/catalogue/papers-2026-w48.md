@@ -13,6 +13,7 @@
 | arxiv:2611.32195 | When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy | 2026-11-24 | https://arxiv.org/abs/2611.32195 | safety-and-security, human-oversight | high | noted |
 | arxiv:2611.32649 | ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds | 2026-11-24 | https://arxiv.org/abs/2611.32649 | evaluation | medium | catalogued |
 | arxiv:2611.32973 | SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers | 2026-11-24 | https://arxiv.org/abs/2611.32973 | evaluation, agentic-software-development | medium | catalogued |
+| arxiv:2611.33314 | Building a Unified Inline Code Editing Model for GitHub Copilot | 2026-11-24 | https://arxiv.org/abs/2611.33314 |  |  | catalogued |
 | arxiv:2611.33318 | What Must LLM Agents Communicate? From Information Loss to Communication Failures | 2026-11-24 | https://arxiv.org/abs/2611.33318 | operations-and-cost | medium | catalogued |
 | arxiv:2611.33470 | Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion | 2026-11-24 | https://arxiv.org/abs/2611.33470 | industry-cybersecurity, human-oversight, safety-and-security | high | noted |
 | arxiv:2611.34875 | How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches | 2026-11-25 | https://arxiv.org/abs/2611.34875 | agentic-software-development | high | noted |

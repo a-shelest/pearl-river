@@ -97,3 +97,4 @@ done: [read:1-01-topics-agentic-software-development, read:1-02-topics-multi-age
 - **gap:effects-on-jobs:** New page topics/effects-on-jobs from seven sources, five read beyond the summary. No broad loss of jobs; beginners in the USA are hired less, and the cause is not shown.
 - **gap:law-and-agents:** New page topics/law from ten sources. Companies answer for their agents; EU dates moved to December 2027.
 - **gap:introducing-agents:** New page practice/process/introducing-agents from eleven sources. Low confidence: no study compares whole ways of introducing agents.
+- **Gap found (reason 4, gap:subjects-without-page):** No page on agents for data science, proofs in mathematics and chip design

@@ -21,4 +21,5 @@
 | arxiv:2606.14061 | LLM Agents Can See Code Repositories | 2026-06-12 | https://arxiv.org/abs/2606.14061 | agentic-software-development | medium | catalogued |
 | arxiv:2606.14179 | CacheRL:Multi-Turn Tool-Calling Agents via Cached Rollouts and Hybrid Reward | 2026-06-12 | https://arxiv.org/abs/2606.14179 | tools-and-protocols, operations-and-cost, models-for-agents | medium | catalogued |
 | arxiv:2606.15057 | AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents | 2026-06-13 | https://arxiv.org/abs/2606.15057 | safety-and-security, evaluation | high | noted |
+| arxiv:2606.15084 | Specifications for Humans, Agents, and Tooling | 2026-06-13 | https://arxiv.org/abs/2606.15084 |  |  | catalogued |
 | arxiv:2606.15971 | SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges | 2026-06-14 | https://arxiv.org/abs/2606.15971 | knowledge-graphs, retrieval-and-rag | high | noted |
