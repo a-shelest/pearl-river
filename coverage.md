@@ -5,7 +5,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 26 |
-| Partial | 64 |
+| Partial | 65 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -58,6 +58,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 22 | 2026-12-29 | 2027-03-29 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Answered | medium | 25 | 2026-12-28 | 2027-03-28 |
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 8 | 2026-12-28 | 2027-03-28 |
+| [Introducing agents](practice/process/introducing-agents.md) | Partial | low | 10 | 2026-12-29 | 2027-03-29 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 18 | 2026-12-29 | 2027-03-29 |
 | [Moving old code](practice/process/moving-old-code.md) | Partial | medium | 13 | 2026-12-29 | 2027-03-29 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |

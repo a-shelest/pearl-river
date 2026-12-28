@@ -9,6 +9,7 @@
 | arxiv:2608.18171 | Looped Language Models Improve Compositional Tool Calling | 2026-08-17 | https://arxiv.org/abs/2608.18171 | tools-and-protocols | medium | catalogued |
 | arxiv:2608.17433 | Task-Aware Harness Provisioning for LLM Agents in Mission-Critical Infrastructure Operations | 2026-08-18 | https://arxiv.org/abs/2608.17433 | industry-energy, operations-and-cost | high | noted |
 | arxiv:2608.18312 | Artifact-centered Claim-aware Observability for Autonomous Scientific Agents | 2026-08-18 | https://arxiv.org/abs/2608.18312 | operations-and-cost | medium | catalogued |
+| arxiv:2608.18369 | The Fabricated Front: Generative AI and the Opacity of Workplace Performance | 2026-08-18 | https://arxiv.org/abs/2608.18369 |  |  | catalogued |
 | arxiv:2608.18588 | AppEval: A Unified Benchmark for LLM-Based Mobile Application Repair in ArkTS, Swift, and Kotlin | 2026-08-19 | https://arxiv.org/abs/2608.18588 | practice-languages, evaluation | high | noted |
 | arxiv:2608.19511 | Symposium: Trust via Auditable Records for Communities of AI Scientist Agents | 2026-08-20 | https://arxiv.org/abs/2608.19511 | safety-and-security, human-oversight | medium | catalogued |
 | arxiv:2608.19838 | Specification-delta-driven data governance: an empirical study of the «spec-delta» as the unit of change in lakehouse data platforms | 2026-08-20 | https://arxiv.org/abs/2608.19838 |  |  | skipped |

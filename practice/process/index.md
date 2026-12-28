@@ -8,6 +8,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Build, test and release](ci-cd-and-release.md) | Partial | medium | 2026-12-29 |
 | [Coding and code quality](coding-and-quality.md) | Answered | medium | 2026-12-28 |
 | [Documents for people and agents](documents.md) | Partial | medium | 2026-12-28 |
+| [Introducing agents](introducing-agents.md) | Partial | low | 2026-12-29 |
 | [Monitoring and gardening](monitoring-and-gardening.md) | Partial | low | 2026-12-29 |
 | [Moving old code](moving-old-code.md) | Partial | medium | 2026-12-29 |
 | [Project management](project-management.md) | Partial | low | 2026-12-28 |

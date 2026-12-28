@@ -159,7 +159,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Type-Constrained Code Generation with Language Models](2504.09246.md) | 2025-04-12 | B | agentic-software-development |
 | [UXAgent: A System for Simulating Usability Testing of Web Design with LLM Agents](2504.09407.md) | 2025-04-13 | B | simulating-people, practice-requirements |
 | [Migrating Code At Scale With LLMs At Google](2504.09691.md) | 2025-04-13 | B | practice-coding, companies |
-| [Shifting Work Patterns with Generative AI](2504.11436.md) | 2025-04-15 | B | industry-office-work |
+| [Shifting Work Patterns with Generative AI](2504.11436.md) | 2025-04-15 | C | introducing-agents |
 | [Progent: Securing AI Agents with Privilege Control](2504.11703.md) | 2025-04-16 | B | safety-and-security, tools-and-protocols |
 | [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](2504.12516.md) | 2025-04-16 | C | evaluation, retrieval-and-rag |
 | [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](2504.13837.md) | 2025-04-18 | A | training-and-learning, reasoning-and-planning |
@@ -364,6 +364,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Evaluating LLM-Based 0-to-1 Software Generation in End-to-End CLI Tool Scenarios](2604.06742.md) | 2026-04-08 | B | languages, evaluation |
 | [Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain](2604.08407.md) | 2026-04-09 | B | safety-and-security, operations-and-cost |
 | [ParseBench: A Document Parsing Benchmark for AI Agents](2604.08538.md) | 2026-04-09 | C | retrieval-and-rag, projects-memory |
+| [Scaffolding Human-AI Collaboration: A Field Experiment on Behavioral Protocols and Cognitive Reframing](2604.08678.md) | 2026-04-09 | C | introducing-agents |
 | [Do AI Coding Agents Log Like Humans? An Empirical Study](2604.09409.md) | 2026-04-10 | B | agentic-software-development, practice |
 | [Do We Still Need GraphRAG? Benchmarking RAG and GraphRAG for Agentic Search Systems](2604.09666.md) | 2026-04-01 | B | retrieval-and-rag, knowledge-graphs |
 | [From Translation to Superset: Benchmark-Driven Evolution of a Production AI Agent from Rust to Python](2604.11518.md) | 2026-04-13 | B | languages, agentic-software-development |
@@ -405,6 +406,7 @@ Built by `scripts/run.py`. Do not edit.
 | [From Runnable to Shippable: Multi-Agent Test-Driven Development for Generating Full-Stack Web Applications from Requirements](2605.17242.md) | 2026-05-17 | B | agentic-software-development, evaluation |
 | [Internalizing Tool Knowledge in Small Language Models via QLoRA Fine-Tuning](2605.17774.md) | 2026-05-18 | B | training-agents, tools-and-protocols |
 | [LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection](2605.17986.md) | 2026-05-18 | B | safety-and-security, evaluation |
+| [Generative AI and the Productivity Divide: Human-AI Complementarities in Education and Knowledge Work](2605.18143.md) | 2026-05-18 | B | introducing-agents |
 | [One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise](2605.18461.md) | 2026-05-18 | C | agentic-software-development |
 | [Reversa: A Reverse Documentation Engineering Framework for Converting Legacy Software into Operational Specifications for AI Agents](2605.18684.md) | 2026-05-18 | D | practice-requirements, practice-coding |
 | [Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents?](2605.19196.md) | 2026-05-18 | B | evaluation, industry-scientific-research |
@@ -473,6 +475,7 @@ Built by `scripts/run.py`. Do not edit.
 | [3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse](2607.07980.md) | 2026-07-08 | B | agentic-software-development, human-oversight |
 | [Directional AI Advice: Experimental Evidence from Healthcare](2607.08706.md) | 2026-07-09 | B | industry-health-and-life-sciences, human-oversight |
 | [Experimental Evidence on the Learning Impact of Generative AI](2607.08849.md) | 2026-07-09 | B | industry-education |
+| [AI Adoption in S&P 500 Firms](2607.08920.md) | 2026-07-09 | B | introducing-agents |
 | [Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation](2607.08938.md) | 2026-07-09 | B | models-for-agents, operations-and-cost |
 | [The Patchwork Problem in LLM-Generated Code](2607.08981.md) | 2026-07-09 | B | practice, agentic-software-development |
 | [Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code](2607.09902.md) | 2026-07-10 | B | agentic-software-development, human-oversight |

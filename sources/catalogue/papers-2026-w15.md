@@ -16,6 +16,7 @@
 | arxiv:2604.08304 | A Survey of Secure Retrieval-Augmented Generation | 2026-04-09 | https://arxiv.org/abs/2604.08304 | retrieval-and-rag, safety-and-security, foundations | medium | catalogued |
 | arxiv:2604.08407 | Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain | 2026-04-09 | https://arxiv.org/abs/2604.08407 | safety-and-security, operations-and-cost | high | noted |
 | arxiv:2604.08538 | ParseBench: A Document Parsing Benchmark for AI Agents | 2026-04-09 | https://arxiv.org/abs/2604.08538 | retrieval-and-rag, projects-memory | high | noted |
+| arxiv:2604.08678 | Scaffolding Human-AI Collaboration: A Field Experiment on Behavioral Protocols and Cognitive Reframing | 2026-04-09 | https://arxiv.org/abs/2604.08678 | introducing-agents | high | catalogued |
 | web:doi.org/10.1177/2755323x261427048 | AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice | 2026-04-09 | https://doi.org/10.1177/2755323x261427048 | retrieval-and-rag, models-for-agents | high | noted |
 | web:doi.org/10.3390/tourhosp7040107 | Engagement Depth and Booking Intent in AI-Mediated Tourism Discovery: Evidence from a Regional Destination Portal | 2026-04-09 | https://doi.org/10.3390/tourhosp7040107 | industry-travel, industry-media-and-marketing | high | noted |
 | arxiv:2604.09409 | Do AI Coding Agents Log Like Humans? An Empirical Study | 2026-04-10 | https://arxiv.org/abs/2604.09409 | agentic-software-development, practice | high | noted |

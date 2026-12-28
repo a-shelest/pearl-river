@@ -26,6 +26,7 @@
 | arxiv:2610.00980 | Can AI Scientists Coordinate at Runtime? | 2026-10-01 | https://arxiv.org/abs/2610.00980 | multi-agent-systems, operations-and-cost | medium | catalogued |
 | arxiv:2610.01769 | CONTRA: Discovering and Qualifying Behavior-Changing Questions for Selective Clarification in LLM Code Generation | 2026-10-01 | https://arxiv.org/abs/2610.01769 | agentic-software-development, human-oversight, practice | high | noted |
 | arxiv:2610.01819 | ProbeAudit: Evaluating the Reliability of Experiment Selection in AI Scientists | 2026-10-01 | https://arxiv.org/abs/2610.01819 | evaluation, operations-and-cost | medium | catalogued |
+| arxiv:2610.01833 | Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills | 2026-10-01 | https://arxiv.org/abs/2610.01833 |  |  | catalogued |
 | web:doi.org/10.1145/3832121 | NSync: Automated Cloud Infrastructure-as-Code Reconciliation with AI Agents | 2026-10-01 | https://doi.org/10.1145/3832121 | cloud-delivery, practice-languages | high | noted |
 | arxiv:2610.02858 | Harness-Aware Distillation for Small Language Model Agents | 2026-10-02 | https://arxiv.org/abs/2610.02858 | workflows-and-orchestration, models-for-agents | medium | catalogued |
 | arxiv:2610.02952 | GTDD: Generative Test-Driven Development for AI Coding Agents with Adversarial Testing | 2026-10-02 | https://arxiv.org/abs/2610.02952 | agentic-software-development, evaluation | medium | catalogued |

@@ -18,6 +18,7 @@
 | arxiv:2607.08691 | ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation | 2026-07-09 | https://arxiv.org/abs/2607.08691 | agentic-software-development, retrieval-and-rag | medium | catalogued |
 | arxiv:2607.08706 | Directional AI Advice: Experimental Evidence from Healthcare | 2026-07-09 | https://arxiv.org/abs/2607.08706 | industry-health-and-life-sciences, human-oversight | high | noted |
 | arxiv:2607.08849 | Experimental Evidence on the Learning Impact of Generative AI | 2026-07-09 | https://arxiv.org/abs/2607.08849 | industry-education | high | noted |
+| arxiv:2607.08920 | AI Adoption in S&P 500 Firms | 2026-07-09 | https://arxiv.org/abs/2607.08920 | introducing-agents | high | catalogued |
 | arxiv:2607.08938 | Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation | 2026-07-09 | https://arxiv.org/abs/2607.08938 | models-for-agents, operations-and-cost | high | noted |
 | arxiv:2607.08981 | The Patchwork Problem in LLM-Generated Code | 2026-07-09 | https://arxiv.org/abs/2607.08981 | practice, agentic-software-development | high | noted |
 | web:doi.org/10.1126/science.adz4351 | Autonomous biomedical research with an artificial intelligence agent | 2026-07-09 | https://doi.org/10.1126/science.adz4351 | industry-science, industry-health | high | noted |

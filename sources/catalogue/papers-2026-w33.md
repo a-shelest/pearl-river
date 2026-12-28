@@ -21,4 +21,5 @@
 | arxiv:2608.14407 | The Past and Future of AI Scientists | 2026-08-14 | https://arxiv.org/abs/2608.14407 | industry-scientific-research | medium | catalogued |
 | arxiv:2608.14747 | WANDR: A Benchmark for Wide and Deep Research | 2026-08-14 | https://arxiv.org/abs/2608.14747 | retrieval-and-rag, evaluation | high | noted |
 | arxiv:2608.15008 | Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents | 2026-08-15 | https://arxiv.org/abs/2608.15008 | memory, evaluation | high | noted |
+| arxiv:2608.15550 | Adoption of Generative AI in the Workplace: Increasing and Shifting the Balance of Productivity and Communication Activity | 2026-08-16 | https://arxiv.org/abs/2608.15550 | introducing-agents | high | catalogued |
 | arxiv:2608.18167 | Adversarial Review: Structured Disagreement for Grounded Agentic Code Review | 2026-08-16 | https://arxiv.org/abs/2608.18167 | safety-and-security, agentic-software-development | medium | catalogued |

@@ -14,7 +14,7 @@ Which laws apply to an agent, and who answers for what it does.
 
 ## Short answer
 
-You answer for what your agent does and says. Courts in Canada and Germany rejected the excuse that the chatbot did it. Write down what each agent does, which data it moves, which systems it reaches and whom it affects, because the rules follow from that list and not from the technology. In the EU an agent that helps to decide on jobs, credit or health is a case for a lawyer before you build it.
+You answer for what your agent does and says. A tribunal in Canada and a court in Germany held companies responsible for false statements by their chatbots. Write down what each agent does, which data it moves, which systems it reaches and whom it affects, because the rules follow from that list and not from the technology. In the EU an agent that helps to decide on jobs, credit or health is a case for a lawyer before you build it.
 
 This page is a starting point and not legal advice.
 

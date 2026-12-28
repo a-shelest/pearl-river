@@ -9,6 +9,7 @@
 | arxiv:2604.19299 | Rethinking Scale: Deployment Trade-offs of Small Language Models under Agent Paradigms | 2026-04-21 | https://arxiv.org/abs/2604.19299 | models-for-agents, multi-agent-systems | high | noted |
 | arxiv:2604.19931 | Hint-Writing with Deferred AI Assistance: Fostering Critical Engagement in Data Science Education | 2026-04-21 | https://arxiv.org/abs/2604.19931 | industry-scientific-research, industry-education | low | catalogued |
 | arxiv:2605.23929 | Toward Reliable Design of LLM-Enabled Agentic Workflows: Optimizing Latency-Reliability-Cost Tradeoffs | 2026-04-21 | https://arxiv.org/abs/2605.23929 | workflows-and-orchestration, operations-and-cost | medium | catalogued |
+| arxiv:2604.20158 | Stateless Decision Memory for Enterprise AI Agents | 2026-04-22 | https://arxiv.org/abs/2604.20158 |  |  | catalogued |
 | arxiv:2604.20779 | SWE-chat: Coding Agent Interactions From Real Users in the Wild | 2026-04-22 | https://arxiv.org/abs/2604.20779 | agentic-software-development, human-oversight | high | noted |
 | web:doi.org/10.1038/s41586-026-10549-w | Evaluating large language models for accuracy incentivizes hallucinations | 2026-04-22 | https://doi.org/10.1038/s41586-026-10549-w | foundations, evaluation | high | noted |
 | arxiv:2605.04085 | Evaluating Patient Safety Risks in Generative AI: Development and Validation of a FMECA Framework for Generated Clinical Content | 2026-04-23 | https://arxiv.org/abs/2605.04085 | industry-health-and-life-sciences, safety-and-security, evaluation | low | catalogued |

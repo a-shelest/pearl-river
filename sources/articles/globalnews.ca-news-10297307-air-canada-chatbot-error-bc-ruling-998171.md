@@ -11,7 +11,7 @@ topics: [law]
 
 ## What the source says
 
-A tribunal in British Columbia, Canada, made the airline pay a customer after the chatbot on its website gave wrong advice on a cheaper fare. The airline had argued that the chatbot was responsible for its own actions. The tribunal rejected that.
+A tribunal in British Columbia, Canada, made the airline pay a customer after the chatbot on its website gave wrong advice on a cheaper fare. The airline had argued that it was not liable for what the chatbot said. The tribunal disagreed.
 
 ## What we conclude
 
