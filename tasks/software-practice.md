@@ -6,12 +6,12 @@ Research the software development process, cloud services and programming langua
 
 ## Minutes
 
-90
+60
 
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task software-practice --minutes 90 --items 1 --only practice`
+2. `python3 scripts/run.py start --task software-practice --minutes 60 --items 1 --only practice`
 3. Organise by the job to be done, not by product. Pages live in `practice/process/`, `practice/cloud/` and `practice/languages/`.
 4. For cloud jobs, compare AWS and Azure first, then Alibaba Cloud and Google Cloud, with open source options beside them. If time is short, finish AWS and Azure and record the other two as a gap.
 5. For a practice that people have used for years, find out why it exists before you judge whether agents change it. That is the [central hypothesis](../hypotheses/central-hypothesis.md), so say on the page whether the best choice differs for agents, and why. "Yes, it still helps" is a good answer.

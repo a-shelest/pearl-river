@@ -6,12 +6,12 @@ Work through the top of the queue in depth, so that weak pages become answers. L
 
 ## Minutes
 
-90
+60
 
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task gap-research --minutes 90 --items 2 --only topic,gap,question,industry,company,github`
+2. `python3 scripts/run.py start --task gap-research --minutes 60 --items 2 --only topic,gap,question,industry,company,github`
 3. Once a week, on the first run after Sunday, spend the first quarter of the time outside the queue. Look for something important that is on none of our lists, such as a new way of working. Add it as a gap.
 4. For each item, write down the questions a reader would bring to that page. Search for sources that answer them, starting with the catalogue. Look for independent tests before vendor pages.
 5. Read the best sources in full, write their notes, and update the page.

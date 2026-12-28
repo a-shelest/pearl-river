@@ -6,12 +6,12 @@ Once a week, judge the open hypotheses, explain what was learned, and look at ho
 
 ## Minutes
 
-60
+20
 
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task learning-review --minutes 60 --items 1 --only hypothesis`. It normally offers no items, because the hypotheses are files and not in the queue.
+2. `python3 scripts/run.py start --task learning-review --minutes 20 --items 1 --only hypothesis`. It normally offers no items, because the hypotheses are files and not in the queue.
 3. **Judge first.** For each open hypothesis, weigh the evidence that was added after it was opened. Mark it supported or rejected if its own test is met, otherwise leave it open. Write why under "History". A rejected one stays on record.
 4. Reopen supported results that have expired.
 5. **Explain.** Update the pages that relied on each result, with a dated line when a conclusion changes.

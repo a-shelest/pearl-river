@@ -25,21 +25,19 @@ The values at the top are read by `scripts/run.py`. Runs do not change this file
 
 ## Run times
 
-Times are Brisbane time. The snapshot plan in `docs/superpowers/plans/` says when each task starts. The daily schedule begins after the snapshot.
+Times are Brisbane time. The daily schedule is the one in the approved snapshot plan in `docs/superpowers/plans/`, about 390 minutes a week. It starts on 2026-12-31, once the gate on `main` is switched on. The learning review can propose changes after a real week.
 
 | Task | When | Minutes |
 |---|---|---|
-| `learning-loop` | Dry run only | 60 |
-| `news` | Daily, about 6am | 30 |
-| `gap-research` | Four evenings a week | 60 to 90 |
-| `software-practice` | Three evenings a week | 60 to 90 |
-| `sample-check` | Daily, after the evening research | 5 to 30 |
-| `trends` | Weekly | 60 |
-| `learning-review` | Weekly | 60 |
-| `factory-check` | Weekly | 60 |
-| `source-check` | Monthly | 60 |
-| `snapshot-burst` | Done on 2026-12-28 | 196 |
-| `snapshot-reading` | 29 December at 1:00, 2:10 and 3:20 am, and again on 30 December if the first burst does well | 3 x 60 |
+| `news` | Daily, about 6 am | 15 |
+| `gap-research` and `software-practice`, in turn | Monday, Wednesday and Friday evening | 60 |
+| `sample-check` | The same evenings, after the research | 5, or 15 if something relevant changed |
+| `trends` | Sunday | 35 |
+| `learning-review` | Sunday, after `trends` | 20 |
+| `factory-check` | Sunday, after `learning-review` | 20 |
+| `source-check` | First Saturday of the month | 60 |
+| `learning-loop`, `snapshot-burst` | Done on 2026-12-28 | |
+| `snapshot-reading` | 29 and 30 December at 1:00, 2:10 and 3:20 am | 3 x 60 |
 
 ## Runtime
 

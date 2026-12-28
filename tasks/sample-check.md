@@ -6,12 +6,12 @@ Decide each day whether there is enough evidence to design a small sample projec
 
 ## Minutes
 
-30. About five if nothing relevant changed.
+15. About five if nothing relevant changed.
 
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task sample-check --minutes 30 --items 1 --only sample`. It normally offers no items. The gaps of the samples are in [the queue](../ledger/queue.md) as `gap:sample-`, where gap research works on them.
+2. `python3 scripts/run.py start --task sample-check --minutes 15 --items 1 --only sample`. It normally offers no items. The gaps of the samples are in [the queue](../ledger/queue.md) as `gap:sample-`, where gap research works on them.
 3. See which pages changed since the last sample check. Each run file in [the run list](../ledger/index.md) names them. If none of them matters to a sample, go to step 8.
 4. Check each candidate that does not wait for another sample against "Ready to experiment" and record a verdict with links for each point:
    - at least two credible options are known, each backed by a source that is not its vendor;
