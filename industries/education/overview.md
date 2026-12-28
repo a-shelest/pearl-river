@@ -14,7 +14,7 @@ Which uses of agents and tutors help people learn, measured in real courses.
 
 ## Short answer
 
-Use a tutor that guides and does not answer, tie it to the lesson, and plan when students use it. Good designs match human tutors on the topic at hand. On a broad standard test the gain is small: a two-year trial in 18 schools found about as much as from the same exercises without AI. Simply adding a tutor to a course did harm in one large trial, and most students seldom use it. Always test students without the tool.
+Use a tutor that guides and does not answer, give it the right solutions to the exercises, tie it to the lesson, and plan when students use it. Good designs match human tutors on the topic at hand. On a broad standard test the gain is small: a two-year trial in 18 schools found about as much as from the same exercises without AI. Simply adding a tutor to a course did harm in one large trial, and most students seldom use it. Always test students without the tool.
 
 *Changed on 2026-12-28: more careful than before, because two large trials from October 2026 found no gain on broad tests and grades. A two-year trial from August 2026 found a small one.*
 
@@ -22,12 +22,12 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 
 ### Learning with a tutor
 
-- With a plain GPT-4 chat, high school students did 48% better in practice and 17% worse in the exam without it. A tutor that gave hints mostly removed the harm. ([high school mathematics](../../sources/papers/doi.org-10.1073-pnas.2422633122-c17165.md))
-- College students learned more in less time with a specially designed tutor than in an active class (194 students, about 49 minutes against 60). ([tutor or class](../../sources/papers/doi.org-10.1038-s41598-025-97652-6-7ccf4a.md))
+- With a plain GPT-4 chat, high school students did 48% better in practice and 17% worse in the exam without it. A tutor that gave hints and had the right solutions removed the harm, and brought no gain either. The plain chat was wrong in half of the exercises. Students did not notice that they had learned less. ([high school mathematics](../../sources/papers/doi.org-10.1073-pnas.2422633122-c17165.md))
+- College students learned more in less time with a specially designed tutor than in an active class (194 students, two lessons, about 49 minutes against 60). It too had worked solutions in its instructions. ([tutor or class](../../sources/papers/doi.org-10.1038-s41598-025-97652-6-7ccf4a.md))
 - In ten British schools a tutor was about as good as human experts on tests close to the lessons, and better than videos and hints. On an outside standard test there was no clear advantage after ten weeks. Google ran the trial. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md))
 - In a trial with 2,379 American students, sections with a tutor got lower grades. Only 14.6% of the students ever used it, so the reason is not clear. ([tutor inside university courses](../../sources/papers/docs.iza.org-dp18989.pdf-de13a5.md))
 - In 18 American schools a tutor inside daily exercises raised results in mathematics a little over two years, about as much as the same exercises without AI. Students seldom wrote to it after a mistake. ([two years with an AI tutor](../../sources/papers/doi.org-10.3386-w35620-7edc2f.md))
-- Gains from AI lasted a week for students who let it explain, and faded for those who let it write. ([essays with and without AI](../../sources/papers/2607.08849.md))
+- Students with AI knew a little more after one task, and perhaps still a week later. The gain lasted for those who let it explain and faded for those who let it write. They chose the way themselves, so this may not be the cause. ([essays with and without AI](../../sources/papers/2607.08849.md))
 - In another trial the group with ChatGPT improved its essays most and did not learn more. ([lazy thinking with ChatGPT](../../sources/papers/doi.org-10.1111-bjet.13544-974b7b.md))
 - Students who looked things up with ChatGPT found it easier than with Google and gave weaker reasons. ([easy search and shallow reasons](../../sources/papers/doi.org-10.1016-j.chb.2024.108386-1be480.md))
 - A helper that explains but never shows finished code was used by 700 students for a semester. Its effect on learning was not measured. ([CodeAid](../../sources/papers/doi.org-10.1145-3613904.3642773-d5b23d.md))
@@ -36,12 +36,12 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 
 ### Safety of the answers
 
-- Human tutors passed 94.7% of 94,385 messages by the model unchanged. Fewer than 3 in 1,000 had a mistake in mathematics. A year before it was 76.4%. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md), [first British tutoring trial](../../sources/papers/2512.23633.md))
+- Human tutors passed 94.7% of 94,385 messages by the model unchanged. Fewer than 3 in 1,000 had a mistake in mathematics. A year before it was 74.4%. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md), [first British tutoring trial](../../sources/papers/2512.23633.md))
 - A program that plays a student and wants the solution got tutors to give it away. The best trick worked in 74% of talks. A tutor that thinks first or a second agent that checks lowered this to 3 or 4% for one model, but only to 38 or 61% for a smaller one. ([students who want the answer](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1412-2b823a.md))
 
 ### When agents do the students' work
 
-- Students who built programs with agents often could not explain or change the code. The agents had even written 69% of the specifications. ([whose code is it](../../sources/papers/2611.21501.md))
+- In a course with a target of 100,000 lines, 58% of 33 students could not explain any part of the code that their agents had written. The agents had even written 69% of the specifications. ([whose code is it](../../sources/papers/2611.21501.md))
 ### Marking
 
 - Two marked examples for each grade help a model more than a team of agents does. All designs were poor on very good essays. ([marking essays](../../sources/papers/2601.22386.md))
@@ -58,7 +58,7 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 
 | Job | Default | Choose something else when |
 |---|---|---|
-| Learning a skill | A tutor that gives hints and asks for the next step, at a fixed time in the lesson | The skill does not matter and only the result does: a plain assistant is faster |
+| Learning a skill | A tutor that gives hints and asks for the next step, with the right solutions in its instructions, at a fixed time in the lesson | The skill does not matter and only the result does: a plain assistant is faster |
 | Work that is graded | Grade what students can explain and change without the tool | The course teaches work with agents: grade the plan and the review as well |
 
 ## Practical examples
