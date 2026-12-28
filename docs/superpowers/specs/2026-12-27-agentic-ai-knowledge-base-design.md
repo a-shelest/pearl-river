@@ -13,7 +13,7 @@ The software factory is one application of the knowledge base. Separate schedule
 ## User requirements, 2026-12-27
 
 - **The knowledge base is the main product.** The software factory is one application of it.
-- **One central hypothesis guides the work on software** (added 2026-12-28): methods, architectures, languages and tools that were best for development led by people may no longer be best when agents do a large share of the work. The research investigates it and does not assume it. Traditional choices stay candidates wherever evidence supports them. See [the hypothesis](../../../hypotheses/central-hypothesis.md).
+- **One central hypothesis guides the work on software** (added 2026-12-28): methods, architectures, languages and tools that were best for development led by people may no longer be best when agents do a large share of the work. The research investigates it and does not assume it. Traditional choices stay candidates wherever evidence supports them. Smaller hypotheses follow as the research finds them, and each must be specific to agents: what helps people just as much does not count. Research on other fields goes on beside it. See [the hypothesis](../../../hypotheses/central-hypothesis.md).
 - **It knows every topic,** and answers or sends people to a trusted source. It does not try to out-collect anyone.
 - **There is a best choice for each type of job,** not necessarily one overall winner. Each job has one default, plus the priorities that would change it.
 - **No early factory.** The first version waits for evidence. Samples test ideas in practice before that.

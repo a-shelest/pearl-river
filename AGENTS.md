@@ -91,7 +91,7 @@ A and B are strong. A weak method lowers the grade, and the note says why. A sur
 
 ### Hypotheses
 
-- [The central hypothesis](hypotheses/central-hypothesis.md) guides all work on software: what was best for people may no longer be best when agents do much of the work. It is open. Never write as if it were proven, and keep traditional choices in every comparison. Research on other fields goes on beside it.
+- [The central hypothesis](hypotheses/central-hypothesis.md) guides all work on software: what was best for people may no longer be best when agents do much of the work. It is open. Never write as if it were proven, and keep traditional choices in every comparison. Look for what is specific to agents: a smaller hypothesis belongs to it only if it says why the best choice differs between agents and people. Research on other fields goes on beside it.
 - Follow [the hypothesis template](templates/hypothesis.md), one file each in `hypotheses/`. At most ten are open.
 - Write what would disprove it before you look for evidence.
 - The sources that suggested it never count as proof. Only evidence added afterwards does.

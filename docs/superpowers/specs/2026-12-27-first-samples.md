@@ -2,7 +2,7 @@
 
 Date: 2026-12-27. User requirement: define the samples now. The list itself is Claude's proposal. The daily sample check still decides when each one has enough data, and a human validates each design before anything is built.
 
-The samples test parts of the [central hypothesis](../../../hypotheses/central-hypothesis.md). Every sample therefore includes the choice that teams of people would normally make.
+The samples serve the [central hypothesis](../../../hypotheses/central-hypothesis.md). Each one includes the choice that teams of people would normally make. They show what works best with agents. What works best for people comes from published research.
 
 ## How every sample works
 

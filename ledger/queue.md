@@ -18,7 +18,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:subjects-without-page | 1 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
-| gap:cost-of-agents-by-choice | 3 | Central hypothesis: little evidence on how much the cost of running agents changes with the language, architecture or way of working, compared with the cost of people | 2026-12-28 |
+| gap:central-agents-against-people | 3 | Central hypothesis: evidence on both sides, people and agents, for the same kind of job. Look for cases where the best language, architecture, method or tool differs between them, and cases where it does not | 2026-12-28 |
 | gap:guided-process-or-direct-request | 3 | No independent test compares a guided process such as Spec Kit with one direct request that has the same content | 2026-12-28 |
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:review-share-agent-teams | 3 | Hypothesis human-review-limits-delivery: time by step (coding, waiting, review, release) for teams where agents write most changes, from a source without a product to sell | 2026-12-28 |
