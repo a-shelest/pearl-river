@@ -23,7 +23,7 @@ Averages often look right. That proves little, because the simulated people are 
 ### What works
 
 - In 70 American experiments a model predicted which effect would be larger about as well as many human forecasters. This also held for studies it could not know. It always guessed the effects as too large. ([predicting experiments with simulated people](../../sources/papers/doi.org-10.1038-s41586-026-10742-x-15302a.md))
-- Agents built from two-hour interviews answered 69.4% of later questions like the person, against 60.4% with only age, sex and similar facts. People repeat their own answers in 79.5%. ([two hours of interview for each person](../../sources/papers/2411.10109.md))
+- Agents built from two-hour interviews answered 69.4% of later questions like the person, and agents built from earlier survey answers 69.3%. With only age, sex and similar facts it was 60.4%. People repeat their own answers in 79.5%. A simple statistical model trained on other people's answers reached 72.6%. ([two hours of interview for each person](../../sources/papers/2411.10109.md))
 - 25 agents with a diary behaved believably in a small town. Believable is not the same as right. ([agents in a small town](../../sources/papers/2304.03442.md))
 - Researchers liked simulated visitors of a website for improving the plan of a test. ([simulated visitors of a website](../../sources/papers/2504.09407.md))
 

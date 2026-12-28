@@ -21,7 +21,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - The best agent of early 2025 got 46.8% of realistic analyst questions right, at 3.79 dollars each. ([Finance Agent Benchmark](../../sources/papers/2508.00828.md))
 - In 2023 GPT-4 with a plain search over company reports failed on 81% of 150 questions. ([FinanceBench](../../sources/papers/2311.11944.md))
 - Great profits of trading agents on past prices vanish once the time after the model's training begins. ([profits from memory](../../sources/papers/2510.07920.md))
-- In live trading most of six models earned poor returns. ([live trading test](../../sources/papers/2512.10971.md))
+- In a few weeks of live trading three of six models beat the index in the United States and none in China. None did well on all three markets. ([live trading test](../../sources/papers/2512.10971.md))
 - At the end of 2026 no model reached 40 of 100 on 28 long tasks by senior people once serious mistakes counted as a stop. A detailed description of the work added 12.2 to 23.8 points. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - Shorter work goes better: the best model passed 72.9% of 100 accounting tasks, and 59.8% of support cases in a bank with 700 linked documents. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - With real, untidy spreadsheets from companies the best system finished 38.4% of the work. ([real spreadsheets](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md))
