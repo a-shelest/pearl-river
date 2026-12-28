@@ -10,7 +10,7 @@ Runs read web pages, and two of them so far gave orders to AI agents. Until now 
 
 | What wants to go into `main` | What happens |
 |---|---|
-| Knowledge pages from a run | The run pushes them to a branch `claude/save-...`. The gate looks at every commit, which should take about a minute, and the run then pushes the same commit to `main`. Nobody has to do anything |
+| Knowledge pages from a run | The run pushes them to a branch `claude/save-...`. The gate looks at every commit, which took about 15 seconds on a pull request, and the run then pushes the same commit to `main`. Nobody has to do anything |
 | A pull request with knowledge pages only | The gate passes it |
 | Anything else, such as instructions, scripts, settings, tests or the mission | Only a pull request can bring it in, and it waits until the owner presses **Approve** on GitHub |
 
@@ -18,12 +18,12 @@ The gate uses the workflow and the script from `main`, never those of the branch
 
 ## What the owner switches on
 
-Do this once, after the pull request with the gate is merged. It takes about five minutes on a computer. Do step 1 first: without it, nothing waits for the approval.
+Do this once, after the pull request with the gate is merged. It takes about five minutes on a computer. Do step 1 first: without it, nobody can approve anything, and no such pull request can go in.
 
 **1. The approval**
 
-1. Open [Environments](https://github.com/a-shelest/pearl-river/settings/environments) and press **New environment**.
-2. Name it exactly `protected-files` and press **Configure environment**. If it is already in the list, open it.
+1. Open [Environments](https://github.com/a-shelest/pearl-river/settings/environments).
+2. Open `protected-files`. GitHub made it by itself during a test. If it is not in the list, press **New environment** and give it exactly this name.
 3. Tick **Required reviewers** and choose your own account.
 4. Leave **Prevent self-review** off, because pull requests are opened in your name.
 5. Untick **Allow administrators to bypass configured protection rules**.
@@ -39,6 +39,8 @@ Do this once, after the pull request with the gate is merged. It takes about fiv
 To switch it off again, open the rule and set **Enforcement status** to **Disabled**.
 
 ## How we know that it works
+
+Tested on 2026-12-29, on pull request 15: the gate ran from `main`, saw the protected files and held them back. Nobody was set as reviewer yet, so GitHub then let them pass by itself. Since then the gate passes nothing without a reviewer.
 
 After the owner has switched it on:
 

@@ -70,6 +70,11 @@ class RuleFile(unittest.TestCase):
         self.assertEqual(check, {"context": "gate", "integration_id": 15368})
         self.assertIn("context=gate", (REPO / ".github/workflows/gate.yml").read_text("utf-8"))
 
+    def test_nothing_is_approved_when_nobody_is_asked(self):
+        text = (REPO / ".github/workflows/gate.yml").read_text("utf-8")
+        self.assertLess(text.index("grep -qx required_reviewers"), text.index("result=owner"))
+        self.assertEqual(text.count("result=owner"), 1)
+
     def test_only_an_event_that_uses_the_workflow_from_main_wakes_the_gate(self):
         text = (REPO / ".github/workflows/gate.yml").read_text("utf-8")
         events = text.partition("\non:\n")[2].partition("\npermissions:")[0]
