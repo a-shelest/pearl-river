@@ -82,3 +82,28 @@ Checked afterwards by a session that wrote none of it.
 ### Where the usage went
 
 By list price, about 41% went to new material, 36% to reading its own long conversation again, and 23% to writing. Several shorter runs would save much of the second part.
+
+## First reading burst
+
+Three runs of up to 60 minutes on 2026-12-29: [0100](runs/2026-12-29-0100-snapshot-reading-841a.md), [0210](runs/2026-12-29-0210-snapshot-reading-914c.md) and [0320](runs/2026-12-29-0320-snapshot-reading-9e1e.md). All three finished, and nothing was lost.
+
+| Measure | Result |
+|---|---|
+| Five-hour window | 34% after the first run, 64% after the second, 99% after the third. So three runs of an hour fill it |
+| Weekly allowance | 32% after the first run, 40% after the third, still at half the normal rate |
+| Read beyond the summary | 257 papers by the first run. The plan asked for 60 |
+| Raised to `main` by the second run | About 630 notes, but mostly from the summary, the stated limits and passages around key numbers |
+| Checked again by the third run | About 330 of those notes, about 180 of them in method, results and limits |
+| Notes corrected | About 130 in all three runs |
+| Default choices | 7 replaced, 3 made more exact |
+
+### Is it any good?
+
+- **The five fixed questions:** 5 of 5 answered with sources, by a run that wrote none of the pages. The day before it was 0 of 5. The [scores](../evaluation/scores.md) name a weak spot in each answer.
+- **A new sample:** 12 notes drawn at random, four from each run, were compared with the papers by a session that did not write them. Every number that was checked was right. Twelve are too few to prove much: with one wrong note in six, a sample of four finds none about half the time.
+- **The first check was too kind.** It compared 16 notes with the summaries of their papers and found no fault. Reading the papers themselves found a wrong or misleading statement in about one note in six. Most had the right number with the wrong meaning.
+- **Hand-over between runs works.** Each run started from what the last one had saved. But the reading list ran out during the second run, so the third got a new task shortly before it started: check the notes of the second.
+
+### What follows
+
+Both conditions for the second burst are met, so it runs on 30 December. The reading list is empty, so it checks the notes from the second run that nobody has checked yet, about 300, and then fills gaps.
