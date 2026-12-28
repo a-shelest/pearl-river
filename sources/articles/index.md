@@ -5,6 +5,7 @@ Built by `scripts/run.py`. Do not edit.
 | page | published | grade | topics |
 |---|---|---|---|
 | [A2A and MCP: Detailed Comparison](a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md) | unknown | C | tools-and-protocols, multi-agent-systems |
+| [EU AI Act: AI Omnibus formally adopted](addleshawgoddard.com-en-insights-insights-briefings-2026-technology-eu-ai-act-ai-d83956.md) | 2026-07-01 | C | law |
 | [Alibaba Cloud Brings Full-Stack AI Ecosystem to Global Customers for the Agentic Era](alibabacloud.com-blog-603186-3f597c.md) | 2026-05-27 | C | companies, cloud |
 | [How Does the Recently Open-Sourced Durable Harness Help with Always-On Agents?](alibabacloud.com-blog-603928-1131e2.md) | 2026-12-23 | C | companies, workflows-and-orchestration |
 | [Let an Agent Build Your Agent: It's That Simple with AgentCore](alibabacloud.com-blog-603932-a9f6cd.md) | 2026-12-24 | C | companies, cloud |
@@ -39,6 +40,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Foundry Agent Service pricing](azure.microsoft.com-en-us-pricing-details-foundry-agent-service-5628b0.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
 | [Largest study of its kind shows AI assistants misrepresent news content 45% of the time](bbc.co.uk-mediacentre-2025-new-ebu-research-ai-assistants-news-content-6309dd.md) | 2025-10-22 | B | industry-media-and-marketing, evaluation |
 | [Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md) | 2026-08-27 | B | safety-and-security, multi-agent-systems |
+| [Colorado lawmakers pass new AI Act after years-long battle](cbsnews.com-colorado-news-ai-act-colorado-bill-algorithmic-discrimination-c1d88b.md) | 2026-05-13 | C | law |
 | [In-house tech expands at C.H. Robinson, with growing system of AI agents and growing shipper impact](chrobinson.com-en-us-about-us-newsroom-news-2026-lean-ai-growing-shipper-impact-80a5ba.md) | 2026-03-01 | C | industry-logistics |
 | [Gemini at Work 2026: Introducing Gemini agent](cloud.google.com-blog-products-ai-machine-learning-welcome-to-gemini-at-work-202-f695b4.md) | 2026-10-08 | C | companies, industry-finance, industry-manufacturing |
 | [Google Kubernetes Engine pricing](cloud.google.com-kubernetes-engine-pricing-54cbdf.md) | 2026-12-28 | C | practice, operations-and-cost |
@@ -47,12 +49,14 @@ Built by `scripts/run.py`. Do not edit.
 | [Cloud Run pricing](cloud.google.com-run-pricing-1e0413.md) | unknown | C | practice |
 | [Cloud SQL pricing](cloud.google.com-sql-pricing-f4576b.md) | unknown | C | practice |
 | [Google Cloud Storage pricing](cloud.google.com-storage-pricing-e48160.md) | unknown | C | practice, operations-and-cost |
+| [Germany: Verbraucherzentrale Nordrhein-Westfalen e.V. v. Aesthetify GmbH](cms.law-en-sgp-publication-artificial-intelligence-and-copyright-case-tracker-ge-8a24ad.md) | 2026-05-12 | C | law |
 | [The CNCF Annual Cloud Native Survey 2025](cncf.io-reports-the-cncf-annual-cloud-native-survey-9a047b.md) | 2026-01-20 | C | practice |
 | [DeepSWE leaderboard](deepswe.datacurve.ai-38e36a.md) | 2026-09-22 | B | models-for-agents, operations-and-cost, evaluation |
 | [The State of Secrets Sprawl 2026: AI-Service Leaks Surge 81% and 29M Secrets Hit Public GitHub](dev.to-gitguardian-the-state-of-secrets-sprawl-2026-ai-service-leaks-surge-81-an-eb7d66.md) | unknown | C | safety-and-security, practice |
 | [Engineering Durable AI Agents for Production](devblogs.microsoft.com-agent-framework-engineering-durable-ai-agents-for-product-52793d.md) | 2026-12-01 | C | workflows-and-orchestration, frameworks-and-platforms |
 | [Evaluating sandbox agents with Harbor on Gemini platform](developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md) | 2026-12-16 | C | evaluation |
 | [European Commission: AI Act](digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md) | unknown | C | human-oversight |
+| [Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence](digitaleconomy.stanford.edu-app-uploads-2026-08-canaries_august2026.pdf-244e29.md) | 2026-08-01 | B | effects-on-jobs |
 | [NTT DOCOMO: agentic AI system for network maintenance](docomo.ne.jp-english-info-media_center-pr-2026-0225_01.html-6ca152.md) | 2026-02-25 | C | industry-telecoms, multi-agent-systems |
 | [What is Amazon Bedrock AgentCore?](docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md) | unknown | C | frameworks-and-platforms, cloud-models-and-agent-hosting |
 | [Choosing an AWS database service](docs.aws.amazon.com-decision-guides-latest-databases-on-aws-how-to-choose-databa-07bd6b.md) | 2026-12-17 | C | practice |
@@ -77,7 +81,9 @@ Built by `scripts/run.py`. Do not edit.
 | [LangGraph: Persistence](docs.langchain.com-oss-python-langgraph-durable-execution-841fce.md) | unknown | C | frameworks-and-platforms, memory |
 | [LangGraph overview](docs.langchain.com-oss-python-langgraph-overview-2c25b7.md) | unknown | C | frameworks-and-platforms, workflows-and-orchestration |
 | [Introducing Stagehand](docs.stagehand.dev-7bec97.md) | unknown | C | tools-and-protocols |
+| [The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market](doi.org-10.1287-orsc.2023.18441-4b2d8d.md) | 2024-09-24 | A | effects-on-jobs |
 | [Continuous delivery](dora.dev-capabilities-continuous-delivery-6a600d.md) | unknown | C | practice |
+| [Perplexity has successfully overturned Amazon's injunction on its AI shopping bot](engadget.com-2230471-perplexity-has-successfully-overturned-amazon-injunction-on-e67554.md) | 2026-08-04 | C | law |
 | [Capacity Efficiency at Meta: How Unified AI Agents Optimize Performance at Hyperscale](engineering.fb.com-2026-04-16-developer-tools-capacity-efficiency-at-meta-how-un-44a040.md) | 2026-04-16 | C | operations-and-cost, tools-and-protocols |
 | [An Organizational Second Brain: Building an AI That Learns From Experts](engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md) | 2026-09-02 | C | memory, retrieval-and-rag, human-oversight |
 | [How Meta Built Forum With AI-Native Engineering](engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md) | 2026-10-15 | C | agentic-software-development, practice |
@@ -87,8 +93,10 @@ Built by `scripts/run.py`. Do not edit.
 | [Exploring AI-Assisted Privacy Vulnerability Discovery](engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md) | 2026-12-14 | C | safety-and-security, practice |
 | [Benchmark Reviews \| Epoch AI](epoch.ai-benchmarks-reviews-0613ba.md) | 2026-12-24 | B | evaluation, models-for-agents |
 | [Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash](faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md) | unknown | C | agentic-software-development, practice |
+| [EU Product Liability Directive: Responding to Software, AI and Complex Supply Chains](gibsondunn.com-wp-content-uploads-2026-03-eu-product-liability-directive-respond-38593b.md) | 2026-03-01 | C | law |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
+| [Air Canada must pay after its chatbot gave wrong advice](globalnews.ca-news-10297307-air-canada-chatbot-error-bc-ruling-998171.md) | 2024-02-15 | C | law |
 | [UK Government Digital Service: AI coding assistant trial](gov.uk-government-publications-ai-coding-assistant-trial-ai-coding-assistant-tri-1da5e7.md) | 2025-09-12 | B | industry-public-sector, agentic-software-development |
 | [UK Department for Work and Pensions: evaluation of its Microsoft 365 Copilot trial](gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md) | 2026-01-29 | B | industry-public-sector |
 | [Evaluating the Impact of Microsoft Copilot in HMRC](gov.uk-government-publications-evaluation-report-phase-3-trial-of-microsoft-copi-fa9ec5.md) | 2026-07-09 | B | industry-office-work, industry-public-sector |
@@ -99,6 +107,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Hugging Face: Security incident disclosure, July 2026](huggingface.co-blog-security-incident-july-2026-d0a05b.md) | 2026-07-16 | C | safety-and-security |
 | [State of Open Models: Summer 2026 Observations](huggingface.co-blog-state-of-open-models-summer-2026-92a6f3.md) | 2026-08-14 | C | companies, models-for-agents |
 | [smolagents documentation](huggingface.co-docs-smolagents-index-dc684c.md) | unknown | C | frameworks-and-platforms |
+| [Labor Market Consequences of Generative AI: Early Evidence from Norway](ifo.de-docdl-cesifo1_wp12752.pdf-d4b9e9.md) | 2026-06-05 | B | effects-on-jobs |
 | [The Kotlin Benchmark](kotlinlang.org-benchmark-7fd3be.md) | 2026-11-20 | C | practice-languages, models-for-agents, evaluation |
 | [Evaluation of Agentic Products Powered by LangSmith at Expedia Group](langchain.com-blog-evaluation-of-agentic-products-powered-by-langsmith-at-expedi-5a874d.md) | 2026-12-11 | C | evaluation, operations-and-cost, industry-travel |
 | [How current models misbehave](langchain.com-blog-how-current-models-misbehave-b9d7d6.md) | 2026-12-23 | C | safety-and-security, models-for-agents, human-oversight |
@@ -143,6 +152,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Booking Holdings AI Assistants Slash Costs and Boost Bookings](pymnts.com-earnings-2026-booking-holdings-ai-assistants-slash-costs-and-boost-bo-6ede91.md) | 2026-04-28 | C | industry-travel, industry-customer-service |
 | [AWS re:Invent 2026: Top Announcements and Takeaways](ranthebuilder.cloud-blog-aws-re-invent-2026-top-announcements-and-takeaways-8ebb14.md) | 2026-12-04 | D | practice, frameworks-and-platforms |
 | [Context Rot: How Increasing Input Tokens Impacts LLM Performance](research.trychroma.com-context-rot-fb9bfe.md) | 2025-07-14 | C | context, retrieval-and-rag |
+| [Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI](rfberlin.com-wp-content-uploads-2026-03-26078.pdf-7c057d.md) | 2026-03-01 | B | effects-on-jobs |
 | [Meta Hasn't Given Up on Open Source: Muse Spark Launches as Open-Weight Plans Continue](rits.shanghai.nyu.edu-ai-meta-hasnt-given-up-on-open-source-muse-spark-launches-315661.md) | 2026-04-09 | D | models-for-agents |
 | [Empiricism at Machine Speed Part 3: The Agentic Case Study](scrum.org-node-110627-8a9bca.md) | unknown | D | practice, multi-agent-systems |
 | [Improving smallholder agriculture with generative AI: The impact of Farmer.Chat in Kenya](socialscienceregistry.org-trials-17035-6483ef.md) | 2026-07-27 | C | industry-agriculture |

@@ -3,7 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2611.20455 | Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search | 2026-11-16 | https://arxiv.org/abs/2611.20455 | retrieval-and-rag, agentic-software-development | high | noted |
-| arxiv:2611.20670 | Who Bears the Excess? Imputing the Acts of AI Agents to Those Who Delegate | 2026-11-16 | https://arxiv.org/abs/2611.20670 |  |  | catalogued |
+| arxiv:2611.20670 | Who Bears the Excess? Imputing the Acts of AI Agents to Those Who Delegate | 2026-11-16 | https://arxiv.org/abs/2611.20670 | law | medium | catalogued |
 | arxiv:2611.21298 | Agent-Native by Design: A Programming Language for Agentic Applications | 2026-11-16 | https://arxiv.org/abs/2611.21298 | agentic-software-development | medium | catalogued |
 | arxiv:2611.21501 | Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code | 2026-11-16 | https://arxiv.org/abs/2611.21501 | industry-education, agentic-software-development | high | noted |
 | arxiv:2611.21545 | Right Reason, Wrong Advice: Evaluating Recourse in LLM Explanations of Denied Requests | 2026-11-16 | https://arxiv.org/abs/2611.21545 | industry-public-sector, industry-finance | high | noted |

@@ -21,7 +21,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:blocked-papers | 3 | Three papers behind default choices could not be opened by a run: agents in CI (10.1145/3793302.3793585), dependencies by agents (10.1109/access.2026.3764482), AI-powered lawyering (10.1177/2755323x261427048) | 2026-12-29 |
 | gap:industry-independent-measurement | 4 | Energy, legal, telecoms, manufacturing and public services still have no independent measurement of an agent in real use | 2026-12-28 |
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
-| gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
 | gap:blocked-papers-2 | 4 | Could not be read beyond the summary: doi.org/10.1038/s41586-026-10742-x (Nature), doi.org/10.5281/zenodo.21300359 (Zenodo refused), doi.org/10.1016/j.array.2026.101213 (ScienceDirect), doi.org/10.1287/msom.2024.1459 (not open) | 2026-12-29 |
 | gap:blocked-papers-3 | 4 | Could not be read beyond the summary: doi.org/10.1287/mnsc.2024.07027 (INFORMS asks for a check that the reader is a person) | 2026-12-29 |

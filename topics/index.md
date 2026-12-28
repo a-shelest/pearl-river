@@ -6,11 +6,13 @@ Built by `scripts/run.py`. Do not edit.
 |---|---|
 | [agentic-software-development](agentic-software-development/index.md) | 1 |
 | [context](context/index.md) | 1 |
+| [effects-on-jobs](effects-on-jobs/index.md) | 1 |
 | [evaluation](evaluation/index.md) | 1 |
 | [foundations](foundations/index.md) | 1 |
 | [frameworks-and-platforms](frameworks-and-platforms/index.md) | 1 |
 | [human-oversight](human-oversight/index.md) | 1 |
 | [knowledge-graphs](knowledge-graphs/index.md) | 1 |
+| [law](law/index.md) | 1 |
 | [memory](memory/index.md) | 1 |
 | [models-for-agents](models-for-agents/index.md) | 1 |
 | [multi-agent-systems](multi-agent-systems/index.md) | 1 |
