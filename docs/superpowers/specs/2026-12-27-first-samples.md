@@ -21,7 +21,7 @@ Results apply to the agent and model used. Conclusions apply only to this kind o
 
 ## How many runs (proposed)
 
-Three builds against three can never show a real difference. If all three of one option beat all three of the other, chance alone still does that in 10% of cases, in a two-sided test that assumes nothing about how results are spread.
+Three builds against three can never pass the usual limit of p below 0.05. If all three of one option beat all three of the other, chance alone still does that in 10% of cases, in a two-sided test that assumes nothing about how results are spread.
 
 | Runs for each option | Lowest possible p-value |
 |---|---|

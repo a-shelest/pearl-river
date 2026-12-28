@@ -1,6 +1,6 @@
 # Our mission
 
-Find out what works best for building software when AI agents do much of the work, prove it with experiments, and turn it into a way of working that anybody can use.
+Find out what works best for building software when AI agents do much of the work, test it with experiments, and turn it into a way of working that anybody can use.
 
 This page explains [the README](README.md) in more detail. The expectations here come from the user requirements. **They are ideas to test, and not findings.** Where our notes already speak for or against one, the page says so.
 
