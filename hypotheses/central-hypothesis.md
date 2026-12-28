@@ -59,7 +59,7 @@ Either result would be useful, because it says which established practice to kee
 
 ## Evidence for
 
-Nothing yet.
+- [The project matters](../sources/papers/2606.28235.md), grade B. In the same 280 projects, how a project handles changes made 1.76 times as much difference for changes by agents as for those by people. Weak support: it shows that the conditions weigh more with agents, but not that the best choice is another one.
 
 ## Evidence against
 

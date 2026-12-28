@@ -5,7 +5,7 @@ applies_to: "Teams and single developers who let agents write code, in new and e
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 32
+independent_sources: 33
 disagreement: "Tests with agents favour a full text at the start. A large study of public projects found no fewer bugs with specifications"
 ---
 # Requirements, planning and dividing work
@@ -88,7 +88,7 @@ Changed on 2026-12-28: this page said that nobody had measured whether specifica
 
 ## Open questions
 
-- Does a guided process with fixed steps give better results than one direct request with the same content? No independent comparison was found. The nearest study found a small gain from checks within such a process.
+- Does a guided process with fixed steps give better results than one direct request with the same content? One company's test found a gain for features and larger changes, and none for repairs, but the numbers are small. ([four processes and a direct request](../../sources/articles/uvik.net-blog-spec-driven-development-benchmark-e6acdc.md))
 - How should agent work be sized and forecast?
 - What is the least project management that works for more than one team?
 
@@ -98,6 +98,7 @@ Changed on 2026-12-28: this page said that nobody had measured whether specifica
 
 ## Sources
 
+- [Spec-Driven Development Benchmark 2026](../../sources/articles/uvik.net-blog-spec-driven-development-benchmark-e6acdc.md), grade B
 - [Spec-Driven Development as Prescribed and as Practiced](../../sources/papers/2608.25202.md), grade B
 - [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](../../sources/papers/2602.11988.md), grade B
 - [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade B

@@ -11,7 +11,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 61 | 2026-12-29 | 2027-03-29 |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 63 | 2026-12-29 | 2027-03-29 |
 | [Context](topics/context/overview.md) | Answered | medium | 21 | 2026-12-29 | 2027-03-29 |
 | [Data analysis](topics/data-analysis/overview.md) | Partial | medium | 14 | 2026-12-29 | 2027-03-29 |
 | [Effects on jobs](topics/effects-on-jobs/overview.md) | Partial | medium | 6 | 2026-12-29 | 2027-03-29 |
@@ -64,14 +64,14 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 18 | 2026-12-29 | 2027-03-29 |
 | [Moving old code](practice/process/moving-old-code.md) | Partial | medium | 13 | 2026-12-29 | 2027-03-29 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 2026-12-28 | 2027-03-28 |
-| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Answered | medium | 32 | 2026-12-29 | 2027-03-29 |
+| [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Answered | medium | 33 | 2026-12-29 | 2027-03-29 |
 | [Security in the development process](practice/process/security.md) | Answered | medium | 21 | 2026-12-29 | 2027-03-29 |
 | [Testing](practice/process/testing.md) | Answered | medium | 15 | 2026-12-28 | 2027-03-28 |
 | [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 17 | 2026-12-29 | 2027-03-29 |
 | [Tools to monitor agents compared](projects/agent-monitoring.md) | Partial | medium | 10 | 2026-12-29 | 2027-03-29 |
 | [Browser and tool access compared](projects/browser-and-tool-access.md) | Partial | medium | 11 | 2026-12-29 | 2027-03-29 |
 | [Coding agents compared](projects/coding-agents.md) | Answered | medium | 22 | 2026-12-29 | 2027-03-29 |
-| [Guided development processes compared](projects/guided-development.md) | Partial | medium | 11 | 2026-12-29 | 2027-03-29 |
+| [Guided development processes compared](projects/guided-development.md) | Partial | medium | 12 | 2026-12-29 | 2027-03-29 |
 | [Memory and document tools compared](projects/memory-documents-and-retrieval.md) | Partial | medium | 7 | 2026-12-29 | 2027-03-29 |
 | [Personal assistants compared](projects/personal-assistants.md) | Partial | medium | 9 | 2026-12-29 | 2027-03-29 |
 | [Visual builders compared](projects/visual-workflow-builders.md) | Partial | low | 7 | 2026-12-29 | 2027-03-29 |

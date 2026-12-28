@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 61
+independent_sources: 63
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -44,6 +44,8 @@ This page covers output, review and merging, and gives [one way of working from 
 - In 655 firms agents raised the lines written by 44.0%. Finished tasks rose by 13.7%, which could be chance. Changes waited 59.9% longer for a reviewer, and the review took 58.5% longer. AI review tools did not remove this. ([655 firms](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md))
 - Among 500,000 developers on GitHub agents raised saved changes by 240% and releases by only 30%. ([writing and shipping](../../sources/articles/nber.org-papers-w35275-36a18d.md))
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
+- In 280 public projects the receiving project decided more about how long a change by an agent waits than the agent did, and more than for people's changes. ([the project matters](../../sources/papers/2606.28235.md))
+- In 1.02 million reviewed changes, reviews with agents were faster and not better. ([three generations of review](../../sources/papers/2607.13196.md))
 - Changes by agents mostly wait for somebody to start: 17.6 hours against 3.4 for others. Once started, they are read faster although they are larger, which is a warning sign. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
 - In 456,000 requests by five agents, their changes were simpler than those of people and were accepted less often. ([456,000 requests by agents](../../sources/papers/2507.15003.md))
 - Studies of public projects can point either way, depending on how the data are cut. ([what decides the effect on review](../../sources/papers/2607.07980.md))
@@ -164,6 +166,8 @@ Only the abstracts of these papers were read.
 
 ## Sources
 
+- [For Coding Agents, the Repository Matters](../../sources/papers/2606.28235.md), grade B
+- [From Human-Centric to Agentic Code Review](../../sources/papers/2607.13196.md), grade B
 - [Artificial Intelligence in the Firm: Bottlenecks in Software Production](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md), grade B
 - [Writing Code vs. Shipping Code](../../sources/articles/nber.org-papers-w35275-36a18d.md), grade B
 - [AI Writes Faster Than Humans Can Review](../../sources/papers/2607.01904.md), grade B

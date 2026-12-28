@@ -422,7 +422,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows](2605.27922.md) | 2026-05-27 | B | evaluation, frameworks-and-platforms |
 | [Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency](2605.30208.md) | 2026-05-28 | C | agentic-software-development, human-oversight |
 | [SLR-Eval: Benchmarking LLM Agents on Real-World Software Specification Design](2605.30314.md) | 2026-05-28 | B | practice-requirements, evaluation |
-| [LongDS: Long-horizon multi-turn data analysis](2605.30434.md) | 2026-05-28 | B | data-analysis |
+| [LongDS-Bench: On the Failure of Long-Horizon Agentic Data Analysis](2605.30434.md) | 2026-05-28 | B | data-analysis |
 | [Specification-Driven Development Benchmark: Security Knowledge Transition](2606.00167.md) | 2026-05-29 | B | agentic-software-development, safety-and-security, practice |
 | [Which Institutional Frameworks Do Chatbots Assume? Auditing Jurisdictional Defaults in Multilingual LLMs](2606.00333.md) | 2026-05-29 | B | industry-legal, industry-public-sector |
 | [Type-Error Ablation and AI Coding Agents](2606.01522.md) | 2026-06-01 | B | practice, tools-and-protocols |
@@ -461,6 +461,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption](2606.26289.md) | 2026-06-24 | B | agentic-software-development |
 | [Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection in LLM Agents](2606.26479.md) | 2026-06-25 | C | safety-and-security, evaluation |
 | [Mostly Automatic Translation of Language Interpreters from C to Safe Rust](2606.27122.md) | 2026-06-25 | B | practice, agentic-software-development |
+| [For Coding Agents, the Repository Matters](2606.28235.md) | 2026-06-26 | B | agentic-software-development |
 | [Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem](2606.29116.md) | 2026-06-27 | B | workflows-and-orchestration, frameworks-and-platforms |
 | [OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks](2606.29537.md) | 2026-06-28 | B | evaluation, tools-and-protocols |
 | [Diagnosing and Mitigating Context Rot in Long-horizon Search](2606.29718.md) | 2026-06-29 | B | context, retrieval-and-rag |
@@ -491,6 +492,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Trust but Verify? Uncovering the Security Debt of Autonomous Coding Agents](2607.12428.md) | 2026-07-14 | B | safety-and-security, practice |
 | [Evidence-Grounded AI for Musculoskeletal Care](2607.12527.md) | 2026-07-14 | C | operations-and-cost, industry-health-and-life-sciences |
 | [Self-Improving AI Coding Agents Through Accumulated Behavioral Rules: A Closed-Loop Framework](2607.13091.md) | 2026-07-13 | B | practice, agentic-software-development, memory |
+| [From Human-Centric to Agentic Code Review: The Impact of Different Generations of Generative AI Technology on Review Quality](2607.13196.md) | 2026-07-14 | B | agentic-software-development |
 | [Generative Compilation: On-the-Fly Compiler Feedback as AI Generates Code](2607.13921.md) | 2026-07-15 | B | practice |
 | [Test Coverage Analysis of Agentic Pull Requests](2607.18057.md) | 2026-07-20 | B | agentic-software-development, evaluation, practice |
 | [TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization](2607.18161.md) | 2026-07-20 | B | practice, agentic-software-development |

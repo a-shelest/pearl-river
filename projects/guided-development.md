@@ -5,7 +5,7 @@ applies_to: "Projects that lead a coding agent through specification, plan, buil
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 11
+independent_sources: 12
 disagreement: "Sellers claim fewer bugs, and a study of 119 public projects found none. Practitioners differ on whether a specification is worth keeping after the change"
 ---
 # Guided development processes compared
@@ -16,16 +16,19 @@ Open projects that give a coding agent a process, such as Spec Kit, OpenSpec, BM
 
 Use one for larger new features, and a direct request for small changes. Start with **OpenSpec** when the code already exists, or **Superpowers** when one developer wants a process that starts by itself. Take Spec Kit when a company wants to adapt the steps, and BMAD when several people must decide much before coding.
 
-Confidence is medium that writing down the wish first helps an agent with larger work. Do not choose these tools to get fewer bugs: in a large study of public projects that claim did not hold. It is low for the choice between the tools, because nobody has measured the finished software of these four side by side.
+Confidence is medium that writing down the wish first helps an agent with larger work. Do not choose these tools to get fewer bugs: in a large study of public projects that claim did not hold. It is low for the choice between the tools. One test measured three of them side by side, and the differences were too small to rank them. Superpowers was not in it.
+
+Changed on 2026-12-29: this page said that nobody had measured the finished software of these tools side by side. A test from October 2026 did.
 
 ## What is known
 
+- In one company's test with 50 real tasks, reviewers accepted 40 to 42 with a guided process and 36 with a direct request of the same text. That gap could be chance. It was large for features, data pipelines and changes to three or more files, and absent for repairs and small tasks. Spec Kit, Kiro, BMAD and OpenSpec came out alike, and OpenSpec was the quickest of them. ([four processes and a direct request](../sources/articles/uvik.net-blog-spec-driven-development-benchmark-e6acdc.md))
 - People who use such tools report more reliable agents, and pay with more tokens and more reading. One team wrote on Reddit that it measured up to three times the tokens and about twice the time of a direct request. ([specifications in practice](../sources/papers/2608.25202.md))
 - They use them for new features and mostly not for small tasks, repairs or scripts. ([specifications in practice](../sources/papers/2608.25202.md))
 - OpenSpec and Spec Kit account for 85% of use in a sample of public projects. ([specifications in practice](../sources/papers/2608.25202.md))
 - One author scored the tools from their documents. BMAD covers the most of the process with 10 of 12 points, Spec Kit got 8, OpenSpec 6 and Get Shit Done 4. The author made one of the six tools compared, so treat this as an opinion. ([six process tools compared](../sources/papers/2606.04967.md))
 - Specifications go out of date. In projects with OpenSpec, three models found that about 10% of the examples whose test was edited later no longer agreed with that test. By hand 61% of these reports were right. ([specifications that go stale](../sources/papers/2612.40537.md))
-- The claim that written specifications lead to fewer bugs did not hold in 88,052 changes of 119 public projects. None of them used one of the tools on this page, so the tools themselves remain untested. ([do specifications prevent bugs](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
+- The claim that written specifications lead to fewer bugs did not hold in 88,052 changes of 119 public projects. None of them used one of the tools on this page. ([do specifications prevent bugs](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
 - Short exact rules did help: violations of the named rules fell from 148 to 23 over five models. ([a short frame of rules before the task](../sources/papers/2609.23270.md))
 - In a strict process the agent mostly stayed within its files, but the agent that led the work judged its own checks too kindly, and once added work to an approved plan. More than half of the nine pieces of work were texts and not software. ([gated process on nine features](../sources/papers/2611.05094.md))
 - Projects with the best specifications spent 11.8% of commits on bug fixes, and those with the worst 20.4%. The better ones also had more contributors, so this does not prove a cause. ([what good specifications contain](../sources/papers/2610.07534.md))
@@ -64,8 +67,8 @@ With any of them, do three things that the tools leave to you: name an owner for
 
 ## Open questions
 
-- Does a guided process reach a tested release more often than a direct request with the same content? This is the first planned sample of this project.
-- Which of these tools gives the best software for the least money?
+- Does a guided process reach a tested release more often than a direct request with the same content? One company's test says yes for larger work. This is the first planned sample of this project.
+- Does Superpowers do as well as the tools that were tested?
 
 ## Where to look next
 
@@ -74,6 +77,7 @@ With any of them, do three things that the tools leave to you: name an owner for
 
 ## Sources
 
+- [Spec-Driven Development Benchmark 2026](../sources/articles/uvik.net-blog-spec-driven-development-benchmark-e6acdc.md), grade B
 - [Spec-Driven Development as Prescribed and as Practiced](../sources/papers/2608.25202.md), grade B
 - [From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents](../sources/papers/2606.04967.md), grade C
 - [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../sources/papers/2612.40537.md), grade B

@@ -164,4 +164,5 @@ Built by `scripts/run.py`. Do not edit.
 | [SWE-bench Multilingual](swebench.com-multilingual.html-f7605f.md) | unknown | B | evaluation, agentic-software-development, practice |
 | [Deutsche Telekom: MINDR and the RAN Guardian Agent](telekom.com-en-newsroom-latest-updates-media-information-2026-2-mindr-ai-agents-cbffe8.md) | 2026-02-25 | C | industry-telecoms, human-oversight |
 | [GOV.UK AI chat completes public pilot](ukauthority.com-articles-gov-uk-ai-chat-completes-public-pilot-47ddc5.md) | 2026-03-25 | C | industry-public-sector, retrieval-and-rag |
+| [Spec-Driven Development Benchmark 2026: Spec Kit vs Kiro vs BMAD vs OpenSpec vs No Spec](uvik.net-blog-spec-driven-development-benchmark-e6acdc.md) | 2026-12-13 | B | agentic-software-development |
 | [Vals Legal AI Report](vals.ai-vlair-1a502b.md) | 2025-02-27 | B | industry-legal, evaluation |

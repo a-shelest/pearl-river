@@ -11,6 +11,7 @@
 | arxiv:2606.27045 | The Spec Growth Engine: Spec-Anchored, Code-Coupled, Drift-Enforced Architecture for AI-Assisted Software Development | 2026-06-25 | https://arxiv.org/abs/2606.27045 |  |  | catalogued |
 | arxiv:2606.27122 | Mostly Automatic Translation of Language Interpreters from C to Safe Rust | 2026-06-25 | https://arxiv.org/abs/2606.27122 | practice, agentic-software-development | high | noted |
 | web:doi.org/10.1145/3805689.3806728 | The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems | 2026-06-25 | https://doi.org/10.1145/3805689.3806728 | foundations, safety-and-security, frameworks-and-platforms | high | noted |
+| arxiv:2606.28235 | For Coding Agents, the Repository Matters | 2026-06-26 | https://arxiv.org/abs/2606.28235 | agentic-software-development | high | catalogued |
 | web:doi.org/10.1038/s41591-026-04503-6 | Generative AI-enabled clinical decision support system in primary care: a pragmatic, cluster-randomized trial | 2026-06-26 | https://doi.org/10.1038/s41591-026-04503-6 | human-oversight | high | noted |
 | arxiv:2606.28756 | AICID: Unique Identifiers for AI Scientists | 2026-06-27 | https://arxiv.org/abs/2606.28756 | industry-scientific-research | medium | catalogued |
 | arxiv:2606.29116 | Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem | 2026-06-27 | https://arxiv.org/abs/2606.29116 | workflows-and-orchestration, frameworks-and-platforms | high | noted |
