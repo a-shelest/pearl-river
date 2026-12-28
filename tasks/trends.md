@@ -6,12 +6,12 @@ Once a week, step back: say where the field is going, clean up what has grown, a
 
 ## Minutes
 
-60
+35
 
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task trends --minutes 60 --items 1 --only trends`
+2. `python3 scripts/run.py start --task trends --minutes 35 --items 1 --only trends`
 3. **Test first**, before changing any page. Answer every question in [evaluation](../evaluation/fixed.md) using only the .md files. Score each one in [scores](../evaluation/scores.md): answered with sources, sent to a checked source, honestly unknown, or wrong. A link counts as a checked source only if a run opened it and the page says which part of the question it answers. If only the abstract was read, the abstract itself has to answer the question. Report the four numbers separately, for each set of questions.
 4. Each wrong or honestly unknown answer goes to the queue: `python3 scripts/run.py gap --reason 2 --id gap:test-f2 --what "F2 failed: no page says when one agent is enough"`.
 5. On the first run of a month, replace the questions in [the new set](../evaluation/new.md).

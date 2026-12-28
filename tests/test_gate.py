@@ -70,6 +70,15 @@ class RuleFile(unittest.TestCase):
         self.assertEqual(check, {"context": "gate", "integration_id": 15368})
         self.assertIn("context=gate", (REPO / ".github/workflows/gate.yml").read_text("utf-8"))
 
+    def test_only_an_event_that_uses_the_workflow_from_main_wakes_the_gate(self):
+        text = (REPO / ".github/workflows/gate.yml").read_text("utf-8")
+        events = text.partition("\non:\n")[2].partition("\npermissions:")[0]
+        self.assertEqual([line.strip() for line in events.splitlines() if line.startswith("  ") and line[2] != " "],
+                         ["workflow_run:"])
+        for name, file in (("Save", "save.yml"), ("Checks", "checks.yml")):
+            self.assertIn(f"\nname: {name}\n", "\n" + (REPO / ".github/workflows" / file).read_text("utf-8"))
+            self.assertIn(name, events)
+
 
 if __name__ == "__main__":
     unittest.main()

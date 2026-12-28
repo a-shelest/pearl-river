@@ -6,12 +6,12 @@ Find what was published since the last news run and keep only what changes what 
 
 ## Minutes
 
-30
+15
 
 ## Steps
 
 1. Read the rules for research runs in [AGENTS.md](../AGENTS.md).
-2. `python3 scripts/run.py start --task news --minutes 30 --items 1 --only news`
+2. `python3 scripts/run.py start --task news --minutes 15 --items 1 --only news`
 3. Open the last finished news run in [the run list](../ledger/index.md) and note its date. If there is none, go back seven days.
 4. Fetch papers since then: `python3 scripts/run.py fetch arxiv "ti:agent OR ti:agentic" --count 100`. If all 100 are new, fetch the next page with `--start 100`.
 5. In [the registry](../sources/registry.md), open the sources of the kind `news`, starting with the ones checked longest ago. Catalogue what is about agents, and write today's date under "last checked".
