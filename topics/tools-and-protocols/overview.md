@@ -182,7 +182,7 @@ Choose something else when:
 - [Model Context Protocol (MCP) at First Glance: Studying the Security and Maintainability of MCP Servers](../../sources/papers/doi.org-10.1145-3814959-503767.md), grade A
 - [MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers](../../sources/papers/2508.14925.md), grade B
 - [AgentBound: Securing Execution Boundaries of AI Agents](../../sources/papers/doi.org-10.1145-3808103-c0c15b.md), grade A
-- [Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward](../../sources/papers/2602.12430.md), grade B
+- [Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward](../../sources/papers/2602.12430.md), grade C
 - [MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive and MCP-Augmented Environments](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md), grade A
 - [Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents](../../sources/papers/2608.11888.md), grade B
 - [GPT-4V(ision) is a Generalist Web Agent, if Grounded](../../sources/papers/2401.01614.md), grade A
