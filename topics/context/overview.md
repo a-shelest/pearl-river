@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "What an agent gets to read at each step: instructions, tools, documents, results and its own history"
 disagreement: "How much managing the history helps. It matters much with little space and little with a lot of space"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 21
 ---
 # Context
@@ -41,13 +41,13 @@ Use one session for each task. When the history gets long, first drop old tool o
 - Dropping old messages without care cut success from 56.7 to 22.0%, and repeating the plan hardly helped. Goal, limits, results and open points belong together. ([plans fade](../../sources/papers/2606.22953.md))
 - Shortened histories turn open questions into apparent conclusions. ([what is lost when history is shortened](../../sources/papers/2611.25673.md))
 - After a summary an agent left its chosen solution for a workaround. ([direction lost in summaries](../../sources/papers/2611.38421.md))
-- No method kept more than about two thirds of the facts in prose, so keep the original too. ([what summaries keep](../../sources/papers/2612.22551.md))
+- No method kept more than about two thirds of the facts in prose, so keep the original too. On long records of a coding agent, keeping the start and the end saved 88% of the evidence, and a summary by a model 25% or less. ([what summaries keep](../../sources/papers/2612.22551.md))
 - After several summaries 97.2% of firm stops had lost their force. Let code check them. ([rules lost in handoffs](../../sources/papers/2608.24569.md))
 - In some agents planted text passed a summary as if the user had approved it. ([false approval through a summary](../../sources/papers/2610.29869.md))
 
 ### Cost
 
-- Text behind an unchanged start is 10 to 50 times cheaper. Clearing old results after each step cost 2.35 times the best possible, and one rare sweep 1.01 times. ([clearing context](../../sources/papers/2612.28038.md))
+- Text behind an unchanged start is 10 to 50 times cheaper. Clearing old results after each step cost 2.35 times the best possible, and one rare sweep 1.01 times. In live runs the rare sweep solved as many tasks, within 2 points. ([clearing context](../../sources/papers/2612.28038.md))
 - A stable start and shorter tool output cut the cost of long sessions by 28 to 51%. ([costs inside a coding agent](../../sources/papers/2612.11850.md))
 - Shrinking the history very early lowered success. ([HarnessTax](../../sources/papers/2612.05657.md))
 - An open model that marks the lines it needs saved up to 39% of the tokens. ([dropping lines the agent does not need](../../sources/papers/2607.18213.md))

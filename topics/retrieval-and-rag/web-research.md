@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Agents that search the web and write a report with sources, up to the end of 2026"
 disagreement: "None found. Tests agree that reports look better than they are"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 17
 ---
 # Web research and reports
@@ -31,8 +31,8 @@ Write down what you want to decide with the report, and let the agent ask one or
 ### Sources
 
 - Only 39 to 77% of claims were supported by the source beside them, although over 94% of links worked. ([links that do not support the claim](../../sources/papers/2605.06635.md))
-- Another test found 3 to 13% of links that had probably never existed. A tool that tests links brought broken ones below 1%. ([links that never existed](../../sources/papers/2604.03173.md))
-- With 150 searches in place of 2, support by the sources fell by about 42%. ([links that do not support the claim](../../sources/papers/2605.06635.md))
+- Another test found 3 to 13% of links that had probably never existed. Of two research agents one was the worst of all and one among the better ones. A tool that tests links brought broken ones below 1%. ([links that never existed](../../sources/papers/2604.03173.md))
+- With 150 uses of tools in place of 2, support by the sources fell by 22 points for one model and 62 for another. ([links that do not support the claim](../../sources/papers/2605.06635.md))
 - Agents often put a guessed number in the question, and the search returns pages that agree. ([the answer in the question](../../sources/papers/2612.40000.md))
 - On debated questions the answers were one-sided. ([one-sided answers with sources](../../sources/papers/2509.04499.md))
 - Thirteen words added to one public page got into 38 to 51% of reports. ([thirteen words that change a report](../../sources/papers/2605.24245.md))

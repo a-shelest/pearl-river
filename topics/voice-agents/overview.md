@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Agents that talk with people on the phone or by a microphone, up to the end of 2026"
 disagreement: "Field trials report gains in simple calls, while tests with harder calls find many failures. The jobs differ"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 15
 ---
 # Voice agents
@@ -14,7 +14,7 @@ How well agents work when people talk to them, and how to build and test them.
 
 ## Short answer
 
-Use voice for short calls with one clear goal, such as an interview with fixed questions, a reminder or a simple order. For harder jobs the same model does far worse by voice than by text: in one test 85% in text and at most 51% by voice.
+Use voice for short calls with one clear goal, such as an interview with fixed questions, a reminder or a simple order. For harder jobs a voice agent does far worse than the best text agent: in one test at most 51%, against 85% for a text model that thinks first. A text model that answers at once reached 54%, so part of the gap is the missing time to think.
 
 Build it from three parts that you can test one by one: speech to text, a language model, and text to speech. Let the caller confirm names, numbers and dates. Check after each call that the agent really did what it said.
 
@@ -29,7 +29,7 @@ Build it from three parts that you can test one by one: speech to text, a langua
 
 ### How far the tests go
 
-- With clear sound voice agents finished 31 to 51% of service tasks, and 26 to 38% with noise and accents. In text a strong model reached 85%. ([voice against text](../../sources/papers/2603.13686.md))
+- With clear sound voice agents finished 31 to 51% of service tasks, and 26 to 38% with noise and accents. In text a model that thinks first reached 85%, and one that answers at once 54%. Accents cost one system 18 points and another 1. ([voice against text](../../sources/papers/2603.13686.md))
 - None of five leading speaking models finished more than 25% of longer working tasks at the first try. ([whole jobs by voice](../../sources/papers/2609.34973.md))
 - Each of eleven systems failed at least a quarter of 160 sales and service cases, and each broke rules. ([voice in sales and service software](../../sources/papers/2612.23753.md))
 - Names that sound alike and long calls hurt most. Accuracy fell by 40.5 points in the second half of a long order. ([mistakes that grow in a call](../../sources/papers/2612.04598.md))
@@ -37,7 +37,7 @@ Build it from three parts that you can test one by one: speech to text, a langua
 
 ### How to build and test them
 
-- Systems of three parts used tools better than a single model that hears and speaks. ([three parts or one speech model](../../sources/papers/2510.07978.md))
+- Systems of three parts used tools better than most single models that hear and speak. One such model came close. In Indian languages the weak part was hearing: perfect transcripts added at least 24 points. ([three parts or one speech model](../../sources/papers/2510.07978.md))
 - Models that choose the right tool equally often still differ widely over whole calls. ([the language model inside a phone agent](../../sources/papers/2609.20152.md))
 - Some agents say that a card is blocked and have not done it. Compare the words with the database. ([a call that must end right](../../sources/papers/2607.27453.md))
 - Test with sound, because a written record hides pauses and interruptions. ([one number for a phone agent](../../sources/papers/2609.30514.md))

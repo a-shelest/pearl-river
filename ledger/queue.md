@@ -24,12 +24,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:1-25-topics-retrieval-and-rag-web-research | 4 | For the default choice on topics/retrieval-and-rag/web-research.md, read beyond the summary: arxiv:2610.18092, arxiv:2605.06635, arxiv:2604.03173 | 2026-12-28 |
-| read:1-26-topics-simulating-people | 4 | For the default choice on topics/simulating-people/overview.md, read beyond the summary: web:doi.org/10.1038/s41586-026-10742-x, arxiv:2509.19088 | 2026-12-28 |
-| read:1-27-topics-voice-agents | 4 | For the default choice on topics/voice-agents/overview.md, read beyond the summary: arxiv:2603.13686, arxiv:2510.07978 | 2026-12-28 |
-| read:1-28-industries-office-work | 4 | For the default choice on industries/office-work/overview.md, read beyond the summary: arxiv:2504.11436 | 2026-12-28 |
-| read:1-29-topics-training-agents | 4 | For the default choice on topics/training-agents/overview.md, read beyond the summary: arxiv:2507.19457, arxiv:2610.14576, arxiv:2608.27266 | 2026-12-28 |
-| read:1-30-topics-context | 4 | For the default choice on topics/context/overview.md, read beyond the summary: arxiv:2612.28038, arxiv:2612.22551 | 2026-12-28 |
 | read:1-31-topics-operations-and-cost | 4 | For the default choice on topics/operations-and-cost/overview.md, read beyond the summary: arxiv:2612.11419 | 2026-12-28 |
 | read:2-01-research-agenda | 4 | For the part "Deciding what to build" on research-agenda.md, read beyond the summary: web:doi.org/10.1109/tse.2024.3428972, web:doi.org/10.2139/ssrn.6515898 | 2026-12-28 |
 | read:2-02-research-agenda | 4 | For the part "Building it" on research-agenda.md, read beyond the summary: arxiv:2602.03442, arxiv:2610.30157 | 2026-12-28 |

@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Improving an agent by tuning prompts or by further training of the model, up to the end of 2026"
 disagreement: "Tuning prompts often equals or beats training, but not in every task"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 17
 ---
 # Training agents
@@ -22,13 +22,13 @@ Train a small model when one narrow step repeats many thousand times, the right 
 
 ### Tuning prompts
 
-- A program that reads failed runs and rewrites prompts beat training by reward by 6% on average, with up to 35 times fewer runs. ([prompts that learn from runs](../../sources/papers/2507.19457.md))
+- A program that reads failed runs and rewrites prompts beat training by reward on five of six tasks, by 6% on average, with up to 35 times fewer runs. ([prompts that learn from runs](../../sources/papers/2507.19457.md))
 - A simpler loop did as well or better in two tests. In some games training by reward was still ahead. ([simple tuning of prompts](../../sources/papers/2608.27266.md))
 - 70% of teams with agents in real use do no further training. ([agents in production](../../sources/papers/2512.04123.md))
 
 ### Training a small model
 
-- A care service found the right behaviour with prompts first, then trained a small model on 11,600 recorded decisions. A professional who judged blind preferred it, and it was faster and cheaper. ([first a prompt, then a small model](../../sources/papers/2610.14576.md))
+- A care service found the right behaviour with prompts first, then trained a small model on 11,600 recorded decisions. A professional who judged blind preferred it, and it was faster and cheaper. But it let through more unsuitable carers, and it was not in real use yet. ([first a prompt, then a small model](../../sources/papers/2610.14576.md))
 - One company went from 45 to 93% agreement on serious alarms with 3,098 past cases. A better prompt alone gave 60%. ([Zuora trains a small model](../../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md))
 - Training on 100,000 internal documents raised useful results from 37 to 60% in one company. ([trained small model in operations](../../sources/papers/2612.38017.md))
 - About 1,700 examples taught small models a fixed set of tools, and one of them lost general knowledge. ([tools learned by heart](../../sources/papers/2605.17774.md))

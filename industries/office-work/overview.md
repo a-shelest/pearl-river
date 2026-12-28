@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Assistants and agents for email, meetings, documents, slides and spreadsheets, up to the end of 2026"
 disagreement: "How much time is saved. Two trials report 19 to 26 minutes a day, and one with groups chosen by chance about an hour a week. All three rest on what staff said"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 16
 ---
 # Office work
@@ -22,7 +22,7 @@ Do not let an agent finish office jobs alone yet. In tests it completed only a p
 
 ### What assistants save
 
-- In 66 companies chance decided who got an assistant. Users spent two hours less a week on email. What they did at work stayed the same. ([7,137 office workers](../../sources/papers/2504.11436.md))
+- In 66 companies chance decided who got an assistant. Users spent two hours less a week on email, of nearly twelve. Over everybody who was given it, it was 1.4 hours. What they did at work stayed the same. ([7,137 office workers](../../sources/papers/2504.11436.md))
 - At the British tax office, also with groups by chance, staff reported about an hour a week. ([Copilot at the tax office](../../sources/articles/gov.uk-government-publications-evaluation-report-phase-3-trial-of-microsoft-copi-fa9ec5.md))
 - At the Home Office short tasks took 28% less time, and outside assessors found the work clearly better. It could not show more output, and it adds that a third ministry found no measurable gain. ([Copilot at the Home Office](../../sources/articles/gov.uk-government-publications-m365-copilot-evaluation-report-m365-copilot-evalu-368821.md))
 - Two larger trials report more, by the guesses of the staff: 26 minutes a day for 20,000 civil servants and 19 at the ministry for work and pensions. ([Copilot for 20,000 civil servants](../../sources/articles/gov.uk-government-publications-microsoft-365-copilot-experiment-cross-government-d4a0b1.md), [Copilot at the ministry for work](../../sources/articles/gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md))

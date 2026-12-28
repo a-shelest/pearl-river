@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Agents that stand in for people in surveys, experiments and tests of products, up to the end of 2026"
 disagreement: "Averages and directions of effects are often predicted well, and single people badly. Studies differ in which of the two they measure"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 13
 ---
 # Simulating people
@@ -29,7 +29,7 @@ Averages often look right. That proves little, because the simulated people are 
 
 ### What does not work
 
-- Digital twins with over 500 known answers for each person went only weakly together with new answers, 0.20 on average over 19 studies. ([digital twins in 19 studies](../../sources/papers/2509.19088.md))
+- Digital twins with over 500 known answers for each person went only weakly together with new answers, 0.20 on average over 19 studies. With only age, sex and the like it was 0.15. ([digital twins in 19 studies](../../sources/papers/2509.19088.md))
 - Simulated Europeans followed the average of their group and not the person. They had about half as much variety as real people. ([the average in place of the person](../../sources/papers/2611.27449.md))
 - For farmers a simple random draw from known shares looked more real than any model. ([the average farmer](../../sources/papers/2609.15038.md))
 - In two trials on vaccination models were up to 75 points wrong about what people did. ([simulated people in two vaccination trials](../../sources/papers/2611.38608.md))
