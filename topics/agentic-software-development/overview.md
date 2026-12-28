@@ -100,7 +100,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - A first draft is a good question for searching the project. ([RepoCoder](../../sources/papers/2303.12570.md)) Results of tests bring most of the gain in repairing, and explaining alone brings 2 to 3%. ([models that explain their code to debug it](../../sources/papers/2304.05128.md))
 - An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
 - About 30% of real runs at one company went wrong. A second program that watches and gives a hint lowered interventions by engineers by 4.2% in a live trial. ([putting agents back on track](../../sources/papers/2602.17037.md))
-- For very rare languages, strong agents write a Python program that produces the code. Without that way out they did much worse. ([unfamiliar languages](../../sources/papers/2606.10933.md))
+- For very rare languages, strong agents write a program in a common language that produces the code. Without that way out they did much worse in two of four. ([unfamiliar languages](../../sources/papers/2606.10933.md))
 
 ## Approaches compared
 
