@@ -29,7 +29,7 @@ Use one session for each task. When the history gets long, first drop old tool o
 
 ### Instructions
 
-- A file with rules for the agent saved about 29% of the time on 124 changes, with similar results. ([rules file saves time](../../sources/papers/2601.20404.md))
+- A file with rules for the agent saved about 29% of the time on 124 changes. Whether the results were right was not tested. ([rules file saves time](../../sources/papers/2601.20404.md))
 - No best form for such files is known, as 466 projects show. ([what 466 projects tell their agents](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md))
 - In 23.0% of 356 projects these files named code that no longer exists. ([old statements in rules files](../../sources/papers/2606.09090.md))
 - Anthropic advises few tools without overlap, and a few typical examples in place of a list of special cases. ([Anthropic on context](../../sources/articles/anthropic.com-engineering-effective-context-engineering-for-ai-agents-42f679.md))

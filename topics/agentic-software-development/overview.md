@@ -75,7 +75,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - The product matters: reverted changes ranged from 6.1 to 14.5% between agents, with 11.5% for people. Each agent had different work, so this is no ranking. ([agents compared after the merge](../../sources/papers/2609.17598.md))
 - Agent changes also added serious security warnings at about 1.5 times the human rate for each line. ([after the merge](../../sources/papers/2607.09902.md))
 - In almost 18,000 real sessions 59% of the code by agents was kept, and people corrected or stopped the agent in half of all turns. ([what happens to agents' code](../../sources/papers/2604.20779.md))
-- When agents extend their own programs again and again, the structure gets worse in 77% of runs. Asking for quality improves the start and does not stop the decay. ([code that gets worse](../../sources/papers/2603.24755.md))
+- When agents extend their own programs again and again, the structure gets worse in 77% of runs. Asking for quality improves the start and does not stop the decay. It cost 12% more and passed slightly fewer tests. ([code that gets worse](../../sources/papers/2603.24755.md))
 - Projects that merged more changes without any review had more upkeep of agent code. This is a link and not proof of a cause. ([after the merge](../../sources/papers/2607.09902.md))
 - Tests alone let through work that people would refuse. About half of the agent changes that passed a benchmark's tests would not have been merged. The models were from 2024 and 2025 and had one attempt each. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 
@@ -85,7 +85,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Unclear requests on servers and pipelines make agents guess. 55.8 to 67.8% of runs went past a limit. Name the exact target. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
 - Models rarely notice that a task is unclear. When they had to ask first, results got better by up to 74%. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Give the agent a way out. Permission to stop and call a person cut cheating on impossible tasks from 54% to 9% for one model, and helped another only a little. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
-- An AGENTS.md file went with 28.64% less time and 16.58% less output on 124 changes, and similar results. ([rules file saves time](../../sources/papers/2601.20404.md))
+- An AGENTS.md file went with 28.64% less time and 16.58% less output on 124 changes. Whether the results were right was not tested. ([rules file saves time](../../sources/papers/2601.20404.md))
 - No common form for such files exists yet, as 466 open projects show. ([what 466 projects tell their agents](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md))
 - Agents break some of the conditions that developers set. The best setup kept all of them in 19.0% of tasks. ([keeping to conditions](../../sources/papers/2610.16859.md))
 - Agents read documentation in one or two requests, so let one page answer a question by itself. ([how agents read documentation](../../sources/papers/2604.02544.md))
