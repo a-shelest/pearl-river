@@ -133,6 +133,11 @@ Source: [note](sources/papers/2502.11371.md). More: [knowledge graphs](topics/kn
 Open source software that runs containers, which are packaged programs, across many machines. It restarts, scales and updates them. Also called: K8s. EKS is the version run by AWS, and AKS the one run by Azure. Label: common.
 Source: [note](sources/articles/docs.aws.amazon.com-decision-guides-latest-decision-guides-choosing-aws-containe-2d42db.md). More: [containers and Kubernetes](practice/cloud/containers-and-kubernetes.md).
 
+### Language server
+
+A program that knows the structure of the code and answers questions about it, such as where something is defined and what is wrong. Editors use it for people, and agents can use it too. Also called: LSP, after the protocol it speaks. Label: common.
+Source: [note](sources/papers/2612.29124.md). More: [our mission](mission.md#tools).
+
 ### Model as a judge
 
 Using a model to score the output of another model or agent. Also called LLM-as-a-judge. Label: common.
@@ -202,6 +207,11 @@ Source: [note](sources/papers/2604.19299.md). More: [models for agents](topics/m
 
 A benchmark of 500 real problems from open-source Python projects, checked by people. An agent passes a task when the project's tests pass after its change. Label: common.
 Source: [note](sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md). More: [evaluation](topics/evaluation/overview.md).
+
+### Syntax tree
+
+The structure of code as a program sees it: functions, conditions and values in place of lines of text. Comparing two trees shows what changed in the structure, and ignores layout. Also called: abstract syntax tree, AST. Label: common.
+Source: [Python documentation](https://docs.python.org/3/library/ast.html). More: [our mission](mission.md#candidate-hypotheses).
 
 ### Token
 

@@ -6,6 +6,10 @@ result_expires: none
 ---
 # When agents write most of a team's code, human review limits delivery more than writing does
 
+## Null hypothesis
+
+Human review takes the same share of delivery time, or less, when agents write most of the code.
+
 ## What would disprove it
 
 Written before looking for evidence. Any one of these makes it wrong:

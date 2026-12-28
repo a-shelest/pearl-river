@@ -372,7 +372,7 @@
 | arxiv:2612.29081 | From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents | 2026-12-17 | https://arxiv.org/abs/2612.29081 | memory, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.29099 | HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks | 2026-12-17 | https://arxiv.org/abs/2612.29099 |  | low | skipped |
 | arxiv:2612.29115 | From Relevance to Utility: Yuanbao Search for LLM Agents | 2026-12-17 | https://arxiv.org/abs/2612.29115 | retrieval-and-rag | medium | catalogued |
-| arxiv:2612.29124 | SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents | 2026-12-17 | https://arxiv.org/abs/2612.29124 | operations-and-cost, agentic-software-development | low | catalogued |
+| arxiv:2612.29124 | SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents | 2026-12-17 | https://arxiv.org/abs/2612.29124 | operations-and-cost, agentic-software-development, practice | high | noted |
 | arxiv:2612.29125 | CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels | 2026-12-17 | https://arxiv.org/abs/2612.29125 | workflows-and-orchestration, reasoning-and-planning, agentic-software-development | medium | catalogued |
 | arxiv:2612.29131 | EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis | 2026-12-17 | https://arxiv.org/abs/2612.29131 | tools-and-protocols, reasoning-and-planning | medium | catalogued |
 | arxiv:2612.29155 | Building Agentic Inference Platforms: The Case for Storage | 2026-12-17 | https://arxiv.org/abs/2612.29155 | operations-and-cost, frameworks-and-platforms | medium | catalogued |

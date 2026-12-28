@@ -107,6 +107,18 @@ Each hypothesis has one file in `hypotheses/`: the statement, the type of job it
 - **Three results:** supported, rejected or open. A rejected one stays on record with the reason.
 - **Results expire.** A supported hypothesis is tested again after 90 days, or sooner if new evidence disagrees.
 
+### Experiments
+
+User requirement, 2026-12-28: hypotheses are tested by experiments. Each one changes one factor, measures the outcome, and uses the result to support or reject the hypothesis. No single experiment proves anything for good.
+
+1. **Question and hypothesis.** A focused question, a prediction that can turn out wrong, and a null hypothesis: there is no difference.
+2. **Design.** One factor that changes, one main measure, a control, and everything else kept the same.
+3. **Data.** Enough runs to avoid flukes, and a test of whether the difference could be chance, usually p below 0.05.
+4. **Result.** Supported, or rejected and revised. A supported result is repeated.
+5. **Explanation.** Why it probably happened, how it fits what is known, its limits, and the next test.
+
+Published studies are evidence too. Where a question cannot be tested here, runs look for studies that worked this way, and grade them by how well they did. [First practical samples](2026-12-27-first-samples.md) says how many runs an experiment needs, and what stands in for a group of people.
+
 ### A self-learning system
 
 User requirement: this is a self-learning system. It learns about agentic AI, and it also learns how to research better.
@@ -434,7 +446,7 @@ There are two separate tests **(review)**. A sample is often built to settle a d
 **Ready to experiment** decides whether a sample design is written:
 
 - At least two credible options are known, each backed by at least one source that is not its vendor.
-- The question is stated, with what each result would mean. Open disagreements are welcome.
+- The question, the null hypothesis, the one factor that changes, the control and the main measure are stated, with what each result would mean. Open disagreements are welcome.
 - Everything that is not being compared is fixed to a sensible default.
 - Every tool has trusted documentation or a template, with a licence that allows its use.
 - It is safe, measurable and can run on free GitHub Actions.

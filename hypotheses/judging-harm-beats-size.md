@@ -6,6 +6,10 @@ result_expires: none
 ---
 # Judging how much harm a change could do picks the changes that can skip a person better than its size does
 
+## Null hypothesis
+
+For the same share of changes that skip a person, choosing by possible harm lets through as many faulty changes as choosing by size.
+
 ## What would disprove it
 
 Written before looking for evidence. The comparison needs the same projects and about the same share of changes skipping a person. Any one of these makes it wrong:

@@ -179,6 +179,10 @@ class Checks(unittest.TestCase):
         self.swap(HYPOTHESIS, "Written before any testing. Say what result would make it wrong.", "")
         self.one_problem(HYPOTHESIS, "What would disprove it")
 
+    def test_hypothesis_needs_a_null_hypothesis(self):
+        self.swap(HYPOTHESIS, "What we assume until the evidence says otherwise: there is no difference.", "")
+        self.one_problem(HYPOTHESIS, "Null hypothesis")
+
     def pointers_page(self, links):
         self.copy("topic.md", "topics/planning/planning.md")
         write_page(self.root / "topics/planning/planning.md",
