@@ -2,7 +2,7 @@
 import time
 from pathlib import Path
 
-from scripts.pearl.lock import LOCK, WAITS, fetch, holder, write_lock
+from scripts.pearl.lock import LOCK, WAITS, NotPassed, fetch, holder, publish, write_lock
 from scripts.pearl.safety import check_outgoing, run_git
 
 RESCUE = "claude/rescue-"
@@ -65,8 +65,10 @@ def push_batch(root, run_id, message, now, sleep=time.sleep, release=False, befo
             _check(root)
             if before_push:
                 before_push(attempt)
-            run_git(root, "push", "-q", "origin", "HEAD:refs/heads/main")
+            publish(root, sleep)
             return run_git(root, "rev-parse", "HEAD").strip()
+        except NotPassed as error:
+            raise Rescued(str(error), _rescue(root, run_id)) from None
         except RuntimeError:
             if attempt < len(WAITS):
                 sleep(WAITS[attempt])

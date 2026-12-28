@@ -52,7 +52,7 @@ The learning review can propose changes once a real week is measured.
 
 ## A stronger barrier on `main`
 
-The [first plan](2026-12-27-learning-engine.md#decision-after-the-dry-run-a-stronger-barrier) lists three options. The recommendation is still option 1, a rule on `main` with a check. The first burst already met a project page with instructions for AI agents, so this is a real risk. It should be in place before the daily schedule starts on 31 December. Claude builds the check, and the owner switches on the rule in GitHub, for which Claude gives the exact steps.
+The [first plan](2026-12-27-learning-engine.md#decision-after-the-dry-run-a-stronger-barrier) lists three options. The recommendation is still option 1, a rule on `main` with a check. The first burst already met a project page with instructions for AI agents, so this is a real risk. It should be in place before the daily schedule starts on 31 December. Claude builds the check, and the owner switches on the rule in GitHub, for which Claude gives the exact steps. Both are in [the plan for the gate](2026-12-29-gate-on-main.md).
 
 ## Not in this plan
 

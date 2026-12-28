@@ -404,7 +404,7 @@ A failed final check is fixed in the run, or recorded in the ledger and put at t
 - Runs do not execute code from the repositories they study.
 - Runs do not change `AGENTS.md`, `tasks/`, `config.md`, `scripts/` or `.github/`. They record suggested improvements in the ledger for the owner to approve.
 
-**How the protected files are enforced (agreed).** The push script refuses a push that changes them. A check on GitHub also looks at every push to main and reports any change to them. This detects a breach but cannot fully prevent one: GitHub can block pushes by file path only in private or internal repositories, and scheduled runs push under the owner's own account. The weekly run lists every change to a protected file, so nothing changes quietly. After the dry run and before large unattended runs, the owner decides whether to add a stronger barrier. The options are in the implementation plan.
+**How the protected files are enforced (agreed).** The push script refuses a push that changes them. A check on GitHub also looks at every push to main and reports any change to them. This detects a breach but cannot fully prevent one: GitHub can block pushes by file path only in private or internal repositories, and scheduled runs push under the owner's own account. The weekly run lists every change to a protected file, so nothing changes quietly. The stronger barrier is a rule on `main`, described in [its own plan](../plans/2026-12-29-gate-on-main.md).
 
 ## Is it actually useful? **(call)**
 
