@@ -71,6 +71,7 @@ All tests of defined measures that we found come from companies that sell them. 
 
 ## Practical examples
 
+- [Data analysis](../data-analysis/overview.md) is about whole analyses with statistics.
 - LinkedIn picks the tables for each team from past use. ([LinkedIn's data chatbot](../../sources/papers/2507.14372.md))
 
 ## Open questions
