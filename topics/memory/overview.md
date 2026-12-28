@@ -109,7 +109,7 @@ These were not read, only their titles or abstracts.
 
 ## Sources
 
-- [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](../../sources/papers/2602.06052.md), grade B
+- [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](../../sources/papers/2602.06052.md), grade C
 - [Memory Tax: Dissecting the Net Value of Agent Memory](../../sources/papers/2610.34073.md), grade B
 - [Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents](../../sources/papers/2608.15008.md), grade B
 - [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](../../sources/papers/2612.01503.md), grade B

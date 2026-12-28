@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: high
 applies_to: "Tutors built on language models, for school and university students. Mostly chat tutors and not agents that act"
 tested: no

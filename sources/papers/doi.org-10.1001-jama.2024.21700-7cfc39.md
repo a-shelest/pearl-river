@@ -2,8 +2,8 @@
 id: web:doi.org/10.1001/jama.2024.21700
 url: https://doi.org/10.1001/jama.2024.21700
 published: "2024-10-15"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health,evaluation]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health,evaluation]
 
 ## Limits
 
-- Studies up to early 2024. Published in JAMA. The summary was read.
+Studies up to early 2024. The authors' [early copy](https://www.medrxiv.org/content/10.1101/2024.04.15.24305869) was read. Published in JAMA.
