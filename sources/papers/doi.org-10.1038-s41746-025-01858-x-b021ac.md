@@ -20,4 +20,4 @@ topics: [industry-health]
 
 ## Limits
 
-One hospital. The gains were found only in some groups of patients and physicians. The saved money is a calculation. Published in npj Digital Medicine.
+One hospital and 14 physicians. Chance decided the days with the tool, but the results compare visits where it was used with those where it was not, and the used ones were harder cases. The gains were found only in some groups, without a correction for many comparisons. The saved money is a calculation. Published in npj Digital Medicine.

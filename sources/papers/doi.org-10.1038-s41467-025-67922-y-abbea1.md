@@ -11,12 +11,14 @@ topics: [industry-health]
 
 ## What the source says
 
-- An agent that writes programs answered 84% of number questions about data from watches correctly. On open questions 83% of ratings by experts were good.
+- An agent that writes programs answered 84% of number questions about data from watches correctly. A plain model that writes code once reached 74%, and one that calculates in words 22%.
+- Raters found 83% of the answers to open questions fair or better, on a scale of five where fair is the middle.
 
 ## What we conclude
 
 - Let the agent calculate with code. One in six numbers is still wrong.
+- Corrected on 2026-12-29: this note said that experts rated 83% as good. The mark was "fair or better", and the raters were not health experts.
 
 ## Limits
 
-Rated by experts, with no measure of effects on health. Published in Nature Communications.
+Data of made-up users. No health expert checked the advice, and no effect on health was measured. By the makers, Google. Published in Nature Communications.

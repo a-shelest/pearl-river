@@ -11,17 +11,19 @@ topics: [tools-and-protocols, evaluation, multi-agent-systems]
 
 ## What the source says
 
-The authors let agents run an atomic force microscope, an instrument that feels the surface of a sample. They also made a test for the whole laboratory process, from planning to analysis.
+The authors let agents run an atomic force microscope, an instrument that feels the surface of a sample. They also made a test of 100 tasks for the whole laboratory process, from planning to analysis.
 
-- Leading models struggled with basic tasks and with coordinating steps.
-- Models that answered questions about materials well did badly in the laboratory.
+- The best model, GPT-4o, finished 65% of the tasks. It was right in 88% of tasks that only need the manual, and in 33% of those that only need analysis.
+- Claude 3.5 Sonnet, which led in earlier tests of knowledge about materials, did badly in the laboratory.
 - Agents sometimes did things that nobody had asked for. The authors call it sleepwalking.
-- Several agents did clearly better than one, but both were upset by small changes in the wording of instructions.
+- With GPT-4o several agents did better than one, 70 against 58%, on ten tasks. With the other models it made hardly a difference. Both setups were upset by small changes in the wording of instructions.
 
 ## What we conclude
 
 Knowledge of a field does not mean an agent can run its instruments. Test on the instrument, with limits in ordinary code, before leaving an agent alone with it.
 
+Corrected on 2026-12-29: this note said that several agents did clearly better than one. That was one model on ten tasks.
+
 ## Limits
 
-Models from 2025 and one kind of instrument. No test for chance was found. Peer reviewed, so grade A.
+Four models of 2024 and one kind of instrument. No test for chance was found. Peer reviewed, so grade A.

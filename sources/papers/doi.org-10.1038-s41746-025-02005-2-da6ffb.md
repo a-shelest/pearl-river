@@ -19,4 +19,4 @@ topics: [industry-health,evaluation]
 
 ## Limits
 
-One kind of document, from one health system. Published in npj Digital Medicine.
+One kind of document, from one health system, tested on 40 summaries. The good result is for the best of several models. A small open one agreed far less (0.332). Published in npj Digital Medicine.

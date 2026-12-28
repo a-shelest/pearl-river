@@ -29,7 +29,7 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 - An early chemistry agent with 18 tools carried out real syntheses. A general model as judge could not tell right from wrong answers, and experts could. ([ChemCrow](../../sources/papers/2304.05376.md))
 - A model that proposes programs, with an exact checker, found new results for open problems in mathematics. ([FunSearch](../../sources/papers/doi.org-10.1038-s41586-023-06924-6-876400.md))
 - Over 100 researchers judged ideas by a model more novel than those of experts, and slightly less practicable. The model judged ideas badly. ([research ideas by models and people](../../sources/papers/2409.04109.md))
-- Feedback by a person at each stage raised the quality of reports by agents clearly. ([Agent Laboratory](../../sources/papers/2501.04227.md))
+- Feedback by a person at each stage raised reports by agents from 3.8 to 4.4 of 10. Accepted papers get about 5.9. ([Agent Laboratory](../../sources/papers/2501.04227.md))
 - Coding agents could repeat most results of studies in social science from their data and code. Claude Code repeated 78% of the papers completely, and Codex 36%. The wording of the request could push them towards a wanted result. ([repeating studies in social science](../../sources/papers/2606.11447.md))
 - Experts had agents write a complete chemistry program in a few months. It ran faster than other open programs in the authors' own tests. ([chemistry program by agents](../../sources/papers/2612.15591.md))
 - On a shared research computer agents asked the scheduler 18 times as often as people and searched the storage 41 times as often. ([load from agents](../../sources/papers/2612.22614.md))
