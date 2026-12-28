@@ -885,7 +885,7 @@ Built by `scripts/run.py`. Do not edit.
 | [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](2612.37611.md) | 2026-12-22 | B | evaluation, agentic-software-development |
 | [Trust, but Countersign: Building the Laboratory Around Pathology Agents](2612.37636.md) | 2026-12-22 | B | industry-health-and-life-sciences, human-oversight |
 | [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](2612.37838.md) | 2026-12-22 | B | practice, evaluation, operations-and-cost |
-| [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](2612.38007.md) | 2026-12-22 | B | evaluation, operations-and-cost, multi-agent-systems |
+| [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](2612.38007.md) | 2026-12-22 | C | evaluation, operations-and-cost, multi-agent-systems |
 | [Small Language Models as Autonomous Operational Agents](2612.38017.md) | 2026-12-22 | C | models-for-agents, operations-and-cost |
 | [Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](2612.38033.md) | 2026-12-22 | B | tools-and-protocols, browser-and-tool-access |
 | [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](2612.38051.md) | 2026-12-22 | B | multi-agent-systems, industry-scientific-research |

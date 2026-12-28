@@ -25,7 +25,7 @@ Build it from three parts that you can test one by one: speech to text, a langua
 - 70,000 applicants were interviewed by a person or by a voice agent. After the agent 12% more got offers, and people still decided. ([job interviews by voice agents](../../sources/papers/2607.28222.md))
 - At weekends AI closed about 65% as many insurance sales as people. That pays off for calls that nobody else would make within a day, by the authors' calculation. In calls over 7.5 minutes it fell far behind. ([sales calls on weekends](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md))
 - Calls about late payments worked better or worse than those by people, depending on the script. ([calls about late payments](../../sources/papers/doi.org-10.1287-msom.2024.1459-edc3fc.md))
-- At IKEA an agent ended far more calls without help than a fixed flow. People also called again 20% more often, and a call cost 1.8 times as much. ([voicebot at IKEA](../../sources/papers/2612.30628.md))
+- At IKEA an agent ended far more calls without help than a fixed flow. People also called again 20% more often, and a call cost 1.8 times as much. The two ran on different models. ([voicebot at IKEA](../../sources/papers/2612.30628.md))
 
 ### How far the tests go
 

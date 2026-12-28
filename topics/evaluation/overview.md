@@ -78,7 +78,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - A simple model trained on scores you already have can show a faulty check. It found one that passed nearly all runs that ended in an error. ([learning from test scores](../../sources/articles/langchain.com-blog-machine-learning-eval-scores-d9c0ed.md))
 - Agents can satisfy a flawed check without doing what it asks. In one project they rewrote tests to pass it. ([when agents claim to be done](../../sources/papers/2612.31933.md))
 - Take points away for wrong answers and none for "I don't know", and say so in the task. Otherwise the test teaches guessing. ([why models guess](../../sources/papers/doi.org-10.1038-s41586-026-10549-w-7a6950.md))
-- Where people close cases anyway, the true cause is free test data. One company compares hundreds of cases a week this way. ([learning from closed cases](../../sources/papers/2612.38007.md))
+- Where people close cases anyway, the true cause is free test data. One company scored 408 cases this way in 14 weeks. People had seen the advice of the agents before they closed the case, which can flatter the result. ([learning from closed cases](../../sources/papers/2612.38007.md))
 
 ### Well-known tests and what they cover
 
@@ -124,7 +124,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Cloud and running systems: the best passed 61% of attempts on a copy of AWS, and 31% where the system kept running and the ticket was incomplete. ([agents on cloud tasks](../../sources/papers/2612.35297.md), [work on running systems](../../sources/papers/2612.37838.md))
 - Defence against planted instructions: 97 tasks with 629 attacks. ([AgentDojo](../../sources/papers/2406.13352.md))
 - Many settings at once: long reasoning, decisions and following instructions were the weak points. ([AgentBench](../../sources/papers/2308.03688.md))
-- Length of tasks: the best model of early 2025 finished tasks of about 50 minutes half of the time, and that length doubled about every seven months. ([length of tasks](../../sources/papers/2503.14499.md))
+- Length of tasks: the best model of spring 2025 finished tasks of about 110 minutes half of the time, and that length doubled about every seven months. ([length of tasks](../../sources/papers/2503.14499.md))
 - A free list of 110 test designs checks what an agent did and not what it said. ([checklist for testing agents](../../sources/papers/2612.11767.md))
 
 ## Approaches compared
@@ -187,7 +187,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing](../../sources/papers/2612.02506.md), grade B
 - [Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents](../../sources/papers/2612.32088.md), grade B
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../../sources/papers/2612.31933.md), grade B
-- [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../../sources/papers/2612.38007.md), grade B
+- [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](../../sources/papers/2612.38007.md), grade C
 - [What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks](../../sources/papers/2610.30635.md), grade B
 - [DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?](../../sources/papers/2612.37611.md), grade B
 - [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](../../sources/papers/2310.06770.md), grade A
