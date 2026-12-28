@@ -3,6 +3,7 @@ id: web:engineering.fb.com/2026/09/02/ml-applications/organizational-second-brai
 url: https://engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts/
 published: "2026-09-02"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [memory, retrieval-and-rag, human-oversight]
 ---

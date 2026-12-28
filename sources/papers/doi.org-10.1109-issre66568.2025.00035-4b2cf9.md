@@ -3,6 +3,7 @@ id: web:doi.org/10.1109/issre66568.2025.00035
 url: https://doi.org/10.1109/issre66568.2025.00035
 published: "2025-10-21"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [practice,safety-and-security]
 ---

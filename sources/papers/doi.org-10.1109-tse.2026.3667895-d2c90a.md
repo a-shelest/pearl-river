@@ -3,6 +3,7 @@ id: web:doi.org/10.1109/tse.2026.3667895
 url: https://doi.org/10.1109/tse.2026.3667895
 published: "2026-02-25"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-manufacturing,multi-agent-systems]
 ---

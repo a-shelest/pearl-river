@@ -3,6 +3,7 @@ id: web:doi.org/10.1038/s41586-024-07421-0
 url: https://doi.org/10.1038/s41586-024-07421-0
 published: "2024-06-19"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [evaluation,foundations]
 ---

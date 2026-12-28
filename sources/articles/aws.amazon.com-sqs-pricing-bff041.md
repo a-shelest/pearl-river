@@ -3,6 +3,7 @@ id: web:aws.amazon.com/sqs/pricing
 url: https://aws.amazon.com/sqs/pricing/
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice,operations-and-cost]
 ---

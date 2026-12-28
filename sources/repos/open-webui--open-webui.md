@@ -3,6 +3,7 @@ id: github:open-webui/open-webui
 url: https://github.com/open-webui/open-webui
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [memory-documents-and-retrieval]
 ---

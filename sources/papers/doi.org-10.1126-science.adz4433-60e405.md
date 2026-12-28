@@ -3,6 +3,7 @@ id: web:doi.org/10.1126/science.adz4433
 url: https://doi.org/10.1126/science.adz4433
 published: "2026-04-30"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-health]
 ---

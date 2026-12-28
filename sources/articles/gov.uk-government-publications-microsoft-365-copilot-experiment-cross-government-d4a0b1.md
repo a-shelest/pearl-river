@@ -3,6 +3,7 @@ id: web:gov.uk/government/publications/microsoft-365-copilot-experiment-cross-go
 url: https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html
 published: "2025-06-02"
 read: "2026-12-28"
+depth: main
 grade: B
 topics: [industry-office-work,industry-public-sector]
 ---

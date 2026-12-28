@@ -3,6 +3,7 @@ id: web:doi.org/10.1111/bjet.13544
 url: https://doi.org/10.1111/bjet.13544
 published: "2024-12-10"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-education]
 ---

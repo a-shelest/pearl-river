@@ -3,6 +3,7 @@ id: web:doi.org/10.15607/rss.2025.xxi.010
 url: https://doi.org/10.15607/rss.2025.xxi.010
 published: "2025-06-21"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [robots]
 ---

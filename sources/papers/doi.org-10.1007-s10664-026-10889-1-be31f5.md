@@ -3,6 +3,7 @@ id: web:doi.org/10.1007/s10664-026-10889-1
 url: https://doi.org/10.1007/s10664-026-10889-1
 published: "2026-06-09"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [agentic-software-development,practice]
 ---

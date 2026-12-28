@@ -3,6 +3,7 @@ id: web:doi.org/10.25300/misq/2024/18232
 url: https://doi.org/10.25300/misq/2024/18232
 published: "2025-09-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [human-oversight,industry-retail]
 ---

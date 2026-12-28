@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3769733.3769747
 url: https://doi.org/10.1145/3769733.3769747
 published: "2025-06-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-scientific-research,evaluation]
 ---

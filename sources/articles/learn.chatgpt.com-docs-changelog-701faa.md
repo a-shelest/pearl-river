@@ -3,6 +3,7 @@ id: web:learn.chatgpt.com/docs/changelog
 url: https://learn.chatgpt.com/docs/changelog
 published: "2026-12-23"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [agentic-software-development,human-oversight]
 ---

@@ -3,6 +3,7 @@ id: web:doi.org/10.1038/s41746-026-02674-7
 url: https://doi.org/10.1038/s41746-026-02674-7
 published: "2026-04-27"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-health,evaluation]
 ---

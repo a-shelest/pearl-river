@@ -3,6 +3,7 @@ id: web:kotlinlang.org/benchmark
 url: https://kotlinlang.org/benchmark/
 published: "2026-11-20"
 read: "2026-12-28"
+depth: full
 grade: C
 topics: [practice-languages,models-for-agents,evaluation]
 ---

@@ -3,6 +3,7 @@ id: github:agno-agi/agno
 url: https://github.com/agno-agi/agno
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [agent-frameworks]
 ---

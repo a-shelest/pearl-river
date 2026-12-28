@@ -3,6 +3,7 @@ id: web:doi.org/10.3390/electronics14112146
 url: https://doi.org/10.3390/electronics14112146
 published: "2025-05-24"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-construction]
 ---

@@ -3,6 +3,7 @@ id: github:anomalyco/opencode
 url: https://github.com/anomalyco/opencode
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [coding-agents]
 ---

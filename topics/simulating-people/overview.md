@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "Agents that stand in for people in surveys, experiments and tests of products, up to the end of 2026"
 disagreement: "Averages and directions of effects are often predicted well, and single people badly. Studies differ in which of the two they measure"

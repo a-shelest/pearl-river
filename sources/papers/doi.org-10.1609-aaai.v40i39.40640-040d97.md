@@ -3,6 +3,7 @@ id: web:doi.org/10.1609/aaai.v40i39.40640
 url: https://doi.org/10.1609/aaai.v40i39.40640
 published: "2026-03-14"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-retail,evaluation]
 ---

@@ -3,6 +3,7 @@ id: github:bmad-code-org/bmad-method
 url: https://github.com/bmad-code-org/BMAD-METHOD
 published: "2025-04-13"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [agentic-software-development,frameworks-and-platforms]
 ---

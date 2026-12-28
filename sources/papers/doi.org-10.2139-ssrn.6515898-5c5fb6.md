@@ -3,6 +3,7 @@ id: web:doi.org/10.2139/ssrn.6515898
 url: https://doi.org/10.2139/ssrn.6515898
 published: "2026-01-01"
 read: "2026-12-28"
+depth: summary
 grade: B
 topics: [practice-requirements,projects-guided]
 ---

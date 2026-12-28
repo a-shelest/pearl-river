@@ -1,5 +1,5 @@
 ---
-status: Answered
+status: Partial
 confidence: medium
 applies_to: "News, advertising and marketing texts, up to the end of 2026"
 disagreement: "None found"

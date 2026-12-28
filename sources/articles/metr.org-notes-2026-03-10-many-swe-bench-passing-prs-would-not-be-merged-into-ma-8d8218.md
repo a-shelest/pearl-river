@@ -3,6 +3,7 @@ id: web:metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged
 url: https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/
 published: "2026-03-10"
 read: "2026-12-28"
+depth: main
 grade: B
 topics: [evaluation, agentic-software-development]
 ---

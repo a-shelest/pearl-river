@@ -3,6 +3,7 @@ id: github:bytedance/deer-flow
 url: https://github.com/bytedance/deer-flow
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [agent-frameworks]
 ---

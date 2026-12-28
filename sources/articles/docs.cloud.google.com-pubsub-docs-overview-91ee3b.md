@@ -3,6 +3,7 @@ id: web:docs.cloud.google.com/pubsub/docs/overview
 url: https://docs.cloud.google.com/pubsub/docs/overview
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

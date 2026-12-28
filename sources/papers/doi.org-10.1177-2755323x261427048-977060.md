@@ -3,6 +3,7 @@ id: web:doi.org/10.1177/2755323x261427048
 url: https://doi.org/10.1177/2755323x261427048
 published: "2026-04-09"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [retrieval-and-rag, models-for-agents]
 ---

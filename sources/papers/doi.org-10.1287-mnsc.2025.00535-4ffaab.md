@@ -3,6 +3,7 @@ id: web:doi.org/10.1287/mnsc.2025.00535
 url: https://doi.org/10.1287/mnsc.2025.00535
 published: "2026-02-27"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [agentic-software-development,practice]
 ---

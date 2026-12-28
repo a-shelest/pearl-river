@@ -3,6 +3,7 @@ id: web:services.google.com/fh/files/misc/learnlm_oct26.pdf
 url: https://services.google.com/fh/files/misc/learnlm_oct26.pdf
 published: "2026-10-29"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [industry-education]
 ---

@@ -3,6 +3,7 @@ id: web:doi.org/10.1145/3690624.3709425
 url: https://doi.org/10.1145/3690624.3709425
 published: "2025-07-20"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-logistics,retrieval-and-rag]
 ---

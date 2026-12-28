@@ -28,8 +28,47 @@ OK, NEW, USAGE, BUSY, SOURCE_FAILED, STOPPED, UNSAFE, CHECKS_FAILED, BROKEN = ra
 STATE = ".pearl-run"
 
 
+STATUSES = ("catalogued", "noted", "read", "skipped")
+IMPORTANCE = ("high", "medium", "low")
+
+
 class NoRun(Exception):
     pass
+
+
+class BadLines(Exception):
+    """Something in the arguments or the file is wrong, so nothing was changed."""
+
+
+def lines_of(path, most):
+    """The lines of a file as (number, fields). Only the first `most` bars split, so a result may contain one."""
+    try:
+        text = Path(path).read_text("utf-8")
+    except (OSError, UnicodeDecodeError) as error:
+        raise BadLines(f"{path} cannot be read: {error}") from None
+    return [(number, [field.strip() for field in line.split("|", most)])
+            for number, line in enumerate(text.splitlines(), 1) if line.strip()]
+
+
+def tags_from(path):
+    tags = []
+    for number, fields in lines_of(path, 9):
+        item, topics, importance, status = (fields + ["", "", ""])[:4]
+        if len(fields) > 4 or not any((topics, importance, status)):
+            raise BadLines(f"line {number}: use item | topics | importance | status, and leave out what stays the same")
+        for value, allowed in ((importance, IMPORTANCE), (status, STATUSES)):
+            if value and value not in allowed:
+                raise BadLines(f"line {number}: {value!r} must be one of {', '.join(allowed)}")
+        tags.append((item, {"topics": topics, "importance": importance, "status": status}))
+    return tags
+
+
+def results_from(path):
+    results = lines_of(path, 1)
+    for number, fields in results:
+        if len(fields) < 2 or not all(fields):
+            raise BadLines(f"line {number}: use item | result")
+    return [tuple(fields) for _, fields in results]
 
 
 def phase(total, used, closing=5):
@@ -189,25 +228,39 @@ class Runner:
         return OK
 
     def tag(self, args):
-        changes = {name: getattr(args, name) for name in ("topics", "importance", "status") if getattr(args, name)}
-        if "topics" in changes:
-            changes["topics"] = [topic.strip() for topic in args.topics.split(",") if topic.strip()]
-        missing = set(args.items) - set(load_catalogue(self.root))
-        for item in args.items:
-            if item in missing:
-                print(f"{item} is not in the catalogue. Use `add` first.")
-            else:
+        if bool(args.file) == bool(args.items):
+            raise BadLines("Name the items, or give a file with --file.")
+        same = {name: getattr(args, name) for name in ("topics", "importance", "status")}
+        tags = tags_from(args.file) if args.file else [(item, same) for item in args.items]
+        catalogue = load_catalogue(self.root)
+        missing = [item for item, _ in tags if item not in catalogue]
+        for item in missing:
+            print(f"{item} is not in the catalogue. Use `add` first.")
+        if missing and args.file:
+            raise BadLines("Nothing was changed.")
+        for item, values in tags:
+            changes = {name: value for name, value in values.items() if value}
+            if "topics" in changes:
+                changes["topics"] = [topic.strip() for topic in changes["topics"].split(",") if topic.strip()]
+            if item not in missing:
                 update_item(self.root, item, **changes)
+        print(f"{len(tags) - len(missing)} tagged.")
         return USAGE if missing else OK
 
     def done(self, args):
+        if bool(args.file) == bool(args.item) or bool(args.item) != bool(args.result):
+            raise BadLines("Name one item with --result, or give a file with --file.")
+        for item, result in results_from(args.file) if args.file else [(args.item, args.result)]:
+            self.record(item, result)
+        return self.time(args)
+
+    def record(self, item, result):
         state = self.state
-        log_item(self.root, state["run"], args.item, args.result)
-        if args.item.startswith(f"rescue:{RESCUE}"):
-            branch = args.item.removeprefix("rescue:")
+        log_item(self.root, state["run"], item, result)
+        if item.startswith(f"rescue:{RESCUE}"):
+            branch = item.removeprefix("rescue:")
             remember_rescue(self.root, branch, rescue_branches(self.root).get(branch, "gone"), self.clock())
             self.remember(**{**state, "merged": [*state["merged"], branch]})
-        return self.time(args)
 
     def gap(self, args):
         note_gap(self.root, self.state["run"], args.reason, args.what, self.clock(), args.id)
@@ -305,13 +358,15 @@ def read_arguments(argv):
     add.add_argument("--date", type=lambda text: datetime.date.fromisoformat(text).isoformat())
     add.add_argument("--kind", choices=["papers", "repos", "articles", "courses"])
     tag = command("tag", "Set the topics, importance or status of catalogued items.")
-    tag.add_argument("items", nargs="+", metavar="item")
+    tag.add_argument("items", nargs="*", metavar="item")
+    tag.add_argument("--file", help="a file outside this folder with lines such as: item | topics | importance | status")
     tag.add_argument("--topics")
-    tag.add_argument("--importance", choices=["high", "medium", "low"])
-    tag.add_argument("--status", choices=["catalogued", "noted", "read", "skipped"])
+    tag.add_argument("--importance", choices=IMPORTANCE)
+    tag.add_argument("--status", choices=STATUSES)
     done = command("done", "Record that an item is finished.")
-    done.add_argument("item")
-    done.add_argument("--result", required=True)
+    done.add_argument("item", nargs="?")
+    done.add_argument("--result")
+    done.add_argument("--file", help="a file outside this folder with lines such as: item | result")
     gap = command("gap", "Put something that is missing into the queue. Reasons 1 to 5 are explained in ledger/queue.md.")
     gap.add_argument("--reason", type=int, choices=range(1, 6), required=True)
     gap.add_argument("--what", required=True)
@@ -330,7 +385,7 @@ def main(argv=None, root=REPO, clock=lambda: datetime.datetime.now(datetime.time
     args = read_arguments(argv)
     try:
         return getattr(Runner(root, clock, sleep), args.command)(args)
-    except NoRun as error:
+    except (NoRun, BadLines) as error:
         print(error)
         return USAGE
     except LockBusy as error:

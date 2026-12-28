@@ -3,6 +3,7 @@ id: web:langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent
 url: https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent
 published: "2026-12-14"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [evaluation,frameworks-and-platforms,tools-and-protocols]
 ---

@@ -3,6 +3,7 @@ id: web:artificialanalysis.ai/articles/muse-glimmer
 url: https://artificialanalysis.ai/articles/muse-glimmer
 published: "2026-08-10"
 read: "2026-12-28"
+depth: main
 grade: B
 topics: [companies,models-for-agents]
 ---

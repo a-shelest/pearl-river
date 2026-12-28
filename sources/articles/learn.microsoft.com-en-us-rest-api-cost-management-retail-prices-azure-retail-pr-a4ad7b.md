@@ -3,6 +3,7 @@ id: web:learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-r
 url: https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

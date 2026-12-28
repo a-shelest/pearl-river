@@ -3,6 +3,7 @@ id: web:doi.org/10.32604/cmc.2026.086004
 url: https://doi.org/10.32604/cmc.2026.086004
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [practice]
 ---

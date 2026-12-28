@@ -3,6 +3,7 @@ id: web:devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for
 url: https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/
 published: "2026-12-01"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [workflows-and-orchestration,frameworks-and-platforms]
 ---

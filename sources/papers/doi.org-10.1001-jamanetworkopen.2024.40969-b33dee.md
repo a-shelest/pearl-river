@@ -3,6 +3,7 @@ id: web:doi.org/10.1001/jamanetworkopen.2024.40969
 url: https://doi.org/10.1001/jamanetworkopen.2024.40969
 published: "2024-10-28"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-health,human-oversight]
 ---

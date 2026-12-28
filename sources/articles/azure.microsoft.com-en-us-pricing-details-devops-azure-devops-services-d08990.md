@@ -3,6 +3,7 @@ id: web:azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services
 url: https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice,operations-and-cost]
 ---

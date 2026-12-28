@@ -3,6 +3,7 @@ id: web:docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 url: https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

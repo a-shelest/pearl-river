@@ -3,6 +3,7 @@ id: web:learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation
 url: https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

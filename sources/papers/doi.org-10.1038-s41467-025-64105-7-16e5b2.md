@@ -3,6 +3,7 @@ id: web:doi.org/10.1038/s41467-025-64105-7
 url: https://doi.org/10.1038/s41467-025-64105-7
 published: "2025-10-14"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [tools-and-protocols, evaluation, multi-agent-systems]
 ---

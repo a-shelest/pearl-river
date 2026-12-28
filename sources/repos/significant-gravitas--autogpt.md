@@ -3,6 +3,7 @@ id: github:significant-gravitas/autogpt
 url: https://github.com/Significant-Gravitas/AutoGPT
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [agent-frameworks,personal-assistants]
 ---

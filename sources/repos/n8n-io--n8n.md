@@ -3,6 +3,7 @@ id: github:n8n-io/n8n
 url: https://github.com/n8n-io/n8n
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [visual-workflow-builders,workflows-and-orchestration]
 ---

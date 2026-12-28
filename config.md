@@ -25,7 +25,7 @@ The values at the top are read by `scripts/run.py`. Runs do not change this file
 
 ## Run times
 
-Times are Brisbane time. Nothing is scheduled yet. The dry run comes first.
+Times are Brisbane time. The snapshot plan in `docs/superpowers/plans/` says when each task starts. The daily schedule begins after the snapshot.
 
 | Task | When | Minutes |
 |---|---|---|
@@ -38,7 +38,8 @@ Times are Brisbane time. Nothing is scheduled yet. The dry run comes first.
 | `learning-review` | Weekly | 60 |
 | `factory-check` | Weekly | 60 |
 | `source-check` | Monthly | 60 |
-| `snapshot-burst` | First snapshot only | Set after the first burst is measured |
+| `snapshot-burst` | Done on 2026-12-28 | 196 |
+| `snapshot-reading` | 29 December at 1:00, 2:10 and 3:20 am, and again on 30 December if the first burst does well | 3 x 60 |
 
 ## Runtime
 

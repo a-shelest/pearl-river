@@ -3,6 +3,7 @@ id: web:anthropic.com/engineering/writing-tools-for-agents
 url: https://www.anthropic.com/engineering/writing-tools-for-agents
 published: "2025-09-11"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [tools-and-protocols]
 ---

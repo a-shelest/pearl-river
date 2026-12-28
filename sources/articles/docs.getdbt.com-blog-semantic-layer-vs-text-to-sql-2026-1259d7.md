@@ -3,6 +3,7 @@ id: web:docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026
 url: https://docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026
 published: "2026-04-07"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [retrieval-and-rag,tools-and-protocols,evaluation]
 ---

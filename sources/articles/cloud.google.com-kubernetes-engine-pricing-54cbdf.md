@@ -3,6 +3,7 @@ id: web:cloud.google.com/kubernetes-engine/pricing
 url: https://cloud.google.com/kubernetes-engine/pricing
 published: "2026-12-28"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice,operations-and-cost]
 ---

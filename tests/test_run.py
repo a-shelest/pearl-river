@@ -4,11 +4,13 @@ import io
 import json
 import re
 import shutil
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
 from scripts import run
+from scripts.pearl.catalogue import load_catalogue
 from scripts.pearl.files import read_page
 from scripts.pearl.ledger import put, take
 from scripts.pearl.lock import holder
@@ -279,6 +281,52 @@ class Run(unittest.TestCase):
         self.assertEqual(self.call(self.one, "tag", "arxiv:2601.00001", "arxiv:2601.00002", "--status", "skipped"), 0)
         self.call(self.one, "known", "https://arxiv.org/abs/2601.00002")
         self.assertIn("skipped", self.output)
+
+    def test_tag_from_a_file(self):
+        self.start(self.one)
+        for number in (1, 2):
+            self.call(self.one, "add", f"https://arxiv.org/abs/2601.0000{number}", "--title", "Paper")
+        lines = Path(tempfile.mkdtemp()) / "tags.txt"
+        lines.write_text("arxiv:2601.00001 | memory, evaluation | high\n\narxiv:2601.00002 | | low | skipped\n", "utf-8")
+        self.assertEqual(self.call(self.one, "tag", "--file", str(lines)), 0)
+        found = load_catalogue(self.one)
+        self.assertEqual((found["arxiv:2601.00001"]["topics"], found["arxiv:2601.00001"]["importance"]),
+                         (["memory", "evaluation"], "high"))
+        self.assertEqual((found["arxiv:2601.00002"]["importance"], found["arxiv:2601.00002"]["status"]), ("low", "skipped"))
+
+    def test_a_wrong_line_in_a_file_changes_nothing(self):
+        self.start(self.one)
+        self.call(self.one, "add", "https://arxiv.org/abs/2601.00001", "--title", "Paper")
+        lines = Path(tempfile.mkdtemp()) / "lines.txt"
+        for text, reason in (("arxiv:2601.00001 | memory | high\narxiv:9999.00001 | memory", "arxiv:9999.00001"),
+                             ("arxiv:2601.00001 | memory | huge", "huge"), ("arxiv:2601.00001 | | | gone", "gone"),
+                             ("arxiv:2601.00001", "line 1")):
+            with self.subTest(text):
+                lines.write_text(text, "utf-8")
+                self.assertEqual(self.call(self.one, "tag", "--file", str(lines)), 2)
+                self.assertIn(reason, self.output)
+                self.assertEqual(load_catalogue(self.one)["arxiv:2601.00001"]["topics"], [])
+        lines.write_text("gap:one | Fixed\ngap:two |", "utf-8")
+        self.assertEqual(self.call(self.one, "done", "--file", str(lines)), 2)
+        self.assertNotIn("gap:one", read_page(next((self.one / "ledger/runs").glob("*.md")))[0]["done"])
+
+    def test_done_from_a_file(self):
+        self.start(self.one)
+        for name in ("one", "two"):
+            self.call(self.one, "gap", "--reason", "4", "--what", name, "--id", f"gap:{name}")
+        lines = Path(tempfile.mkdtemp()) / "done.txt"
+        lines.write_text("gap:one | Read | in full\ngap:two | Fixed\n", "utf-8")
+        self.assertEqual(self.call(self.one, "done", "--file", str(lines)), 0)
+        self.assertNotIn("gap:one", self.queue_here(self.one))
+        self.assertNotIn("gap:two", self.queue_here(self.one))
+        page = next((self.one / "ledger/runs").glob("*.md"))
+        self.assertIn("- **gap:one:** Read | in full", page.read_text("utf-8"))
+
+    def test_items_or_a_file(self):
+        self.start(self.one)
+        self.assertEqual(self.call(self.one, "tag", "--topics", "memory"), 2)
+        self.assertEqual(self.call(self.one, "done", "gap:one"), 2)
+        self.assertEqual(self.call(self.one, "done", "--file", "missing.txt"), 2)
 
     def test_rescue_branch_that_conflicts_is_queued(self):
         first = self.rescued()

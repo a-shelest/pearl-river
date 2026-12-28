@@ -3,6 +3,7 @@ id: web:doi.org/10.5281/zenodo.21300359
 url: https://doi.org/10.5281/zenodo.21300359
 published: "2026-07-10"
 read: "2026-12-28"
+depth: summary
 grade: B
 topics: [frameworks-and-platforms,operations-and-cost]
 ---

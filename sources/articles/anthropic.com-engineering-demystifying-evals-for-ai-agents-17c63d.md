@@ -3,6 +3,7 @@ id: web:anthropic.com/engineering/demystifying-evals-for-ai-agents
 url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
 published: "2026-01-09"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [evaluation]
 ---

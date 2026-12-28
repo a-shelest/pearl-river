@@ -3,6 +3,7 @@ id: web:doi.org/10.1109/asew67777.2025.00016
 url: https://doi.org/10.1109/asew67777.2025.00016
 published: "2025-11-16"
 read: "2026-12-28"
+depth: summary
 grade: B
 topics: [practice-coding,practice-ci-cd]
 ---

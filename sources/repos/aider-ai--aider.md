@@ -3,6 +3,7 @@ id: github:aider-ai/aider
 url: https://github.com/Aider-AI/aider
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [coding-agents]
 ---

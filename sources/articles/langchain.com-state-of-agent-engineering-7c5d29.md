@@ -3,6 +3,7 @@ id: web:langchain.com/state-of-agent-engineering
 url: https://www.langchain.com/state-of-agent-engineering
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [evaluation,safety-and-security,frameworks-and-platforms]
 ---

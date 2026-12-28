@@ -3,6 +3,7 @@ id: web:faros.ai/blog/ai-acceleration-whiplash-takeaways
 url: https://faros.ai/blog/ai-acceleration-whiplash-takeaways
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [agentic-software-development, practice]
 ---

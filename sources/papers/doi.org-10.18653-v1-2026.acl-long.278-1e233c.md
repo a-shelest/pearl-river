@@ -3,6 +3,7 @@ id: web:doi.org/10.18653/v1/2026.acl-long.278
 url: https://doi.org/10.18653/v1/2026.acl-long.278
 published: "2026-01-01"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [tools-and-protocols,evaluation]
 ---

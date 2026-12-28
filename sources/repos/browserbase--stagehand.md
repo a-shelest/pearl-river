@@ -3,6 +3,7 @@ id: github:browserbase/stagehand
 url: https://github.com/browserbase/stagehand
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [browser-and-tool-access]
 ---

@@ -3,6 +3,7 @@ id: web:doi.org/10.1038/s41591-024-03456-y
 url: https://doi.org/10.1038/s41591-024-03456-y
 published: "2025-02-05"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [industry-health,human-oversight]
 ---

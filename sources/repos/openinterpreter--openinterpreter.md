@@ -3,6 +3,7 @@ id: github:openinterpreter/openinterpreter
 url: https://github.com/openinterpreter/openinterpreter
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [coding-agents]
 ---

@@ -3,6 +3,7 @@ id: web:openai.com/index/bny
 url: https://openai.com/index/bny
 published: "2025-12-12"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [industry-finance,industry-legal]
 ---

@@ -3,6 +3,7 @@ id: web:anthropic.com/engineering/building-effective-agents
 url: https://www.anthropic.com/engineering/building-effective-agents
 published: "2024-12-19"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [workflows-and-orchestration,foundations,frameworks-and-platforms]
 ---

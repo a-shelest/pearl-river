@@ -3,6 +3,7 @@ id: web:learn.microsoft.com/en-us/azure/container-apps/compare-options
 url: https://learn.microsoft.com/en-us/azure/container-apps/compare-options
 published: "2026-02-18"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

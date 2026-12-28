@@ -3,6 +3,7 @@ id: web:docs.cloud.google.com/sql/docs/introduction
 url: https://docs.cloud.google.com/sql/docs/introduction
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [practice]
 ---

@@ -3,6 +3,7 @@ id: web:doi.org/10.1609/iaseai.v2i1.43059
 url: https://doi.org/10.1609/iaseai.v2i1.43059
 published: "2026-07-15"
 read: "2026-12-28"
+depth: summary
 grade: A
 topics: [evaluation]
 ---

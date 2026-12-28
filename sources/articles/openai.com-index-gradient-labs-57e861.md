@@ -3,6 +3,7 @@ id: web:openai.com/index/gradient-labs
 url: https://openai.com/index/gradient-labs
 published: "2026-04-01"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [industry-finance,industry-customer-service]
 ---

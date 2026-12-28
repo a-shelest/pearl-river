@@ -3,6 +3,7 @@ id: github:openlit/openlit
 url: https://github.com/openlit/openlit
 published: "2024-01-23"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [operations-and-cost]
 ---

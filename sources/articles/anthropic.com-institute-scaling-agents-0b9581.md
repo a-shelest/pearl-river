@@ -3,6 +3,7 @@ id: web:anthropic.com/institute/scaling-agents
 url: https://www.anthropic.com/institute/scaling-agents
 published: "2026-12-15"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [multi-agent-systems,operations-and-cost,agentic-software-development]
 ---

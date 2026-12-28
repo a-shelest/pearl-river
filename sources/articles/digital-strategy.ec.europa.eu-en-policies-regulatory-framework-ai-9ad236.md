@@ -3,6 +3,7 @@ id: web:digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 published: "unknown"
 read: "2026-12-28"
+depth: main
 grade: C
 topics: [human-oversight]
 ---

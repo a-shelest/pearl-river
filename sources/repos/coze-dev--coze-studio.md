@@ -3,6 +3,7 @@ id: github:coze-dev/coze-studio
 url: https://github.com/coze-dev/coze-studio
 published: "unknown"
 read: "2026-12-28"
+depth: summary
 grade: C
 topics: [visual-workflow-builders]
 ---
