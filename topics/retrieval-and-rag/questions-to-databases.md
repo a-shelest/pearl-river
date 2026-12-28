@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Agents that answer questions from tables and databases of a company, up to the end of 2026"
 disagreement: "Whether a layer of defined measures is needed, or a short document is enough"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 18
 ---
 # Questions to databases

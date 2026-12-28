@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Agents and assistants built on language models, in primary care, visit preparation and early drug research"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 44
 disagreement: "One study by the makers found fewer errors. A later randomised trial of the same tool found no clear benefit for patients"
 ---
@@ -20,7 +20,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 
 - **Warning clinicians in Kenya.** In a randomised trial with 9,691 patients, treatment failed for 2.2% with the tool and 2.0% without it. It was safe, and any benefit is probably small. Universities and the clinics ran it. ([trial in Nature Medicine](../../sources/papers/doi.org-10.1038-s41591-026-04503-6-5ae0c4.md))
 - **The same tool, measured by its makers.** OpenAI and the clinic group had reported 16% fewer diagnostic errors and 13% fewer treatment errors in 39,849 visits. ([Penda and OpenAI](../../sources/papers/2507.16947.md))
-- **Taking the history before a specialist.** In a randomised trial with 2,069 patients, a chatbot shortened the talk with the physician by 28.7%, and both sides rated the visit better. It needed no staff beside it. ([chatbot before the specialist](../../sources/papers/doi.org-10.1038-s41591-025-04176-7-4c8f5b.md))
+- **Taking the history before a specialist.** In a randomised trial with 2,069 patients of two hospitals, a chatbot shortened the talk with the physician by 28.7%, from 4.41 to 3.14 minutes, and both sides rated the visit better. Patients did not wait less. It needed no staff beside it. ([chatbot before the specialist](../../sources/papers/doi.org-10.1038-s41591-025-04176-7-4c8f5b.md))
 - **Preparing the whole stay.** In a randomised use with 8,240 patients on a bone ward, patients for each bed rose from 11.90 to 13.06 in eight months. Physicians decided everything. The makers ran it. ([agent on a bone ward in Shanghai](../../sources/papers/2607.12527.md))
 - **Harm from advice.** Blindly following advice from 24 systems could do severe harm in up to 24.6% of written cases, mostly through something left out. Physicians with AI did better than without, but dropped good advice. ([harm from medical advice](../../sources/papers/2512.01241.md))
 - **People in a crisis.** Five models were mostly reliable when somebody spoke openly of a crisis, but gave some harmful answers, above all on self-harm. An assistant for the public needs a fixed way to human help. ([people in a crisis](../../sources/papers/doi.org-10.2196-88435-ce6e22.md))
@@ -46,7 +46,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 - **Fitness watches.** An agent that calculates with code answered 84% of number questions about personal data correctly. ([questions to a fitness watch](../../sources/papers/doi.org-10.1038-s41467-025-67922-y-abbea1.md))
 - **Checking summaries.** A model scored summaries of records nearly as experts did, in 22 seconds each. ([judging medical summaries](../../sources/papers/doi.org-10.1038-s41746-025-02005-2-da6ffb.md))
 - **Notes of consultations.** Of 12,999 sentences by a model 1.47% held something made up, and 3.45% of the content was missing. ([mistakes in notes of consultations](../../sources/papers/doi.org-10.1038-s41746-025-01670-7-0c1ffd.md))
-- **Programs that write notes during a visit.** Three trials agree that they lower the exhaustion of clinicians. The gain in time is small and depends on the product: 9.5% and none for two products, about 20 minutes a day for a third. ([two scribes in a trial](../../sources/papers/doi.org-10.1056-aioa2501000-dc5414.md), [a scribe over 24 weeks](../../sources/papers/doi.org-10.1056-aioa2500945-563104.md), [two scribes compared](../../sources/papers/doi.org-10.1093-jamia-ocag018-5bb614.md))
+- **Programs that write notes during a visit.** Three trials agree that they lower the exhaustion of clinicians. The gain in time is small and depends on the product: 9.5% and none for two products, about 22 minutes for eight hours with patients for a third. Physicians used them in 30% of visits in one trial and 71% in the other. ([two scribes in a trial](../../sources/papers/doi.org-10.1056-aioa2501000-dc5414.md), [a scribe over 24 weeks](../../sources/papers/doi.org-10.1056-aioa2500945-563104.md), [two scribes compared](../../sources/papers/doi.org-10.1093-jamia-ocag018-5bb614.md))
 - **Fuller notes are not more care.** Notes by AI held more signs of mental illness, and physicians acted on them less often. ([what scribes change in care](../../sources/papers/doi.org-10.1001-jamapsychiatry.2025.4303-f4ff67.md))
 - **Summing up research.** Agents failed in 2.3% of answers when they found an existing review, and in 29.8% when they did not. They often sound too sure. ([evidence summaries](../../sources/papers/2611.37125.md))
 - **Reading tissue images.** Agents said "nothing found" after seeing 1.6% of the tissue. Software that decides what must be looked at raised accuracy from 49 to 64%. ([second signature in pathology](../../sources/papers/2612.37636.md))
@@ -62,7 +62,7 @@ Use agents to prepare work that a clinician or scientist then decides on: taking
 |---|---|---|---|
 | Warnings during a visit | Independent and clinic researchers | No clear effect on patients | Randomised, peer reviewed |
 | Warnings during a visit | The makers | 13 to 16% fewer errors | Not randomised by patient |
-| History taking before a visit | Two Chinese health centres | Talk with the physician 28.7% shorter | Randomised, peer reviewed |
+| History taking before a visit | Two large hospitals in China | Talk with the physician 28.7% shorter | Randomised, peer reviewed |
 | History taking before a visit | Google and a hospital | Safe in 100 patients | No comparison group |
 | Visit preparation | Google | More people feel prepared | Randomised, but measures feelings |
 | New uses for drugs | The makers | Effects in cells | Early laboratory work |

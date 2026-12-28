@@ -18,17 +18,12 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:guided-process-or-direct-request | 3 | No independent test compares a guided process such as Spec Kit with one direct request that has the same content | 2026-12-28 |
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:review-share-agent-teams | 3 | Hypothesis human-review-limits-delivery: time by step (coding, waiting, review, release) for teams where agents write most changes, from a source without a product to sell | 2026-12-28 |
+| gap:blocked-papers | 3 | Three papers behind default choices could not be opened by a run: agents in CI (10.1145/3793302.3793585), dependencies by agents (10.1109/access.2026.3764482), AI-powered lawyering (10.1177/2755323x261427048) | 2026-12-29 |
 | gap:effects-on-jobs | 4 | No page on what agents do to jobs. Start with NBER working paper 33777 (Denmark, no effect above 2%), CESifo 12752 (Norway), arXiv 2507.08244 (USA until June 2026) and doi 10.1287/orsc.2023.18441 (freelancers) | 2026-12-28 |
 | gap:industry-independent-measurement | 4 | Energy, legal, telecoms, manufacturing and public services still have no independent measurement of an agent in real use | 2026-12-28 |
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:1-07-industries-health-and-life-sciences | 4 | For the default choice on industries/health-and-life-sciences/overview.md, read beyond the summary: web:doi.org/10.1038/s41591-025-04176-7, web:doi.org/10.1056/aioa2500945, web:doi.org/10.1056/aioa2501000 | 2026-12-28 |
-| read:1-08-practice-process-moving-old-code | 4 | For the default choice on practice/process/moving-old-code.md, read beyond the summary: web:doi.org/10.1109/tse.2025.3641486, arxiv:2610.27272, arxiv:2605.09894, arxiv:2504.09691, arxiv:2612.06202 | 2026-12-28 |
-| read:1-09-practice-process-ci-cd-and-release | 4 | For the default choice on practice/process/ci-cd-and-release.md, read beyond the summary: web:doi.org/10.1145/3793302.3793585, web:doi.org/10.5281/zenodo.24935905 | 2026-12-28 |
-| read:1-10-practice-process-security | 4 | For the default choice on practice/process/security.md, read beyond the summary: web:doi.org/10.1109/access.2026.3764482 | 2026-12-28 |
-| read:1-11-practice-languages-infrastructure | 4 | For the default choice on practice/languages/infrastructure.md, read beyond the summary: web:doi.org/10.5753/sbseg.2026.29299 | 2026-12-28 |
-| read:1-12-industries-legal | 4 | For the default choice on industries/legal/overview.md, read beyond the summary: web:doi.org/10.1177/2755323x261427048 | 2026-12-28 |
 | read:1-13-industries-public-sector | 4 | For the default choice on industries/public-sector/overview.md, read beyond the summary: arxiv:2611.01836 | 2026-12-28 |
 | read:1-14-practice-process-monitoring-and-gardening | 4 | For the default choice on practice/process/monitoring-and-gardening.md, read beyond the summary: web:doi.org/10.1145/3832783.3834335 | 2026-12-28 |
 | read:1-15-industries-scientific-research | 4 | For the default choice on industries/scientific-research/overview.md, read beyond the summary: web:doi.org/10.1145/3769733.3769747, arxiv:2610.17331 | 2026-12-28 |

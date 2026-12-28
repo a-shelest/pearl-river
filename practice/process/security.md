@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Software written with coding agents, and the pipeline that builds it"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 21
 disagreement: "Two studies seem to differ on invented packages. See What is known"
 ---
@@ -31,7 +31,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 - For missing checks of rights, a test that shows the unwanted access helped more than a better model. ([repairing missing access checks](../../sources/papers/2610.34290.md))
 - AI tools added about 1.5 times as many security problems as they removed, in real projects. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - Name the security rules that must hold. In one banking application this lowered faults by 73%, by the inventors' own count. In an independent test the named rules were kept far better, while a general scanner saw no clear change. ([security rules in the specification](../../sources/papers/2602.02584.md), [a short frame of rules before the task](../../sources/papers/2609.23270.md))
-- Setup code that is valid is often not safe, and two scanners gave very different results. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
+- Setup code that is valid is often not safe. With detailed instructions on security the best model passed a mild scanner in 92.5% of cases and a strict one in 23.1%. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
 - Scanners and types miss faults between files, such as a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
 
 ### The packages

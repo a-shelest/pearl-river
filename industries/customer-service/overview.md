@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Chat support for consumers, where an agent handles simple cases and people the rest"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 12
 disagreement: "none found"
 ---

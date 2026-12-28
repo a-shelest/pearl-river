@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: Teams that let agents write code which people review. Languages, architecture, testing and release have their own pages, and this one joins them
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 59
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---

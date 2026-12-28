@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "New business applications by small and middle-sized teams. The evidence on modules and services is older than most use of agents"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 14
 disagreement: "None found"
 ---

@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Projects that lead a coding agent through specification, plan, building and review"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 11
 disagreement: "Sellers claim fewer bugs, and a study of 119 public projects found none. Practitioners differ on whether a specification is worth keeping after the change"
 ---

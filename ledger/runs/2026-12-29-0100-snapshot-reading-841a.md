@@ -4,8 +4,8 @@ task: snapshot-reading
 status: running
 started: "2026-12-28T15:00:38Z"
 minutes: 60
-planned: [read:1-01-topics-agentic-software-development, read:1-02-topics-multi-agent-systems, read:1-03-projects-guided-development, read:1-04-industries-customer-service, read:1-05-practice-process-architecture, read:1-06-topics-retrieval-and-rag-questions-to-databases]
-done: [read:1-01-topics-agentic-software-development, read:1-02-topics-multi-agent-systems, read:1-03-projects-guided-development, read:1-04-industries-customer-service, read:1-05-practice-process-architecture, read:1-06-topics-retrieval-and-rag-questions-to-databases]
+planned: [read:1-01-topics-agentic-software-development, read:1-02-topics-multi-agent-systems, read:1-03-projects-guided-development, read:1-04-industries-customer-service, read:1-05-practice-process-architecture, read:1-06-topics-retrieval-and-rag-questions-to-databases, read:1-07-industries-health-and-life-sciences, read:1-08-practice-process-moving-old-code, read:1-09-practice-process-ci-cd-and-release, read:1-10-practice-process-security, read:1-11-practice-languages-infrastructure, read:1-12-industries-legal]
+done: [read:1-01-topics-agentic-software-development, read:1-02-topics-multi-agent-systems, read:1-03-projects-guided-development, read:1-04-industries-customer-service, read:1-05-practice-process-architecture, read:1-06-topics-retrieval-and-rag-questions-to-databases, read:1-07-industries-health-and-life-sciences, read:1-08-practice-process-moving-old-code, read:1-09-practice-process-ci-cd-and-release, read:1-10-practice-process-security, read:1-11-practice-languages-infrastructure, read:1-12-industries-legal]
 ---
 # Run 2026-12-29-0100-snapshot-reading-841a
 
@@ -17,3 +17,10 @@ done: [read:1-01-topics-agentic-software-development, read:1-02-topics-multi-age
 - **read:1-04-industries-customer-service:** Read 1 paper. The gain in income was calculated, not measured, and AI made under half of the calls. Default now has a condition
 - **read:1-05-practice-process-architecture:** Read 2 papers. One grade lowered to B. Default stays
 - **read:1-06-topics-retrieval-and-rag-questions-to-databases:** Read 1 paper. Numbers held, sizes added. Default stays
+- **read:1-07-industries-health-and-life-sciences:** Read three trials beyond the summary. Numbers held. The chatbot trial ran in two large hospitals, not health centres.
+- **read:1-08-practice-process-moving-old-code:** Read five papers. Corrected two: fixed steps are cheaper but less often fully right, and Google's model started 74% of changes, of which people corrected half.
+- **read:1-09-practice-process-ci-cd-and-release:** Read the review bottleneck. The paper on agents in CI could not be opened (ACM refuses, the university copy shows a bot check).
+- **read:1-10-practice-process-security:** Not read: IEEE Access answered without the text, and no open copy was found. The note still rests on the summary.
+- **read:1-11-practice-languages-infrastructure:** Read the open version. One scanner is stricter than the other, so the default is now one strict scanner.
+- **read:1-12-industries-legal:** Not read: SAGE and the university copies show a bot check. The note still rests on the summary.
+- **Gap found (reason 3, gap:blocked-papers):** Three papers behind default choices could not be opened by a run: agents in CI (10.1145/3793302.3793585), dependencies by agents (10.1109/access.2026.3764482), AI-powered lawyering (10.1177/2755323x261427048)

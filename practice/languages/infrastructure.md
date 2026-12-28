@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Code that sets up cloud services"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 13
 disagreement: "None found"
 ---
@@ -14,13 +14,13 @@ What to describe cloud services in, so that they can be built again.
 
 ## Short answer
 
-Terraform, or its open twin OpenTofu, because it works for every cloud, agents write it about as cleanly as people do, and models did better in it than in two other formats. Run at least two security scanners over every change, and let a person read the plan before anything is applied. Valid setup code by an agent is often not safe.
+Terraform, or its open twin OpenTofu, because it works for every cloud, agents write it about as cleanly as people do, and models did better in it than in two other formats. Write the security rules into the request, run a strict security scanner over every change, and let a person read the plan before anything is applied. Valid setup code by an agent is often not safe.
 
 ## What is known
 
 - In 2,645 matched pairs, Terraform by agents and by people had weaknesses in upkeep equally often, 10.4% against 10.3%. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
 - Changes by agents were about four times larger. Those that named the agent were 8.4 points less likely to be merged. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
-- With detailed instructions on security, the best model passed one scanner in 92.5% of cases and another in only 23.1%. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
+- With detailed instructions on security, the best model passed the scanner Trivy in 92.5% of cases and the stricter Checkov in only 23.1%. Without them it passed 3% and none. Nothing passed Checkov and failed Trivy. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
 - Older models got only 20.8 to 30.2% of setups to deploy at the first try. Feeding back the messages of a real trial run raised this to 54.6 to 91.6%, but only 8.4% met the rules on security. ([settings that really deploy](../../sources/papers/doi.org-10.1145-3797142-3f4299.md))
 - Repairs by models looked valid every time, and only 32 to 50% passed a full check at the first try. With the results of the check given back it was 68 to 92%. ([repairs of cloud setup code](../../sources/papers/2609.28488.md))
 - Ordered facts about the settings of each service raised right answers from 27.1 to 62.7%. ([facts about cloud settings](../../sources/papers/doi.org-10.1145-3817608-56fc5b.md))
@@ -46,7 +46,9 @@ The rows without a link are general knowledge of the languages, and nothing in t
 
 ## Best choice for each type of job
 
-Starting point: **Terraform or OpenTofu**, with two scanners and a person who approves the plan. This choice is also in [best-fit.md](../../best-fit.md).
+Starting point: **Terraform or OpenTofu**, with a strict scanner such as Checkov and a person who approves the plan. This choice is also in [best-fit.md](../../best-fit.md).
+
+Changed on 2026-12-29: this asked for two scanners. In the one study that compared them, the milder one added nothing to the verdict of the stricter one.
 
 | If this matters most | Change the starting point like this |
 |---|---|

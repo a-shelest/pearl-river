@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Agents that move old programs to a new language, framework or version, up to the end of 2026"
 disagreement: "None found. Results differ a lot by the size and age of the program"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 13
 ---
 # Moving old code
@@ -27,18 +27,18 @@ When many teams are involved, the slow part is not writing the changes. It is ge
 - Alone, the best of 23 models passed 55.1% of the hidden tests after moving 40 programs. On COBOL to Java three models shared the lead with 70.0%. ([moving programs to another language](../../sources/papers/2612.40054.md))
 - From Visual Basic 6 to C# one try kept 92% of the behaviour of simple functions and 47% of complex ones, for about 2 to 10 dollars each. ([from Visual Basic 6 to C#](../../sources/papers/2608.28972.md))
 - A climate model of 140,000 lines moved from Fortran to C++ with an agent and human review. 100 runs of each agreed statistically. ([a climate model from Fortran](../../sources/papers/2610.41313.md))
-- At Google three developers made 39 moves in a year. A model wrote 74% of the changes, and the developers guess that it halved the time. ([moves at Google, measured](../../sources/papers/2504.09691.md))
+- At Google three developers made 39 moves in a year. A model started 74% of the changes, and people corrected about half of those. The developers guess that it halved the time. ([moves at Google, measured](../../sources/papers/2504.09691.md))
 - Prices differ far more than results. Among the four best models one program cost about 6 to 112 dollars. ([moving programs to another language](../../sources/papers/2612.40054.md))
 
 ### What works
 
-- Fixed steps were as correct as steps chosen by the model, varied less and used up to 3.5 times fewer tokens. ([fixed steps for COBOL](../../sources/papers/2605.09894.md))
-- Where an exact translator exists, start from its result and let the model improve it piece by piece, with tests after each piece. ([exact tool first, then safer Rust](../../sources/papers/doi.org-10.1109-tse.2025.3641486-62dce3.md))
+- Fixed steps varied less and used up to 3.5 times fewer tokens than steps chosen by the model, and passed about as many tests on average. But programs that were right in every test were more frequent when the model chose: 91 to 94%, against 87 to 91%. ([fixed steps for COBOL](../../sources/papers/2605.09894.md))
+- Where an exact translator exists, start from its result and let the model improve it piece by piece, with tests after each piece. In a study from C to Rust the result ran, but only about a quarter of the unsafe parts were gone. ([exact tool first, then safer Rust](../../sources/papers/doi.org-10.1109-tse.2025.3641486-62dce3.md))
 - Messages from the compiler and differences in behaviour go back to the model until they are gone. ([repeating C to Rust with feedback](../../sources/papers/doi.org-10.1145-3744916.3773259-7c6ae5.md))
 - An agent can search for inputs that reach new parts of the old program. It reached 91.90% of the branches of a company-like one. ([tests that open closed paths](../../sources/papers/2607.28271.md))
 - An explanation in plain words, written first, improved about half of the weak translations of company code. ([describe COBOL in words first](../../sources/papers/doi.org-10.1109-saner67736.2026.00050-f41f17.md))
 - For library updates give the agent the supplier's guide. ([agents for library updates](../../sources/papers/doi.org-10.1109-asew67777.2025.00016-f49572.md))
-- Microsoft moved 350 projects by grouping 4,036 edits into 11 kinds, so that people reviewed the kinds. ([one plan for 350 projects](../../sources/papers/2612.06202.md))
+- Microsoft moved 350 projects by grouping 4,036 edits into 11 kinds, so that people reviewed the kinds. In ten old moves all checks passed, but four results were not complete at the first try. ([one plan for 350 projects](../../sources/papers/2612.06202.md))
 
 ### What goes wrong
 
@@ -62,6 +62,7 @@ When many teams are involved, the slow part is not writing the changes. It is ge
 | If this matters most | Change the default like this |
 |---|---|
 | Money, tax or measurements | Add tests of rounding and precision by hand, and a person who knows the rules |
+| A complete result at the first try | Let the model choose the steps. It needs up to 3.5 times the tokens, and the worst cases are worse |
 | Low cost | Try a cheap model on a sample first. In one test it came within ten points of the best for about a seventeenth of the price |
 | The old program cannot run any more | Write its rules down first, and let people who know the business fill the gaps |
 | The old program works and rarely changes | Leave it, and put a clean interface in front of it |

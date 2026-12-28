@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Teams of agents built on language models, up to about five agents, on tasks with a checkable result. Large swarms and open-ended work are not covered"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 41
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
