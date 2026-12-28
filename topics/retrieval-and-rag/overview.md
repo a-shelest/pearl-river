@@ -100,7 +100,7 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [Enterprise AI Must Enforce Participant-Aware Access Control](../../sources/papers/2509.14608.md), grade D
 - [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B
 - [Lost in the Middle: How Language Models Use Long Contexts](../../sources/papers/2307.03172.md), grade A
-- [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](../../sources/papers/2310.11511.md), grade B
+- [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](../../sources/papers/2310.11511.md), grade A
 - [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](../../sources/papers/2611.20455.md), grade B
 - [Cited but Not Verified: Parsing and Evaluating Source Attribution in LLM Deep Research Agents](../../sources/papers/2605.06635.md), grade B
 - [Quantifying the Accuracy and Cost Impact of Design Decisions in Budget-Constrained Agentic LLM Search](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md), grade A

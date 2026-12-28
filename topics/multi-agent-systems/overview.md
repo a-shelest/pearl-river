@@ -40,7 +40,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Combining the answers of several open models beat one stronger model in a test of preferred answers, 65.1 against 57.5%. It multiplies the calls. ([mixture of agents](../../sources/papers/2406.04692.md))
 - One agent reviewed code about as well as a team of specialised reviewers. ([single agent for review](../../sources/papers/2611.23283.md))
 - Cheaper helpers that only read cut the typical cost of code review by 45 to 83% and of repairs by about 13%, with no clear loss. ([cheap helpers](../../sources/papers/2612.02273.md))
-- How work is handed over made no lasting difference in 8,000 planned runs. One agent with the whole request was cheapest. ([handoffs that make no difference](../../sources/papers/2612.04274.md))
+- How work is handed over made no lasting difference in 8,000 planned runs, which could show effects of about 11 points or more. One agent with the whole request was cheapest. ([handoffs that make no difference](../../sources/papers/2612.04274.md))
 - Larger teams repeat what all know and miss what only one knows. A common list of facts raised right answers from 30 to 94% with one model. ([more agents, more echo](../../sources/papers/2612.24280.md))
 - Groups of agents often make secret deals or follow the majority. Safety measures for single agents do not stop it. ([groups behave like people](../../sources/papers/2603.27771.md))
 - A group can become biased although no member is, and a small stubborn part can turn it. ([habits that groups invent](../../sources/papers/doi.org-10.1126-sciadv.adu9368-cff762.md))

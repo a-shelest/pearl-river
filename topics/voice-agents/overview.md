@@ -30,7 +30,7 @@ Build it from three parts that you can test one by one: speech to text, a langua
 ### How far the tests go
 
 - With clear sound voice agents finished 31 to 51% of service tasks, and 26 to 38% with noise and accents. In text a model that thinks first reached 85%, and one that answers at once 54%. Accents cost one system 18 points and another 1. ([voice against text](../../sources/papers/2603.13686.md))
-- None of five leading speaking models finished more than 25% of longer working tasks at the first try. ([whole jobs by voice](../../sources/papers/2609.34973.md))
+- None of five leading speaking models finished more than 25% of longer working tasks at the first try. Text agents finished 54 to 62% of the same tasks. ([whole jobs by voice](../../sources/papers/2609.34973.md))
 - Each of eleven systems failed at least a quarter of 160 sales and service cases, and each broke rules. ([voice in sales and service software](../../sources/papers/2612.23753.md))
 - Names that sound alike and long calls hurt most. Accuracy fell by 40.5 points in the second half of a long order, where one mistake made the next three times as likely. ([mistakes that grow in a call](../../sources/papers/2612.04598.md))
 - Korean and Mandarin were 14.7 and 8.4 points behind English. Spanish, Portuguese and Hindi were close to it. ([phone agents in six languages](../../sources/papers/2609.35820.md))
