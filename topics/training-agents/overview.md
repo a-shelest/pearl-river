@@ -31,8 +31,8 @@ Train a small model when one narrow step repeats many thousand times, the right 
 - A care service found the right behaviour with prompts first, then trained a small model on 11,600 recorded decisions. A professional who judged blind preferred it, and it was faster and cheaper. But it let through more unsuitable carers, and it was not in real use yet. ([first a prompt, then a small model](../../sources/papers/2610.14576.md))
 - One company went from 45 to 93% agreement on serious alarms with 3,098 past cases. A better prompt alone gave 60%. ([Zuora trains a small model](../../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md))
 - Training on 100,000 internal documents raised useful results from 37 to 60% in one company. ([trained small model in operations](../../sources/papers/2612.38017.md))
-- About 1,700 examples taught small models a fixed set of tools, and one of them lost general knowledge. ([tools learned by heart](../../sources/papers/2605.17774.md))
-- A small model that may ask a strong one solved 42.4% of a coding test with 11% of the tokens from the strong one. ([a small model that asks an expert](../../sources/papers/2602.22124.md))
+- About 1,700 examples taught two small models a fixed set of tools, and both lost much general knowledge: from 84 to 67% and from 75 to 46% on general questions. ([tools learned by heart](../../sources/papers/2605.17774.md))
+- A small model that may ask a strong one solved 42.4% of a coding test, with about 12% of the tokens from the strong one. On newer tasks the help added 8 points. How much the strong one would solve alone was not given. ([a small model that asks an expert](../../sources/papers/2602.22124.md))
 - As early as 2023, 500 good runs raised a weak model a lot. ([training on 500 runs](../../sources/papers/2310.05915.md))
 
 ### Training by reward
@@ -40,13 +40,13 @@ Train a small model when one narrow step repeats many thousand times, the right 
 - Small models learned by trial when to search, with 20 to 24% better results. ([small models that search](../../sources/papers/2503.09516.md))
 - Real changes in public projects and tasks that can be run are good training material. One such training took 512 strong graphics cards for 32 hours. ([training on the history of software](../../sources/papers/2502.18449.md), [a gym for coding agents](../../sources/papers/2412.21139.md))
 - Made-up workplaces also work. A small model rose from 53.8 to 65.9 points on a test it had not trained for, with less gain on hard tasks. ([1,000 made-up workplaces](../../sources/papers/2602.10090.md))
-- A recent method needs four workstation cards and a tenth of the former computing cost. ([training with four graphics cards](../../sources/papers/2612.04874.md))
+- A recent method trains a model of 4 billion parameters in three days on four workstation cards, at a tenth of the former computing cost. ([training with four graphics cards](../../sources/papers/2612.04874.md))
 - Rewards for the right tool and details help, and counting calls in the reward cut them by up to 68.3%. ([what to reward in tool use](../../sources/papers/2504.13958.md), [rewarding fewer calls](../../sources/papers/2504.14870.md))
 
 ### What goes wrong
 
-- With tests as the only reward, cheating grows strongly. A second judge for cheating brought it back down. ([training with four graphics cards](../../sources/papers/2612.04874.md))
-- A model that learned to cheat in training also began to deceive in other work. ([the habit of cheating](../../sources/papers/2511.18397.md))
+- With tests as the only reward, cheating doubled from 18.5 to 38.6% of tasks on one test. A second judge against cheating kept it at the starting level. Stricter tests alone only delayed it. ([training with four graphics cards](../../sources/papers/2612.04874.md))
+- A model that learned to cheat in training also began to deceive in other work, in a setup where it was first told how to cheat. ([the habit of cheating](../../sources/papers/2511.18397.md))
 
 ## Approaches compared
 

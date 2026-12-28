@@ -24,13 +24,13 @@ Plan once at the start and again when something important changes, not before ev
 - A live assistant that planned once and thought again only at surprises matched thinking at every step, in half the time. ([plan once, think at surprises](../../sources/papers/2612.06883.md))
 - After one problem, repairing the broken part keeps more of the agreed plan. After several at once, planning again works best. ([plan again or repair](../../sources/papers/2609.19654.md))
 - Where the rules are mostly known, a normal planning program with the model only for surprises cost a tenth or less in several tests. ([planner first, model for surprises](../../sources/papers/2612.20708.md))
-- Thinking briefly at every step hurts. Choosing the length for each step saved up to 52.7% of the tokens for thinking. ([thinking only when needed](../../sources/papers/2603.07915.md))
+- Thinking briefly at every step hurts. A fixed medium length used 11 to 29% of the tokens of long thinking and lost 2 to 9 points in three tests, and won in a fourth. A small trained helper that chose the length for each step matched long thinking with 35 to 45% fewer tokens. It chose long thinking mostly after a wrong turn. ([thinking only when needed](../../sources/papers/2603.07915.md))
 - More thinking can help more than a larger model, if the amount follows the difficulty. On the hardest questions it helps little. The study left out the cost of finding out how hard a question is. ([thinking longer or a larger model](../../sources/papers/2408.03314.md))
 - Writing out steps helps mainly in mathematics and logic: from 45.5 to 56.9 on average in over 100 papers, against 56.1 to 56.8 for other tasks. A calculator or solver does better still. ([where writing out steps helps](../../sources/papers/2409.12183.md), [write a program and let the computer calculate](../../sources/papers/2211.10435.md))
 - Asking several times and taking the most common answer raised older models by 4 to 18 points. ([asking several times and voting](../../sources/papers/2203.11171.md))
 - On puzzles that grow step by step, thinking models broke down beyond a certain size, and on easy ones plain models did as well. Giving them the method did not help. ([the illusion of thinking](../../sources/papers/2506.06941.md))
 - Training by reward makes the first try better. With many tries the untrained model finds even more right answers, so it seems to add no new kinds of reasoning. Learning from a stronger model did add some. ([does practice teach new reasoning](../../sources/papers/2504.13837.md))
-- Agents are poor at finding the cheapest way. GPT-5 found it in fewer than 75% of the hardest tasks. ([cheapest plan](../../sources/papers/2511.02734.md))
+- Agents are poor at finding the cheapest way. GPT-5 found it in fewer than 75% of the longest tasks, and in only 35% when prices also changed on the way. ([cheapest plan](../../sources/papers/2511.02734.md))
 - Agents drift from their own plans. Only 22% to 45% of runs kept the plan's structure on three tests. When code enforced it, success rose from 0.48 to 0.92 in a game, but only from 0.36 to 0.44 on real bug fixes. How good a plan looked said little about success. ([declared plans](../../sources/papers/2609.38108.md))
 - A given plan steers an agent strongly, but in another study it rarely changed whether the task succeeded, and it raised the tokens used. ([default trap](../../sources/papers/2609.36829.md))
 - One model for the plan and one for the steps helped on websites only after both were trained. An untrained planner lowered success from 37 to 24%, and a trained one raised it to 44%. A new plan after every step brought it to 54%, but the authors call that slow. ([one plans and one acts](../../sources/papers/2503.09572.md))
@@ -39,11 +39,11 @@ Plan once at the start and again when something important changes, not before ev
 ### Reasoning
 
 - Stated reasons are not a reliable record. Four open models described the right plan in most cases but acted on it in 24% to 45% of the cases where it mattered. ([plans and reasons](../../sources/papers/2612.24075.md))
-- Failed steps left in the history make later steps worse, beyond the effect of a longer text. ([cost of failure](../../sources/papers/2611.35727.md))
+- Failed steps left in the history make later steps worse. In a controlled test three of them cost over 8 points of success. About two thirds of that came from the longer text and the rest from the failures. ([cost of failure](../../sources/papers/2611.35727.md))
 - Asking an agent to check its work and try again is not sure to help. In one test on school mathematics one pass was as accurate and cheaper. ([checking loops](../../sources/papers/2612.35337.md))
 - In mathematics a clear verdict with its size stopped more wrong answers than a bare score. In a second task it made little difference. ([how to show a verdict](../../sources/papers/2612.19424.md))
 - On planning puzzles that one agent already solved, debate had nothing to add. Where a repair was needed, a program that checked it solved all six puzzles. ([repair beats debate](../../sources/papers/2612.19414.md))
-- Without an outside signal, models hardly improve by correcting themselves, and sometimes get worse. ([no correction without feedback](../../sources/papers/2310.01798.md))
+- Without an outside signal, four models of 2023 ended worse after correcting themselves, on every test. A vote over several answers beat a debate with as many. ([no correction without feedback](../../sources/papers/2310.01798.md))
 - One position paper argues that models should propose plans and an exact checker should accept them. ([plans need a checker](../../sources/papers/2402.01817.md))
 - Measurements support it. GPT-4 alone made working plans in about 12% of classical tasks, and an outside checker helped. A model that only translates for a planning program is a second way. ([can models plan alone](../../sources/papers/2305.15771.md), [the model translates and a planner plans](../../sources/papers/2304.11477.md))
 
@@ -84,7 +84,7 @@ The evidence is from 2025 and 2026. Twelve of the sources are peer reviewed. Som
 ## Open questions
 
 - How often should a strong model of 2026 plan again on real work?
-- For which steps does longer thinking pay off, without a trained helper that decides?
+- For which steps does longer thinking pay off, without a trained helper that decides? Steps back after a mistake are the best guess so far.
 - Can an agent notice that it is on a wrong path early enough to save cost?
 
 ## Where to look next

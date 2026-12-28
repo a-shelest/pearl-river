@@ -44,8 +44,8 @@ Then start with the simplest design that could work, and add freedom only where 
 ### The ideas that agents grew from
 
 - 2020: look up passages before answering. This is the first use of the name RAG. ([the first RAG paper](../../sources/papers/2005.11401.md))
-- 2022: write out the steps of reasoning. Large models then became much better at mathematics and logic. ([chain of thought](../../sources/papers/2201.11903.md))
-- 2022: think, act, look at the result, repeat. This loop beat thinking alone and acting alone, and it is inside nearly every agent. ([ReAct](../../sources/papers/2210.03629.md))
+- 2022: write out the steps of reasoning. Large models then became much better at mathematics and logic, and small ones did not. ([chain of thought](../../sources/papers/2201.11903.md))
+- 2022: think, act, look at the result, repeat. This loop beat acting without thoughts in all four tests. Against thinking alone it was better at checking claims and slightly worse at answering questions. It is inside nearly every agent. ([ReAct](../../sources/papers/2210.03629.md))
 - 2023: a model can learn when to call a tool. ([Toolformer](../../sources/papers/2302.04761.md))
 - 2023: write down why an attempt failed and read it before the next one. ([Reflexion](../../sources/papers/2303.11366.md))
 - 2023: keep a full diary, draw conclusions from it, and look up what matters. This is the common design for memory. ([Generative Agents](../../sources/papers/2304.03442.md))
