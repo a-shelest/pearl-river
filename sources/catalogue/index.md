@@ -51,10 +51,12 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2015-w19](papers-2015-w19.md) | 1 |
 | [papers-2016-w20](papers-2016-w20.md) | 1 |
 | [papers-2017-w11](papers-2017-w11.md) | 1 |
+| [papers-2017-w18](papers-2017-w18.md) | 1 |
 | [papers-2017-w33](papers-2017-w33.md) | 1 |
 | [papers-2017-w38](papers-2017-w38.md) | 1 |
 | [papers-2017-w47](papers-2017-w47.md) | 1 |
 | [papers-2018-w45](papers-2018-w45.md) | 1 |
+| [papers-2019-w41](papers-2019-w41.md) | 1 |
 | [papers-2020-w21](papers-2020-w21.md) | 1 |
 | [papers-2020-w25](papers-2020-w25.md) | 1 |
 | [papers-2020-w47](papers-2020-w47.md) | 1 |

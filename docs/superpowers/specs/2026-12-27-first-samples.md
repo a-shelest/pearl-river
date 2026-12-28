@@ -2,21 +2,61 @@
 
 Date: 2026-12-27. User requirement: define the samples now. The list itself is Claude's proposal. The daily sample check still decides when each one has enough data, and a human validates each design before anything is built.
 
-The samples serve the [central hypothesis](../../../hypotheses/central-hypothesis.md). Each one includes the choice that teams of people would normally make. They show what works best with agents. What works best for people comes from published research.
+The samples serve the [central hypothesis](../../../hypotheses/central-hypothesis.md). Each one includes the choice that teams of people would normally make. Every sample is an experiment, planned with [the experiment template](../../../templates/experiment.md).
 
 ## How every sample works
 
 - **One reference application.** All samples build the same small app: a team task tracker with sign-in, projects, tasks, comments, search and an activity log. It has an API, a web page and a database. Its requirements and acceptance tests are written once, so results can be compared.
 - **Change it later, too.** After the first build, a fresh agent gets the same five change requests for every option. Building and changing are scored separately, because an option that wins the first build may lose when it has to be maintained.
-- **At least two options.** Each sample builds the same thing in different ways and measures both the same way.
+- **One thing changes at a time.** Each sample builds the same thing in different ways and measures them the same way. One option is the control: what teams of people would normally choose. A sample with two factors is split into two steps.
+- **One main measure decides.** It is chosen before the first run. The others only raise new questions.
 - **Hidden acceptance tests.** The agent that builds the app does not see the final tests.
-- **Repeated runs.** Each option is built at least three times, because one agent run can be lucky.
+- **Repeated runs.** One agent run can be lucky. A pilot of three builds for each option shows how much results vary. It never decides anything. See [how many runs](#how-many-runs-proposed).
 - **Free to run.** Builds, tests and releases run in GitHub Actions, in a temporary environment that is removed afterwards. Plain containers are the default. Kubernetes is used only where a sample tests it. The code lives in `factory/samples/`, because standard runners are free only for public repositories.
 - **Same record each time:** share of hidden tests passed, agent tokens and time, build and test time, number of fixes needed, and defects found later.
 
 **Recorded for every build:** exact model and agent versions, prompts, tools, dependency versions, permissions, and limits on time and usage. Without these, nobody can repeat a result or explain why it changed.
 
-Results apply to the agent and model used. Three builds are enough to spot a clear difference, but not to prove a general rule. Conclusions apply only to this kind of application. A language that suits a task tracker may not suit a data pipeline. When a conclusion matters for another kind of software, the system proposes a different reference application. Repeating a sample with another vendor's agent is a separate test.
+Results apply to the agent and model used. Conclusions apply only to this kind of application. A language that suits a task tracker may not suit a data pipeline. When a conclusion matters for another kind of software, the system proposes a different reference application. Repeating a sample with another vendor's agent is a separate test.
+
+## How many runs (proposed)
+
+Three builds against three can never show a real difference. If all three of one option beat all three of the other, chance alone still does that in 10% of cases, in a two-sided test that assumes nothing about how results are spread.
+
+| Runs for each option | Lowest possible p-value |
+|---|---|
+| 3 | 0.10 |
+| 4 | 0.029 |
+| 5 | 0.008 |
+
+Those are best cases, where the two groups do not overlap at all. To notice a difference twice as large as the usual spread takes about six runs for each option, and one as large as the spread takes about 17. So:
+
+1. **Pilot:** three builds for each option. It checks the set-up and shows the spread.
+2. **Full experiment:** only for options where the pilot looks promising. The number of runs is set from the spread before it starts, and the pilot's runs are not counted.
+3. **Many small tasks where possible.** Giving both options the same 20 or more small changes shows more, for less usage, than building the whole app again.
+4. **Several options at once** need a stricter limit than 0.05, because more comparisons give more lucky hits.
+5. **A result is repeated** before it becomes general advice.
+
+## The side of people
+
+We have no human developers to act as a group in our experiments. The central hypothesis can still be tested, because it says that the usual choice is no longer the best:
+
+- Published research shows what is best for teams of people. That choice is the control.
+- The experiment shows whether it is still the best with agents.
+
+The limit is that the two sides were measured in different places and ways. A page that uses both says so. Without good research on the side of people, a sample can say what works with agents, but not that anything has changed.
+
+| # | What changes | Control (proposed) |
+|---|---|---|
+| 1 | The process | Requirements, plan and small tasks |
+| 2 | The language | Set in the design, from research on teams of people |
+| 3 | First the size of changes, then parallel or in sequence | Small changes in sequence |
+| 4 | One added check at a time | Tests only |
+| 5 | The architecture | Modular single application |
+| 6 | First the storage, then the access | Relational database, reached through an API |
+| 7 | Who repairs a fault | Automatic restart and rollback |
+| 8 | The infrastructure tool | Set in the design, the most used one |
+| 9 | The platform | Plain containers |
 
 ## The list, in order
 
@@ -34,7 +74,7 @@ Results apply to the agent and model used. Three builds are enough to spot a cle
 
 ## What each result would mean
 
-An option is clearly better when it is ahead in all three builds. If none is, the simpler or cheaper option becomes the default.
+An option is better when the full experiment, and not the pilot, shows a difference that is large enough to matter and unlikely to be chance (p below 0.05). If none is, the control stays the default. "Not shown" is not the same as "no difference", so the page says how large a difference could have been missed.
 
 | # | What we would advise |
 |---|---|
@@ -57,4 +97,4 @@ Sample 1 comes first because it creates the reference app, CI/CD, release and lo
 - **Sample 6** treats MCP as a way to reach data, not a kind of storage, so the two are compared separately.
 - **Sample 7** covers short tests only. A temporary cluster cannot show how monitoring behaves over weeks.
 - **Sample 8** can check that a setup is valid, but not that it works in a real cloud. That needs a paid account later.
-- **Usage.** Five languages built three times is fifteen builds, each followed by five changes. Samples therefore run one at a time, and each design states the usage it expects.
+- **Usage.** The pilot alone for five languages is fifteen builds, each followed by five changes. Two or three languages first would cost less. Samples therefore run one at a time, and each design states the usage it expects.

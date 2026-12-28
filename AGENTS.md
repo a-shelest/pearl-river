@@ -98,6 +98,13 @@ A and B are strong. A weak method lowers the grade, and the note says why. A sur
 - Results are `supported`, `rejected` or `open`. A supported result expires after 90 days and is tested again.
 - One sample or project never changes general advice on its own.
 
+### Experiments
+
+- Hypotheses are tested by experiments, ours or published ones. Follow [the experiment template](templates/experiment.md): one factor changes, one main measure decides, there is a control, and everything else stays the same.
+- Write the design down before the first run. Report every run, also failed ones.
+- Start from the null hypothesis: no difference. A difference that could be chance is "not shown". That is not proof that there is none.
+- When you read a study, note its control, its number of runs and whether it tested for chance. If one of them is missing, say so under its limits.
+
 ### Attachments
 
 Save a file in `sources/attachments/` only if its licence allows sharing. Add a page beside it with the same name plus `.md`, with `licence` and `source` at the top. Most papers do not allow it, so link to them.

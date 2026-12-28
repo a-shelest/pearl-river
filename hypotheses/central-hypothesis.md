@@ -34,11 +34,17 @@ The whole statement is too broad to test at once. Smaller hypotheses are added w
 |---|---|
 | [Human review limits delivery more than writing does](human-review-limits-delivery.md) | Agents may speed up writing far more than people can speed up review, so the limit would move |
 
+Candidates that are not open yet, with what our notes say about them, are on [the mission page](../mission.md#candidate-hypotheses).
+
 Two other open hypotheses are about changes by agents, but do not belong here as they are worded, because the same may hold for people: [harm or size](judging-harm-beats-size.md) and [changes without review](unreviewed-agent-changes-need-more-fixes.md). They stay open because their answers change advice.
 
 ## What evidence is needed
 
-Both sides: what works best for teams of people, and what works best with agents, for the same kind of job. A study of agents alone cannot show a difference. The [samples](../docs/superpowers/specs/2026-12-27-first-samples.md) test only the side of agents, so the side of people has to come from published research.
+Both sides: what works best for teams of people, and what works best with agents, for the same kind of job. A study of agents alone cannot show a difference. The [samples](../docs/superpowers/specs/2026-12-27-first-samples.md) test only the side of agents, so the side of people has to come from published research. What that research recommends is the control, and the samples show whether it is still the best with agents.
+
+## Null hypothesis
+
+For each kind of job, the best choice is the same with agents as for teams of people.
 
 ## What would disprove it
 

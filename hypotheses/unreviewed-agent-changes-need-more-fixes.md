@@ -6,6 +6,10 @@ result_expires: none
 ---
 # Agent changes merged without any review need more bug fixes later than similar agent changes that were reviewed
 
+## Null hypothesis
+
+Similar changes by agents need the same number of later fixes, reviewed or not.
+
 ## What would disprove it
 
 Written before looking for evidence. "Similar" means the same project, about the same size, and the same kind of work. Any one of these makes it wrong:

@@ -17,7 +17,7 @@ TOPIC_FIELDS = ["status", "confidence", "applies_to", "tested", "reviewed", "nex
                 "disagreement"]
 TOPIC_SECTIONS = ["Short answer", "What is known", "Open questions", "Sources"]
 HYPOTHESIS_FIELDS = ["status", "job", "opened", "result_expires"]
-HYPOTHESIS_SECTIONS = ["What would disprove it", "Evidence it came from", "Evidence for", "Evidence against", "History"]
+HYPOTHESIS_SECTIONS = ["Null hypothesis", "What would disprove it", "Evidence it came from", "Evidence for", "Evidence against", "History"]
 _LINK = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
 _CODE = re.compile(r"^```.*?^```[^\n]*$|`[^`\n]*`", re.MULTILINE | re.DOTALL)
 

@@ -814,6 +814,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](2612.28038.md) | 2026-12-17 | B | operations-and-cost, memory |
 | ["Fix This, Please": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent](2612.28460.md) | 2026-12-17 | B | operations-and-cost, agentic-software-development |
 | [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](2612.28759.md) | 2026-12-17 | B | multi-agent-systems, workflows-and-orchestration |
+| [SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](2612.29124.md) | 2026-12-17 | B | operations-and-cost, agentic-software-development, practice |
 | [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](2612.29338.md) | 2026-12-17 | C | agentic-software-development, workflows-and-orchestration |
 | [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](2612.29465.md) | 2026-10-29 | C | evaluation, operations-and-cost |
 | [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](2612.29645.md) | 2026-12-17 | C | safety-and-security, tools-and-protocols |
@@ -937,6 +938,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Are We SOLID Yet? An Empirical Study on Prompting LLMs to Detect Design Principle Violations](doi.org-10.1109-ase63991.2025.00350-6d7bca.md) | 2025-11-16 | A | practice |
 | [LLM Agents for Automated Dependency Upgrades](doi.org-10.1109-asew67777.2025.00016-f49572.md) | 2025-11-16 | B | practice-coding, practice-ci-cd |
 | [Rethinking Code Review Workflows with LLM Assistance: An Empirical Study](doi.org-10.1109-esem64174.2025.00013-44fec3.md) | 2025-10-02 | A | agentic-software-development, practice |
+| [To Type or Not to Type: Quantifying Detectable Bugs in JavaScript](doi.org-10.1109-icse.2017.75-714af0.md) | 2017-05-01 | A | practice |
 | [Large Language Models are Few-shot Testers: Exploring LLM-based General Bug Reproduction](doi.org-10.1109-icse48619.2023.00194-9ae5ce.md) | 2023-05-01 | A | practice-testing |
 | [Human-Written vs. AI-Generated Code: A Large-Scale Study of Defects, Vulnerabilities, and Complexity](doi.org-10.1109-issre66568.2025.00035-4b2cf9.md) | 2025-10-21 | A | practice, safety-and-security |
 | [Refining LLM-Based Cobol-to-Java Translation via Natural Language Summary Augmentation](doi.org-10.1109-saner67736.2026.00050-f41f17.md) | 2026-03-01 | A | practice-coding, practice-languages |
@@ -951,6 +953,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Experimental evidence on the productivity effects of generative artificial intelligence](doi.org-10.1126-science.adh2586-5bdde4.md) | 2023-07-13 | A | practice-adoption |
 | [Autonomous biomedical research with an artificial intelligence agent](doi.org-10.1126-science.adz4351-756517.md) | 2026-07-09 | A | industry-science, industry-health |
 | [Performance of a large language model on the reasoning tasks of a physician](doi.org-10.1126-science.adz4433-60e405.md) | 2026-04-30 | A | industry-health |
+| [On the Impact of Programming Languages on Code Quality](doi.org-10.1145-3340571-c69be8.md) | 2019-10-12 | A | practice |
 | [Why Johnny Can’t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts](doi.org-10.1145-3544548.3581388-2e0868.md) | 2023-04-19 | A | human-oversight |
 | [Evaluating Large Language Models in Class-Level Code Generation](doi.org-10.1145-3597503.3639219-f18956.md) | 2024-04-12 | A | evaluation, practice-coding |
 | [CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs](doi.org-10.1145-3613904.3642773-d5b23d.md) | 2024-05-11 | A | industry-education |

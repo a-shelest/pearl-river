@@ -25,7 +25,9 @@ Software engineering grew around human limits: communication, coding speed, how 
 - the effort of human approval
 - the cost of running agents
 
-**This is a question to investigate, not a proven fact.** Traditional technologies and methods stay candidates wherever the evidence supports them. It guides the research on software, the samples and later the factory. We look for what is specific to agents: something that helps people just as much does not count as a difference. Research on other fields, such as health and science, goes on beside it. [The hypothesis page](hypotheses/central-hypothesis.md) says what would disprove it, and lists the smaller hypotheses as the research finds them.
+**This is a question to investigate, not a proven fact.** Traditional technologies and methods stay candidates wherever the evidence supports them. It guides the research on software, the samples and later the factory. We look for what is specific to agents: something that helps people just as much does not count as a difference. Research on other fields, such as health and science, goes on beside it.
+
+**[Our mission](mission.md)** explains this in more detail: what may change in methods, architecture, languages and tools, what the evidence says so far, and how we test it. [The hypothesis page](hypotheses/central-hypothesis.md) says what would disprove it.
 
 ## How the parts fit together
 
@@ -40,6 +42,7 @@ Software engineering grew around human limits: communication, coding speed, how 
 | You want to know | Go to |
 |---|---|
 | What is covered, and how well | [Coverage](coverage.md) |
+| What we are trying to find out | [Our mission](mission.md) |
 | What to use for a job | [Best choice for each job](best-fit.md) |
 | What a word means | [Glossary](glossary.md) |
 | Where the field is going | [State of play](state-of-play.md) |
@@ -62,6 +65,8 @@ First test, 2026-12-28, five fixed questions:
 ## How it learns
 
 ![The learning loop: discover evidence, form hypotheses, test alternatives, update knowledge, apply in practice, identify gaps, and start again](docs/images/learning-loop.svg)
+
+Hypotheses are tested by experiments: one factor changes, everything else stays the same, and the result is compared with a control. A result supports a hypothesis or rejects it, and never proves it for good.
 
 Research, validation and practical experience improve the knowledge base in a loop. Today the steps run on published evidence. Testing alternatives and applying them in our own practice start with small sample projects, and none has been built yet.
 
