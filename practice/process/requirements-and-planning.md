@@ -58,7 +58,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - Developers comment more on behaviour and on checks when the plan is an editable file with parts, and not text in a chat. ([plans that can be edited](../../sources/papers/2611.36197.md))
 - Developers spent a third of the observed time writing requests and checking answers. ([a day of developers with agents](../../sources/papers/2610.33588.md))
 - For strong models, a written plan inside the agent saves cost and hardly changes the result. For weaker models it helps to get it right. ([harness design](../../sources/papers/2609.20804.md))
-- A bare user story in place of a full description cost 29.7% more tokens in a test with one model, and up to 115% more on some tasks. ([cost of short requests](../../sources/papers/2608.25399.md))
+- A bare user story in place of a full description cost 29.7% more tokens in a test with one model and five tasks, and up to 115% more on some tasks. ([cost of short requests](../../sources/papers/2608.25399.md))
 - One cheap trial run forecast the cost of other settings of the same task within 36%. That is a better start than story points, which nobody has tested for agents in what we read. ([cost of short requests](../../sources/papers/2608.25399.md))
 
 ## Approaches compared

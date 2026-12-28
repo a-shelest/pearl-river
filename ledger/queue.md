@@ -25,7 +25,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:blocked-papers-4 | 4 | Could not be read beyond the summary: doi.org/10.1109/saner67736.2026.00050 (IEEE, not open), doi.org/10.1016/j.nexus.2026.100870 and doi.org/10.1016/j.atech.2025.101640 (ScienceDirect) | 2026-12-29 |
 | gap:blocked-papers-5 | 4 | Could not be read beyond the summary: doi.org/10.1145/3793302.3793371 (ACM refuses programs) | 2026-12-29 |
 | gap:blocked-papers-6 | 4 | Could not be read beyond the summary: doi.org/10.1080/10447318.2026.2774635 (Taylor and Francis asks for a check that the reader is a person) | 2026-12-29 |
-| gap:read-4-04-topics-human-oversight | 4 | For the page on topics/human-oversight/overview.md, read beyond the summary: arxiv:2609.38108, arxiv:2612.21585, web:doi.org/10.1287/orsc.2025.21838, web:doi.org/10.1109/access.2026.3740448 | 2026-12-29 |
+| gap:blocked-papers-7 | 4 | Notes on 10.1287/orsc.2025.21838 and 10.1109/access.2026.3740448 rest on the summary. These publishers have refused programs before, so look for a free copy. | 2026-12-29 |
 | gap:read-4-05-topics-operations-and-cost | 4 | For the page on topics/operations-and-cost/overview.md, read beyond the summary: arxiv:2612.09311, arxiv:2611.36322, arxiv:2610.32417, arxiv:2608.25399 | 2026-12-29 |
 | gap:read-4-06-topics-multi-agent-systems | 4 | For the page on topics/multi-agent-systems/overview.md, read beyond the summary: arxiv:2612.05071, arxiv:2607.04697, arxiv:2612.38051, arxiv:2612.31619 | 2026-12-29 |
 | gap:read-4-07-topics-reasoning-and-planning | 4 | For the page on topics/reasoning-and-planning/overview.md, read beyond the summary: arxiv:2509.03581, arxiv:2612.35337, arxiv:2612.20708, arxiv:2612.06883 | 2026-12-29 |

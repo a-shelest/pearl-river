@@ -38,7 +38,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Another small model shortened prompts up to 20 times with little loss. ([LLMLingua](../../sources/papers/2310.05736.md))
 - Trying a cheaper model may save more than any trick. On one coding test ten times the price bought between 0 and 11 points. ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md))
 - A limit at the number of steps that three quarters of runs stay under cut the cost by 24 to 68% with little loss. Letting the agent ask for more saved another 12 to 24%. ([limits on steps](../../sources/papers/2510.16786.md))
-- A bare user story in place of a full description cost 29.7% more tokens in one test. ([cost of short requests](../../sources/papers/2608.25399.md))
+- A bare user story in place of a full description cost 29.7% more tokens in one test of five tasks. ([cost of short requests](../../sources/papers/2608.25399.md))
 
 ### Keeping the cache
 

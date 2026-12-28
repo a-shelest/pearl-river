@@ -40,7 +40,7 @@ Plan once at the start and again when something important changes, not before ev
 
 - Stated reasons are not a reliable record. Four open models described the right plan in most cases but acted on it in 24% to 45% of the cases where it mattered. ([plans and reasons](../../sources/papers/2612.24075.md))
 - Failed steps left in the history make later steps worse, beyond the effect of a longer text. ([cost of failure](../../sources/papers/2611.35727.md))
-- Asking an agent to check its work helps for a few rounds only. ([checking loops](../../sources/papers/2612.35337.md))
+- Asking an agent to check its work and try again is not sure to help. In one test on school mathematics one pass was as accurate and cheaper. ([checking loops](../../sources/papers/2612.35337.md))
 - A clear verdict with its size stops more wrong answers than a bare score. ([how to show a verdict](../../sources/papers/2612.19424.md))
 - On planning puzzles debate added nothing, while repairs checked by a program solved all cases. ([repair beats debate](../../sources/papers/2612.19414.md))
 - Without an outside signal, models hardly improve by correcting themselves, and sometimes get worse. ([no correction without feedback](../../sources/papers/2310.01798.md))
