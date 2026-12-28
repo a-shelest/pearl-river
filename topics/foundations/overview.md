@@ -96,13 +96,13 @@ Default for a new idea: **the simplest line in the table above that passes your 
 - [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
 - [The 2025 AI Agent Index: Documenting Technical and Safety Features of Deployed Agentic AI Systems](../../sources/papers/doi.org-10.1145-3805689.3806728-30a4d2.md), grade A
 - [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](../../sources/papers/2005.11401.md), grade A
-- [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](../../sources/papers/2201.11903.md), grade B
+- [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](../../sources/papers/2201.11903.md), grade A
 - [ReAct: Synergizing Reasoning and Acting in Language Models](../../sources/papers/2210.03629.md), grade A
 - [Toolformer: Language Models Can Teach Themselves to Use Tools](../../sources/papers/2302.04761.md), grade B
 - [Reflexion: Language Agents with Verbal Reinforcement Learning](../../sources/papers/2303.11366.md), grade B
 - [Generative Agents: Interactive Simulacra of Human Behavior](../../sources/papers/2304.03442.md), grade B
 - [Voyager: An Open-Ended Embodied Agent with Large Language Models](../../sources/papers/2305.16291.md), grade B
-- [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](../../sources/papers/2308.00352.md), grade B
+- [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](../../sources/papers/2308.00352.md), grade A
 - [ChatDev: Communicative Agents for Software Development](../../sources/papers/2307.07924.md), grade A
 - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](../../sources/papers/2308.08155.md), grade C
 - [CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](../../sources/papers/2303.17760.md), grade A

@@ -14,9 +14,9 @@ What to write the part of an application that runs in the browser in.
 
 ## Short answer
 
-TypeScript with strict types. The choice of framework matters more, and there the evidence is thin: take the one your team knows, and React if it knows none, because there is most to learn from. Make the agent look at the page in a real browser, because code that compiles can still look or work wrong.
+TypeScript with strict types. The choice of framework matters more, and there the evidence is thin: take the one your team knows, and React if it knows none. For a simple page take plain HTML. Make the agent look at the page in a real browser, because code that compiles can still look or work wrong.
 
-Confidence is low. React as a default is our own judgement, and no comparison of frameworks was found.
+Confidence is low. One comparison of frameworks was found, with models of early 2026. It speaks for React over Vue, and for plain HTML when the page is simple.
 
 ## What is known
 
@@ -27,7 +27,7 @@ Confidence is low. React as a default is our own judgement, and no comparison of
 - From a design to a working web application the best of 14 agents scored 0.553. Dead buttons were found in 90.1% of results, and 44.5% of runs never opened the pictures. ([from design to working app](../../sources/papers/2605.26144.md))
 - From user stories and designs, agents built React applications with 54% of the functions complete. A fixed order of steps gave nearly the same quality for 21 to 65% fewer tokens. ([from design to web page](../../sources/papers/doi.org-10.1145-3793302.3793371-a72d15.md))
 - Rebuilding a whole finished application within eight hours, the best setup reached 69.1 of 100. Agents misjudged when they were done. ([rebuilding whole programs](../../sources/papers/2612.33947.md))
-- Vue was difficult for models throughout one test, while React and plain HTML did better. The look of the page stayed the weakest point. ([web work in seven kinds of task](../../sources/papers/2604.18224.md))
+- Four models did the same 180 tasks in three ways. Plain HTML was best for making and changing a page, React for repairing one, and Vue was worst in most cases. The look of the page stayed the weakest point. ([web work in seven kinds of task](../../sources/papers/2604.18224.md))
 - None of 90 websites made by agents was fully usable for people with disabilities. Skills for this helped but did not remove all faults. ([websites not for everyone](../../sources/papers/2611.29822.md))
 - With Next.js, the best model finished 44% of whole tasks at the first try in December 2026, at 6.60 dollars each. Another came close with 42% for 2.84. Checks ran in a real browser. ([tests by Next.js](../../sources/articles/nextjs.org-evals-a350c7.md))
 - From unclear wishes, with feedback after each round, the best of eight models finished 52% of 50 web projects after three rounds. ([building a website over three rounds](../../sources/papers/2606.05920.md))
@@ -71,7 +71,7 @@ Nothing yet.
 
 - [Stack Overflow Developer Survey 2026: technology](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md), grade C
 - [The Patchwork Problem in LLM-Generated Code](../../sources/papers/2607.08981.md), grade B
-- [Toward Executable Multi-framework Front-end Code Generation with Self-Correction](../../sources/papers/2611.01383.md), grade B
+- [Toward Executable Multi-framework Front-end Code Generation with Self-Correction](../../sources/papers/2611.01383.md), grade A
 - [Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills](../../sources/papers/2611.29822.md), grade B
 - [JoyFrontBench: Evaluating Front-End Coding Agents through Goal-Oriented Acceptance Contracts](../../sources/papers/2611.14952.md), grade B
 - [WebCompass: Towards Multimodal Web Coding Evaluation for Code Language Models](../../sources/papers/2604.18224.md), grade B

@@ -95,7 +95,7 @@ Train a small model when one narrow step repeats many thousand times, the right 
 - [FireAct: Toward Language Agent Fine-tuning](../../sources/papers/2310.05915.md), grade B
 - [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](../../sources/papers/2503.09516.md), grade A
 - [SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution](../../sources/papers/2502.18449.md), grade A
-- [Training Software Engineering Agents and Verifiers with SWE-Gym](../../sources/papers/2412.21139.md), grade B
+- [Training Software Engineering Agents and Verifiers with SWE-Gym](../../sources/papers/2412.21139.md), grade A
 - [Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning](../../sources/papers/2602.10090.md), grade A
 - [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](../../sources/papers/2612.04874.md), grade B
 - [ToolRL: Reward is All Tool Learning Needs](../../sources/papers/2504.13958.md), grade B

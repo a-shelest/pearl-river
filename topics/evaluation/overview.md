@@ -196,7 +196,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [WebArena: A Realistic Web Environment for Building Autonomous Agents](../../sources/papers/2307.13854.md), grade A
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](../../sources/papers/2404.07972.md), grade B
 - [TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks](../../sources/papers/2412.14161.md), grade B
-- [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](../../sources/papers/2406.13352.md), grade B
+- [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](../../sources/papers/2406.13352.md), grade A
 - [AgentBench: Evaluating LLMs as Agents](../../sources/papers/2308.03688.md), grade A
 - [Measuring AI Ability to Complete Long Software Tasks](../../sources/papers/2503.14499.md), grade A
 - [Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents](../../sources/papers/2612.11767.md), grade C
@@ -239,7 +239,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [PostTrainBench: Can LLM Agents Automate LLM Post-Training?](../../sources/papers/2603.08640.md), grade A
 - [Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows](../../sources/papers/2605.27922.md), grade B
 - [SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?](../../sources/papers/2606.07682.md), grade B
-- [SWE-fficiency: Can Language Models Optimize Real-World Repositories on Real Workloads?](../../sources/papers/2511.06090.md), grade B
+- [SWE-fficiency: Can Language Models Optimize Real-World Repositories on Real Workloads?](../../sources/papers/2511.06090.md), grade A
 - [MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers](../../sources/papers/2602.00933.md), grade B
 - [The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution](../../sources/papers/2510.25726.md), grade A
 - [ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents](../../sources/papers/2511.07685.md), grade A

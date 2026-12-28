@@ -125,7 +125,7 @@ Nothing yet.
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses](../../sources/papers/2612.02442.md), grade B
 - [Claude Platform release notes](../../sources/articles/platform.claude.com-docs-en-release-notes-overview-38b691.md), grade C
 - [Relay-Router: A Model Routing System for Real-World Agents](../../sources/papers/2612.10269.md), grade B
-- [General Agent Evaluation](../../sources/papers/2602.22953.md), grade B
+- [General Agent Evaluation](../../sources/papers/2602.22953.md), grade A
 - [Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation](../../sources/papers/2607.08938.md), grade B
 - [State of Open Source on Hugging Face: Fall 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md), grade C
 - [SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution](../../sources/papers/2502.18449.md), grade A

@@ -24,14 +24,14 @@ Use one session for each task. When the history gets long, first drop old tool o
 
 - 18 models became less reliable with more text around the same easy task. ([longer text, worse answers](../../sources/articles/research.trychroma.com-context-rot-fb9bfe.md))
 - Facts in the middle of a long text are found least often. ([lost in the middle](../../sources/papers/2307.03172.md))
-- In long searches strong models gave up long before their space was full. ([giving up before the space is full](../../sources/papers/2606.29718.md))
+- In long searches strong models gave up long before their space was full. Helpers with their own context were the best remedy for strong models, and a shorter history for weaker ones. ([giving up before the space is full](../../sources/papers/2606.29718.md))
 - Work on several unfinished tasks in one session lowered results by 11.5 points. ([switching between unfinished tasks](../../sources/papers/2611.02017.md))
 
 ### Instructions
 
 - A file with rules for the agent saved about 29% of the time on 124 changes. Whether the results were right was not tested. ([rules file saves time](../../sources/papers/2601.20404.md))
 - No best form for such files is known, as 466 projects show. ([what 466 projects tell their agents](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md))
-- In 23.0% of 356 projects these files named code that no longer exists. ([old statements in rules files](../../sources/papers/2606.09090.md))
+- In 23.0% of 356 projects a tool reported that these files name code that no longer exists. About two thirds of the reports that were checked were right. ([old statements in rules files](../../sources/papers/2606.09090.md))
 - Anthropic advises few tools without overlap, and a few typical examples in place of a list of special cases. ([Anthropic on context](../../sources/articles/anthropic.com-engineering-effective-context-engineering-for-ai-agents-42f679.md))
 - Lessons work best as a list where single entries change. Rewriting everything loses details. ([lessons as a list](../../sources/papers/2510.04618.md)) In another test no such method won everywhere, and simple prompts were sometimes better. ([no single best way to write context](../../sources/papers/2611.30494.md))
 

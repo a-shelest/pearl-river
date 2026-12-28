@@ -76,6 +76,6 @@ Starting point: **Python and SQL**.
 - [DSArena: Evaluating LLMs as Data Science Agents through Human Preferences](../../sources/papers/2611.36888.md), grade B
 - [Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate](../../sources/papers/2612.33732.md), grade B
 - [Cost Trade-offs of Reasoning and Non-Reasoning Large Language Models in Text-to-SQL](../../sources/papers/2512.22364.md), grade B
-- [EffiBench-X: A Multi-Language Benchmark for Measuring Efficiency of LLM-Generated Code](../../sources/papers/2505.13004.md), grade B
+- [EffiBench-X: A Multi-Language Benchmark for Measuring Efficiency of LLM-Generated Code](../../sources/papers/2505.13004.md), grade A
 - [Fail Loudly: An Auditable Runtime for Agentic Data Analysis](../../sources/papers/2609.32528.md), grade B
 - [UniQL: Towards Dialect-Universal Benchmarking for Text-to-SQL](../../sources/papers/2606.08018.md), grade B

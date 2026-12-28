@@ -91,6 +91,6 @@ Our own view on ACID, without a source: it is a promise of the database, so choo
 - [Needle in the Repo: A Benchmark for Maintainability in AI-Generated Repository Edits](../../sources/papers/2603.27745.md), grade B
 - [How Meta Built Forum With AI-Native Engineering](../../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md), grade C
 - [Natural Language Summarization Enables Multi-Repository Bug Localization by LLMs in Microservice Architectures](../../sources/papers/2512.05908.md), grade B
-- [SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring](../../sources/papers/2608.09802.md), grade B
+- [SWE-Bench ProMax: Benchmarking Agents on Large-Scale Multilingual Code Refactoring](../../sources/papers/2608.09802.md), grade A
 - [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](../../sources/papers/2612.07307.md), grade B
 - [Benchmarking Coding Agents for System-Level Performance Optimization](../../sources/papers/2610.29695.md), grade B

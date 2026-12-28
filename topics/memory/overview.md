@@ -27,7 +27,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 ### What helps
 
 - Plain search over the raw history beat all 11 memory systems on LongMemEval, with three different models. On two other tests it beat most of them. ([memory tax](../../sources/papers/2610.34073.md))
-- Sellers report the opposite for their own products: 26% better marks for Mem0, and up to 18.5% more accuracy for Zep. In the test by Mem0 a graph added only about 2%. ([Mem0](../../sources/papers/2504.19413.md), [Zep](../../sources/papers/2501.13956.md))
+- Sellers report the opposite for their own products: 26% better marks for Mem0, and up to 18.5% more accuracy for Zep. In the test by Mem0 a graph added only about 2%, and giving the model the whole conversation still scored highest, at more cost and waiting. ([Mem0](../../sources/papers/2504.19413.md), [Zep](../../sources/papers/2501.13956.md))
 - A cheaper kind of structure is a note with key words and links to related notes. ([A-MEM](../../sources/papers/2502.12110.md))
 - A smaller test agrees that plain word search mostly beats search by meaning for old conversations. ([word search is often enough](../../sources/papers/2605.15184.md))
 - No kind of store is best for every job. Retrieving more helps with questions about long histories, and hurts agents that act step by step. ([11 stores compared](../../sources/papers/2608.15008.md))

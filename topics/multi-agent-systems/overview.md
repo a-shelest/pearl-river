@@ -141,7 +141,7 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [The Thin Orchestrator: How We Made Our AI Agents More Reliable by Giving the Router Less to Do](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md), grade C
 - [Evidence from scaling agents at Anthropic](../../sources/articles/anthropic.com-institute-scaling-agents-0b9581.md), grade C
 - [The political economy of multi-agent governance](../../sources/articles/anthropic.com-research-multi-agent-governance-158b1c.md), grade C
-- [When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?](../../sources/papers/2510.20963.md), grade B
+- [When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?](../../sources/papers/2510.20963.md), grade A
 - [Single-agent or Multi-agent Systems? Why Not Both?](../../sources/papers/2505.18286.md), grade B
 - [Engineering Sustainable Agents: A Systematic Comparison of Agentic LLMs for Developer Workflows](../../sources/papers/2610.03010.md), grade B
 - [When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs](../../sources/papers/2608.24569.md), grade B
