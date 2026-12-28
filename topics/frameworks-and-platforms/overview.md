@@ -14,7 +14,7 @@ What to build an agent with: plain code, a library, or a ready-made [harness](..
 
 ## Short answer
 
-Write the first version as plain code that calls the model directly. The core is a short loop, and most teams with agents in real use work this way. Take a framework when you need what is hard to build: progress that survives failures, waiting for people, or a record of each run. Among open ones LangGraph has the best evidence so far, and Microsoft Agent Framework fits teams that use C#. A framework will not make the answers better.
+Write the first version as plain code that calls the model directly. The core is a short loop, and most teams with agents in real use work this way. Take a framework when you need what is hard to build: progress that survives failures, waiting for people, or a record of each run. Among open ones LangGraph has the best evidence so far, and Microsoft Agent Framework fits teams that use C#. In a test with simple tasks no framework gave better answers than another.
 
 ## What is known
 
