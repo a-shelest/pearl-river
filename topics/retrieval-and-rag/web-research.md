@@ -24,7 +24,7 @@ Write down what you want to decide with the report, and let the agent ask one or
 
 - On tasks from real users the best of twelve agents reached 63.4% of the points that experts had set. ([research for daily life and work](../../sources/papers/2610.18092.md))
 - Against articles by experts, the strongest agents met fewer than half of 9,430 points. ([reports against expert articles](../../sources/papers/2601.08536.md))
-- Leading agents met under 68% of the points of another test. Most losses came from wishes that nobody had spelled out. ([what experts expect in a report](../../sources/papers/2511.07685.md))
+- Leading agents met under 68% of the points of another test. About half of the losses came from wishes that nobody had spelled out and from facts that were not joined. ([what experts expect in a report](../../sources/papers/2511.07685.md))
 - Long lists are much harder. The best system reached 0.363 of 1 when it had to collect many records with a source for each. ([collecting long lists from the web](../../sources/papers/2608.14747.md))
 - They stay behind good Wikipedia articles, in writing and in facts. ([agents against good Wikipedia articles](../../sources/papers/2602.01590.md))
 
@@ -33,7 +33,7 @@ Write down what you want to decide with the report, and let the agent ask one or
 - Only 39 to 77% of claims were supported by the source beside them, although over 94% of links worked. ([links that do not support the claim](../../sources/papers/2605.06635.md))
 - Another test found 3 to 13% of links that had probably never existed. Of two research agents one was the worst of all and one among the better ones. A tool that tests links brought broken ones below 1%. ([links that never existed](../../sources/papers/2604.03173.md))
 - With 150 uses of tools in place of 2, support by the sources fell by 22 points for one model and 62 for another. ([links that do not support the claim](../../sources/papers/2605.06635.md))
-- Agents often put a guessed number in the question, and the search returns pages that agree. ([the answer in the question](../../sources/papers/2612.40000.md))
+- Agents often put a guessed number in the question, and the search returns pages that agree, for 99% of right and 92% of wrong numbers. How many pages agree says more: a number on over half of them was right in 88% of cases, and one on a quarter or fewer in 51%. ([the answer in the question](../../sources/papers/2612.40000.md))
 - On debated questions the answers were one-sided. ([one-sided answers with sources](../../sources/papers/2509.04499.md))
 - Thirteen words added to one public page got into 38 to 51% of reports. ([thirteen words that change a report](../../sources/papers/2605.24245.md))
 - Five false documents could steer which questions the agent asked next. ([false pages that steer the plan](../../sources/papers/2607.04718.md))
@@ -42,9 +42,10 @@ Write down what you want to decide with the report, and let the agent ask one or
 
 - A chance to ask the user raised the fit with the request for all seven models. It harmed in about one task of five. ([asking the user during research](../../sources/papers/2601.06676.md)) Readers preferred reports from a system that asks along the way. ([steering the research on the way](../../sources/papers/2605.24266.md))
 - Agents that summarise one document make few mistakes. The one that joins everything makes most of them. ([which agent spoiled the report](../../sources/papers/2608.24306.md))
-- Checking a conclusion before it is accepted, and taking it back later if needed, cut hasty ones by 59.1%. ([taking back early conclusions](../../sources/papers/2609.36344.md))
+- Checking a conclusion before it is accepted, and taking it back later if needed, cut hasty ones by 59.1%. It found only 3.6 points more of the insights. ([taking back early conclusions](../../sources/papers/2609.36344.md))
 - Specialists found only 60.8% of claims correctly without help, and 90.9% when a second party had to object with evidence. ([experts who check claims](../../sources/papers/2603.05912.md))
-- Models that judge such work miss most planted faults, so do not rely on them alone. ([research judges](../../sources/papers/2605.19196.md))
+- Models that judge such work miss most planted faults, so do not rely on them alone. ([research judges](../../sources/papers/2605.19196.md)) Single judges often differed by over 50 of 100 points on how deep a report was. ([LiveResearchBench](../../sources/papers/2510.14240.md))
+- Systems with several agents made the best presented reports, but a good look said little about whether facts and sources were right. ([LiveResearchBench](../../sources/papers/2510.14240.md))
 
 ## Approaches compared
 

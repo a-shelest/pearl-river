@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Finding facts in your own documents to answer questions. Memory of past conversations has its own page"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 29
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
@@ -35,7 +35,7 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - Links in reports by research agents mostly work, but only 39 to 77% of claims are supported by the page behind them. More searching made this worse. ([links that do not prove it](../../sources/papers/2605.06635.md))
 - Letting an agent search in several rounds lifts plain vector search a lot and narrows the gap to graphs. ([RAGSearch](../../sources/papers/2604.09666.md))
 - More searches help only up to a small number. Joining word search with search by meaning and sorting the hits again gained most. ([search with a budget](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md))
-- Give the agent three tools: word search, search by meaning, and reading a passage. That beat fixed designs in one study. ([three search tools for the agent](../../sources/papers/2602.03442.md))
+- Give the agent three tools: word search, search by meaning, and reading a passage. That beat fixed designs in one study. Most of the gain came from letting the agent search again, even with one tool. ([three search tools for the agent](../../sources/papers/2602.03442.md))
 - Plain search does better on questions about one fact. Graphs do better on questions that need several steps. On one test set, each solved about one question in eight that the other missed. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - One study finds plain vector search better than the standard graph method and close to the best ones, at a fraction of the cost. ([UnWeaver](../../sources/papers/2603.29875.md))
 - Splitting text by meaning did not beat splitting it by size on long academic texts. ([chunking](../../sources/papers/2607.01852.md))

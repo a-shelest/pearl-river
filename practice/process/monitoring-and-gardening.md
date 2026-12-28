@@ -20,7 +20,7 @@ Give the upkeep to agents as many small, named tasks, and never as an open reque
 
 ### Gardening
 
-- Agents never stopped by themselves when asked to improve code. They rewrote up to 31 times the size of the original. ([endless tidying](../../sources/papers/2610.36346.md))
+- Agents never stopped by themselves when asked to improve code. They rewrote up to 31 times the size of the original in small programs, and less in complete projects. ([endless tidying](../../sources/papers/2610.36346.md))
 - Programs by agents hide their faults. In 200 small systems at most 13.99% of failures left a clear sign, although logs were written. ([programs that hide their faults](../../sources/papers/2607.05785.md))
 - A strong model with the data and a query tool found the right cause first in 65 to 77% of cases. Agents with fixed steps and roles managed 16 to 53%. ([simple design finds causes best](../../sources/papers/2610.35767.md))
 - In 20 faults in real applications the best models stayed below 64.3%, and with overlapping faults the best way reached 41.3 of 100. ([faults in real applications](../../sources/papers/2610.00648.md), [faults that overlap](../../sources/papers/2609.33023.md))

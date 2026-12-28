@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "The cost and running of agents that call a model over the internet. Hosting your own models is only touched"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 40
 disagreement: "None found"
 ---
@@ -49,7 +49,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Loading about 100 tool descriptions adds some 20,000 tokens to every call. Let the agent search for tools when there are many. ([rebuilding an agent safely](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md))
 - Check a cost limit before each call. A check afterwards let six requests at once spend 21 times the limit. ([auditing test platforms](../../sources/papers/2612.29465.md))
 - 63 confirmed cases show agents that spent more than allowed, some thousands of dollars in one loop. A counter of four lines is enough for one agent. With several, hand on a part of the budget and not a copy. ([63 bills out of control](../../sources/papers/2606.04056.md))
-- Trimming old steps one by one left 30% of the text to compute again, against 4.8% without trimming. ([lost cache](../../sources/papers/2612.11419.md))
+- Trimming old steps one by one left 30% of the text to compute again, against 4.8% without trimming. Trimming in groups of five steps cost far less, and as many tasks were solved. ([lost cache](../../sources/papers/2612.11419.md))
 - Failed steps left in the history lower success later on. ([cost of failure](../../sources/papers/2611.35727.md))
 - After a crash, a stored conversation with all tool results lets the agent go on as if nothing had happened. ([after a crash](../../sources/papers/2612.00477.md))
 

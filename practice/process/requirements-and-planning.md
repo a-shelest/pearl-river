@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Teams and single developers who let agents write code, in new and existing projects"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 32
 disagreement: "Tests with agents favour a full text at the start. A large study of public projects found no fewer bugs with specifications"
 ---
@@ -26,7 +26,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - Agents are weak at improving a design. The best of 23 got 0.447 of 1 on real proposals, and no agent saw 35.6% of the experts' points. ([agents that improve a design](../../sources/papers/2605.30314.md))
 - Security rules written for the application lowered failed tests of a server from 50 to 36 of 221. ([security in specifications](../../sources/papers/2606.00167.md))
 - Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
-- The largest comparison found no fewer bugs. In 100,247 changes of 119 open projects, work by the same person with a specification was redone more often, by 5 points. Specifications were written for harder tasks, which explains part of it. ([do specifications prevent bugs](../../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
+- The largest comparison found no fewer bugs and no less rework. In 88,052 changes of 119 open projects, work with a specification was redone 1 point more often, and equally often among tasks of equal risk. Most of these specifications were links to an issue, and none came from the new specification tools. ([do specifications prevent bugs](../../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
 - Naming the exact rules works. With a frame of 267 words about money, time, retries and rights, violations of the named rules fell from 148 to 23 over five models. Nothing else got clearly better. ([a short frame of rules before the task](../../sources/papers/2609.23270.md))
 - Teams that build coding agents keep specifications under version control and define tests of the agent early. ([how teams build coding agents](../../sources/papers/2607.10856.md))
 - When maintainers explain why they refuse a change by an agent, it is mostly because it does not do what was asked. ([why changes by agents are refused](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md))
@@ -37,7 +37,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - In 3,553 real sessions late requirements were followed by twice as much replaced code. Warning the agent that more would come did not help. ([wishes that come late](../../sources/papers/2609.03028.md))
 - Checking each step of a guided process against the code raised quality by only 0.15 on a scale of 1 to 5. ([Spec Kit with checks against the code](../../sources/papers/2604.05278.md))
 - A question is worth asking when the answer changes what the program does. An agent with that rule chose better questions. ([asking only useful questions](../../sources/papers/2610.01769.md))
-- Showing a person small example tests before writing code made the first answer right far more often, and people judged the code better. ([tests to make the wish clear](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md))
+- Showing a person small example tests before writing code made the first answer right far more often. In a small trial people judged 84% of the code rightly when they said yes or no to such tests, and 40% without. ([tests to make the wish clear](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md))
 - For strong models the form of a design hardly matters. Weaker models do much better with exact interfaces, such as OpenAPI or typed contracts. ([ways to write down a design](../../sources/papers/2608.21747.md))
 - In ten applications fixed rules could make 68% of the code from a reviewed model, which leaves less for the agent and the reviewer. ([rules first, agent for the rest](../../sources/papers/2612.29338.md))
 
@@ -80,7 +80,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 
 Confidence is medium for a full text at the start, which several tests support, and low for how detailed or formal it should be. Do not expect fewer bugs from the specification itself.
 
-Changed on 2026-12-28: this page said that nobody had measured whether specifications make software better. A study of 100,247 changes has now looked, and found no gain in public projects. Short exact rules did help in a separate test.
+Changed on 2026-12-28: this page said that nobody had measured whether specifications make software better. A study of 88,052 changes has now looked, and found no gain in public projects. Short exact rules did help in a separate test.
 
 ## Practical examples
 

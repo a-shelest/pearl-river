@@ -3,10 +3,10 @@ status: Partial
 confidence: medium
 applies_to: "How agents plan and act over many steps. How models are trained to reason is not covered"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 28
-disagreement: "Enforcing a plan helped a lot in one study, while giving a plan rarely changed success in another. See What is known"
+disagreement: "Enforcing a plan helped a lot in one study, while giving a plan rarely changed success in another. A new plan after every step was worse in one study and better on websites with a trained planner. See What is known"
 ---
 # Reasoning and planning
 
@@ -25,15 +25,15 @@ Plan once at the start and again when something important changes, not before ev
 - After one problem, repairing the broken part keeps more of the agreed plan. After several at once, planning again works best. ([plan again or repair](../../sources/papers/2609.19654.md))
 - Where the rules are mostly known, a normal planning program with the model only for surprises cost a tenth or less in several tests. ([planner first, model for surprises](../../sources/papers/2612.20708.md))
 - Thinking briefly at every step hurts. Choosing the length for each step saved up to 52.7% of the tokens for thinking. ([thinking only when needed](../../sources/papers/2603.07915.md))
-- More thinking can help more than a larger model, if the amount follows the difficulty. On the hardest questions it helps little. ([thinking longer or a larger model](../../sources/papers/2408.03314.md))
-- Writing out steps helps mainly in mathematics and logic, and a calculator or solver does better still. ([where writing out steps helps](../../sources/papers/2409.12183.md), [write a program and let the computer calculate](../../sources/papers/2211.10435.md))
+- More thinking can help more than a larger model, if the amount follows the difficulty. On the hardest questions it helps little. The study left out the cost of finding out how hard a question is. ([thinking longer or a larger model](../../sources/papers/2408.03314.md))
+- Writing out steps helps mainly in mathematics and logic: from 45.5 to 56.9 on average in over 100 papers, against 56.1 to 56.8 for other tasks. A calculator or solver does better still. ([where writing out steps helps](../../sources/papers/2409.12183.md), [write a program and let the computer calculate](../../sources/papers/2211.10435.md))
 - Asking several times and taking the most common answer raised older models by 4 to 18 points. ([asking several times and voting](../../sources/papers/2203.11171.md))
-- On puzzles that grow step by step, thinking models broke down beyond a certain size, and on easy ones plain models did as well. ([the illusion of thinking](../../sources/papers/2506.06941.md))
-- Training by reward makes the first try better. With many tries the untrained model finds even more right answers, so it seems to add no new kinds of reasoning. ([does practice teach new reasoning](../../sources/papers/2504.13837.md))
+- On puzzles that grow step by step, thinking models broke down beyond a certain size, and on easy ones plain models did as well. Giving them the method did not help. ([the illusion of thinking](../../sources/papers/2506.06941.md))
+- Training by reward makes the first try better. With many tries the untrained model finds even more right answers, so it seems to add no new kinds of reasoning. Learning from a stronger model did add some. ([does practice teach new reasoning](../../sources/papers/2504.13837.md))
 - Agents are poor at finding the cheapest way. GPT-5 found it in fewer than 75% of the hardest tasks. ([cheapest plan](../../sources/papers/2511.02734.md))
 - Agents drift from their own plans. Only 22% to 45% of runs kept the plan's structure on three tests. When code enforced it, success rose from 0.48 to 0.92 in a game, but only from 0.36 to 0.44 on real bug fixes. ([declared plans](../../sources/papers/2609.38108.md))
 - A given plan steers an agent strongly, but in another study it rarely changed whether the task succeeded, and it raised the tokens used. ([default trap](../../sources/papers/2609.36829.md))
-- One model for the plan and one for the steps gave the best result of its time on one test of websites. ([one plans and one acts](../../sources/papers/2503.09572.md))
+- One model for the plan and one for the steps helped on websites only after both were trained. An untrained planner lowered success from 37 to 24%, and a trained one raised it to 44%. A new plan after every step brought it to 54%, but the authors call that slow. ([one plans and one acts](../../sources/papers/2503.09572.md))
 - The order of a list works like a hidden instruction. Turning it round changed the agent's first choice by 63 to 98 points. ([default trap](../../sources/papers/2609.36829.md))
 
 ### Reasoning
@@ -59,7 +59,7 @@ Plan once at the start and again when something important changes, not before ev
 | Approach | Good for | Weak point | Evidence |
 |---|---|---|---|
 | Act step by step without a plan | Short tasks | Loses the thread on long ones | [plan or act](../../sources/papers/2509.03581.md) |
-| Plan before every step | Nothing found | Costly, and worse on long tasks | [plan or act](../../sources/papers/2509.03581.md) |
+| Plan before every step | Websites whose content is not known before, with a trained planner | Costly, and worse on long tasks in another study | [plan or act](../../sources/papers/2509.03581.md), [one plans and one acts](../../sources/papers/2503.09572.md) |
 | Plan at the start, then again on change | Long tasks | The agent may drift | [plan or act](../../sources/papers/2509.03581.md), [declared plans](../../sources/papers/2609.38108.md) |
 | Repair only the broken part | One change to an agreed plan | Falls behind when several things change | [plan again or repair](../../sources/papers/2609.19654.md) |
 | Planning program, model for surprises | Tasks whose rules are mostly known | Somebody must write the rules | [planner first, model for surprises](../../sources/papers/2612.20708.md) |

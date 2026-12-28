@@ -72,7 +72,6 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 
 ## Where to look next
 
-- [Over-Compliant Refactoring in AI Coding Agents](https://arxiv.org/abs/2610.36346) is about agents that restructure code only because they were asked. Title read only.
 - [Disposable Implementations](https://arxiv.org/abs/2611.04383) asks when writing code again is cheaper than maintaining it, and finds no proof yet that it is safe. Abstract read only.
 
 ## Sources

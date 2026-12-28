@@ -23,17 +23,17 @@ Agents help security teams most by putting the dangerous items first and giving 
 - Analysts who sorted reported emails with Microsoft's agent found 3.1 to 6.5 times as many real attacks for each minute, mostly because they did not see the emails that the agent called harmless. They checked its warnings. But when it called an attack harmless they missed 46% of these, against 17% without the agent. ([trial with phishing reports](../../sources/papers/2511.13860.md))
 - Models that closed alarms alone removed 90% of the false ones and 31 to 44% of the real attacks. With fixed rules that decide first what the model may close, it hid none of 25 and 4 of 23 attacks in two tests. ([alarms closed without a person](../../sources/papers/2611.33470.md))
 - With one hard rule against missed attacks and corrections by analysts, a system missed nothing in three of four settings. In the fourth it missed about a fifth. ([closing alarms without missing attacks](../../sources/papers/2609.32516.md))
-- More computing does not help. A second look by the same agent mostly replaced a right decision. ([sorting security alarms](../../sources/papers/2612.08243.md))
+- More computing does not help. A second look by the same agent mostly replaced a right decision. The best way of working for one model was the worst for another. ([sorting security alarms](../../sources/papers/2612.08243.md))
 
 ### Finding weaknesses
 
 - On a real university network an agent came second among ten professionals and other agents. It cost less, but raised more false alarms. ([agents beside professional testers](../../sources/papers/2512.09882.md))
 - A chain of agents found 203 unknown weaknesses in open-source software. ([203 weaknesses found in Singapore](../../sources/papers/2604.17860.md))
-- Another, which is part of the Windows pipeline, found weaknesses with 266 official numbers. ([weaknesses in Windows and Linux](../../sources/papers/2612.04546.md))
+- Another, which is part of the Windows pipeline, found weaknesses with 266 official numbers. Searching 225 files that were known to hold holes cost about 4,700 dollars. ([weaknesses in Windows and Linux](../../sources/papers/2612.04546.md))
 - For known weaknesses in packages the best models judged about 80% rightly whether they matter for a project. ([does a weak package matter?](../../sources/papers/2609.08040.md))
 - The strongest models of spring 2026 turned 157 and 120 of 898 known weaknesses into working attacks. A year earlier agents managed 13% of a smaller set. ([ExploitGym](../../sources/papers/2605.11086.md), [CVE-Bench](../../sources/papers/2503.17332.md))
-- In a test with 1,507 known weaknesses agents could repeat about 20%, and found 34 unknown ones on the way. ([CyberGym](../../sources/papers/2506.02548.md))
-- A planner with specialists found unknown weaknesses up to 4.3 times as often as earlier single agents. ([teams that find new holes](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md))
+- In a test with 1,507 known weaknesses the best agents of 2025 could repeat about 20%. In August 2026 a system reached 91%. ([CyberGym](../../sources/papers/2506.02548.md), [weaknesses in Windows and Linux](../../sources/papers/2612.04546.md))
+- A planner with specialists used unknown weaknesses twice as often as one agent in five tries, on only 14 cases. A second test points the same way: 13% against 2.5% of 40 cases. ([CVE-Bench](../../sources/papers/2503.17332.md), [teams that find new holes]([teams that find new holes](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md))
 
 ### Repairing
 

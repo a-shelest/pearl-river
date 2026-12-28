@@ -24,7 +24,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 - Of 500,000 pieces of code, those by models had more serious weaknesses than those by people, although they were simpler. ([half a million pieces of code](../../sources/papers/doi.org-10.1109-issre66568.2025.00035-4b2cf9.md))
 - In 307 tasks with tests for both, the best of 10 models gave code that was correct and safe in under 15% of cases. Longer thinking did not reliably help. ([correct and safe at once](../../sources/papers/2511.20709.md))
 - In old C and C++ projects the best of five agents gave correct and safe code in 23.8% of 105 tasks. ([secure code in old projects](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md))
-- As reviewers of real commits leading models found 32.5 to 78.1% of security holes. ([security review of real commits](../../sources/papers/2610.33509.md))
+- As reviewers of real commits leading models found 32.5 to 78.1% of security holes, and eight together 91.3%. False alarms were not measured. ([security review of real commits](../../sources/papers/2610.33509.md))
 - To find faults, run an attack and look at what happens. Judging such a record was right in 88% of cases, against 61% when a model only read the code. ([attack first, then judge](../../sources/papers/2610.25916.md))
 - Agents solved about half of 22 moves to encryption that quantum computers cannot break. ([moving to new encryption](../../sources/papers/2612.06106.md))
 - Repairs of weaknesses look better than they are. Usual tests count 1.83 times too many as solved, because many only stop the crash. ([repairs that only hide the crash](../../sources/papers/2609.04075.md))
