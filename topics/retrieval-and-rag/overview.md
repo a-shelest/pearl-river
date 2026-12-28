@@ -21,7 +21,7 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 ## What is known
 
 - An agent that controls the search is not always better than a fixed pipeline, and it costs more: 3.3 times the input tokens and 1.5 times the time on average. It was better at judging whether to search when questions could be of any kind, and much worse on a fact-checking test. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
-- For checking claims, the agent was always better with one model, sometimes with two and mostly worse with a fourth. More pages did not help reliably. ([checking claims with search](../../sources/papers/2612.14537.md))
+- For checking claims, neither way won clearly. The agent was ahead with one model, sometimes with two and mostly behind with a fourth, and most of the differences could be chance. More pages did not help reliably. ([checking claims with search](../../sources/papers/2612.14537.md))
 - Search agents often guess the answer and then find pages that contain their guess. 92% of wrong numbers also came back in the first results. ([guessing before searching](../../sources/papers/2612.40000.md))
 - A small model that judges the found texts first, and searches again when they do not fit, improved several designs. ([checking what the search found](../../sources/papers/2401.15884.md))
 - Texts that look related but lack the answer do the harm, more than unrelated ones. ([the power of noise](../../sources/papers/2401.14887.md))
