@@ -12,30 +12,40 @@ This is the central hypothesis of the repository, from the user requirements. It
 
 Software engineering methods, architectures, programming languages and tools were shaped by the limits of people: communication, coding speed, how much one person can keep in mind, coordination of teams, and special knowledge. Agents that work alone or with some supervision change those limits. Writing code becomes cheaper and faster, and other limits may matter more.
 
-## Its parts
+These limits may matter more with agents. They are places to look, and not findings:
 
-The whole statement is too broad to test at once, so each limit has its own test. The result of this page follows from its parts.
+- managing context, and clear requirements
+- speed of verification and testing
+- delivering units of work independently
+- firm feedback from compilers and tools
+- integration and merge conflicts
+- consistent architecture
+- security and correctness
+- the effort of human approval
+- the cost of running agents
 
-| Limit that may matter more | Tested by | State |
-|---|---|---|
-| Managing context, and clear requirements | [A full specification at the start](full-specification-first.md), and sample 1 | Open |
-| Speed of verification and testing | [Slow checks limit delivery](slow-checks-limit-delivery.md) | Open |
-| Delivering units of work independently | [Small separate changes](small-separate-changes.md), and sample 3 | Open |
-| Firm feedback from compilers and tools | [Strict languages](strict-languages-help-agents.md), and sample 2 | Open |
-| Integration and merge conflicts | [Small separate changes](small-separate-changes.md), and sample 3 | Open |
-| Consistent architecture | Sample 5. No hypothesis yet, because no study read so far compares the options with agents | Waiting for evidence |
-| Security and correctness | [Changes without review need more fixes](unreviewed-agent-changes-need-more-fixes.md), and sample 4 | Open |
-| Effort of human approval | [Human review limits delivery](human-review-limits-delivery.md), [harm or size](judging-harm-beats-size.md) | Open |
-| Cost of running agents | Every sample records it. No hypothesis yet | Waiting for evidence |
+## Smaller hypotheses
 
-The samples are described in [first practical samples](../docs/superpowers/specs/2026-12-27-first-samples.md). None has been built.
+The whole statement is too broad to test at once. Smaller hypotheses are added when the research finds something specific, and not before.
+
+**The rule:** a smaller hypothesis belongs here only if it says why the best choice is different for agents than for people. "Strict compilers reduce mistakes by agents" does not qualify, because they reduce the mistakes of people too. It would have to say that the best choice changes, and why.
+
+| Hypothesis | Why it is specific to agents |
+|---|---|
+| [Human review limits delivery more than writing does](human-review-limits-delivery.md) | Agents may speed up writing far more than people can speed up review, so the limit would move |
+
+Two other open hypotheses are about changes by agents, but do not belong here as they are worded, because the same may hold for people: [harm or size](judging-harm-beats-size.md) and [changes without review](unreviewed-agent-changes-need-more-fixes.md). They stay open because their answers change advice.
+
+## What evidence is needed
+
+Both sides: what works best for teams of people, and what works best with agents, for the same kind of job. A study of agents alone cannot show a difference. The [samples](../docs/superpowers/specs/2026-12-27-first-samples.md) test only the side of agents, so the side of people has to come from published research.
 
 ## What would disprove it
 
-- For most of the parts that are decided, the choice that is best for teams of people is also the best with agents.
-- Or the choices differ only in small ways that do not change what a team should do.
+- For the jobs with good evidence on both sides, the best choice with agents is nearly always the best choice for people too.
+- Or the differences are too small to change what a team should do.
 
-At least six of the nine limits need a result before the whole can be called supported or rejected. A part that is rejected is as useful as one that is supported, because it says which established practice to keep.
+Either result would be useful, because it says which established practice to keep.
 
 ## Evidence it came from
 
@@ -52,3 +62,4 @@ Nothing yet.
 ## History
 
 - 2026-12-28: opened as the central hypothesis. The idea was already in the [design](../docs/superpowers/specs/2026-12-27-agentic-ai-knowledge-base-design.md) as a list of questions about old habits.
+- 2026-12-28: four smaller hypotheses written the same day were removed before any testing. They were on full specifications, fast checks, small changes and strict languages. As worded they could hold for people just as well, so they did not test this one.

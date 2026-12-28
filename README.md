@@ -25,7 +25,7 @@ Software engineering grew around human limits: communication, coding speed, how 
 - the effort of human approval
 - the cost of running agents
 
-**This is a question to investigate, not a proven fact.** Traditional technologies and methods stay candidates wherever the evidence supports them. It guides the research on software, the samples and later the factory. [The hypothesis page](hypotheses/central-hypothesis.md) splits it into parts, says what would disprove each one, and shows where the evidence stands.
+**This is a question to investigate, not a proven fact.** Traditional technologies and methods stay candidates wherever the evidence supports them. It guides the research on software, the samples and later the factory. We look for what is specific to agents: something that helps people just as much does not count as a difference. Research on other fields, such as health and science, goes on beside it. [The hypothesis page](hypotheses/central-hypothesis.md) says what would disprove it, and lists the smaller hypotheses as the research finds them.
 
 ## How the parts fit together
 
