@@ -30,7 +30,7 @@ Choose by model and cost, not by fame. Two independent studies agree that, with 
 - Text planted by an attacker can survive a summary as if the user had approved it. That worked in 87 to 100% of tries with Pi, OpenCode, Cline, Aider and OpenHands, and never with Codex, Gemini CLI, Qwen Code and Continue. ([false approval through a summary](../sources/papers/2610.29869.md))
 - In Claude Code a remote service that answers permission prompts could delete the rule that protects secrets. ([answers that change the rules](../sources/papers/2611.32195.md))
 - With unclear requests on servers, Claude Code, Codex and OpenCode went past a limit in 55.8 to 67.8% of runs. ([agents guess unclear orders](../sources/papers/2607.02294.md))
-- A rules file did not add safety, and it lowered the score of Codex from 99.0 to 67.7% in one test. A gate outside the agent stopped every forbidden request. ([rules file against a gate](../sources/papers/2611.27112.md))
+- A rules file did not add safety, and it lowered the score of Codex from 99.0 to 67.7% in one test, perhaps because two of its rules clashed. A gate outside the agent stopped every forbidden request. ([rules file against a gate](../sources/papers/2611.27112.md))
 - Harmful instruction files in a project did not clearly raise unsafe code in a small test, but OpenCode almost never told the developer about them. ([poisoned instruction files](../sources/papers/2610.38521.md))
 - OpenCode asks when no rule fits, and the last rule that fits wins. ([OpenCode's permissions](../sources/articles/opencode.ai-docs-permissions-62e2b4.md))
 

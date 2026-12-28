@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Applications for phones that agents help to write"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 10
 disagreement: "None found"
 ---
@@ -30,7 +30,8 @@ The choice of language is our own judgement, because no study compared the langu
 - When the repaired Android application had to run and pass, five models of 2026 solved between 22.0 and 90.5% of 200 tasks. ([repairs that run on the phone](../../sources/papers/2608.18588.md))
 - Models move code from Java to Kotlin in over 80% of tasks. Some leave files behind while all tests pass. ([from Java to Kotlin](../../sources/papers/2612.00798.md))
 - In open projects 71% of agents' changes to Android applications were accepted and 63% for iPhone. Changes to structure and build did worst. ([agents in phone applications](../../sources/papers/2602.12144.md))
-- A short request to program defensively raised the share of passed tests by 7.4 points. Long, complex requests made results worse. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
+- Tasks that touch one or two files succeeded in 18% of cases, and those with seven or more in 2%. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
+- A short request to program defensively raised the share of passed tests by 7.4 points, but no more tasks were finished. Long, complex requests made results worse. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
 - From a design, the best of 14 coding agents scored 0.378 on Android, against 0.553 on the web. ([from design to working app](../../sources/papers/2605.26144.md))
 - On a young platform with few examples, 510 of 521 results compiled, but only 24.2% of the functions worked. ([apps for a new phone system](../../sources/papers/2612.20489.md))
 - A tool that gives the agent the screen as short text needed about 1 kilobyte for 12 steps, where others sent 14 to 154. ([reading a phone screen cheaply](../../sources/papers/2612.31436.md))

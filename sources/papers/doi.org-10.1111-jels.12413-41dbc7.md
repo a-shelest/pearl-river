@@ -2,8 +2,8 @@
 id: web:doi.org/10.1111/jels.12413
 url: https://doi.org/10.1111/jels.12413
 published: "2025-04-23"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-legal,retrieval-and-rag]
 ---
@@ -11,7 +11,7 @@ topics: [industry-legal,retrieval-and-rag]
 
 ## What the source says
 
-- The first planned outside test of legal search tools found that those of LexisNexis and Thomson Reuters made up or misstated something in 17% to 33% of answers. Their makers had promised that this would not happen. A general chatbot was worse.
+- The first planned outside test of legal search tools found that those of LexisNexis and Thomson Reuters made up or misstated something in 17% to 33% of answers. Their makers had promised that this would not happen. A general chatbot, GPT-4, did so in 43%. The best tool answered 65% of the questions rightly, and the other two 42% and about 20%.
 
 ## What we conclude
 
@@ -19,4 +19,4 @@ topics: [industry-legal,retrieval-and-rag]
 
 ## Limits
 
-- Versions of 2024. Published in the Journal of Empirical Legal Studies. The summary was read.
+- Versions of spring 2024, and questions chosen to be hard, so daily work may go better. Published in the Journal of Empirical Legal Studies, read in its open version.

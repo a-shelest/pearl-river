@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3744916.3773142
 url: https://doi.org/10.1145/3744916.3773142
 published: "2026-04-12"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice-security,practice-languages]
 ---
@@ -19,4 +19,4 @@ topics: [practice-security,practice-languages]
 
 ## Limits
 
-- Requests were based on extensions known to be weak. Published at ICSE 2026. The summary was read.
+- Requests were based on extensions known to be weak, and no extensions by people were compared. Models of 2024 and early 2025, 12 tries for each request. A program looked for the weaknesses, and people checked 200 results. Published at ICSE 2026, read in its open version.

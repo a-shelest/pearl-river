@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Websites and web applications in the browser that agents mostly write"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 12
 disagreement: "None found"
 ---

@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Tools that record and score what agents do, hosted by yourself or by the maker"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 10
 disagreement: "The makers' own comparisons each prefer their own tool"
 ---
@@ -36,7 +36,7 @@ Send your records in the [OpenTelemetry](../glossary.md#opentelemetry) format, s
 - In 120 staged attacks the agent's own log showed the access to files once. The operating system's record showed it every time. ([attacks missing from the agent's log](../sources/papers/2612.02513.md))
 - A framework's own record of a run can be wrong or incomplete. ([framework bugs](../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
 - Agents that got all records of an incident found the cause in 25.3% of realistic cases at best. ([finding causes on call](../sources/papers/2607.28545.md))
-- Checking simple rules on every step found the step that caused a failure 75% more often than earlier methods. ([AgentRx](../sources/papers/doi.org-10.18653-2026.findings-emnlp.598-0602f1.md))
+- Checking simple rules on every step found the step that caused a failure 75% more often than earlier methods, from a low start. On long runs it still pointed about 12 steps beside it. ([AgentRx](../sources/papers/doi.org-10.18653-2026.findings-emnlp.598-0602f1.md))
 
 ## Approaches compared
 

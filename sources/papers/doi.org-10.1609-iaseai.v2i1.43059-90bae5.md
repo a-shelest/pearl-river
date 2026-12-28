@@ -2,8 +2,8 @@
 id: web:doi.org/10.1609/iaseai.v2i1.43059
 url: https://doi.org/10.1609/iaseai.v2i1.43059
 published: "2026-07-15"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [evaluation]
 ---
@@ -22,4 +22,5 @@ A public body cannot rely on a published score. It has to test an agent on its o
 ## Limits
 
 - A model helped to sort the papers, checked by experts.
-- Only the abstract was read. Peer-reviewed conference, so grade A.
+- The model and the experts did not always agree, and the experts were stricter. That makes "none" more likely to be right. The list of needs is the authors' own.
+- Peer-reviewed conference, so grade A. Read in its open version.
