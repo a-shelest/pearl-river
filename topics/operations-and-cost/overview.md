@@ -21,7 +21,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 ### Where the money goes
 
 - For the same model and nearly the same success, one coding harness cost up to 2.1 times as much as another. ([HarnessTax](../../sources/papers/2612.05657.md))
-- Most of the cost of coding agents is text that they read. Two runs of the same task can differ by twice the cost, and paying more did not bring better results. An estimate before the start allowed a stop that saved about 31%. ([how agents spend tokens](../../sources/papers/2604.22750.md))
+- Most of the cost of coding agents is text that they read. Two runs of the same task can differ by twice the cost, and paying more did not bring better results. Turning away tasks that an estimate called too dear avoided about 31% of the cost, but those tasks were not done. The study found failed runs no longer than good ones, and so advises against a fixed limit on tokens. ([how agents spend tokens](../../sources/papers/2604.22750.md))
 - Over seven models the dearest harness cost from under 10% to 3 or 4 times more than the cheapest, and which one was cheapest changed with the model. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - A third study agrees: the harness hardly changes success, but can change the cost 2.6 times. Added savings cut up to 35% more. ([savings in the program around the model](../../sources/papers/2611.12122.md))
 - Shorter skills do not lower the cost, because skills are a small and cached part of the text. ([shorter skills save nothing](../../sources/papers/2607.03048.md))
@@ -32,12 +32,12 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
 - In a simulation a bought platform was cheaper than 12 agents built inside in 74% of the draws, but still needed 44% of the staff days. ([build, buy or share](../../sources/papers/2612.31632.md))
 - A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
-- Removing tools that a job does not need lowered the cost of two coding agents by 23 to 24% on two test sets, with the same success. ([fewer tools](../../sources/papers/2612.08852.md))
+- Removing tools that a job does not need lowered the cost of two coding agents by 23 to 49% with four models, with the same success. On new tasks it saved 7 to 15%, which could be chance. ([fewer tools](../../sources/papers/2612.08852.md))
 - Inside one coding agent, a stable cache and shorter tool output cut a long session's cost by 28 to 51%. Medium effort in place of high cut 17 to 40%. Savings measured on single questions mostly vanished. ([costs inside a coding agent](../../sources/papers/2612.11850.md))
 - A small model that hides useless lines of code cut the tokens of coding agents by 23 to 54%. ([skipping lines of code](../../sources/papers/2601.16746.md))
 - Another small model shortened prompts up to 20 times with little loss. ([LLMLingua](../../sources/papers/2310.05736.md))
 - Trying a cheaper model may save more than any trick. On one coding test ten times the price bought between 0 and 11 points. ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md))
-- A limit at the number of steps that three quarters of runs stay under cut the cost by 24 to 68% with little loss. Letting the agent ask for more saved another 12 to 24%. ([limits on steps](../../sources/papers/2510.16786.md))
+- A limit at the number of steps that three quarters of runs stay under cut the cost by 24 to 68%. Solved tasks changed from 75 to 71%, 62 to 57% and 63 to 65%, with one run each. Letting the agent ask for more saved another 12 to 24%. ([limits on steps](../../sources/papers/2510.16786.md))
 - A bare user story in place of a full description cost 29.7% more tokens in one test of five tasks. ([cost of short requests](../../sources/papers/2608.25399.md))
 
 ### Keeping the cache
@@ -77,7 +77,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 
 ## Best choice for each type of job
 
-Default for running an agent: **a stable prompt that only grows, few tools, capped tool output, a limit on steps and money, and a full record of each run**.
+Default for running an agent: **a stable prompt that only grows, few tools, capped tool output, a limit on steps and money, and a full record of each run**. Set the limit above what three quarters of your own good runs need, and let the agent ask for more. A tighter one stops good runs too.
 
 Choose something else when:
 
@@ -132,7 +132,7 @@ Choose something else when:
 - [RIVA: Leveraging LLM Agents for Reliable Configuration Drift Detection](../../sources/papers/2603.02345.md), grade B
 - [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](../../sources/papers/2612.29465.md), grade C
 - [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](../../sources/papers/2612.11850.md), grade C
-- [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](../../sources/papers/2510.16786.md), grade B
+- [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](../../sources/papers/2510.16786.md), grade A
 - [System Optimizations for Cost-Efficient Agent Harnesses](../../sources/papers/2611.12122.md), grade B
 - [Shortening agent skills leaves LLM agent cost unchanged](../../sources/papers/2607.03048.md), grade B
 - [Relay-Router: A Model Routing System for Real-World Agents](../../sources/papers/2612.10269.md), grade B

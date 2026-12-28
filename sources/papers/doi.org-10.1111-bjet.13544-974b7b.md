@@ -11,7 +11,11 @@ topics: [industry-education]
 
 ## What the source says
 
-- In a trial the group with ChatGPT improved its essays most, but did not learn more and could not apply more than the others.
+117 students read, wrote an essay and then revised it with help drawn by lot: ChatGPT, a human expert, a checklist, or none.
+
+- The group with ChatGPT improved its essays most, by about 2 points more than each other group.
+- Knowledge afterwards and the use of it on a new subject did not differ between the four groups. Nor did motivation.
+- While revising, students with ChatGPT or an expert went back to the reading less. Only those with the checklist checked their own text more.
 
 ## What we conclude
 
@@ -19,4 +23,4 @@ topics: [industry-education]
 
 ## Limits
 
-117 students, one task over a short time. Chance assignment, tested for chance. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2412.09315). Published in the British Journal of Educational Technology.
+24 to 35 students in each group, one task over a short time, so a small difference in learning could be missed. The authors say that they did not measure "laziness" directly. Chance assignment, tested for chance. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2412.09315). Published in the British Journal of Educational Technology.
