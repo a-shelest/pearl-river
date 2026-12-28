@@ -13,6 +13,7 @@ topics: [industry-health]
 
 - In a trial with 58 physicians in Pakistan, those with a language model scored 71.4% on written cases and those without 42.6%. They were not slower. The model alone did better still, but in 31.4% of cases the person with the model beat it.
 - All of them had 20 hours of training first.
+- The model alone reached 82.9%, which is 11.5 points more than physicians with the model.
 
 ## What we conclude
 

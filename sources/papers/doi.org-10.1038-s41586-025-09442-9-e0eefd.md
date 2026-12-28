@@ -3,7 +3,7 @@ id: web:doi.org/10.1038/s41586-025-09442-9
 url: https://doi.org/10.1038/s41586-025-09442-9
 published: "2025-07-29"
 read: "2026-12-29"
-depth: main
+depth: summary
 grade: A
 topics: [industry-science,industry-health,multi-agent-systems]
 ---
@@ -21,3 +21,4 @@ topics: [industry-science,industry-health,multi-agent-systems]
 ## Limits
 
 One project, by the makers. Binding in a test is far from a medicine. Read through [the authors' early copy](https://www.biorxiv.org/content/10.1101/2024.11.11.623004). Published in Nature.
+Set back to a summary reading on 2026-12-29, because a later run could not open the full text to check it.

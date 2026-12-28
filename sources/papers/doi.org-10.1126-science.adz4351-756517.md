@@ -13,6 +13,7 @@ topics: [industry-science,industry-health]
 
 - An agent for research in biology collected tools and databases from thousands of papers in 25 fields and joins them by writing programs. It worked on genes, drugs and rare diseases without special training, and wrote plans for the laboratory that could be tested.
 - On two sets of questions it reached 74 and 82%, about the level of experts. A plain agent that writes code reached 41% on the first.
+- On 52 very hard questions it reached only 17.3%, against 12.8% for the plain agent.
 
 ## What we conclude
 

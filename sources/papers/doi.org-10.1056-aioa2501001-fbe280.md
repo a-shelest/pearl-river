@@ -12,6 +12,7 @@ topics: [industry-health,human-oversight]
 ## What the source says
 
 - 44 physicians had 20 hours of training on AI. In a trial with chance assignment, those who saw wrong advice in half of the cases reached 73.3% against 84.9% for those with correct advice. They were free to ignore it.
+- After allowing for differences between people and cases the loss was 14 points, with a margin from 8 to 20.
 
 ## What we conclude
 

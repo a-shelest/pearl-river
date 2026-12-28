@@ -3,7 +3,7 @@ id: web:doi.org/10.5281/zenodo.21300359
 url: https://doi.org/10.5281/zenodo.21300359
 published: "2026-07-10"
 read: "2026-12-29"
-depth: main
+depth: summary
 grade: B
 topics: [frameworks-and-platforms,operations-and-cost]
 ---
@@ -24,3 +24,4 @@ Do not choose a framework to get better answers. Choose it for control, language
 ## Limits
 
 A preprint on Zenodo with no citations yet, by one team, on three very simple tasks with five runs each. The five setups are four frameworks, one of them used twice: with its own tools and through MCP.
+Set back to a summary reading on 2026-12-29, because a later run could not open the full text to check it.
