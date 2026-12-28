@@ -2,8 +2,8 @@
 id: web:doi.org/10.18653/2026.findings-emnlp.710
 url: https://doi.org/10.18653/2026.findings-emnlp.710
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice-languages]
 ---
@@ -19,4 +19,4 @@ topics: [practice-languages]
 
 ## Limits
 
-- Single tasks, with models up to early 2026. Published at EMNLP 2026. The summary was read.
+- Single tasks, partly older than the models' training, so models may have seen the answers in Java and Scala. The best model, GPT-5, still solved only 42.3% in Haskell and 52.2% in Scala. Published at EMNLP 2026, read in its open version.

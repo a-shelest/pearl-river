@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Fast or low-level software: engines, network services, code close to the hardware"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 8
 disagreement: "None found"
 ---
@@ -24,7 +24,7 @@ Rust for new work, when the team can review it. Its compiler finds whole classes
 - On real problems Rust was not behind. By our own sums of thirteen models it had the highest average, 70.8%, and Go the lowest, 52.9%, with a margin of about ten points. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md))
 - Agents can move whole programs from C to Rust. In one study all 24 compiled and 91.7% passed their tests, with a build after each part. ([whole C programs to Rust](../../sources/papers/2604.12048.md))
 - Passing the known tests is not enough. Six moved programs passed all of those, but only 62 to 92% of new ones. ([interpreters from C to safe Rust](../../sources/papers/2606.27122.md))
-- A translation can be slower, by up to 62.2%. Written rules and a check of speed after each change repaired nearly all cases. ([Rust translations that got slower](../../sources/papers/2610.23044.md))
+- A translation can be slower, by up to 62.2%. Written rules and a check of speed after each change sped up 40 of 41 cases, more than a general coding agent did. ([Rust translations that got slower](../../sources/papers/2610.23044.md))
 - Even so, a program that compiles can break in use, because no compiler checks settings and packages between files. ([patchwork faults](../../sources/papers/2607.08981.md))
 
 ## Approaches compared

@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41586-025-08661-4
 url: https://doi.org/10.1038/s41586-025-08661-4
 published: "2025-03-19"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [workflows-and-orchestration]
 ---
@@ -19,4 +19,4 @@ topics: [workflows-and-orchestration]
 
 ## Limits
 
-- By the makers, and the summary gives no numbers. Published in Nature. The summary was read.
+- By the makers. The gains are small to middling: hard science questions from 51 to 55% right, and hard programming tasks from 31 to 36%. It used GPT-4o and older models, and each round costs more calls. Published in Nature. The open version of 2024 was read, and its numbers may differ.

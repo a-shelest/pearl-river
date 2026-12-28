@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3744916.3773108
 url: https://doi.org/10.1145/3744916.3773108
 published: "2026-04-12"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice, evaluation]
 ---
@@ -19,4 +19,4 @@ Agents can repair Rust, but the strict rules cost them attempts. A way to repeat
 
 ## Limits
 
-Used Claude Sonnet 3.7, which is old. Only the summary was read.
+Four agents with four models, the best of them Claude Sonnet 3.7, which is old. No other language was compared, so it does not show that Rust is harder than others. The better design is the authors' own. Peer reviewed, read in its open version.

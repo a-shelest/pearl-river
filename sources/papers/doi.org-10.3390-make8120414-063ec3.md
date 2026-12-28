@@ -2,8 +2,8 @@
 id: web:doi.org/10.3390/make8120414
 url: https://doi.org/10.3390/make8120414
 published: "2026-12-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-manufacturing,evaluation]
 ---
@@ -20,4 +20,4 @@ topics: [industry-manufacturing,evaluation]
 
 ## Limits
 
-- Three collections of papers were searched, so unpublished use in companies is missing. Peer reviewed. The summary was read.
+- Three collections of papers were searched with one question, in English and from 2024 on, so unpublished use in companies is missing. Only 19% of the studies said how much results change from run to run. Peer reviewed.

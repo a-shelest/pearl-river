@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Mobile and fixed networks, up to the end of 2026. The results in real use are the companies' own"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 8
 disagreement: "None found"
 ---
@@ -25,7 +25,7 @@ Start with agents that find the cause of a fault and suggest a repair. Large ope
 - In a public test agents did badly on the cause of faults, and often gave a right answer without the evidence. More computing did not help. ([fault finding in phone networks](../../sources/papers/2608.12002.md))
 - Agents understood network problems and still did not keep the ordered steps of a repair. ([steps in phone network repairs](../../sources/papers/2604.06209.md))
 - On logs of 5G networks, a map of terms and a checked plan raised a small open model from 41.3% to 87.7% right answers. The strongest closed model did better without them. ([questions to network logs](../../sources/papers/2612.17584.md))
-- A test for contact centres of phone companies finds that agents often leave the written procedure. ([following the procedure on the phone](../../sources/papers/2612.15236.md))
+- In a test for contact centres of phone companies the best model solved 92.6% of requests with one written procedure, and 76.6% with several. Complaints and faults went worst. ([following the procedure on the phone](../../sources/papers/2612.15236.md))
 
 ## Approaches compared
 

@@ -24,18 +24,9 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:3-33-industries-telecoms | 4 | For the page on industries/telecoms/overview.md, read beyond the summary: arxiv:2612.17584, arxiv:2612.15236 | 2026-12-28 |
-| read:3-34-practice-languages-building-agents | 4 | For the page on practice/languages/building-agents.md, read beyond the summary: web:doi.org/10.18653/2026.findings-emnlp.710, arxiv:2604.11518 | 2026-12-28 |
-| read:3-35-practice-languages-systems | 4 | For the page on practice/languages/systems.md, read beyond the summary: web:doi.org/10.1145/3744916.3773108, arxiv:2610.23044 | 2026-12-28 |
-| read:3-36-practice-languages-command-line-tools | 4 | For the page on practice/languages/command-line-tools.md, read beyond the summary: arxiv:2604.06742 | 2026-12-28 |
-| read:3-37-topics-workflows-and-orchestration | 4 | For the page on topics/workflows-and-orchestration/overview.md, read beyond the summary: web:doi.org/10.1038/s41586-025-08661-4 | 2026-12-28 |
-| read:3-38-industries-office-work | 4 | For the page on industries/office-work/overview.md, read beyond the summary: web:doi.org/10.18653/v1/2026.findings-acl.523 | 2026-12-28 |
-| read:3-39-practice-process-architecture | 4 | For the page on practice/process/architecture.md, read beyond the summary: web:doi.org/10.1109/ase63991.2025.00350 | 2026-12-28 |
-| read:3-40-industries-customer-service | 4 | For the page on industries/customer-service/overview.md, read beyond the summary: web:doi.org/10.1080/10447318.2026.2774635 | 2026-12-28 |
-| read:3-41-industries-manufacturing | 4 | For the page on industries/manufacturing/overview.md, read beyond the summary: web:doi.org/10.3390/make8120414 | 2026-12-28 |
-| read:3-42-practice-process-documents | 4 | For the page on practice/process/documents.md, read beyond the summary: arxiv:2610.38361 | 2026-12-28 |
 | gap:blocked-papers-2 | 4 | Could not be read beyond the summary: doi.org/10.1038/s41586-026-10742-x (Nature), doi.org/10.5281/zenodo.21300359 (Zenodo refused), doi.org/10.1016/j.array.2026.101213 (ScienceDirect), doi.org/10.1287/msom.2024.1459 (not open) | 2026-12-29 |
 | gap:blocked-papers-3 | 4 | Could not be read beyond the summary: doi.org/10.1287/mnsc.2024.07027 (INFORMS asks for a check that the reader is a person) | 2026-12-29 |
 | gap:blocked-papers-4 | 4 | Could not be read beyond the summary: doi.org/10.1109/saner67736.2026.00050 (IEEE, not open), doi.org/10.1016/j.nexus.2026.100870 and doi.org/10.1016/j.atech.2025.101640 (ScienceDirect) | 2026-12-29 |
 | gap:blocked-papers-5 | 4 | Could not be read beyond the summary: doi.org/10.1145/3793302.3793371 (ACM refuses programs) | 2026-12-29 |
+| gap:blocked-papers-6 | 4 | Could not be read beyond the summary: doi.org/10.1080/10447318.2026.2774635 (Taylor and Francis asks for a check that the reader is a person) | 2026-12-29 |
 | gap:alibaba-cloud-prices | 5 | Prices of containers and databases on Alibaba Cloud for a small system | 2026-12-28 |

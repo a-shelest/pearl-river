@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/ase63991.2025.00350
 url: https://doi.org/10.1109/ase63991.2025.00350
 published: "2025-11-16"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice]
 ---
@@ -19,4 +19,4 @@ SOLID can't be left to a model as judge. Use it as advice for review, and enforc
 
 ## Limits
 
-The models are small or old. Only the summary was read.
+The models are small or old. The examples were made for the test, so real code may differ. The way of asking changed the results much. Peer reviewed, read in its open version.
