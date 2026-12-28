@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41586-025-10097-9
 url: https://doi.org/10.1038/s41586-025-10097-9
 published: "2026-02-18"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health,retrieval-and-rag]
 ---
@@ -20,4 +20,4 @@ topics: [industry-health,retrieval-and-rag]
 
 ## Limits
 
-- Tested on past cases. Published in Nature. The summary was read.
+Tested on past cases, by the makers. The genetic data covered 168 cases. Published in Nature.

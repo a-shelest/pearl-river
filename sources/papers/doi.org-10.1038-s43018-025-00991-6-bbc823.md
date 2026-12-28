@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s43018-025-00991-6
 url: https://doi.org/10.1038/s43018-025-00991-6
 published: "2025-06-06"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health,tools-and-protocols]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health,tools-and-protocols]
 
 ## Limits
 
-- 20 cases that were written for the test, and no patients. Published in Nature Cancer. The summary was read.
+20 cases that were written for the test, and no patients. One model. No test for chance was found. Published in Nature Cancer.

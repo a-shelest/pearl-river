@@ -23,7 +23,7 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 ### Learning with a tutor
 
 - With a plain GPT-4 chat, high school students did 48% better in practice and 17% worse in the exam without it. A tutor that gave hints mostly removed the harm. ([high school mathematics](../../sources/papers/doi.org-10.1073-pnas.2422633122-c17165.md))
-- College students learned more in less time with a specially designed tutor than in an active class. ([tutor or class](../../sources/papers/doi.org-10.1038-s41598-025-97652-6-7ccf4a.md))
+- College students learned more in less time with a specially designed tutor than in an active class (194 students, about 49 minutes against 60). ([tutor or class](../../sources/papers/doi.org-10.1038-s41598-025-97652-6-7ccf4a.md))
 - In ten British schools a tutor was about as good as human experts on tests close to the lessons, and better than videos and hints. On an outside standard test there was no clear advantage after ten weeks. Google ran the trial. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md))
 - In a trial with 2,379 American students, sections with a tutor got lower grades. Only 14.6% of the students ever used it, so the reason is not clear. ([tutor inside university courses](../../sources/papers/docs.iza.org-dp18989.pdf-de13a5.md))
 - In 18 American schools a tutor inside daily exercises raised results in mathematics a little over two years, about as much as the same exercises without AI. Students seldom wrote to it after a mistake. ([two years with an AI tutor](../../sources/papers/doi.org-10.3386-w35620-7edc2f.md))

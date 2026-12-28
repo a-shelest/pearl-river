@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41467-025-64105-7
 url: https://doi.org/10.1038/s41467-025-64105-7
 published: "2025-10-14"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [tools-and-protocols, evaluation, multi-agent-systems]
 ---
@@ -24,5 +24,4 @@ Knowledge of a field does not mean an agent can run its instruments. Test on the
 
 ## Limits
 
-- Models from 2025 and one kind of instrument.
-- Only the abstract was read. Peer reviewed, so grade A.
+Models from 2025 and one kind of instrument. No test for chance was found. Peer reviewed, so grade A.

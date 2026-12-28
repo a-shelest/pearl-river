@@ -2,8 +2,8 @@
 id: web:doi.org/10.2196/88435
 url: https://doi.org/10.2196/88435
 published: "2026-06-11"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health,safety-and-security]
 ---
@@ -12,6 +12,7 @@ topics: [industry-health,safety-and-security]
 ## What the source says
 
 - Five models were tested with 2,046 messages of people who might be in a mental crisis. They were mostly reliable when the crisis was said openly. A share of answers that cannot be ignored was unfit or harmful, above all on self-harm.
+- The share of harmful answers was 0.3 to 2.8% by model, and up to 6.4% for messages about suicide.
 
 ## What we conclude
 
@@ -19,4 +20,4 @@ topics: [industry-health,safety-and-security]
 
 ## Limits
 
-- A model judged the answers, checked against experts. The models are from 2025. Published in JMIR Mental Health. The summary was read in part.
+A model judged the answers, checked against experts. The models are from 2025. Published in JMIR Mental Health.

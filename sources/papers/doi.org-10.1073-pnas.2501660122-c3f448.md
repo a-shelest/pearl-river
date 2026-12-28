@@ -2,8 +2,8 @@
 id: web:doi.org/10.1073/pnas.2501660122
 url: https://doi.org/10.1073/pnas.2501660122
 published: "2025-06-13"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-scientific-research,evaluation]
 ---
@@ -19,4 +19,4 @@ topics: [industry-scientific-research,evaluation]
 
 ## Limits
 
-- One game. Only the summary was read.
+One game. Published in PNAS.

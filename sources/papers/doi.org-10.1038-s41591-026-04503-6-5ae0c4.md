@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41591-026-04503-6
 url: https://doi.org/10.1038/s41591-026-04503-6
 published: "2026-06-26"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [human-oversight]
 ---
@@ -25,4 +25,4 @@ Fewer mistakes on paper do not have to mean healthier patients. An earlier study
 
 - The tool advises. It does not act alone, so it is a neighbour of agents and not a full one.
 - Failure was rare, so the trial could have missed a small benefit.
-- Only the abstract was read, from the Oxford repository, because the publisher's site did not answer. Peer reviewed, so grade A.
+- Chance assignment of clinicians, tested for chance. Peer reviewed, so grade A.

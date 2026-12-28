@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41586-023-06924-6
 url: https://doi.org/10.1038/s41586-023-06924-6
 published: "2023-12-14"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-science,workflows-and-orchestration]
 ---
@@ -19,4 +19,4 @@ topics: [industry-science,workflows-and-orchestration]
 
 ## Limits
 
-- By Google DeepMind. Published in Nature. The summary was read.
+By Google DeepMind. The results can be checked by anyone. Published in Nature.

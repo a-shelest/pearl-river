@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41746-026-02545-1
 url: https://doi.org/10.1038/s41746-026-02545-1
 published: "2026-03-18"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health,human-oversight]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health,human-oversight]
 
 ## Limits
 
-- Written cases. The difference from the model alone was not clear by the numbers. Published in npj Digital Medicine. The summary was read.
+Written cases. Clinicians were placed in groups by chance and differences were tested. The difference between the groups and the model alone could be chance. Published in npj Digital Medicine.

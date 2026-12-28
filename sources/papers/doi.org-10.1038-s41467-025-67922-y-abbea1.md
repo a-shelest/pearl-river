@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41467-025-67922-y
 url: https://doi.org/10.1038/s41467-025-67922-y
 published: "2026-01-12"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health]
 
 ## Limits
 
-- Rated by experts, with no measure of effects on health. Published in Nature Communications. The summary was read.
+Rated by experts, with no measure of effects on health. Published in Nature Communications.

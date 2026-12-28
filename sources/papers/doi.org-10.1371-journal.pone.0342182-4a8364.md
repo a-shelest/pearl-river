@@ -2,8 +2,8 @@
 id: web:doi.org/10.1371/journal.pone.0342182
 url: https://doi.org/10.1371/journal.pone.0342182
 published: "2026-02-10"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health]
 
 ## Limits
 
-- Published in PLoS ONE. The summary was read.
+A review that says how it chose its studies. It counts them and does not weigh their quality. Published in PLoS ONE.

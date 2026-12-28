@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41586-026-11044-y
 url: https://doi.org/10.1038/s41586-026-11044-y
 published: "2026-09-16"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-science,tools-and-protocols]
 ---
@@ -19,4 +19,4 @@ topics: [industry-science,tools-and-protocols]
 
 ## Limits
 
-- Case studies by the makers. Published in Nature. The summary was read.
+Case studies by the makers. Published in Nature.

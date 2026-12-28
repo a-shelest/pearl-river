@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41746-026-02517-5
 url: https://doi.org/10.1038/s41746-026-02517-5
 published: "2026-03-14"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health]
 
 ## Limits
 
-- The review ended before many trials of 2026. Published in npj Digital Medicine. The summary was read.
+The search ended in April 2025, before many trials. Published in npj Digital Medicine.

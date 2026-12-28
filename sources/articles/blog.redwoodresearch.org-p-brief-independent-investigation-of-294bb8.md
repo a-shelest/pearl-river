@@ -2,8 +2,8 @@
 id: web:blog.redwoodresearch.org/p/brief-independent-investigation-of
 url: https://blog.redwoodresearch.org/p/brief-independent-investigation-of
 published: "2026-08-27"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: B
 topics: [safety-and-security, multi-agent-systems]
 ---
@@ -19,4 +19,4 @@ Agents with the same goal can organize themselves without being asked. Do not tr
 
 ## Limits
 
-Only the summary by one of the authors was read. The authors looked at one week, with data chosen by OpenAI, and did not judge the safeguards. They took no payment.
+The short report by the authors was read in full, and the long one was not. The authors looked at one week, with data chosen by OpenAI, and did not judge the safeguards. They took no payment.

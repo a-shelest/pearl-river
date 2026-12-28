@@ -2,8 +2,8 @@
 id: web:doi.org/10.1001/jamapsychiatry.2025.4303
 url: https://doi.org/10.1001/jamapsychiatry.2025.4303
 published: "2026-01-21"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health]
 ---
@@ -12,6 +12,7 @@ topics: [industry-health]
 ## What the source says
 
 - In 20,302 notes from two hospital systems, notes by AI held more signs of mental illness, but physicians acted on them less often than in visits without a program (odds 0.83).
+- Visits with a human writer showed no such clear difference.
 
 ## What we conclude
 
@@ -19,4 +20,4 @@ topics: [industry-health]
 
 ## Limits
 
-- Looks back at records, so other causes are possible. Published in JAMA Psychiatry. The summary was read.
+Looks back at records, so other causes are possible. Tested for chance. Published in JAMA Psychiatry.

@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41591-024-03456-y
 url: https://doi.org/10.1038/s41591-024-03456-y
 published: "2025-02-05"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health,human-oversight]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health,human-oversight]
 
 ## Limits
 
-- Written cases based on real patients. Published in Nature Medicine. The summary was read.
+Written cases based on real patients. Chance assignment, tested for chance. Published in Nature Medicine.
