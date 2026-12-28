@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Work of security teams: alarms, weaknesses and repairs, up to the end of 2026"
 disagreement: "How safely alarms can be closed without a person"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 14
 ---
 # Cybersecurity
@@ -14,14 +14,14 @@ Where agents help the people who defend systems, and what has been measured. How
 
 ## Short answer
 
-Agents help security teams most by putting the dangerous items first and giving the reason. In a trial with chance groups, analysts with an agent found up to 6.5 times as many real attacks for each minute. Do not let a model close alarms alone, because it may throw away a third of the real attacks. Agents also find real weaknesses in large programs, when each finding is proven by running it.
+Agents help security teams most by putting the dangerous items first and giving the reason. In a trial with chance groups, analysts with an agent found 3.1 to 6.5 times as many real attacks for each minute. But people rarely catch what the agent wrongly calls harmless. Do not let a model close alarms alone, because it may throw away a third of the real attacks. Agents also find real weaknesses in large programs, when each finding is proven by running it.
 
 ## What is known
 
 ### Alarms and reports
 
-- Analysts who sorted reported emails with Microsoft's agent were faster and 77% more often right than others, and did not accept its word blindly. ([trial with phishing reports](../../sources/papers/2511.13860.md))
-- Models that closed alarms alone removed 90% of the false ones and 31 to 44% of the real attacks. ([alarms closed without a person](../../sources/papers/2611.33470.md))
+- Analysts who sorted reported emails with Microsoft's agent found 3.1 to 6.5 times as many real attacks for each minute, mostly because they did not see the emails that the agent called harmless. They checked its warnings. But when it called an attack harmless they missed 46% of these, against 17% without the agent. ([trial with phishing reports](../../sources/papers/2511.13860.md))
+- Models that closed alarms alone removed 90% of the false ones and 31 to 44% of the real attacks. With fixed rules that decide first what the model may close, it hid none of 25 and 4 of 23 attacks in two tests. ([alarms closed without a person](../../sources/papers/2611.33470.md))
 - With one hard rule against missed attacks and corrections by analysts, a system missed nothing in three of four settings. In the fourth it missed about a fifth. ([closing alarms without missing attacks](../../sources/papers/2609.32516.md))
 - More computing does not help. A second look by the same agent mostly replaced a right decision. ([sorting security alarms](../../sources/papers/2612.08243.md))
 
@@ -54,7 +54,7 @@ These defaults are also in [best-fit.md](../../best-fit.md).
 
 | Job | Default | Choose something else when |
 |---|---|---|
-| Sorting alarms and reports | The agent orders and explains, fixed rules say what may be closed, and people decide the rest | Many harmless alarms of one known kind: a fixed rule, tested against old attacks |
+| Sorting alarms and reports | The agent orders and explains, fixed rules say what may be closed, and people decide the rest. They also see a sample of the closed ones, without the agent's opinion | Many harmless alarms of one known kind: a fixed rule, tested against old attacks |
 | Finding weaknesses in your own code | A chain of agents that ends with a proof by running the code | Small programs: a scanner and one review by a strong model |
 
 Confidence is medium. Microsoft ran the trial on its own product, but independent tests agree that a model should not close alarms alone.

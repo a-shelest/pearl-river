@@ -4,8 +4,8 @@ confidence: low
 applies_to: "Design and construction of buildings, up to the end of 2026. Nothing on work on site"
 disagreement: "None found"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 8
 ---
 # Construction and building design
@@ -14,14 +14,14 @@ Where agents help to design and build, and what has been measured.
 
 ## Short answer
 
-Start with questions about documents and existing building models. That works well and is easy to check. Let an agent turn building rules into small programs that find mistakes early, but not give the final approval: tests show about one wrong answer in six. Agents cannot yet make a building model that engineers can use without repair.
+Start with questions about documents and existing building models. That works well and is easy to check. Let an agent turn building rules into small programs that find mistakes early, but not give the final approval: a test shows about one wrong or incomplete answer in five. Agents cannot yet make a building model that engineers can use without repair.
 
 ## What is known
 
 ### Finding and checking
 
-- An agent answered 96% of 30 questions about building models correctly, with a table store for properties and a graph for positions. ([asking a building model](../../sources/papers/2605.13236.md))
-- On 679 questions about fire rules a system was right in 84.3%. ([fire rules in building models](../../sources/papers/2606.12065.md))
+- An agent answered about 96% of 30 questions about each of three building models correctly, with a table store for properties and a graph for positions. Open models that run on your own machines did as well as a paid one. ([asking a building model](../../sources/papers/2605.13236.md))
+- On 679 questions about fire rules a system scored 84.3%, and 80.7% on whether a part of the building meets the rule. One agent with good tools reached 75.7%. ([fire rules in building models](../../sources/papers/2606.12065.md))
 - Models that write small checking programs found broken rules in a house and an office project faster than people did by hand. ([checking building rules](../../sources/papers/doi.org-10.3390-electronics14112146-1c5e0b.md))
 - The builder Haskell cut a check of suppliers' documents from a week to ten minutes, according to the seller of the software. ([document checks at Haskell](../../sources/articles/procore.com-casestudies-haskell-83059d.md))
 

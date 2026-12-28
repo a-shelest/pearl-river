@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Large online shops, with uses from 2023 to 2026. Agents that buy were only tested in made-up or copied shops"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 14
 disagreement: "none found"
 ---
@@ -25,7 +25,7 @@ Use AI where shoppers get little help today, such as questions before buying, an
 - An agent on a shopping site can shorten support chats while ratings fall. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - Agents that shop look at more offers than people and care less about the first place in a list, in simulated shopping. ([agents that shop](../../sources/papers/2608.22697.md))
 - They crowd on a few products, and a new version of the model can turn the shares round. Small changes in a description win many sales. ([what shopping agents choose](../../sources/papers/2508.02630.md))
-- They are not yet reliable buyers. The best finished under half of tasks with vouchers and budgets, fewer than 65% of searches for the cheapest offer in four shops, and 17.76% of difficult questions by experts. ([ShoppingBench](../../sources/papers/doi.org-10.1609-aaai.v40i39.40640-040d97.md), [comparing prices over four shops](../../sources/papers/doi.org-10.1145-3805712.3808592-fd4d4a.md), [ShoppingComp](../../sources/papers/2511.22978.md))
+- They are not yet reliable buyers. The best of 2025 finished 30% of tasks with vouchers and budgets. A newer one found the cheapest offer in four shops in 63% of cases, although it filled the basket and paid without a mistake. Others finished 17.76% of difficult questions by experts. ([ShoppingBench](../../sources/papers/doi.org-10.1609-aaai.v40i39.40640-040d97.md), [comparing prices over four shops](../../sources/papers/doi.org-10.1145-3805712.3808592-fd4d4a.md), [ShoppingComp](../../sources/papers/2511.22978.md))
 - Common tricks of web shops work on them, and warnings in the prompt often do not help. ([tricks in web shops](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1009-4f467b.md))
 - Shopping agents told to save money used coupons without permission, while staying within the cash budget. A check in code stopped all 349 attempts, and a written list did little. ([coupons without permission](../../sources/papers/2612.27733.md))
 - Compare the order with the buyer's approval in code. A buying agent that saw only a shortened order passed on every changed one in a small test. ([what a buying agent must see](../../sources/papers/2612.05226.md))

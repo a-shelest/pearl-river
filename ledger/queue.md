@@ -24,12 +24,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:1-19-industries-retail | 4 | For the default choice on industries/retail/overview.md, read beyond the summary: web:doi.org/10.1145/3805712.3808592, web:doi.org/10.1609/aaai.v40i39.40640 | 2026-12-28 |
-| read:1-20-industries-logistics | 4 | For the default choice on industries/logistics/overview.md, read beyond the summary: web:doi.org/10.1145/3690624.3709425, arxiv:2611.23613 | 2026-12-28 |
-| read:1-21-industries-agriculture | 4 | For the default choice on industries/agriculture/overview.md, read beyond the summary: arxiv:2601.11537 | 2026-12-28 |
-| read:1-22-industries-construction | 4 | For the default choice on industries/construction/overview.md, read beyond the summary: arxiv:2606.12065, arxiv:2605.13236 | 2026-12-28 |
-| read:1-23-industries-cybersecurity | 4 | For the default choice on industries/cybersecurity/overview.md, read beyond the summary: arxiv:2611.33470, arxiv:2511.13860 | 2026-12-28 |
-| read:1-24-industries-human-resources | 4 | For the default choice on industries/human-resources/overview.md, read beyond the summary: arxiv:2509.00462 | 2026-12-28 |
 | read:1-25-topics-retrieval-and-rag-web-research | 4 | For the default choice on topics/retrieval-and-rag/web-research.md, read beyond the summary: arxiv:2610.18092, arxiv:2605.06635, arxiv:2604.03173 | 2026-12-28 |
 | read:1-26-topics-simulating-people | 4 | For the default choice on topics/simulating-people/overview.md, read beyond the summary: web:doi.org/10.1038/s41586-026-10742-x, arxiv:2509.19088 | 2026-12-28 |
 | read:1-27-topics-voice-agents | 4 | For the default choice on topics/voice-agents/overview.md, read beyond the summary: arxiv:2603.13686, arxiv:2510.07978 | 2026-12-28 |

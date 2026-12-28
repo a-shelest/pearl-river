@@ -4,8 +4,8 @@ confidence: medium
 applies_to: "Hiring, up to the end of 2026. Little on other work of personnel departments"
 disagreement: "AI scoring was fairer than people in one study and unfair in others"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 5
 ---
 # Hiring and human resources
@@ -26,7 +26,7 @@ Let a voice agent hold the first interview, in the same way for everyone, and le
 
 ### Written applications
 
-- Models prefer applications written by themselves in 67 to 82% of comparisons. ([models that prefer their own style](../../sources/papers/2509.00462.md))
+- Models prefer applications that they wrote themselves by 67 to 82 points, at equal quality. An instruction and a vote of three models cut this to 23 to 61 points, but did not remove it. ([models that prefer their own style](../../sources/papers/2509.00462.md))
 - 18 models guessed origin and gender from hobbies and languages, although names were removed, and favoured some groups. ([hidden signs in applications](../../sources/papers/2603.05189.md))
 - With AI on the side of applicants, employers choose 4 to 9% less accurately. ([applications written with AI](../../sources/papers/doi.org-10.1287-mnsc.2024.07027-b21776.md))
 

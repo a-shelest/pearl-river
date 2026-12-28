@@ -4,8 +4,8 @@ confidence: low
 applies_to: "Advice for farmers, forecasts and farm data, up to the end of 2026"
 disagreement: "Harvest rises in one survey, but not the overall productivity"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 8
 ---
 # Agriculture
@@ -21,7 +21,7 @@ A service that answers farmers by voice in their own language, from checked text
 ### Advice to farmers
 
 - Among 977 households in China, users of AI planted and harvested more, but were not more productive for all their work and money. Farmers with digital skills and training gained most. ([peanut farmers in China](../../sources/papers/doi.org-10.21203-rs.3.rs-10522514-v1-26600f.md))
-- Five services in Kenya and India were liked by most of 800 farmers. Speech, small languages and correct texts were the hard parts. ([five advice services for farmers](../../sources/papers/2601.11537.md))
+- Five services in Kenya and India were liked by most of 800 farmers. A third found the answers not easy to understand. Speech, small languages and correct texts were the hard parts. ([five advice services for farmers](../../sources/papers/2601.11537.md))
 - A telephone service in Bangladesh with a small open model gave high-quality answers to 72.7% of questions. ([farm advice by telephone](../../sources/papers/2510.18355.md))
 - An assistant for cotton farmers joins guides with soil sensors and the weather forecast to advise on watering. Its makers give no result with farmers in their summary. ([CottonBot](../../sources/papers/doi.org-10.1016-j.atech.2025.101640-757a18.md))
 - A trial that divides 600 villages in Kenya by chance runs until March 2027. ([trial in 600 villages](../../sources/articles/socialscienceregistry.org-trials-17035-6483ef.md))
