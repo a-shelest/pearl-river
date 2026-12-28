@@ -28,8 +28,4 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:blocked-papers-7 | 4 | Notes on 10.1287/orsc.2025.21838 and 10.1109/access.2026.3740448 rest on the summary. These publishers have refused programs before, so look for a free copy. | 2026-12-29 |
 | gap:blocked-papers-8 | 4 | Notes on 10.1145/3793302.3793350 and 10.1109/access.2026.3696573 rest on the summary. These publishers have refused programs before, so look for a free copy. | 2026-12-29 |
 | gap:blocked-papers-9 | 4 | Rest on the summary: 10.1126/sciadv.adu9368, 10.1109/access.2026.3704541 (publishers that have refused programs) and 10.18653/v1/2026.acl-long.27 (not tried). | 2026-12-29 |
-| gap:read-4-08-topics-evaluation | 4 | For the page on topics/evaluation/overview.md, read beyond the summary: arxiv:2612.36344, arxiv:2610.16067, arxiv:2612.35219, arxiv:2612.32088 | 2026-12-29 |
-| gap:read-4-11-topics-retrieval-and-rag-questions-to-databases | 4 | For the page on topics/retrieval-and-rag/questions-to-databases.md, read beyond the summary: arxiv:2611.36888, arxiv:2512.22364, web:doi.org/10.18653/2026.emnlp-main.1872, arxiv:2612.04866 | 2026-12-29 |
-| gap:read-4-12-topics-retrieval-and-rag | 4 | For the page on topics/retrieval-and-rag/overview.md, read beyond the summary: arxiv:2606.15971, arxiv:2607.01852, arxiv:2307.03172, web:doi.org/10.63317/3wfsiry9yjog | 2026-12-29 |
-| gap:read-4-15-topics-foundations | 4 | For the page on topics/foundations/overview.md, read beyond the summary: arxiv:2609.11018, arxiv:2304.03442, arxiv:2503.23037, arxiv:2308.11432 | 2026-12-29 |
 | gap:alibaba-cloud-prices | 5 | Prices of containers and databases on Alibaba Cloud for a small system | 2026-12-28 |

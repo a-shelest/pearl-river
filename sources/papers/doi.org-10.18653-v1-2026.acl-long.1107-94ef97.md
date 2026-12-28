@@ -2,8 +2,8 @@
 id: web:doi.org/10.18653/v1/2026.acl-long.1107
 url: https://doi.org/10.18653/v1/2026.acl-long.1107
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [safety-and-security,agentic-software-development,practice]
 ---
@@ -19,4 +19,4 @@ topics: [safety-and-security,agentic-software-development,practice]
 
 ## Limits
 
-- Models up to the end of 2025. Published at ACL 2026. The summary was read.
+Models up to the end of 2025. Tasks were picked because people had failed there, so they are harder than usual. The tool that looks for new weak spots gave a false alarm about half the time. Published at ACL 2026.
