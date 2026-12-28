@@ -237,7 +237,7 @@ Built by `scripts/run.py`. Do not edit.
 | [LiveResearchBench: A Live Benchmark for User-Centric Deep Research in the Wild](2510.14240.md) | 2025-10-16 | A | retrieval-and-rag, evaluation |
 | [Agentic NL2SQL to Reduce Computational Costs](2510.14808.md) | 2025-10-16 | B | retrieval-and-rag, operations-and-cost |
 | [MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents](2510.15994.md) | 2025-10-14 | A | safety-and-security, tools-and-protocols |
-| [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](2510.16786.md) | 2025-10-19 | B | operations-and-cost, agentic-software-development |
+| [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](2510.16786.md) | 2025-10-19 | A | operations-and-cost, agentic-software-development |
 | [ProtocolBench: Which LLM MultiAgent Protocol to Choose?](2510.17149.md) | 2025-10-20 | A | tools-and-protocols, multi-agent-systems |
 | [KrishokBondhu: A Retrieval-Augmented Voice-Based Agricultural Advisory Call Center for Bengali Farmers](2510.18355.md) | 2025-10-21 | B | industry-agriculture, retrieval-and-rag |
 | [ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases](2510.20270.md) | 2025-10-23 | A | evaluation, agentic-software-development, safety-and-security |

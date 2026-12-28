@@ -28,7 +28,7 @@ Start with questions about documents and existing building models. That works we
 ### Making models
 
 - From laser scans the best agent fitted 96% of the surface, but none passed all engineering checks in more than 38% of 128 places. ([from a scan to a building model](../../sources/papers/2611.28197.md))
-- An agent that used design software through the screen finished 32% of its steps, and general agents none. ([drawing buildings on the screen](../../sources/papers/2506.07217.md))
+- An agent that used design software through the screen finished 32% of 25 building models, and general agents none. ([drawing buildings on the screen](../../sources/papers/2506.07217.md))
 - On 85 real engineering projects, with folders of files and building codes, the best agents met 51.5% at the end of 2026. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
 - For the heating of a building, agents with only data and a check had about 20% less error than agents with an expert's toolkit, and cost five times as much. ([agents that model a building's heat](../../sources/papers/2612.04629.md))
 
