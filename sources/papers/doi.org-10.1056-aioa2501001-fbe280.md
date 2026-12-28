@@ -2,8 +2,8 @@
 id: web:doi.org/10.1056/aioa2501001
 url: https://doi.org/10.1056/aioa2501001
 published: "2026-04-23"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-health,human-oversight]
 ---
@@ -19,4 +19,4 @@ topics: [industry-health,human-oversight]
 
 ## Limits
 
-- Written cases, 44 people, one country, mistakes made on purpose. Published in NEJM AI. The summary was read.
+Written cases, 44 people, one country, mistakes made on purpose. Chance assignment, tested for chance. Read through [the authors' early copy](https://www.medrxiv.org/content/10.1101/2025.08.23.25334280). Published in NEJM AI.

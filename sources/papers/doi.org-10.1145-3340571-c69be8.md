@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3340571
 url: https://doi.org/10.1145/3340571
 published: "2019-10-12"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice]
 ---
@@ -19,4 +19,4 @@ For software written by people, there is no good proof here that the choice of l
 
 ## Limits
 
-It looks at old projects, where teams chose their language for many reasons. It compares languages, and not types switched on and off in the same language. Only the summary was read.
+It looks at old projects, where teams chose their language for many reasons. It compares languages, and not types switched on and off in the same language. Read through [the authors' copy on arXiv](https://arxiv.org/abs/1901.10220). Published in an ACM journal.

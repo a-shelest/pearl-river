@@ -2,8 +2,8 @@
 id: web:doi.org/10.21203/rs.3.rs-9057643/v1
 url: https://doi.org/10.21203/rs.3.rs-9057643/v1
 published: "2026-03-10"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: B
 topics: [simulating-people]
 ---
@@ -19,4 +19,4 @@ topics: [simulating-people]
 
 ## Limits
 
-- A review that is not yet peer reviewed. The summary was read.
+A review that says how it chose its studies. A model helped to sort them. It is not yet peer reviewed.

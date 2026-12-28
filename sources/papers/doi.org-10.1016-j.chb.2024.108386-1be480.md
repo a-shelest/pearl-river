@@ -2,8 +2,8 @@
 id: web:doi.org/10.1016/j.chb.2024.108386
 url: https://doi.org/10.1016/j.chb.2024.108386
 published: "2024-07-30"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-education]
 ---
@@ -19,4 +19,4 @@ topics: [industry-education]
 
 ## Limits
 
-- One subject, and a model of 2022. Published in Computers in Human Behavior. The summary was read.
+One subject, and a model of 2022. Chance assignment, tested for chance. Published in Computers in Human Behavior.

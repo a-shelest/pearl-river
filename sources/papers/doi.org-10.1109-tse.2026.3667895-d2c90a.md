@@ -12,6 +12,7 @@ topics: [industry-manufacturing,multi-agent-systems]
 ## What the source says
 
 - A team of agents writes control programs for machines, checks them against formal rules and repairs them.
+- With the best model 68% of the easy programs could be checked and 50% passed. An older tool reached 12.5%.
 
 ## What we conclude
 
@@ -19,4 +20,4 @@ topics: [industry-manufacturing,multi-agent-systems]
 
 ## Limits
 
-By the makers, on 23 or fewer small problems. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2410.14209). Published in a journal of the IEEE.
+By the makers, on 23 small problems with models of 2024. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2410.14209). Published in a journal of the IEEE.

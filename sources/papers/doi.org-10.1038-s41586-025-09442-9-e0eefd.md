@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41586-025-09442-9
 url: https://doi.org/10.1038/s41586-025-09442-9
 published: "2025-07-29"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-science,industry-health,multi-agent-systems]
 ---
@@ -12,6 +12,7 @@ topics: [industry-science,industry-health,multi-agent-systems]
 ## What the source says
 
 - A leading agent held research meetings with a team of agents, and a person gave broad advice. They designed 92 small antibodies against new variants of the coronavirus. In the laboratory two of them bound better to recent variants.
+- The person wrote 1.3% of all the words in these meetings.
 
 ## What we conclude
 
@@ -19,4 +20,4 @@ topics: [industry-science,industry-health,multi-agent-systems]
 
 ## Limits
 
-- One project, by the makers. Binding in a test is far from a medicine. Published in Nature. The summary was read.
+One project, by the makers. Binding in a test is far from a medicine. Read through [the authors' early copy](https://www.biorxiv.org/content/10.1101/2024.11.11.623004). Published in Nature.

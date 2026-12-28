@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/icse.2017.75
 url: https://doi.org/10.1109/icse.2017.75
 published: "2017-05-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice]
 ---
@@ -19,4 +19,4 @@ Checking types helps people too. So if agents make fewer mistakes with types, th
 
 ## Limits
 
-The types were added after the fact, by researchers who worked on bugs already known. It counts bugs that could be found, and does not measure teams that work with and without types. Old versions of the tools. Only the summary was read.
+The types were added after the fact, by researchers who worked on bugs already known. It counts bugs that could be found, and does not measure teams that work with and without types. Old versions of the tools. Read through [a free copy](https://discovery.ucl.ac.uk/10064729/). Published at ICSE 2017.
