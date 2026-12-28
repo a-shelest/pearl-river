@@ -12,6 +12,7 @@ topics: [industry-science,tools-and-protocols]
 ## What the source says
 
 - A program turns a research paper with its data and code into an MCP server, and tests it. An agent can then use the methods. In case studies it repeated the results of three papers.
+- On questions about one paper the tested tools gave 99 to 100% right answers. The same model with only the paper's code gave 79 to 83%.
 
 ## What we conclude
 
@@ -19,4 +20,4 @@ topics: [industry-science,tools-and-protocols]
 
 ## Limits
 
-Case studies by the makers. Published in Nature.
+By the makers. Few questions for each paper, five runs. Published in Nature.

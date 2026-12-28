@@ -2,8 +2,8 @@
 id: web:doi.org/10.1073/pnas.2422633122
 url: https://doi.org/10.1073/pnas.2422633122
 published: "2025-06-25"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [human-oversight]
 ---
@@ -23,4 +23,4 @@ Good results while the agent helps can hide that people learn less. If people mu
 ## Limits
 
 - One school system, GPT-4, and a chat and not an agent that acts.
-- Only the abstract was read. Peer reviewed, so grade A.
+- Chance assignment by class, tested for chance. A correction of 2025 concerns only an author's address. Peer reviewed, so grade A.
