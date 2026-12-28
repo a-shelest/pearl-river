@@ -86,7 +86,7 @@ Do not let an agent finish office jobs alone yet. In tests it completed only a p
 - [Metacognitive Scaffolds Create Productive Friction for AI-Assisted Knowledge Work](../../sources/papers/2610.30945.md), grade B
 - [EmailBench: A Benchmark for Evaluating LLM Agents on Enterprise Email and Productivity Tasks](../../sources/papers/2609.31906.md), grade B
 - [ClawMark: A Living-World Benchmark for Multi-Turn, Multi-Day, Multimodal Coworker Agents](../../sources/papers/2604.23781.md), grade B
-- [SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows](../../sources/papers/2606.29955.md), grade B
+- [SpreadsheetBench 2: Evaluating Agents on End-to-End Business Spreadsheet Workflows](../../sources/papers/2606.29955.md), grade A
 - [Finch: Benchmarking Finance & Accounting across Spreadsheet-Centric Enterprise Workflows](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md), grade A
 - [Mind the Gap: Can Frontier LLMs Pass a Standardized Office Proficiency Exam?](../../sources/papers/2606.10956.md), grade B
 - [PPTBench: Can Coding Agents Reconstruct the Visual World through Structured, Editable Slides](../../sources/papers/2609.29718.md), grade B

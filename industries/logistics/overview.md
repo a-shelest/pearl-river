@@ -23,7 +23,7 @@ Use agents for the messages and papers between companies: orders, appointments, 
 - A model that repairs wrong addresses put right over 40% of them in daily use, about 754 a day in one Chinese province. In a test it cut wrong delivery stations by 43% and left 99.9% of right addresses alone. ([repairing addresses](../../sources/papers/doi.org-10.1145-3690624.3709425-ed20a3.md))
 - The freight company C.H. Robinson has hundreds of agents for prices, orders and appointments. Its own analysis links them to 7% better pickups on time. ([agents at C.H. Robinson](../../sources/articles/chrobinson.com-en-us-about-us-newsroom-news-2026-lean-ai-growing-shipper-impact-80a5ba.md))
 - An agent that keeps lessons from earlier tries read transport numbers from invoices 30.3% better than a single model. ([invoices at a logistics company](../../sources/papers/2412.15274.md))
-- Exact customs codes with ten digits stay hard even for strong models. Unsure cases should go to a person. ([customs codes](../../sources/papers/2606.16987.md))
+- Exact customs codes with ten digits stay hard even for strong models: the best got 41% right. Unsure cases should go to a person. ([customs codes](../../sources/papers/2606.16987.md))
 
 ### Orders and stock
 
