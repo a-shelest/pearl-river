@@ -1,6 +1,6 @@
 # First snapshot: the rest
 
-Date: 2026-12-28. **Status: waits for Alexy's yes.** It replaces the snapshot schedule in the [design](../specs/2026-12-27-agentic-ai-knowledge-base-design.md), which was a guess made before the first burst. The measurements are in [the dry run](../../../ledger/dry-run.md#first-burst).
+Date: 2026-12-28. **Status: waiting for approval.** It replaces the snapshot schedule in the [design](../specs/2026-12-27-agentic-ai-knowledge-base-design.md), which was a guess made before the first burst. The measurements are in [the dry run](../../../ledger/dry-run.md#first-burst).
 
 ## Where we are
 
@@ -28,13 +28,13 @@ A full paper is about 20,000 tokens, so one burst should manage about 100. This 
 
 | Step | When (Brisbane) | What |
 |---|---|---|
-| 1 | After Alexy's yes | Build changes 4 and 5 with tests, in a pull request. Write a task file for reading |
+| 1 | After approval | Build changes 4 and 5 with tests, in a pull request. Write a task file for reading |
 | 2 | 29 December, 1:00, 2:10 and 3:20 am | First reading burst |
 | 3 | That morning | Repeat the five fixed questions with a run that wrote none of the pages. Compare a new random sample of notes with the full papers |
 | 4 | 30 December, same times | Second reading burst, only if the first read at least 60 papers and the sample shows no wrong numbers |
 | 5 | 31 December | Start the daily schedule below |
 
-After both bursts the weekly bar should be near 50% on 30 December, plus whatever else Alexy uses. It resets on 3 January at 7 pm.
+After both bursts the weekly bar should be near 50% on 30 December, plus any other use of the account. It resets on 3 January at 7 pm.
 
 ## Daily schedule afterwards
 
@@ -52,8 +52,8 @@ The learning review can propose changes once a real week is measured.
 
 ## A stronger barrier on `main`
 
-The [first plan](2026-12-27-learning-engine.md#decision-after-the-dry-run-a-stronger-barrier) lists three options. The recommendation is still option 1, a rule on `main` with a check. The first burst already met a project page with instructions for AI agents, so this is a real risk. It should be in place before the daily schedule starts on 31 December. Claude builds the check, and Alexy switches on the rule in GitHub, for which Claude gives the exact steps.
+The [first plan](2026-12-27-learning-engine.md#decision-after-the-dry-run-a-stronger-barrier) lists three options. The recommendation is still option 1, a rule on `main` with a check. The first burst already met a project page with instructions for AI agents, so this is a real risk. It should be in place before the daily schedule starts on 31 December. Claude builds the check, and the owner switches on the rule in GitHub, for which Claude gives the exact steps.
 
 ## Not in this plan
 
-Samples and the factory. No sample is ready yet, and each one still needs its own design and a yes from Alexy.
+Samples and the factory. No sample is ready yet, and each one still needs its own design and approval.

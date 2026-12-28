@@ -71,6 +71,7 @@ An item that starts with `rescue:` is work from an interrupted run that clashed 
 - Look for evidence against the current conclusion, not only for it. Say when credible sources disagree.
 - When a conclusion changes, replace it and leave one dated line that says what changed and why.
 - Write each fact in one place and link to it from others.
+- This is a public repository. Never name the owner. Write "user requirement" for what was asked for, and "the owner" for who approves.
 - Use plain words. Add new jargon to [glossary.md](glossary.md) and link its first use on the page.
 - Keep downloads and drafts outside this repository. A run publishes only .md pages in the knowledge folders, and `save` refuses anything else.
 - Name files in lower case with dashes. Use `overview.md` for the main page of a topic folder.
