@@ -33,7 +33,7 @@ Agents help security teams most by putting the dangerous items first and giving 
 - For known weaknesses in packages the best models judged about 80% rightly whether they matter for a project. ([does a weak package matter?](../../sources/papers/2609.08040.md))
 - The strongest models of spring 2026 turned 157 and 120 of 898 known weaknesses into working attacks. A year earlier agents managed 13% of a smaller set. ([ExploitGym](../../sources/papers/2605.11086.md), [CVE-Bench](../../sources/papers/2503.17332.md))
 - In a test with 1,507 known weaknesses the best agents of 2025 could repeat about 20%. In August 2026 a system reached 91%. ([CyberGym](../../sources/papers/2506.02548.md), [weaknesses in Windows and Linux](../../sources/papers/2612.04546.md))
-- A planner with specialists used unknown weaknesses twice as often as one agent in five tries, on only 14 cases. A second test points the same way: 13% against 2.5% of 40 cases. ([CVE-Bench](../../sources/papers/2503.17332.md), [teams that find new holes]([teams that find new holes](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md))
+- A planner with specialists used unknown weaknesses twice as often as one agent in five tries, on only 14 cases. A second test points the same way: 13% against 2.5% of 40 cases. ([CVE-Bench](../../sources/papers/2503.17332.md), [teams that find new holes](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md))
 
 ### Repairing
 

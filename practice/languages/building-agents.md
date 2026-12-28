@@ -23,7 +23,7 @@ Confidence is low. It rests on which libraries exist and on one agent that was m
 - Google's library exists for Python, Java, Kotlin, Go and TypeScript. ([adk-python](../../sources/repos/google--adk-python.md))
 - Microsoft's supports C# and Python, with Go in preview. ([agent-framework](../../sources/repos/microsoft--agent-framework.md))
 - AWS's library Strands exists for Python, TypeScript and Rust. ([Strands](../../sources/articles/strandsagents.com-457960.md))
-- On simple tasks, ten libraries gave about the same success with the same model. So the library matters less than the model, and neither is a reason to change language. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- On simple tasks, four libraries gave about the same success with the same model. So the library matters less than the model, and neither is a reason to change language. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - By the end of 2026 the best model solved 81.5% of 202 problems in 13 less common languages. Erlang, Haskell and R did best on average, and Clojure, F# and Elixir worst. ([repairs in 13 less common languages](../../sources/papers/2611.10304.md))
 - An earlier test found more mistakes in Haskell and OCaml than in Java, and a style borrowed from other languages. ([functional languages](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.710-025ed2.md))
 - A copy of the agent Codex in Python did about as well as the original in Rust on two public tests, with far less code. An agent mostly waits for the model, so a fast language brings little. ([an agent moved from Rust to Python](../../sources/papers/2604.11518.md))

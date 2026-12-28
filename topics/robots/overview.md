@@ -4,8 +4,8 @@ confidence: low
 applies_to: "Agents that control robots, up to the end of 2026"
 disagreement: "Simulated tests look almost solved, while tests on real robots do not"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 10
 ---
 # Robots
@@ -22,8 +22,8 @@ Do not let an agent that reads web pages or emails move a robot near people.
 
 ### Two ways to use large models
 
-- One trained model turns pictures and words directly into movement. After more training such a model could fold laundry and clear a table. ([one model for many robots](../../sources/papers/doi.org-10.15607-rss.2025.xxi.010-360a54.md)) Google's learned new short tasks from about 100 examples, in its own report. ([Gemini for robots](../../sources/papers/2503.20020.md))
-- An agent writes programs that move the robot. This works well with ready-made building blocks and worse without them. ([robots steered by written code](../../sources/papers/2603.22435.md))
+- One trained model turns pictures and words directly into movement. After more training such a model could fold laundry and clear a table, but got only a little more than half of the points on hard tasks. ([one model for many robots](../../sources/papers/doi.org-10.15607-rss.2025.xxi.010-360a54.md)) Google's learned new short tasks from about 100 examples, in its own report. ([Gemini for robots](../../sources/papers/2503.20020.md))
+- An agent writes programs that move the robot. This works well with ready-made building blocks and worse without them. The best set-up matched programs written by people on 4 of 7 simple tasks. ([robots steered by written code](../../sources/papers/2603.22435.md))
 
 ### How well it works
 
@@ -32,11 +32,11 @@ Do not let an agent that reads web pages or emails move a robot near people.
 - Nearly 100% in a well-known simulated test says little, because that test always starts from a tidy scene. ([robots that recover from a mistake](../../sources/papers/2609.05178.md))
 - Agents that trained and tested by themselves on real robots reached 99% on a few hard tasks in a laboratory. ([agents that train a robot](../../sources/papers/2606.19980.md))
 - Solutions by agents in a simulation became examples for a model that then worked on a real robot. ([examples made by agents](../../sources/papers/2609.27308.md))
-- Several agents for one robot saved 28.2% of the time. ([one agent for each arm](../../sources/papers/2611.31205.md))
+- Several agents for one robot saved 28.2% of the time, counting a fixed loss for each failure. ([one agent for each arm](../../sources/papers/2611.31205.md))
 
 ### Safety
 
-- Agents that control an arm could be misused, and could be steered by hidden instructions on web pages. ([coding agents with arms](../../sources/papers/2611.11438.md))
+- Agents that control an arm reached an unsafe state in 72 to 94% of 36 risky tests, with five strong models of late 2026. Hidden instructions in emails and web pages worked in 82 to 91%. ([coding agents with arms](../../sources/papers/2611.11438.md))
 
 ## Approaches compared
 

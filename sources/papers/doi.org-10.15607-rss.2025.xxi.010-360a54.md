@@ -2,8 +2,8 @@
 id: web:doi.org/10.15607/rss.2025.xxi.010
 url: https://doi.org/10.15607/rss.2025.xxi.010
 published: "2025-06-21"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [robots]
 ---
@@ -19,4 +19,5 @@ topics: [robots]
 
 ## Limits
 
-- The makers sell such models. Published at RSS 2025. The summary was read.
+- On the hard tasks it got more than half of the points, over 10 tries each. That is far from ready for daily work. It learned from about 10,000 hours of examples.
+- The makers sell such models. Published at RSS 2025, read in its open version.

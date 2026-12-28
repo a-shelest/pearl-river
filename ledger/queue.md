@@ -24,12 +24,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:3-04-topics-simulating-people | 4 | For the page on topics/simulating-people/overview.md, read beyond the summary: web:doi.org/10.1073/pnas.2518075122, arxiv:2612.06451, arxiv:2611.38608, arxiv:2611.27449, arxiv:2609.15038 | 2026-12-28 |
-| read:3-05-topics-training-agents | 4 | For the page on topics/training-agents/overview.md, read beyond the summary: arxiv:2602.10090, arxiv:2512.04123, arxiv:2503.09516, arxiv:2502.18449 | 2026-12-28 |
-| read:3-06-projects-agent-frameworks | 4 | For the page on projects/agent-frameworks.md, read beyond the summary: web:doi.org/10.1145/3832783.3834378, arxiv:2612.36371, arxiv:2611.27106, web:doi.org/10.5281/zenodo.21300359 | 2026-12-28 |
-| read:3-07-topics-voice-agents | 4 | For the page on topics/voice-agents/overview.md, read beyond the summary: web:doi.org/10.1287/msom.2024.1459, arxiv:2612.23753, arxiv:2612.04598, arxiv:2609.38782 | 2026-12-28 |
-| read:3-08-industries-logistics | 4 | For the page on industries/logistics/overview.md, read beyond the summary: web:doi.org/10.1016/j.array.2026.101213, arxiv:2612.30988, arxiv:2611.39259, arxiv:2608.07538 | 2026-12-28 |
-| read:3-09-topics-robots | 4 | For the page on topics/robots/overview.md, read beyond the summary: arxiv:2603.22435, web:doi.org/10.15607/rss.2025.xxi.010, arxiv:2611.31205, arxiv:2611.11438 | 2026-12-28 |
 | read:3-10-projects-personal-assistants | 4 | For the page on projects/personal-assistants.md, read beyond the summary: arxiv:2603.27517, arxiv:2604.14228, arxiv:2604.03131, arxiv:2602.20867 | 2026-12-28 |
 | read:3-11-projects-memory-documents-and-retrieval | 4 | For the page on projects/memory-documents-and-retrieval.md, read beyond the summary: arxiv:2605.07492, arxiv:2604.08538 | 2026-12-28 |
 | read:3-12-projects-visual-workflow-builders | 4 | For the page on projects/visual-workflow-builders.md, read beyond the summary: arxiv:2611.01563, arxiv:2605.11229 | 2026-12-28 |
@@ -63,4 +57,5 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | read:3-40-industries-customer-service | 4 | For the page on industries/customer-service/overview.md, read beyond the summary: web:doi.org/10.1080/10447318.2026.2774635 | 2026-12-28 |
 | read:3-41-industries-manufacturing | 4 | For the page on industries/manufacturing/overview.md, read beyond the summary: web:doi.org/10.3390/make8120414 | 2026-12-28 |
 | read:3-42-practice-process-documents | 4 | For the page on practice/process/documents.md, read beyond the summary: arxiv:2610.38361 | 2026-12-28 |
+| gap:blocked-papers-2 | 4 | Could not be read beyond the summary: doi.org/10.1038/s41586-026-10742-x (Nature), doi.org/10.5281/zenodo.21300359 (Zenodo refused), doi.org/10.1016/j.array.2026.101213 (ScienceDirect), doi.org/10.1287/msom.2024.1459 (not open) | 2026-12-29 |
 | gap:alibaba-cloud-prices | 5 | Prices of containers and databases on Alibaba Cloud for a small system | 2026-12-28 |

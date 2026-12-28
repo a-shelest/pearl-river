@@ -30,9 +30,9 @@ Averages often look right. That proves little, because the simulated people are 
 ### What does not work
 
 - Digital twins with over 500 known answers for each person went only weakly together with new answers, 0.20 on average over 19 studies. With only age, sex and the like it was 0.15. ([digital twins in 19 studies](../../sources/papers/2509.19088.md))
-- Simulated Europeans followed the average of their group and not the person. They had about half as much variety as real people. ([the average in place of the person](../../sources/papers/2611.27449.md))
+- Simulated Europeans followed the average of their group and not the person. They had about half as much variety as real people, and asking again did not add much. ([the average in place of the person](../../sources/papers/2611.27449.md))
 - For farmers a simple random draw from known shares looked more real than any model. ([the average farmer](../../sources/papers/2609.15038.md))
-- In two trials on vaccination models were up to 75 points wrong about what people did. ([simulated people in two vaccination trials](../../sources/papers/2611.38608.md))
+- In two trials on vaccination models were up to 75 points wrong about what people did. After training on a first sample the shares were right, but the effects were no better than a guess without a model. An ordinary formula with four answers did as well. ([simulated people in two vaccination trials](../../sources/papers/2611.38608.md))
 - Simulated people liked nearly all art and music. ([the taste of simulated people](../../sources/papers/2606.30085.md))
 - The result depends on the set-up. Sensible choices moved the match with people from 0.23 to 0.84. ([settings that change the answer](../../sources/papers/2509.13397.md))
 - A copy that matches the averages can still be wrong about single answers and decisions. ([a privacy study repeated with agents](../../sources/papers/2612.06451.md))
@@ -40,7 +40,7 @@ Averages often look right. That proves little, because the simulated people are 
 
 ### A risk for real surveys
 
-- An agent passed 99.8% of the checks that keep robots out of online surveys. So answers bought online may not come from people. ([robots that answer surveys](../../sources/papers/doi.org-10.1073-pnas.2518075122-933b6d.md))
+- An agent passed 99.8% of the checks that keep robots out of online surveys. One survey cost it about 5 cents. So answers bought online may not come from people. ([robots that answer surveys](../../sources/papers/doi.org-10.1073-pnas.2518075122-933b6d.md))
 
 ## Approaches compared
 

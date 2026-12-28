@@ -37,9 +37,9 @@ Train a small model when one narrow step repeats many thousand times, the right 
 
 ### Training by reward
 
-- Small models learned by trial when to search, with 20 to 41% better results. ([small models that search](../../sources/papers/2503.09516.md))
-- Real changes in public projects and tasks that can be run are good training material. ([training on the history of software](../../sources/papers/2502.18449.md), [a gym for coding agents](../../sources/papers/2412.21139.md))
-- Made-up workplaces also work, and what was learned carried over to other tests. ([1,000 made-up workplaces](../../sources/papers/2602.10090.md))
+- Small models learned by trial when to search, with 20 to 24% better results. ([small models that search](../../sources/papers/2503.09516.md))
+- Real changes in public projects and tasks that can be run are good training material. One such training took 512 strong graphics cards for 32 hours. ([training on the history of software](../../sources/papers/2502.18449.md), [a gym for coding agents](../../sources/papers/2412.21139.md))
+- Made-up workplaces also work. A small model rose from 53.8 to 65.9 points on a test it had not trained for, with less gain on hard tasks. ([1,000 made-up workplaces](../../sources/papers/2602.10090.md))
 - A recent method needs four workstation cards and a tenth of the former computing cost. ([training with four graphics cards](../../sources/papers/2612.04874.md))
 - Rewards for the right tool and details help, and counting calls in the reward cut them by up to 68.3%. ([what to reward in tool use](../../sources/papers/2504.13958.md), [rewarding fewer calls](../../sources/papers/2504.14870.md))
 

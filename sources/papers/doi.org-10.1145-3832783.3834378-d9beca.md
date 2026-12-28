@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3832783.3834378
 url: https://doi.org/10.1145/3832783.3834378
 published: "2026-10-07"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [frameworks-and-platforms]
 ---
@@ -21,4 +21,4 @@ Test the order of steps, your settings and the run record after every framework 
 
 ## Limits
 
-Peer reviewed (ASE 2026). We read only the abstract. Fixed bugs do not show what remains.
+Peer reviewed (ASE 2026), read in its open version. Fixed bugs do not show what remains. For LangChain only a part of the bugs was drawn, so the numbers do not say which framework has more.
