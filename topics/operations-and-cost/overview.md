@@ -25,7 +25,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Over seven models the dearest harness cost from under 10% to 3 or 4 times more than the cheapest, and which one was cheapest changed with the model. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - A third study agrees: the harness hardly changes success, but can change the cost 2.6 times. Added savings cut up to 35% more. ([savings in the program around the model](../../sources/papers/2611.12122.md))
 - Shorter skills do not lower the cost, because skills are a small and cached part of the text. ([shorter skills save nothing](../../sources/papers/2607.03048.md))
-- Switching models inside a task loses the cache. One planned handoff from the strong to the cheap model saved about 42% with nearly the same success. ([strong model first, then one handoff](../../sources/papers/2612.10269.md))
+- Switching models inside a task loses the cache. One planned handoff from the strong to the cheap model saved about 42% with nearly the same success, in a test of mostly routine tasks. On complex ones it lost up to 8 points. ([strong model first, then one handoff](../../sources/papers/2612.10269.md))
 - Subagents tripled the cost of one harness on one test without better results. ([HarnessTax](../../sources/papers/2612.05657.md))
 - In a team of agents that builds software, the rounds of review used 59.4% of the tokens. ([where the tokens go](../../sources/papers/2601.14470.md))
 - One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))

@@ -16,6 +16,8 @@ A randomised trial in 16 primary care clinics in Kenya, from April to July 2025.
 - Treatment failed within 14 days for 2.2% of patients with the tool and 2.0% without it. After adjusting for differences between the groups, the odds were 0.77 times as high with the tool, but the range (0.55 to 1.08) includes no effect.
 - No serious harm was judged to come from the tool.
 - The authors conclude that it was safe, did not reduce treatment failure, and that any benefit is probably small.
+- Experts looked at 1,000 serious warnings. 92% were safe and fitting, and 4% were not. Clinicians followed the advice fully in 20% of cases and partly in 57%. The experts found 72% of the decisions about the advice not justified.
+- In 2,000 records, experts more often found a fitting diagnosis, a full note and a fitting plan with the tool. Visits took 11 minutes in both groups.
 
 ## What we conclude
 

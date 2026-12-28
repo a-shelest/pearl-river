@@ -11,13 +11,14 @@ topics: [industry-health]
 
 ## What the source says
 
-- Clinicians marked 12,999 sentences in notes that a model wrote from consultations. 1.47% held something made up, and 3.45% of the content was missing. Better prompts brought serious mistakes below rates reported for people.
-- Of the made-up sentences 44% were serious, which means that they could change the diagnosis or care.
+- Clinicians marked 12,999 sentences in 450 notes that a model wrote from acted consultations. 1.47% held something made up. Of the 49,590 sentences that were spoken, 3.45% were wrongly left out of the notes.
+- Of the made-up sentences 44% were serious (84), which means that they could change the diagnosis or care. Of the missing ones 17% were serious (286).
+- Better prompts brought serious mistakes below rates reported for people.
 
 ## What we conclude
 
-- Missing content is more common than made-up content, so check for both.
+- Serious gaps are more common than serious inventions, so check for both. Look hardest at the plan, where most serious inventions stood.
 
 ## Limits
 
-One system, tested by its makers. The rates for people come from other studies, and no test for chance was found. Published in npj Digital Medicine.
+One system, tested by its makers, on acted consultations and not real ones. The rates for people come from other studies, and no test for chance was found. Published in npj Digital Medicine.
