@@ -6,7 +6,7 @@ closing_minutes: 5
 push_retries: 4
 max_open_hypotheses: 10
 protected: [AGENTS.md, CLAUDE.md, tasks/, config.md, scripts/, .github/, docs/superpowers/]
-writable: [README.md, state-of-play.md, coverage.md, glossary.md, best-fit.md, topics/, hypotheses/, practice/, industries/, projects/, companies/, sources/, ledger/, evaluation/, factory/]
+writable: [README.md, state-of-play.md, research-agenda.md, coverage.md, glossary.md, best-fit.md, topics/, hypotheses/, practice/, industries/, projects/, companies/, sources/, ledger/, evaluation/, factory/]
 ---
 # Settings
 
