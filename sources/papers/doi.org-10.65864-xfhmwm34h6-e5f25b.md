@@ -2,8 +2,8 @@
 id: web:doi.org/10.65864/xfhmwm34h6
 url: https://doi.org/10.65864/xfhmwm34h6
 published: "2026-03-25"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: B
 topics: [industry-human-resources]
 ---
@@ -20,4 +20,4 @@ topics: [industry-human-resources]
 
 ## Limits
 
-- One commercial program. A working paper. The summary was read.
+- One commercial program and three technical jobs in the USA. "Later work" means a new job, employment and rank a year later, and not how well people did the job. The score of the program was at least twice as good a sign of that as the marks by recruiters. A working paper.

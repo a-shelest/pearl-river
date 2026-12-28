@@ -2,8 +2,8 @@
 id: web:doi.org/10.1038/s41586-026-10549-w
 url: https://doi.org/10.1038/s41586-026-10549-w
 published: "2026-04-22"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [foundations,evaluation]
 ---
@@ -20,4 +20,4 @@ topics: [foundations,evaluation]
 
 ## Limits
 
-- The explanation is partly theory, by authors who work on the models of a seller. Published in Nature. The summary was read.
+- The explanation is partly theory, by authors who work on the models of a seller. Published in Nature. An earlier open version was read. That version argues from theory and from how known tests give points, and does not show that the new way of marking makes models more honest.

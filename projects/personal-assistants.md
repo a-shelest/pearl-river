@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Assistants that run on your own computer and act for you"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 9
 disagreement: "None found"
 ---
@@ -18,7 +18,7 @@ These assistants are useful and risky at the same time, because they read messag
 
 ## What is known
 
-- OpenClaw and five products based on it all showed serious weaknesses in 205 tests. ([OpenClaw attacks](../sources/papers/2604.03131.md))
+- OpenClaw and five products based on it all showed serious weaknesses in 205 tests. How bad it was depended on the product and the model. ([OpenClaw attacks](../sources/papers/2604.03131.md))
 - OpenClaw can be steered from many more places than the chat, and its protection covers them unevenly. ([ways into an assistant](../sources/papers/2612.23098.md))
 - A study sorted 470 security reports about OpenClaw. Three faults together let an outsider run code on the computer. ([470 security reports](../sources/papers/2603.27517.md))
 - OpenClaw runs tools directly on your computer unless you set up isolation. ([openclaw](../sources/repos/openclaw--openclaw.md))

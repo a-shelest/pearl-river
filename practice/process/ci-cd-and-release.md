@@ -36,7 +36,7 @@ Keep changes small and always be ready to release. Every change goes through the
 - In 37,623 public changes, those by one agent were reverted about half as often as those by people, 6.1 against 11.5%, and those by another more often, 14.5%. So count reverted changes for your own agent. ([agents compared after the merge](../../sources/papers/2609.17598.md))
 - In a simulation agents that repair the pipeline by themselves could hide defects. About 50 teams are needed to see an effect on stability. ([simulated teams with agents](../../sources/papers/2609.32414.md))
 - Google offers automatic repairs when tests fail before a merge. Developers used about one in ten, and 67% were right in a check by hand. ([Google repairs failed tests](../../sources/papers/2610.07289.md))
-- Comments by strangers could take over agents in 4,714 GitHub workflows, for example to steal passwords. ([comments that hijack workflows](../../sources/papers/2605.11229.md))
+- Comments by strangers could take over agents in 4,174 GitHub workflows, for example to steal passwords. ([comments that hijack workflows](../../sources/papers/2605.11229.md))
 - A second scan found 496 workflows that strangers could take over. Only 6.4% of the workflows at risk had a working guard of their own. ([strangers' text in agent workflows](../../sources/papers/2605.07135.md))
 - Changes to the pipeline or its rights are the risky ones. 46.6% of those by agents broke a rule of good practice, and more of the merged ones did. ([agents that change their own limits](../../sources/papers/2611.23251.md))
 
@@ -91,7 +91,7 @@ The service to run this on is chosen on the page about [delivery pipelines](../c
 - [What Will Replace Pull Requests? Rethinking Software Collaboration for AI Agents](../../sources/papers/2610.34933.md), grade B
 - [Software delivery: find the phase where work stops](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md), grade C
 - [Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository](../../sources/papers/2609.29172.md), grade B
-- [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](../../sources/papers/2605.11229.md), grade B
+- [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](../../sources/papers/2605.11229.md), grade A
 - [Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale](../../sources/papers/2610.07289.md), grade C
 - [AI-Generated Code Is Not Reproducible (Yet): An Empirical Study of Dependency Gaps in LLM-Based Coding Agents](../../sources/papers/2512.22387.md), grade B
 - [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](../../sources/papers/2612.37838.md), grade B

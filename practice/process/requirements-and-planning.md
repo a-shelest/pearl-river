@@ -125,7 +125,7 @@ Changed on 2026-12-28: this page said that nobody had measured whether specifica
 - [Specification-Driven Development Benchmark: Security Knowledge Transition](../../sources/papers/2606.00167.md), grade B
 - [LLM-Based Test-Driven Interactive Code Generation: User Study and Empirical Evaluation](../../sources/papers/doi.org-10.1109-tse.2024.3428972-086108.md), grade A
 - [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](../../sources/papers/2612.29338.md), grade C
-- [Does Spec-Driven Development Reduce Defects? An Empirical Test of Industry Claims Across 119 Open-Source Repositories](../../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md), grade B
+- [Does Spec-Driven Development Reduce Defects? An Empirical Test of Industry Claims Across 119 Open-Source Repositories](../../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md), grade A
 - [Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks](../../sources/papers/2609.23270.md), grade B
 - [How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](../../sources/papers/2607.10856.md), grade B
 - [Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md), grade A

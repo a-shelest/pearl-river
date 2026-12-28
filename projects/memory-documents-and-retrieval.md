@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Tools for asking questions about documents and for remembering conversations"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 7
 disagreement: "Mem0 reports high scores for extracted facts, while independent tests favour search over raw text. See What is known"
 ---

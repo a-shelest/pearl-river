@@ -2,8 +2,8 @@
 id: web:doi.org/10.1007/s11390-025-6000-0
 url: https://doi.org/10.1007/s11390-025-6000-0
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-education,multi-agent-systems]
 ---
@@ -19,4 +19,4 @@ topics: [industry-education,multi-agent-systems]
 
 ## Limits
 
-- The summary gives no result on learning. By the makers. Published in a journal. The summary was read.
+- No group learned in another way, so nothing can be said about the effect on learning. Students rated the course, and gave the lowest marks for help with their own strengths and weaknesses. By the makers. Published in a journal, read in its open version.

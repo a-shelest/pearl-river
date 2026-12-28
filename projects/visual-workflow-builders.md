@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Building agents and automation on a screen instead of in code, hosted by yourself"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 7
 disagreement: "None found"
 ---
@@ -25,7 +25,7 @@ Take n8n to join existing services with a few model steps, and Dify for an assis
 - Fixed workflows with a few model steps are what most teams in real use run, and that is the kind of work these tools suit. ([agents in production](../sources/papers/2512.04123.md))
 - In 6,003 public n8n workflows models mostly write text, pull out facts or sort. Only about 11% handle errors in the model's results, and approval by a person is rare. ([6,000 workflows in n8n](../sources/papers/2606.29116.md))
 - Agents can build Dify workflows from a description, with 75 to 96% success on 100 tasks in the makers' own test. ([agents that build Dify workflows](../sources/papers/2611.01563.md))
-- Text from strangers can take over an agent in a workflow. That worked on 4,714 GitHub workflows and eight n8n templates. ([comments that hijack workflows](../sources/papers/2605.11229.md))
+- Text from strangers can take over an agent in a workflow. That worked on 4,174 GitHub workflows and eight n8n templates. ([comments that hijack workflows](../sources/papers/2605.11229.md))
 
 ## Approaches compared
 
@@ -63,4 +63,4 @@ Nothing yet.
 - [Measuring Agents in Production](../sources/papers/2512.04123.md), grade A
 - [Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem](../sources/papers/2606.29116.md), grade B
 - [CHATDIFY: Automating End-to-End Dify Workflow Synthesis from Natural Language via Multi-Agent Collaboration](../sources/papers/2611.01563.md), grade B
-- [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](../sources/papers/2605.11229.md), grade B
+- [Comment and Control: Hijacking Agentic Workflows via Context-Grounded Evolution](../sources/papers/2605.11229.md), grade A

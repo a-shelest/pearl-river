@@ -88,5 +88,5 @@ With any of them, do three things that the tools leave to you: name an owner for
 - [obra/superpowers](../sources/repos/obra--superpowers.md), grade C
 - [EveryInc/compound-engineering-plugin](../sources/repos/everyinc--compound-engineering-plugin.md), grade C
 - [awslabs/aidlc-workflows](../sources/repos/awslabs--aidlc-workflows.md), grade C
-- [Does Spec-Driven Development Reduce Defects? An Empirical Test of Industry Claims Across 119 Open-Source Repositories](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md), grade B
+- [Does Spec-Driven Development Reduce Defects? An Empirical Test of Industry Claims Across 119 Open-Source Repositories](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md), grade A
 - [Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks](../sources/papers/2609.23270.md), grade B

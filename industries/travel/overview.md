@@ -23,7 +23,7 @@ Start with service after the booking: cancellations, changes and complaints. Tha
 - When this was first tested in early 2024, GPT-4 met all conditions of a trip in 0.6% of cases. ([TravelPlanner](../../sources/papers/2402.01622.md))
 - Agents that choose, with a solver that schedules and code that checks, passed 74.40% of one public test and 59.44% of a selection from another. With requests that people wrote it was 37%. Fixed rules in place of the choosing agents did better on the first test (87 against 73%) and worse on the second (22 against 38%). ([experts and a solver for trips](../../sources/papers/2612.39379.md))
 - The tone of an assistant changes how much people write and buy. ([tone of a travel assistant](../../sources/papers/2509.14259.md))
-- On one tourist website, people sent by AI assistants went on to book about twice as often as people from search. ([visitors sent by assistants](../../sources/papers/doi.org-10.3390-tourhosp7040107-61e24d.md))
+- On one tourist website, people sent by AI assistants clicked on "book" about twice as often as people from search. Bookings were not counted. ([visitors sent by assistants](../../sources/papers/doi.org-10.3390-tourhosp7040107-61e24d.md))
 - Expedia gives every agent the same path: one small test set for each way to fail, then scores on real use. ([Expedia tests its agents](../../sources/articles/langchain.com-blog-evaluation-of-agentic-products-powered-by-langsmith-at-expedi-5a874d.md))
 
 ## Approaches compared

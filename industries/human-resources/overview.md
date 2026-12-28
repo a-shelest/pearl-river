@@ -22,7 +22,7 @@ Let a voice agent hold the first interview, in the same way for everyone, and le
 
 - For simple jobs in customer service in the Philippines, 70,000 applicants were interviewed by a person or by a voice agent. After the agent 12% more got offers, and more started and stayed. Given the choice, 78% took the agent. ([job interviews by voice agents](../../sources/papers/2607.28222.md))
 - When applicants had to record answers alone, more than half fewer went on, also among the best. ([interviews without a partner](../../sources/papers/doi.org-10.65864-xfhmwm34h6-e5f25b.md))
-- In the same study an AI program for scoring interviews predicted later work better than recruiters, and marked women and minorities higher than people did. ([interviews without a partner](../../sources/papers/doi.org-10.65864-xfhmwm34h6-e5f25b.md))
+- In the same study an AI program for scoring interviews predicted who had a new job a year later at least twice as well as recruiters, and marked women and minorities higher than people did. ([interviews without a partner](../../sources/papers/doi.org-10.65864-xfhmwm34h6-e5f25b.md))
 
 ### Written applications
 

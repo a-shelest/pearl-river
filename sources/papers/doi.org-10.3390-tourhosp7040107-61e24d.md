@@ -2,8 +2,8 @@
 id: web:doi.org/10.3390/tourhosp7040107
 url: https://doi.org/10.3390/tourhosp7040107
 published: "2026-04-09"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-travel,industry-media-and-marketing]
 ---
@@ -20,4 +20,4 @@ topics: [industry-travel,industry-media-and-marketing]
 
 ## Limits
 
-- One region. People who ask an assistant may be closer to booking anyway. Peer reviewed. The summary was read.
+- One website for one Mediterranean region. It counts clicks on "book" and not bookings. People who ask an assistant may be closer to booking anyway, and nothing corrects for that. Peer reviewed.

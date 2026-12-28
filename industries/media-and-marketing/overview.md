@@ -21,14 +21,14 @@ Use agents to draft, vary and search, with a person who chooses and signs. Peopl
 ### News
 
 - Journalists found a serious problem in 45% of more than 3,000 answers on news by four assistants of 2025. ([news told wrongly](../../sources/articles/bbc.co.uk-mediacentre-2025-new-ebu-research-ai-assistants-news-content-6309dd.md))
-- With the same model, a team of agents was most often accurate on 50 tasks for journalists, 84.7%, and took twice as long. ([four designs for reporters](../../sources/papers/2607.10736.md))
+- With the same model, four designs did 50 tasks for journalists. A team of agents took twice as long, and its higher accuracy could be chance. Only one design showed which sources it had refused. ([four designs for reporters](../../sources/papers/2607.10736.md))
 - Audiences prefer text and a real, named journalist to a speaking figure. ([what audiences want from news agents](../../sources/papers/2612.31028.md))
 
 ### Marketing
 
 - In an experiment with 2,234 people, pairs with an agent made 50% more advertisements for each worker than pairs of people, with better text, worse pictures and more similar results. Shown on X, both kinds got about the same clicks. Nobody worked alone, so we do not know the gain over one person. ([people paired with agents](../../sources/papers/2503.18238.md))
 - 13 systems nearly always delivered a marketing file, but scored 0.13 to 0.23 for their decisions, against 0.99 for the reference work of experts. Most points were lost on numbers that did not agree and on missing steps. ([judgement in marketing](../../sources/papers/2612.22656.md))
-- A tourist website got better visitors from AI assistants than from search. ([visitors sent by assistants](../../sources/papers/doi.org-10.3390-tourhosp7040107-61e24d.md))
+- On a tourist website, visitors sent by AI assistants clicked on "book" twice as often as those from search. They may have been closer to booking anyway. ([visitors sent by assistants](../../sources/papers/doi.org-10.3390-tourhosp7040107-61e24d.md))
 
 ## Approaches compared
 
@@ -45,7 +45,9 @@ This default is also in [best-fit.md](../../best-fit.md).
 | Job | Default | Choose something else when |
 |---|---|---|
 | Advertisements and campaign texts | An agent drafts many versions, a person chooses, and a test with real customers decides | A single important campaign: start with people, because agents make things alike |
-| Facts for a news story | A slower design with a separate check of each fact and a list of refused sources | Breaking news: people first |
+| Facts for a news story | One agent that lists every source it read and refused, and a person who checks each fact | Breaking news: people first |
+
+Changed on 2026-12-29: the default for news was a slower team of agents. The full paper shows that its gain could be chance.
 
 Confidence is medium for advertisements and low for news.
 

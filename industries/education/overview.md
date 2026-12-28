@@ -3,8 +3,8 @@ status: Partial
 confidence: high
 applies_to: "Tutors built on language models, for school and university students. Mostly chat tutors and not agents that act"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 15
 disagreement: "Careful tutors helped in some trials, and access to a tutor lowered grades in one. The design and the way of use seem to explain the difference"
 ---
@@ -37,7 +37,7 @@ Use a tutor that guides and does not answer, tie it to the lesson, and plan when
 ### Safety of the answers
 
 - Human tutors passed 94.7% of 94,385 messages by the model unchanged. Fewer than 3 in 1,000 had a mistake in mathematics. A year before it was 76.4%. ([second British tutoring trial](../../sources/papers/services.google.com-fh-files-misc-learnlm_oct26.pdf-1fbdf4.md), [first British tutoring trial](../../sources/papers/2512.23633.md))
-- A program that plays a student and wants the solution got tutors to give it away. Simple defences lowered this. ([students who want the answer](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1412-2b823a.md))
+- A program that plays a student and wants the solution got tutors to give it away. The best trick worked in 74% of talks. A tutor that thinks first or a second agent that checks lowered this to 3 or 4% for one model, but only to 38 or 61% for a smaller one. ([students who want the answer](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1412-2b823a.md))
 
 ### When agents do the students' work
 

@@ -24,13 +24,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
-| read:3-10-projects-personal-assistants | 4 | For the page on projects/personal-assistants.md, read beyond the summary: arxiv:2603.27517, arxiv:2604.14228, arxiv:2604.03131, arxiv:2602.20867 | 2026-12-28 |
-| read:3-11-projects-memory-documents-and-retrieval | 4 | For the page on projects/memory-documents-and-retrieval.md, read beyond the summary: arxiv:2605.07492, arxiv:2604.08538 | 2026-12-28 |
-| read:3-12-projects-visual-workflow-builders | 4 | For the page on projects/visual-workflow-builders.md, read beyond the summary: arxiv:2611.01563, arxiv:2605.11229 | 2026-12-28 |
-| read:3-13-industries-media-and-marketing | 4 | For the page on industries/media-and-marketing/overview.md, read beyond the summary: web:doi.org/10.3390/tourhosp7040107, arxiv:2612.31028, arxiv:2607.10736 | 2026-12-28 |
-| read:3-14-industries-human-resources | 4 | For the page on industries/human-resources/overview.md, read beyond the summary: web:doi.org/10.1287/mnsc.2024.07027, web:doi.org/10.65864/xfhmwm34h6, arxiv:2603.05189 | 2026-12-28 |
-| read:3-15-topics-foundations | 4 | For the page on topics/foundations/overview.md, read beyond the summary: web:doi.org/10.1145/3805689.3806728, web:doi.org/10.1038/s41586-026-10549-w, web:doi.org/10.1038/s41586-024-07421-0 | 2026-12-28 |
-| read:3-16-industries-education | 4 | For the page on industries/education/overview.md, read beyond the summary: web:doi.org/10.1007/s11390-025-6000-0, web:doi.org/10.18653/v1/2026.acl-long.1412, web:doi.org/10.1038/s41746-025-01841-6 | 2026-12-28 |
 | read:3-17-practice-process-moving-old-code | 4 | For the page on practice/process/moving-old-code.md, read beyond the summary: web:doi.org/10.1145/3744916.3773259, web:doi.org/10.1109/saner67736.2026.00050, arxiv:2610.41313 | 2026-12-28 |
 | read:3-18-industries-retail | 4 | For the page on industries/retail/overview.md, read beyond the summary: web:doi.org/10.18653/v1/2026.acl-long.1009, arxiv:2612.27733, arxiv:2612.05226 | 2026-12-28 |
 | read:3-19-industries-energy | 4 | For the page on industries/energy/overview.md, read beyond the summary: web:doi.org/10.1016/j.nexus.2026.100870, arxiv:2612.37185, arxiv:2612.16954 | 2026-12-28 |
@@ -58,4 +51,5 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | read:3-41-industries-manufacturing | 4 | For the page on industries/manufacturing/overview.md, read beyond the summary: web:doi.org/10.3390/make8120414 | 2026-12-28 |
 | read:3-42-practice-process-documents | 4 | For the page on practice/process/documents.md, read beyond the summary: arxiv:2610.38361 | 2026-12-28 |
 | gap:blocked-papers-2 | 4 | Could not be read beyond the summary: doi.org/10.1038/s41586-026-10742-x (Nature), doi.org/10.5281/zenodo.21300359 (Zenodo refused), doi.org/10.1016/j.array.2026.101213 (ScienceDirect), doi.org/10.1287/msom.2024.1459 (not open) | 2026-12-29 |
+| gap:blocked-papers-3 | 4 | Could not be read beyond the summary: doi.org/10.1287/mnsc.2024.07027 (INFORMS asks for a check that the reader is a person) | 2026-12-29 |
 | gap:alibaba-cloud-prices | 5 | Prices of containers and databases on Alibaba Cloud for a small system | 2026-12-28 |
