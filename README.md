@@ -56,11 +56,14 @@ AI agents should start with [AGENTS.md](AGENTS.md).
 
 Once a week, a run answers a set of real questions using only this repository. The full history is in [the scores](evaluation/scores.md).
 
-First test, 2026-12-28, five fixed questions:
+The same five fixed questions, each time by a run that had written none of the pages:
 
-| Answered with sources | Sent to a checked source | Honestly unknown | Wrong or missed |
-|---|---|---|---|
-| 0 | 1 | 4 | 0 |
+| Date | Answered with sources | Sent to a checked source | Honestly unknown | Wrong or missed |
+|---|---|---|---|---|
+| 2026-12-28 | 0 | 1 | 4 | 0 |
+| 2026-12-29 | 5 | 0 | 0 | 0 |
+
+Answered does not mean certain. For the web API question the page itself says that its evidence is thin.
 
 ## How it learns
 
