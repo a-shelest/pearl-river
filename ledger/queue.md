@@ -32,6 +32,4 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:read-4-11-topics-retrieval-and-rag-questions-to-databases | 4 | For the page on topics/retrieval-and-rag/questions-to-databases.md, read beyond the summary: arxiv:2611.36888, arxiv:2512.22364, web:doi.org/10.18653/2026.emnlp-main.1872, arxiv:2612.04866 | 2026-12-29 |
 | gap:read-4-12-topics-retrieval-and-rag | 4 | For the page on topics/retrieval-and-rag/overview.md, read beyond the summary: arxiv:2606.15971, arxiv:2607.01852, arxiv:2307.03172, web:doi.org/10.63317/3wfsiry9yjog | 2026-12-29 |
 | gap:read-4-15-topics-foundations | 4 | For the page on topics/foundations/overview.md, read beyond the summary: arxiv:2609.11018, arxiv:2304.03442, arxiv:2503.23037, arxiv:2308.11432 | 2026-12-29 |
-| gap:read-4-21-topics-reasoning-and-planning | 4 | For the page on topics/reasoning-and-planning/overview.md, read beyond the summary: arxiv:2609.36829, arxiv:2609.19654, arxiv:2612.19424, arxiv:2612.19414 | 2026-12-29 |
-| gap:read-4-24-topics-knowledge-graphs | 4 | For the page on topics/knowledge-graphs/overview.md, read beyond the summary: arxiv:2612.10226, arxiv:2612.09365, arxiv:2506.06331, arxiv:2404.16130 | 2026-12-29 |
 | gap:alibaba-cloud-prices | 5 | Prices of containers and databases on Alibaba Cloud for a small system | 2026-12-28 |

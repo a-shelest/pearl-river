@@ -27,7 +27,7 @@ Do not start with a graph. Plain search with an agent that may search again answ
 - Building costs more. The strongest graph method in one study used 1.5 to 2.75 times as many tokens for its index as a simpler entity index. ([UnWeaver](../../sources/papers/2603.29875.md))
 - The same study found the standard graph method worse than plain vector search from start to finish. ([UnWeaver](../../sources/papers/2603.29875.md))
 - With fairer questions and judging, the gains of three graph methods were much smaller than first reported. ([graph search with fair questions](../../sources/papers/2506.06331.md))
-- The standard graph method was made for questions about a whole collection, such as its main themes. There its makers found fuller answers than with plain search. ([GraphRAG](../../sources/papers/2404.16130.md))
+- The standard graph method was made for questions about a whole collection, such as its main themes. There its makers found fuller answers than with plain search, but only a small gain over summaries made without a graph. ([GraphRAG](../../sources/papers/2404.16130.md))
 - One graph built from names in the texts did in one search what others need several rounds for, 10 to 30 times cheaper. This leaves out the cost of building the graph. ([HippoRAG](../../sources/papers/2405.14831.md)) Another can take in new texts without being built again. ([LightRAG](../../sources/papers/2410.05779.md)) Both numbers and claims come from the makers.
 - Where a good graph exists already, an agent can walk through it, and the path shows where the answer comes from. ([Think-on-Graph](../../sources/papers/2307.07697.md))
 - Combining both methods gave up to 6.4% over the better one alone on one test set. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
