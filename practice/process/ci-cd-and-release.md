@@ -38,7 +38,7 @@ Keep changes small and always be ready to release. Every change goes through the
 - Google offers automatic repairs when tests fail before a merge. Developers used about one in ten, and 67% were right in a check by hand. ([Google repairs failed tests](../../sources/papers/2610.07289.md))
 - Comments by strangers could take over agents in 4,174 GitHub workflows, for example to steal passwords. ([comments that hijack workflows](../../sources/papers/2605.11229.md))
 - A second scan found 496 workflows that strangers could take over. Only 6.4% of the workflows at risk had a working guard of their own. ([strangers' text in agent workflows](../../sources/papers/2605.07135.md))
-- Changes to the pipeline or its rights are the risky ones. 46.6% of those by agents broke a rule of good practice, and more of the merged ones did. ([agents that change their own limits](../../sources/papers/2611.23251.md))
+- Changes to the pipeline or its rights are the risky ones. Of those by agents that were merged, 63.6% went in within five minutes or in spite of failed checks, so probably nobody looked closely. ([agents that change their own limits](../../sources/papers/2611.23251.md))
 
 ## Approaches compared
 
