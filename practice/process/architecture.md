@@ -70,7 +70,7 @@ Our own view on ACID, without a source: it is a promise of the database, so choo
 
 ## Open questions
 
-- Do agents work better on one program with modules, or on many services? They struggle to speed up many services, but no study compared the two.
+- Do agents work better on one program with modules, or on many services? They struggle to speed up many services, but no sound study compared the two. One [open test](../../sources/repos/vishalmysore--modulithbench.md) asks this question, but agents grade themselves in it.
 - Which tools enforce the borders between modules best in each language?
 
 ## Where to look next

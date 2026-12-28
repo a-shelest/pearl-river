@@ -32,6 +32,7 @@ Use a steady flow of small, checkable tasks, limit how many wait for review, and
 ### Where the time goes
 
 - Review is the tight spot when agents write the code. The load on each reviewer doubled in one company. See [agentic software development](../../topics/agentic-software-development/overview.md). ([enterprise study](../../sources/papers/2607.01904.md))
+- A study of 655 firms confirms it: after agents arrived, a change took 56.1% longer from the request for review to the merge, and finished tasks did not clearly rise. ([655 firms](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md))
 - Changes by agents wait 17.6 hours for a reviewer, against 3.4 for others, in a supplier's records of 8.1 million changes. In the same records the release step is the longest one in good teams. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
 - With much use of AI, finished tasks for each developer rose 33.7% and incidents for each merged change more than tripled, in another supplier's records. ([Faros on teams with much AI](../../sources/articles/faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md))
 - At one large company, using AI for reviews did not help people to keep up. Time for reviewing and checks before the review did. ([review at one large company](../../sources/papers/2611.18939.md))
@@ -70,6 +71,7 @@ The weak points in the first two rows are our judgement.
 
 ## Sources
 
+- [Artificial Intelligence in the Firm: Bottlenecks in Software Production](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md), grade B
 - [Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](../../sources/papers/2612.15607.md), grade C
 - [Empiricism at Machine Speed Part 3: The Agentic Case Study](../../sources/articles/scrum.org-node-110627-8a9bca.md), grade D
 - [Cognitive Offloading in Agile Teams: How Artificial Intelligence Reshapes Risk Assessment and Planning Quality](../../sources/papers/2604.13814.md), grade B

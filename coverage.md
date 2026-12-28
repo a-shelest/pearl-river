@@ -11,7 +11,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | sources | reviewed | next review |
 |---|---|---|---|---|---|
-| [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 59 | 2026-12-29 | 2027-03-29 |
+| [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 61 | 2026-12-29 | 2027-03-29 |
 | [Context](topics/context/overview.md) | Answered | medium | 21 | 2026-12-29 | 2027-03-29 |
 | [Effects on jobs](topics/effects-on-jobs/overview.md) | Partial | medium | 6 | 2026-12-29 | 2027-03-29 |
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 2026-12-28 | 2027-03-28 |

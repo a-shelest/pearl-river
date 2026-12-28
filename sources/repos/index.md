@@ -52,3 +52,4 @@ Built by `scripts/run.py`. Do not edit.
 | [screenpipe/screenpipe](screenpipe--screenpipe.md) | unknown | C | personal-assistants |
 | [Significant-Gravitas/AutoGPT](significant-gravitas--autogpt.md) | unknown | C | agent-frameworks, personal-assistants |
 | [The-PR-Agent/pr-agent](the-pr-agent--pr-agent.md) | unknown | C | coding-agents |
+| [ModulithBench](vishalmysore--modulithbench.md) | 2026-05-15 | D | agentic-software-development |

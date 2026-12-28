@@ -32,6 +32,9 @@ If teams only keep pace by dropping human review, and defects then rise, that su
 - [LinearB on delivery times](../sources/articles/linearb.io-library-software-delivery-c81e2f.md), grade C. In 8.1 million changes, those by agents wait 17.6 hours for a reviewer against 3.4 for others, at the 75th percentile. It sells tools for measuring this, and does not give the share of the total time.
 - [Faros on teams with much AI](../sources/articles/faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md), grade C. Changes merged without any review rose 31.3% and incidents for each change more than tripled, as teams went from little to much use of AI. That fits teams that keep pace by dropping review. There is no control group.
 
+- [A study of 655 firms](../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md), grade B. After agents arrived, code rose by 44.0% and finished tasks by 13.7%, which could be chance. Time from the request for review to the merge rose by 56.1%. AI review tools did not remove it. This is the strongest support so far, and independent of any seller. It falls short in two ways: about a third of the developers used agents, not most, and the release step was not measured.
+- [Writing and shipping code](../sources/articles/nber.org-papers-w35275-36a18d.md), grade B. Saved changes rose by 240% and releases by 30%. It fits, but does not say which step holds the work back.
+
 ## Evidence against
 
 - [LinearB on delivery times](../sources/articles/linearb.io-library-software-delivery-c81e2f.md), grade C. In the same data the release step is the longest one: 16 to 106 hours in good teams, against 3 to 14 for review and 1 to 4 for waiting. This covers all changes, and not only teams where agents write most of the code.
@@ -43,3 +46,4 @@ If teams only keep pace by dropping human review, and defects then rise, that su
 - 2026-12-28: read [Roblox's report](../sources/papers/2612.17494.md). Its authors believe that waiting for approval is the limit, but they give no times, so it does not count as evidence.
 - 2026-12-28, weekly review: stays open. The one piece of evidence added since it was opened is weak and comes from a single company about itself. The test needs times from at least two other teams, or the share of time that review takes, and neither was found.
 - 2026-12-28, first snapshot: two sources added, for and against. The release step may be the larger limit in many teams, which is the third point of the test. What is still missing is the same split by step for teams where agents write most changes.
+- 2026-12-29: two academic studies added, both for. Stays open, because neither covers teams where agents write most of the code, and neither compares review with the release step.

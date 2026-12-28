@@ -93,6 +93,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Exploring AI-Assisted Privacy Vulnerability Discovery](engineering.fb.com-2026-12-14-security-exploring-ai-assisted-privacy-vulnerabili-eee8a1.md) | 2026-12-14 | C | safety-and-security, practice |
 | [Benchmark Reviews \| Epoch AI](epoch.ai-benchmarks-reviews-0613ba.md) | 2026-12-24 | B | evaluation, models-for-agents |
 | [Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash](faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md) | unknown | C | agentic-software-development, practice |
+| [Artificial Intelligence in the Firm: Bottlenecks in Software Production](fion.ac-jellyfish.pdf-f70c9b.md) | 2026-12-16 | B | agentic-software-development |
 | [EU Product Liability Directive: Responding to Software, AI and Complex Supply Chains](gibsondunn.com-wp-content-uploads-2026-03-eu-product-liability-directive-respond-38593b.md) | 2026-03-01 | C | law |
 | [How GitHub Copilot Fusion can save energy on coding agent tasks](github.blog-ai-and-ml-github-copilot-how-github-copilot-fusion-can-save-energy-o-df54dd.md) | 2026-12-15 | C | models-for-agents, operations-and-cost |
 | [More agents, fewer blind spots: Inside GitHub Copilot code review](github.blog-ai-and-ml-github-copilot-more-agents-fewer-blind-spots-inside-github-a5443b.md) | 2026-11-30 | C | agentic-software-development, multi-agent-systems |
@@ -135,6 +136,7 @@ Built by `scripts/run.py`. Do not edit.
 | [We are Changing our Developer Productivity Experiment Design](metr.org-blog-2026-02-24-uplift-update-73ea08.md) | 2026-02-24 | B | agentic-software-development, evaluation |
 | [Many SWE-bench-Passing PRs Would Not Be Merged into Main](metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md) | 2026-03-10 | B | evaluation, agentic-software-development |
 | [Model Context Protocol: key changes in 2026-07-28](modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) | 2026-07-28 | C | tools-and-protocols |
+| [Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools](nber.org-papers-w35275-36a18d.md) | 2026-06-01 | B | agentic-software-development |
 | [Next.js evals](nextjs.org-evals-a350c7.md) | 2026-12-28 | C | practice-languages, models-for-agents, evaluation |
 | [OATI and California ISO: from AI pilot to production in the control room](oati.com-p-2793-ad08c5.md) | unknown | C | industry-energy |
 | [Qodo reviews code 1.5x as fast with 50% fewer tokens](openai.com-business-customer-stories-qodo-acd1c1.md) | 2026-12-18 | C | agentic-software-development, models-for-agents |

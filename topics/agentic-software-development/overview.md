@@ -5,7 +5,7 @@ applies_to: Teams that let agents write code which people review. Languages, arc
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 59
+independent_sources: 61
 disagreement: Studies disagree on whether AI tools speed developers up, and on whether agent code needs more fixing. See What is known
 ---
 # Agentic software development
@@ -14,7 +14,7 @@ How methods, languages, databases, architecture, quality gates, merging, CI/CD, 
 
 ## Short answer
 
-Write down what you want in full, let one agent build it in small changes with tests, and plan for review before you plan for more code. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
+Write down what you want in full, let one agent build it in small changes with tests, and plan for review before you plan for more code. In a study of 655 firms code rose by 44% after agents arrived, finished tasks did not clearly rise, and changes took 56% longer to get through review. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
 
 This page covers output, review and merging, and gives [one way of working from start to release](#best-choice-for-each-type-of-job). Each part of it has its own page with the evidence.
 
@@ -41,6 +41,8 @@ This page covers output, review and merging, and gives [one way of working from 
 
 ### What limits a team: review
 
+- In 655 firms agents raised the lines written by 44.0%. Finished tasks rose by 13.7%, which could be chance. Changes waited 59.9% longer for a reviewer, and the review took 58.5% longer. AI review tools did not remove this. ([655 firms](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md))
+- Among 500,000 developers on GitHub agents raised saved changes by 240% and releases by only 30%. ([writing and shipping](../../sources/articles/nber.org-papers-w35275-36a18d.md))
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
 - Changes by agents mostly wait for somebody to start: 17.6 hours against 3.4 for others. Once started, they are read faster although they are larger, which is a warning sign. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
 - In 456,000 requests by five agents, their changes were simpler than those of people and were accepted less often. ([456,000 requests by agents](../../sources/papers/2507.15003.md))
@@ -146,7 +148,7 @@ Default: one agent reviews every change, and a person approves everything except
 
 ## Open questions
 
-- Is human review also the limit in other companies? This is [an open hypothesis](../../hypotheses/human-review-limits-delivery.md).
+- Is human review still the limit where agents write most of the code? In firms where a third of the developers use agents it is. This is [an open hypothesis](../../hypotheses/human-review-limits-delivery.md).
 - Which changes can safely skip a human review? "Small and low consequence" is what the authors of one benchmark advise, and Meta and Roblox each drew their own line. No independent study read here tests where it should be. Whether possible harm is a better guide than size is [an open hypothesis](../../hypotheses/judging-harm-beats-size.md).
 - Would more review have prevented the extra fixes to agent code? This is [an open hypothesis](../../hypotheses/unreviewed-agent-changes-need-more-fixes.md).
 - What happens to agent code in companies after the merge? The one study read here covers open source for one year.
@@ -162,6 +164,8 @@ Only the abstracts of these papers were read.
 
 ## Sources
 
+- [Artificial Intelligence in the Firm: Bottlenecks in Software Production](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md), grade B
+- [Writing Code vs. Shipping Code](../../sources/articles/nber.org-papers-w35275-36a18d.md), grade B
 - [AI Writes Faster Than Humans Can Review](../../sources/papers/2607.01904.md), grade B
 - [Many SWE-bench-Passing PRs Would Not Be Merged into Main](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md), grade B
 - [Measuring the Post-Merge Fate of Agentic Code](../../sources/papers/2607.09902.md), grade B

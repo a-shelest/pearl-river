@@ -29,7 +29,7 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w18](articles-2026-w18.md) | 1 |
 | [articles-2026-w20](articles-2026-w20.md) | 2 |
 | [articles-2026-w22](articles-2026-w22.md) | 4 |
-| [articles-2026-w23](articles-2026-w23.md) | 1 |
+| [articles-2026-w23](articles-2026-w23.md) | 2 |
 | [articles-2026-w24](articles-2026-w24.md) | 2 |
 | [articles-2026-w26](articles-2026-w26.md) | 1 |
 | [articles-2026-w27](articles-2026-w27.md) | 1 |
@@ -49,7 +49,7 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w48](articles-2026-w48.md) | 2 |
 | [articles-2026-w49](articles-2026-w49.md) | 4 |
 | [articles-2026-w50](articles-2026-w50.md) | 3 |
-| [articles-2026-w51](articles-2026-w51.md) | 9 |
+| [articles-2026-w51](articles-2026-w51.md) | 10 |
 | [articles-2026-w52](articles-2026-w52.md) | 7 |
 | [articles-2026-w53](articles-2026-w53.md) | 7 |
 | [articles-undated](articles-undated.md) | 64 |
@@ -539,7 +539,7 @@ Built by `scripts/run.py`. Do not edit.
 | [repos-2026-w17](repos-2026-w17.md) | 7 |
 | [repos-2026-w18](repos-2026-w18.md) | 6 |
 | [repos-2026-w19](repos-2026-w19.md) | 9 |
-| [repos-2026-w20](repos-2026-w20.md) | 4 |
+| [repos-2026-w20](repos-2026-w20.md) | 5 |
 | [repos-2026-w21](repos-2026-w21.md) | 3 |
 | [repos-2026-w22](repos-2026-w22.md) | 5 |
 | [repos-2026-w23](repos-2026-w23.md) | 2 |
