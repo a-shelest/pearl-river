@@ -1,12 +1,18 @@
 # Our mission
 
-Find out what works best for building software when AI agents do much of the work, test it with experiments, and turn it into a way of working that anybody can use.
+> We are not researching how to make AI agents behave like software engineers. We are researching how software engineering itself should evolve when AI agents become primary participants in the engineering lifecycle.
+
+We find out what works best, test it with experiments, and turn it into a way of working that anybody can use.
 
 This page explains [the README](README.md) in more detail. The expectations here come from the user requirements. **They are ideas to test, and not findings.** Where our notes already speak for or against one, the page says so.
 
 ## What we want to know
 
-> Software engineering methods, architectures, programming languages and tools that were best for development led by people may no longer be best when AI agents do a large share of the work.
+**The overarching hypothesis:**
+
+> Software engineering practices optimised for human-led development are not necessarily optimal for agent-led development. By systematically investigating the changed constraints, capabilities and economics of AI agents, alternative engineering practices can be discovered that improve software correctness, delivery efficiency, maintainability, security and operational reliability.
+
+**The null hypothesis:** existing practices may stay equally effective, or better, when agents lead the development.
 
 Traditional software design fits the limits of people: short-term memory, typing speed, and the need for ideas that hide detail. Agents have other limits: how much they can keep in context and still use well, the risk of confident mistakes, how surely their work can be checked, and the time and cost of every token.
 
@@ -46,33 +52,36 @@ If the limits are different, the best choices may be different too. Or they may 
 
 **So far:** giving agents the structure of the code cut cost by 10 to 30%, with about the same share of tasks solved. ([symbols in search results](sources/papers/2612.29124.md)) Tests made from the specification and tests made from the code find different bugs, so both are needed. ([tests from specifications](sources/papers/2611.15920.md))
 
-## Candidate hypotheses
+## What we test
 
-These are waiting to be opened. A candidate becomes a [hypothesis](hypotheses/index.md) when it says **why the best choice is different for agents than for people**. "Strict types reduce mistakes by agents" is not enough, because they reduce the mistakes of people too.
+[The research agenda](research-agenda.md) turns these ideas into 22 hypotheses over the whole life of software, each with a measure and with what our notes say so far. At most ten are active at once.
 
-**From the user requirements.** They also show the form that a smaller hypothesis takes: a dimension, a statement that can be tested, and what is measured.
+## Principles
 
-| Dimension | Testable smaller hypothesis | Measured by |
-|---|---|---|
-| Languages | AI agents get more right at the first try in strictly typed languages (such as Rust and TypeScript) than in dynamically typed ones (such as Python and JavaScript) on complex tasks across many files | Pass@1, the share of tasks right at the first try, on tests with many files. Rounds needed to recover from compiler and runtime errors |
-| Architecture | Code divided into modules with strict interfaces has fewer regressions caused by agents than one connected structure of equal complexity | Tokens for each task. Rate of unintended side effects and failed tests |
-| Tooling | Giving agents differences at the level of the [syntax tree](glossary.md#syntax-tree) and the messages of a [language server](glossary.md#language-server) shortens the time to finish a task, compared with working on plain text files | Time until the build passes. Total cost of model and computing for each pull request |
+- No programming language is presumed better.
+- No architecture is presumed better.
+- No development method is presumed better.
+- No AI model, framework or vendor is presumed better.
+- No established practice is automatically out of date.
+- No new technology is automatically an improvement.
+- Every recommendation has evidence, context, limits and results that can be measured.
 
-**Sharper wording (proposed).** The same three, worded so that each says what differs from people and changes one thing:
+## What counts as better
 
-| Dimension | Proposed wording | The one change | Control | Main measure |
-|---|---|---|---|---|
-| Languages | Strict types gain more with agents than with people, enough to make them the default even where people prefer flexible code | Type checks on or off in the same language. Rust against Python would change the libraries and the model's experience as well | The flexible setting | Share of tasks right at the first try |
-| Architecture | With agents, the best size of a module depends on what fits in context, and no longer on how teams are divided | How strictly the parts are separated, in the same application | The structure a team of people would choose | Faults outside the part that was changed |
-| Tooling | Agents gain from exact structure in places where people do well with plain text | Language server on or off. Differences in code structure are a second, separate test | Plain text and search | Time until the build passes |
+Not how fast an agent writes code. An application made in ten minutes is no bargain if it then takes hours of debugging, security repairs and human help.
 
-**Found in our notes (proposed)**
+**The aim is the lowest total cost over the whole life of the software, among the options that meet the required standards for correctness, security, reliability and upkeep.** The cost has eight parts:
 
-| Dimension | Testable smaller hypothesis | Measured by |
-|---|---|---|
-| Tooling | Agents repair more mistakes with long and complete error messages, although short ones suit people better | Share of mistakes repaired. Rounds needed |
+1. Requirements and discovery
+2. Architecture and design
+3. Writing the code
+4. Checking and testing
+5. Integration and release
+6. Human oversight
+7. Maintenance and further development
+8. Operation and recovery from failures
 
-It is about agents because people skim long messages, and agents may not. In one test a small model repaired 53% of planted mistakes with full messages, and 42% with minimal ones. The authors call it very preliminary, and research on people is mixed. ([detail in error messages](sources/papers/2606.01522.md))
+This is a way of thinking, and not measured data. A single experiment sees only some of these parts, so it says which ones it measured and which it did not. Later changes to the same software are part of the test wherever possible, because that is where cheap code can become expensive.
 
 ## How we test
 

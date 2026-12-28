@@ -27,7 +27,7 @@ Software engineering grew around human limits: communication, coding speed, how 
 
 **This is a question to investigate, not a proven fact.** Traditional technologies and methods stay candidates wherever the evidence supports them. It guides the research on software, the samples and later the factory. We look for what is specific to agents: something that helps people just as much does not count as a difference. Research on other fields, such as health and science, goes on beside it.
 
-**[Our mission](mission.md)** explains this in more detail: what may change in methods, architecture, languages and tools, what the evidence says so far, and how we test it. [The hypothesis page](hypotheses/central-hypothesis.md) says what would disprove it.
+**[Our mission](mission.md)** explains this in more detail: how software engineering itself should evolve, our principles, and what counts as better. **[The research agenda](research-agenda.md)** lists 22 hypotheses over the whole life of software, with what the evidence says so far. [The hypothesis page](hypotheses/central-hypothesis.md) says what would disprove it.
 
 ## How the parts fit together
 
@@ -42,7 +42,7 @@ Software engineering grew around human limits: communication, coding speed, how 
 | You want to know | Go to |
 |---|---|
 | What is covered, and how well | [Coverage](coverage.md) |
-| What we are trying to find out | [Our mission](mission.md) |
+| What we are trying to find out | [Our mission](mission.md), [research agenda](research-agenda.md) |
 | What to use for a job | [Best choice for each job](best-fit.md) |
 | What a word means | [Glossary](glossary.md) |
 | Where the field is going | [State of play](state-of-play.md) |

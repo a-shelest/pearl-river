@@ -49,10 +49,10 @@ The limit is that the two sides were measured in different places and ways. A pa
 | # | What changes | Control (proposed) |
 |---|---|---|
 | 1 | The process | Requirements, plan and small tasks |
-| 2 | The language | Set in the design, from research on teams of people |
+| 2 | First the strictness of types in one language, then the language | Set in the design, from research on teams of people |
 | 3 | First the size of changes, then parallel or in sequence | Small changes in sequence |
 | 4 | One added check at a time | Tests only |
-| 5 | The architecture | Modular single application |
+| 5 | First the structure, then the split into services | Modular single application |
 | 6 | First the storage, then the access | Relational database, reached through an API |
 | 7 | Who repairs a fault | Automatic restart and rollback |
 | 8 | The infrastructure tool | Set in the design, the most used one |
@@ -63,10 +63,10 @@ The limit is that the two sides were measured in different places and ways. A pa
 | # | Sample | Question it answers | Options compared |
 |---|---|---|---|
 | 1 | **Path to release** | Does a guided process get from requirements to a tested release more reliably? | Requirements, plan and small tasks, against one direct request |
-| 2 | **Language** | Which language gives the best result for this kind of app when agents write the code? | TypeScript, Python, Go, C# and Rust |
+| 2 | **Language** | Which language gives the best result for this kind of app when agents write the code? | Strict and loose types in one language first, then TypeScript, Python, Go, C# and Rust |
 | 3 | **Dividing the work** | How should work be split so that it merges quickly and safely? | One large change, small changes in sequence, small changes in parallel with a merge queue |
 | 4 | **Quality gates** | Which checks catch real defects, and what do they cost in time? | Tests only, tests with static analysis, and both with an agent review. Known defects are planted, including broken transactions (ACID) and poor structure (SOLID) |
-| 5 | **Architecture** | Is one well-structured application or a set of small services easier for agents to change? | Modular single application, and microservices |
+| 5 | **Architecture** | Is one well-structured application or a set of small services easier for agents to change? | One application without clear structure, one with strict modules, and microservices |
 | 6 | **Data and search** | Which storage answers the same questions best, and does the way agents reach it matter? | **Storage:** relational, vector, a hybrid of both, and plain indexed files, all with the same data and questions. **Access:** the best storage reached through an API, and through MCP |
 | 7 | **Running and healing** | Can agents spot and repair faults safely? | Automatic restart and rollback only, against an agent that reads the logs and proposes a fix |
 | 8 | **Cloud setup** | Which way of describing infrastructure works best for agents on AWS and Azure, and later Alibaba Cloud and Google Cloud? | Two infrastructure tools, checked without deploying |
