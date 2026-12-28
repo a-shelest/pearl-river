@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3643657.3643911
 url: https://doi.org/10.1145/3643657.3643911
 published: "2024-04-14"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice]
 ---
@@ -19,4 +19,4 @@ Modules inside one program keep the later choice open.
 
 ## Limits
 
-Based on articles by practitioners, and few cases. Only the summary was read.
+Based on articles by practitioners, and few cases. Nothing was measured. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2401.11867).

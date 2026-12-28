@@ -47,7 +47,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - The first studies of debate reported gains on two hard sets of tasks. The judge favoured agents that ran on its own model. ([debate against stuck thinking](../../sources/papers/2305.19118.md))
 - Quality grows with the number of agents only up to a point, and the way they are joined matters little. ([up to a thousand agents](../../sources/papers/2406.07155.md), [MultiAgentBench](../../sources/papers/2503.01935.md))
 - Before agents of different owners meet, go through the seven causes of failure in one large report. ([risks when many agents meet](../../sources/papers/2502.14143.md))
-- Teams showed secrets in the final answer less often than one agent, 27.2% against 43.2%, but passed them on in messages and shared memory. ([secrets between agents](../../sources/papers/doi.org-10.1109-access.2026.3704541-19ee92.md))
+- Teams showed secrets in the final answer less often than one agent, 27.2% against 43.2%. But with messages and shared memory counted, secrets escaped in 68.9% of their tasks, so a team was worse as a whole. ([secrets between agents](../../sources/papers/doi.org-10.1109-access.2026.3704541-19ee92.md))
 - The protocol between agents changes the waiting time and how well a team survives failures. No single one was best everywhere. ([protocols between agents compared](../../sources/papers/2510.17149.md))
 - Teams fail for three kinds of reason: poor design, agents misunderstanding each other, and weak checks. Repeated steps, ignored requirements and not noticing the end are common. ([why teams fail](../../sources/papers/2503.13657.md))
 - Teams without a central check spread mistakes more. ([scaling agent systems](../../sources/papers/2512.08296.md))

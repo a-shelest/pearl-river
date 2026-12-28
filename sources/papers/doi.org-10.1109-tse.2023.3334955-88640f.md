@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/tse.2023.3334955
 url: https://doi.org/10.1109/tse.2023.3334955
 published: "2023-11-28"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice-testing]
 ---
@@ -19,4 +19,4 @@ topics: [practice-testing]
 
 ## Limits
 
-- Coverage shows what ran and not what was checked. A model of 2022. Published in IEEE Transactions on Software Engineering. The summary was read.
+Coverage shows what ran and not what was checked. JavaScript only, with a model of 2022. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2302.06527). Published in IEEE Transactions on Software Engineering.

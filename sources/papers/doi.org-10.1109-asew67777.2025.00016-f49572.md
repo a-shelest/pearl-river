@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/asew67777.2025.00016
 url: https://doi.org/10.1109/asew67777.2025.00016
 published: "2025-11-16"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: B
 topics: [practice-coding,practice-ci-cd]
 ---
@@ -11,7 +11,10 @@ topics: [practice-coding,practice-ci-cd]
 
 ## What the source says
 
-- Agents that read the supplier's guide found and changed old uses of a Java library with a precision of 71.4%, with fewer tokens than other methods.
+- Agents that read the supplier's guide changed old uses of a Java library with fewer steps and tokens than the general agent OpenHands. They made fewer needless changes. When taking lines out in one of the upgrades, 71.4% of their changes were right, against 17.2%.
+- They also missed more of the old lines that had to go.
+
+Corrected on 2026-12-29: an earlier version gave the 71.4% for the whole work, as the paper's summary does.
 
 ## What we conclude
 
@@ -19,4 +22,4 @@ topics: [practice-coding,practice-ci-cd]
 
 ## Limits
 
-- Three made-up projects. A workshop paper. The summary was read.
+Three made-up projects. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2510.03480). A workshop paper.

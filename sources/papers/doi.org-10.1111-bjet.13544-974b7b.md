@@ -2,8 +2,8 @@
 id: web:doi.org/10.1111/bjet.13544
 url: https://doi.org/10.1111/bjet.13544
 published: "2024-12-10"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-education]
 ---
@@ -19,4 +19,4 @@ topics: [industry-education]
 
 ## Limits
 
-- One task over a short time. Published in the British Journal of Educational Technology. The summary was read.
+117 students, one task over a short time. Chance assignment, tested for chance. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2412.09315). Published in the British Journal of Educational Technology.

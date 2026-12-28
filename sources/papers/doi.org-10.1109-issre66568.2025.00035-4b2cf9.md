@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/issre66568.2025.00035
 url: https://doi.org/10.1109/issre66568.2025.00035
 published: "2025-10-21"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [practice,safety-and-security]
 ---
@@ -19,4 +19,4 @@ topics: [practice,safety-and-security]
 
 ## Limits
 
-- Single functions by models of 2024. Published at ISSRE 2025. The summary was read.
+Single functions by models of 2024, compared with old code by people. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2508.21634). Published at ISSRE 2025.

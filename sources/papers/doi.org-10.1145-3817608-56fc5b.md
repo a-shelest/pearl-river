@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3817608
 url: https://doi.org/10.1145/3817608
 published: "2026-05-25"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [languages,cloud,retrieval-and-rag]
 ---
@@ -19,4 +19,4 @@ topics: [languages,cloud,retrieval-and-rag]
 
 ## Limits
 
-- Tested on a copy of a cloud. Published in ACM TOSEM. The summary was read.
+Tested on a copy of a cloud. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2512.14792), which says 62.6 and not 62.7%. Published in ACM TOSEM.

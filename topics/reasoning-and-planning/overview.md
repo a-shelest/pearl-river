@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "How agents plan and act over many steps. How models are trained to reason is not covered"
 tested: no
@@ -75,7 +75,7 @@ Choose something else when:
 - The task takes a few steps: skip the plan.
 - The agent has failed several times: start again from a short summary of what was learned, not from the full history.
 
-The evidence is a handful of preprints from 2025 and 2026, some of them on games and small models.
+The evidence is from 2025 and 2026. Twelve of the sources are peer reviewed. Some tests used games and small models.
 
 ## Practical examples
 

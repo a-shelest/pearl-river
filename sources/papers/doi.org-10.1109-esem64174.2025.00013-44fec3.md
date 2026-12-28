@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/esem64174.2025.00013
 url: https://doi.org/10.1109/esem64174.2025.00013
 published: "2025-10-02"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [agentic-software-development,practice]
 ---
@@ -19,4 +19,4 @@ topics: [agentic-software-development,practice]
 
 ## Limits
 
-- One company, and the summary gives no numbers. Published at ESEM 2025. The summary was read.
+One company and opinions, with no measure of review quality. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2505.16339). Published at ESEM 2025.

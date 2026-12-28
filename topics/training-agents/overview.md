@@ -1,5 +1,5 @@
 ---
-status: Partial
+status: Answered
 confidence: medium
 applies_to: "Improving an agent by tuning prompts or by further training of the model, up to the end of 2026"
 disagreement: "Tuning prompts often equals or beats training, but not in every task"

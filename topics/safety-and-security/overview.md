@@ -49,8 +49,8 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Splitting a reading agent from an acting agent cut 649 known attacks to 2. Nobody attacked the split design itself. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - A fixed check in code on what leaves the system leaked nothing in 15,000 attempts. ([nine defences](../../sources/papers/2604.23887.md))
 - Two filters around the tools stopped every attack in four public tests. Their authors blame weak tests for part of this, and got past all known defences with an attack of their own. ([two filters around the tools](../../sources/papers/2510.05244.md))
-- Harmless tools can be joined for harm: one reads private data and one sends it out. ([harmless tools joined for harm](../../sources/papers/doi.org-10.1109-sp63933.2026.00154-20766f.md))
-- A single e-mail made Microsoft 365 Copilot send out company data in 2025, past several filters. ([EchoLeak](../../sources/papers/doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md))
+- Harmless tools can be joined for harm: one reads private data and one sends it out. Of 1,360 MCP servers 27% had a tool that fits such a chain. ([harmless tools joined for harm](../../sources/papers/doi.org-10.1109-sp63933.2026.00154-20766f.md))
+- Researchers showed in 2025 that a single e-mail could make Microsoft 365 Copilot send out company data, past several filters. Microsoft closed the hole and saw no real attack. ([EchoLeak](../../sources/papers/doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md))
 - Company rules can be turned into logic that blocks a step before it happens, also when the rule is about the order of steps. ([rules checked by a solver](../../sources/papers/2603.20449.md), [the right order of steps](../../sources/papers/2512.23738.md))
 
 ### Recommended, but not measured

@@ -2,8 +2,8 @@
 id: web:doi.org/10.1145/3814959
 url: https://doi.org/10.1145/3814959
 published: "2026-05-12"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [safety-and-security,tools-and-protocols]
 ---
@@ -19,4 +19,4 @@ topics: [safety-and-security,tools-and-protocols]
 
 ## Limits
 
-- Scanners make mistakes, and the servers are from 2025. Published in ACM TOSEM. The summary was read.
+Scanners make mistakes, and the servers are from 2025. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2506.13538). Published in ACM TOSEM.

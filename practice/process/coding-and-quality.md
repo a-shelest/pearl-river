@@ -41,7 +41,7 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - Of 30 merged speed improvements by agents, 18 kept their promise when tested again. Only 11% came with a speed test. ([speed fixes tested again](../../sources/papers/2609.37985.md), [speed claims without numbers](../../sources/papers/2610.03969.md))
 - Agents ignored clear requests about log messages in 67% of cases. A rule in the build works better than words. ([agents and log messages](../../sources/papers/2604.09409.md))
 - Detailed messages from a type checker helped agents to repair mistakes, more than failing tests alone. ([long error messages help agents](../../sources/papers/2606.01522.md))
-- Of 433 alarms from a code checker at Tencent 328 were false, at 10 to 20 minutes each. A model in between can remove many. ([false alarms at Tencent](../../sources/papers/doi.org-10.1145-3786583.3786910-a4773d.md))
+- Of 433 alarms from a code checker at Tencent 328 were false, at 10 to 20 minutes each. A model joined with normal program analysis removed 94 to 98% of the false ones. ([false alarms at Tencent](../../sources/papers/doi.org-10.1145-3786583.3786910-a4773d.md))
 - One platform turned each accepted review comment into a written rule. In 11 sessions those mistakes did not come back, but nothing was compared. ([review comments that become rules](../../sources/papers/2607.13091.md))
 - Writing a part anew from its tests is possible, but nobody has shown that doing so again and again is safe or cheap. ([disposable code](../../sources/papers/2611.04383.md))
 

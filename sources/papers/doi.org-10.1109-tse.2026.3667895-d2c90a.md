@@ -2,8 +2,8 @@
 id: web:doi.org/10.1109/tse.2026.3667895
 url: https://doi.org/10.1109/tse.2026.3667895
 published: "2026-02-25"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-manufacturing,multi-agent-systems]
 ---
@@ -19,4 +19,4 @@ topics: [industry-manufacturing,multi-agent-systems]
 
 ## Limits
 
-- By the makers, and the summary gives no numbers. Published in a journal of the IEEE. The summary was read.
+By the makers, on 23 or fewer small problems. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2410.14209). Published in a journal of the IEEE.

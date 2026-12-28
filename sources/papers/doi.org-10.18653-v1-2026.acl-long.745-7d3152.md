@@ -2,8 +2,8 @@
 id: web:doi.org/10.18653/v1/2026.acl-long.745
 url: https://doi.org/10.18653/v1/2026.acl-long.745
 published: "2026-01-01"
-read: "2026-12-28"
-depth: summary
+read: "2026-12-29"
+depth: main
 grade: A
 topics: [industry-science,evaluation]
 ---
@@ -19,4 +19,4 @@ topics: [industry-science,evaluation]
 
 ## Limits
 
-- Agents of 2025. Published at ACL 2026. The summary was read.
+Agents of 2025, 12 studies on language models. Read through the authors' copy on [arXiv](https://arxiv.org/abs/2506.22598). Published at ACL 2026.
