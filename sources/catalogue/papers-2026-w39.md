@@ -11,6 +11,7 @@
 | arxiv:2609.25766 | Neurosymbolic Action Model Learning under Partial Observability | 2026-09-22 | https://arxiv.org/abs/2609.25766 | operations-and-cost | medium | catalogued |
 | arxiv:2609.26499 | Generalizing Manipulation Skills with a Local Coding Agent | 2026-09-22 | https://arxiv.org/abs/2609.26499 | robots, models-for-agents | high | noted |
 | arxiv:2609.27308 | EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics | 2026-09-23 | https://arxiv.org/abs/2609.27308 | robots, training-agents | high | noted |
+| arxiv:2609.29108 | Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints | 2026-09-24 | https://arxiv.org/abs/2609.29108 |  |  | catalogued |
 | arxiv:2609.29172 | Orchestrating AI-Assisted Code Remediation: Socio-Technical Bottlenecks in a Large Industrial Repository | 2026-09-24 | https://arxiv.org/abs/2609.29172 | agentic-software-development, practice | high | noted |
 | arxiv:2609.30120 | Evaluating Agent Skills for Version-Specific Plugin Migration: A Retrospective Study | 2026-09-24 | https://arxiv.org/abs/2609.30120 | tools-and-protocols, evaluation | medium | catalogued |
 | arxiv:2609.30137 | Screen Before You Serve: Simulation for Production Customer Experience AI Agents at 140M Scale | 2026-09-24 | https://arxiv.org/abs/2609.30137 | evaluation, industry-finance, industry-customer-service | high | noted |

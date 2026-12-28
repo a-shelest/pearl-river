@@ -4,7 +4,9 @@
 |---|---|---|---|---|---|---|
 | arxiv:2603.28589 | Towards a Medical AI Scientist | 2026-03-30 | https://arxiv.org/abs/2603.28589 | industry-scientific-research, industry-health-and-life-sciences | medium | catalogued |
 | arxiv:2603.28592 | Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild | 2026-03-30 | https://arxiv.org/abs/2603.28592 | agentic-software-development, safety-and-security | high | noted |
+| arxiv:2603.28944 | Faith in AI can narrow the futures individuals consider | 2026-03-30 | https://arxiv.org/abs/2603.28944 |  |  | catalogued |
 | arxiv:2603.29919 | SkillReducer: Optimizing LLM Agent Skills for Token Efficiency | 2026-03-31 | https://arxiv.org/abs/2603.29919 | tools-and-protocols, operations-and-cost | high | noted |
+| arxiv:2604.00186 | Agentic AI and Occupational Displacement: A Multi-Regional Task Exposure Analysis of Emerging Labor Market Disruption | 2026-03-31 | https://arxiv.org/abs/2604.00186 |  |  | catalogued |
 | arxiv:2604.00280 | Spec-Harness: Assessing and Guiding LLM-Synthesized Formal Specifications Beyond Verifiability | 2026-03-31 | https://arxiv.org/abs/2604.00280 | workflows-and-orchestration, evaluation, reasoning-and-planning | medium | catalogued |
 | arxiv:2604.00299 | When is Generated Code Difficult to Comprehend? Assessing AI Agent Python Code Proficiency in the Wild | 2026-03-31 | https://arxiv.org/abs/2604.00299 | practice, agentic-software-development | high | noted |
 | arxiv:2604.16401 | GraphRAG-Router: Learning Cost-Efficient Routing over GraphRAGs and LLMs with Reinforcement Learning | 2026-03-31 | https://arxiv.org/abs/2604.16401 | retrieval-and-rag, knowledge-graphs, operations-and-cost | medium | catalogued |

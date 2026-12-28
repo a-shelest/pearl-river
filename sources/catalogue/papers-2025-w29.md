@@ -2,6 +2,7 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| arxiv:2507.11567 | Consumer Law for AI Agents | 2025-07-14 | https://arxiv.org/abs/2507.11567 |  |  | catalogued |
 | arxiv:2507.13334 | A Survey of Context Engineering for Large Language Models | 2025-07-17 | https://arxiv.org/abs/2507.13334 | context | high | noted |
 | arxiv:2507.13499 | AI-Assisted Fixes to Code Review Comments at Scale | 2025-07-17 | https://arxiv.org/abs/2507.13499 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2507.14372 | Text-to-SQL for Enterprise Data Analytics | 2025-07-18 | https://arxiv.org/abs/2507.14372 | retrieval-and-rag, knowledge-graphs, tools-and-protocols | high | noted |

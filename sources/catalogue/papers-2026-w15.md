@@ -3,6 +3,7 @@
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
 | arxiv:2604.04503 | Memory Intelligence Agent | 2026-04-06 | https://arxiv.org/abs/2604.04503 | memory | medium | catalogued |
+| arxiv:2604.04604 | AI Agents Under EU Law | 2026-04-06 | https://arxiv.org/abs/2604.04604 |  |  | catalogued |
 | arxiv:2604.04651 | Search, Do not Guess: Teaching Small Language Models to Be Effective Search Agents | 2026-04-06 | https://arxiv.org/abs/2604.04651 | retrieval-and-rag, models-for-agents | medium | catalogued |
 | arxiv:2604.04918 | Comparing Human Oversight Strategies for Computer-Use Agents | 2026-04-06 | https://arxiv.org/abs/2604.04918 | tools-and-protocols, human-oversight | medium | catalogued |
 | arxiv:2604.05130 | A Multi-Agent Framework for Automated Exploit Generation with Constraint-Guided Comprehension and Reflection | 2026-04-06 | https://arxiv.org/abs/2604.05130 | safety-and-security, multi-agent-systems | medium | catalogued |

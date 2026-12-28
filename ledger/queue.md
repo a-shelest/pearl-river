@@ -19,7 +19,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:review-share-agent-teams | 3 | Hypothesis human-review-limits-delivery: time by step (coding, waiting, review, release) for teams where agents write most changes, from a source without a product to sell | 2026-12-28 |
 | gap:blocked-papers | 3 | Three papers behind default choices could not be opened by a run: agents in CI (10.1145/3793302.3793585), dependencies by agents (10.1109/access.2026.3764482), AI-powered lawyering (10.1177/2755323x261427048) | 2026-12-29 |
-| gap:effects-on-jobs | 4 | No page on what agents do to jobs. Start with NBER working paper 33777 (Denmark, no effect above 2%), CESifo 12752 (Norway), arXiv 2507.08244 (USA until June 2026) and doi 10.1287/orsc.2023.18441 (freelancers) | 2026-12-28 |
 | gap:industry-independent-measurement | 4 | Energy, legal, telecoms, manufacturing and public services still have no independent measurement of an agent in real use | 2026-12-28 |
 | gap:introducing-agents | 4 | No page on how an organisation should introduce agents, with measured results | 2026-12-28 |
 | gap:law-and-agents | 4 | No page on which laws apply to agents and who is liable. Start with arXiv 2604.04604, 2603.23471, 2611.20670 and 2501.07913 | 2026-12-28 |
