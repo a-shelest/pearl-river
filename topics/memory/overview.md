@@ -37,7 +37,7 @@ Keep the raw history and search it. That plain setup beat all 11 memory systems 
 - A side path for each part of a long task, of which only the result is kept, matched normal agents with a text ten times smaller. The model was trained for this. ([side work folded away](../../sources/papers/2510.11967.md))
 - Rules for shortening that were improved after failed runs cut the text by 26 to 54% and beat other ways of shortening. ([rules for shortening learned from failures](../../sources/papers/2510.00615.md))
 - Over long streams of work, stores for memory lowered cost but did not reliably raise success. Runs differed a lot. ([learning over long work](../../sources/papers/2612.10884.md))
-- Lessons that were tested several times before the agent kept them raised results by 4.8 to 10 points. Tested once, they could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
+- Finding the cause of a failure first, and testing each lesson several times before keeping it, raised results by 4.8 to 10 points together. Lessons tested once could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - Change single entries of a growing list of lessons. Rewriting the whole text loses details. This raised results by 10.6%. ([playbook that grows](../../sources/papers/2510.04618.md))
 - Short lessons from failures as well as successes beat stored raw runs in one study. ([lessons from failures too](../../sources/papers/2509.25140.md))
 - Lessons written down during practice tasks helped as early as 2023. ([lessons from practice tasks](../../sources/papers/2308.10144.md))
