@@ -38,7 +38,7 @@ Agents help security teams most by putting the dangerous items first and giving 
 ### Repairing
 
 - Usual tests count 1.83 times too many repairs as solved. Many only stop the crash. ([repairs that only hide the crash](../../sources/papers/2609.04075.md))
-- For missing checks of rights the best agent repaired 78.99% of 46 cases. Feedback from a test helped more than a better model. ([repairing missing access checks](../../sources/papers/2610.34290.md))
+- For missing checks of rights the best agent repaired 78.99% of 46 cases. The same model with two simple aids, opening files and seeing whether its change fits, came to 75%. ([repairing missing access checks](../../sources/papers/2610.34290.md))
 
 ## Approaches compared
 

@@ -6,7 +6,7 @@ tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
 independent_sources: 33
-disagreement: "Tests with agents favour a full text at the start. A large study of public projects found no fewer bugs with specifications"
+disagreement: "One test favours handing over the full text at once and a later one favours portions with checks. A large study of public projects found no fewer bugs with specifications"
 ---
 # Requirements, planning and dividing work
 
@@ -14,7 +14,7 @@ What to write down before an agent starts, and how much planning still helps.
 
 ## Short answer
 
-Before a larger new feature, write the whole specification down, and keep it short: what is wanted, why, and how you will know it is done. Agents do better with the full text at the start than with wishes that arrive bit by bit, and what nobody wrote down is where they fail most. Name the exact rules that must hold, because only what you name gets better. A specification alone does not lower the number of bugs. When plans change, write the current state out again in full. For small changes a clear request is enough. Put project rules in one short instruction file that a person writes. When a prototype costs less than estimating it, build the prototype. Whether agents make sprints unnecessary is not proven: one team dropped them and did well, by its own account.
+Before a larger new feature, write the whole specification down, and keep it short: what is wanted, why, and how you will know it is done. Then hand it to the agent in a few portions, and check each one before the next. Do not make up the wish along the way: many small messages and changes of mind do harm, and what nobody wrote down is where agents fail most. Name the exact rules that must hold, because only what you name gets better. A specification alone does not lower the number of bugs. When plans change, write the current state out again in full. For small changes a clear request is enough. Put project rules in one short instruction file that a person writes. When a prototype costs less than estimating it, build the prototype. Whether agents make sprints unnecessary is not proven: one team dropped them and did well, by its own account.
 
 ## What is known
 
@@ -31,6 +31,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 - Teams that build coding agents keep specifications under version control and define tests of the agent early. ([how teams build coding agents](../../sources/papers/2607.10856.md))
 - When maintainers explain why they refuse a change by an agent, it is mostly because it does not do what was asked. ([why changes by agents are refused](../../sources/papers/doi.org-10.1109-access.2026.3696573-d90990.md))
 - A full description at the start gave a result closer to the target than the same content bit by bit, on 30 of 40 builds. A file with the decisions so far closed most of the gap for one agent. ([full text at the start or bit by bit](../../sources/papers/2603.17104.md))
+- A later test points the other way for features in existing projects. All requirements at once led to 40.3% finished tasks, the same in two to six portions to 51.6%, and portions with reports of faults to 64.1%. All 12 models did better with portions, which also gave them more turns. ([requests that change](../../sources/papers/2610.35488.md))
 - First requests left out something needed in 56% of 100 real sessions. Eight models lost 53 to 67 points when they had to find the rest in the code, and planning mode did not help. ([requests that leave things out](../../sources/papers/2610.17757.md))
 - Missing a requirement that nobody wrote down was the largest cause of failure in 163 repairs and features, in 24.5 to 46.0% of cases. ([where agents lose the requirement](../../sources/papers/2608.09072.md))
 - The same final requirements reached through changes of mind failed in 35 of 100 cases that worked with the direct text. ([changed minds confuse agents](../../sources/papers/2608.09799.md))
@@ -74,11 +75,13 @@ Before a larger new feature, write the whole specification down, and keep it sho
 
 | Job | Default | Choose something else when |
 |---|---|---|
-| A larger new feature | A short, complete specification with a way to check each point. Let the agent list what it assumes first | The wish is unclear: build a throwaway prototype first |
+| A larger new feature | A short, complete specification with a way to check each point, handed over in a few portions that are each checked. Let the agent list what it assumes first | The wish is unclear: build a throwaway prototype first |
 | A small change or repair | A direct request with a failing test | A wrong change would do much harm: write down what must not change |
 | Rules for the project | One short file by a person, with only what the agent can't find out | Several tools need their own file: let each point to the one file |
 
-Confidence is medium for a full text at the start, which several tests support, and low for how detailed or formal it should be. Do not expect fewer bugs from the specification itself.
+Confidence is medium for writing everything down first, and low for the portions and for how detailed or formal the text should be. The two tests of portions disagree: about 60 small messages for research code did harm, and two to six checked portions for features helped. Do not expect fewer bugs from the specification itself.
+
+Changed on 2026-12-29: this page advised to hand over the full text at once. A test with 12 models found that a few checked portions work better.
 
 Changed on 2026-12-28: this page said that nobody had measured whether specifications make software better. A study of 88,052 changes has now looked, and found no gain in public projects. Short exact rules did help in a separate test.
 
@@ -98,6 +101,7 @@ Changed on 2026-12-28: this page said that nobody had measured whether specifica
 
 ## Sources
 
+- [Benchmarking Coding Agents under Evolving Requirements](../../sources/papers/2610.35488.md), grade B
 - [Spec-Driven Development Benchmark 2026](../../sources/articles/uvik.net-blog-spec-driven-development-benchmark-e6acdc.md), grade B
 - [Spec-Driven Development as Prescribed and as Practiced](../../sources/papers/2608.25202.md), grade B
 - [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](../../sources/papers/2602.11988.md), grade B

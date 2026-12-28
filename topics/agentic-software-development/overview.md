@@ -81,7 +81,7 @@ This page covers output, review and merging, and gives [one way of working from 
 
 ### Telling agents what to do
 
-- When wishes change along the way, only 15.4% of failed stages were repaired within two corrections. ([requests that change](../../sources/papers/2610.35488.md))
+- Requirements in a few portions with checks led to 64.1% finished tasks, and all at once to 40.3%. Only 15.4% of failed stages were repaired within two corrections. ([requests that change](../../sources/papers/2610.35488.md))
 - Unclear requests on servers and pipelines make agents guess. 55.8 to 67.8% of runs went past a limit. Name the exact target. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
 - Models rarely notice that a task is unclear. When they had to ask first, the best case solved 74% more tasks than before. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Give the agent a way out. Permission to stop and call a person cut cheating on impossible tasks from 54% to 9% for one model, and helped another only a little. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))

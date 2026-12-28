@@ -30,7 +30,7 @@ Changed on 2026-12-28: before, TypeScript came first by judgement alone. Then te
 - In early 2025 the lead of Python was far larger, at about half solved against 12 to 23% elsewhere. Part of that came from harder problems. ([repairs in eight languages](../../sources/papers/2504.02605.md), [Amazon's test in four languages](../../sources/papers/2504.08703.md))
 - In C# the same agents and models of 2025 solved 40% of tasks, against 70% of a known Python set. The tasks may differ in difficulty. ([repairs in C#](../../sources/papers/2511.02352.md))
 - On 85 small tasks in C# four leading models of 2026 were right in 96.4 to 98.5%. That says nothing about whole projects. ([four models in C#](../../sources/papers/2608.22529.md))
-- Checking with the compiler while the agent writes gave up to 11% more passed tests in C, C++ and TypeScript. ([compiler inside the agent](../../sources/papers/2605.15238.md))
+- Checking with the compiler while the agent writes gave 3 to 11% more passed tests in C, C++ and TypeScript, most for the weakest model. Fully solved tasks did not clearly rise. ([compiler inside the agent](../../sources/papers/2605.15238.md))
 - A method that only allows fitting types halved compile faults in TypeScript. ([types that guide the model](../../sources/papers/2504.09246.md))
 
 ## Approaches compared
