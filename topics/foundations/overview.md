@@ -108,7 +108,7 @@ Default for a new idea: **the simplest line in the table above that passes your 
 - [CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](../../sources/papers/2303.17760.md), grade A
 - [Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](../../sources/papers/2302.12173.md), grade B
 - [Executable Code Actions Elicit Better LLM Agents](../../sources/papers/2402.01030.md), grade A
-- [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade B
+- [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade A
 - [A Survey on Large Language Model based Autonomous Agents](../../sources/papers/2308.11432.md), grade B
 - [Evaluating large language models for accuracy incentivizes hallucinations](../../sources/papers/doi.org-10.1038-s41586-026-10549-w-7a6950.md), grade A
 - [Detecting hallucinations in large language models using semantic entropy](../../sources/papers/doi.org-10.1038-s41586-024-07421-0-a8291b.md), grade A

@@ -38,7 +38,7 @@ Do not give managers numbers that nobody checked. With the tables alone, strong 
 - A look-up from business words to column names beat a tool that writes the SQL, in all eight settings. With a strong model the gain was 8 points on small databases and 18 on large ones. A weak model did better when it saw whole tables. ([dictionary beats translator](../../sources/papers/2611.41327.md))
 - A graph with the business meaning raised an old model from 16% to 54%. ([company questions through a graph](../../sources/papers/2311.07509.md))
 - An agent that asks for the tables it needs used up to 87% fewer tokens than one that gets them all. ([ask for the tables you need](../../sources/papers/2510.14808.md))
-- Company interfaces with fixed rules can take the place of free SQL. One system was tested on 90 real cases. ([questions to approved interfaces](../../sources/papers/2605.21027.md))
+- Company interfaces with fixed rules can take the place of free SQL. One system answered 77% of 90 cases right, by its makers' report. ([questions to approved interfaces](../../sources/papers/2605.21027.md))
 
 ### What does not help, or goes wrong
 
@@ -97,7 +97,7 @@ All tests of defined measures that we found come from companies that sell them. 
 - [What Does Tool Ablation Measure? A Text-to-SQL Agent Study](../../sources/papers/2611.41327.md), grade B
 - [A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases](../../sources/papers/2311.07509.md), grade C
 - [Agentic NL2SQL to Reduce Computational Costs](../../sources/papers/2510.14808.md), grade B
-- [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](../../sources/papers/2605.21027.md), grade B
+- [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](../../sources/papers/2605.21027.md), grade C
 - [Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL](../../sources/papers/2611.38183.md), grade B
 - [When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools](../../sources/papers/2612.04866.md), grade B
 - [Cost Trade-offs of Reasoning and Non-Reasoning Large Language Models in Text-to-SQL](../../sources/papers/2512.22364.md), grade B

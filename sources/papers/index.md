@@ -91,7 +91,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Replacing Judges with Juries: Evaluating LLM Generations with a Panel of Diverse Models](2404.18796.md) | 2024-04-29 | B | evaluation |
 | [AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents](2405.14573.md) | 2024-05-23 | A | computer-use, evaluation |
 | [HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models](2405.14831.md) | 2024-05-23 | A | retrieval-and-rag, memory, knowledge-graphs |
-| [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](2405.15793.md) | 2024-05-06 | B | agentic-software-development, tools-and-protocols |
+| [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](2405.15793.md) | 2024-05-06 | A | agentic-software-development, tools-and-protocols |
 | [Mixture-of-Agents Enhances Large Language Model Capabilities](2406.04692.md) | 2024-06-07 | B | multi-agent-systems, models-for-agents |
 | [Scaling Large Language Model-based Multi-Agent Collaboration](2406.07155.md) | 2024-06-11 | A | multi-agent-systems |
 | [GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning](2406.09187.md) | 2024-06-13 | A | safety-and-security |
@@ -414,7 +414,7 @@ Built by `scripts/run.py`. Do not edit.
 | [One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise](2605.18461.md) | 2026-05-18 | C | agentic-software-development |
 | [Reversa: A Reverse Documentation Engineering Framework for Converting Legacy Software into Operational Specifications for AI Agents](2605.18684.md) | 2026-05-18 | D | practice-requirements, practice-coding |
 | [Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents?](2605.19196.md) | 2026-05-18 | B | evaluation, industry-scientific-research |
-| [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](2605.21027.md) | 2026-05-20 | B | tools-and-protocols, practice |
+| [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](2605.21027.md) | 2026-05-20 | C | tools-and-protocols, practice |
 | [SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents](2605.21384.md) | 2026-05-20 | B | evaluation, agentic-software-development |
 | [Deep-Research Agents Can Be Poisoned via User-Generated Content](2605.24245.md) | 2026-05-22 | B | safety-and-security, retrieval-and-rag |
 | [An Interactive Paradigm for Deep Research](2605.24266.md) | 2026-05-22 | B | human-oversight, retrieval-and-rag |

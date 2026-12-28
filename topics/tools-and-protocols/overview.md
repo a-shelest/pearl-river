@@ -29,7 +29,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Search for tools often misses one of several that a job needs. With all of them the agent succeeded in 21 of 21 tries, without in 2 of 39. Load the tools of one job as a group. ([finding all the tools for a job](../../sources/papers/2610.41905.md))
 - With 527 tools, nearly half of all failures came from not finding the right one. ([finding the tool among 527](../../sources/papers/doi.org-10.1145-3770855.3817478-6d7937.md))
 - Small models repeat wrong calls or give up too soon. Put retries in code. ([small models after a failure](../../sources/papers/2612.08648.md))
-- Commands made for a model, to open, search and edit files, clearly raised results on repairing code. ([SWE-agent](../../sources/papers/2405.15793.md))
+- Commands made for a model, to open, search and edit files, solved 10.7 points more problems in code than an ordinary command line, with the same model of 2024. ([SWE-agent](../../sources/papers/2405.15793.md))
 - An agent that writes a short program as its action can join several tools at once. It succeeded up to 20 points more often than with single calls. ([acting through code](../../sources/papers/2402.01030.md))
 - With a search in the current documentation a small model kept up with changes in interfaces, and it invented fewer calls. ([Gorilla](../../sources/papers/2305.15334.md))
 
@@ -40,7 +40,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 
 ### Reaching data in a company
 
-- Where the rules for numbers live in an approved interface, an agent that uses that interface handled 90 real cases reliably, by its authors' report. ([questions to approved interfaces](../../sources/papers/2605.21027.md))
+- Where the rules for numbers live in an approved interface, an agent that uses that interface answered 77% of 90 cases right, by its makers' report. ([questions to approved interfaces](../../sources/papers/2605.21027.md))
 - In a hospital, tools made for each question were nearly perfect on simple tasks. Dates and times were harder. ([hospital records through MCP](../../sources/papers/2509.15957.md))
 - Most public database servers for MCP ask for too many rights: 81.5% of 254. ([rights of database servers](../../sources/papers/2611.35948.md))
 - Typed commands are lighter for one person on one machine, and MCP suits many users with separate rights. This is an opinion and not a measurement. ([commands or MCP](../../sources/papers/2610.30157.md))
@@ -64,7 +64,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - Over 60% of the text in 55,315 public skills gives no instruction. Shorter versions worked slightly better. ([shorter skills, better skills](../../sources/papers/2603.29919.md))
 - A skill that names the place to change raised success from 31 to 89% for a small model. When the task already named it, the skill did nothing. ([parts of a skill](../../sources/papers/2612.12725.md))
 - Simple rewriting made better skills than three complicated methods. The newest models solved the same tasks best without a skill. ([simple rewriting of skills](../../sources/papers/2612.08318.md))
-- In a library of 112 skills an agent seldom opened the right ones. Choose them for the agent before it starts. ([skills lost in a library](../../sources/papers/2612.10543.md))
+- In a large library an agent seldom opens the right skill: 2 of 24 sessions with 307 skills. A cheap check before the start, one yes or no for each skill, raised this to 23 of 24. ([skills lost in a library](../../sources/papers/2612.10543.md))
 - Choice stays good up to a certain number of skills and then falls quickly, mostly because of skills that sound alike. ([one agent with many skills](../../sources/papers/2601.04748.md))
 - 53% of reused skills are never changed after they are copied. Note where a copy came from. ([how skills are copied and kept](../../sources/papers/2607.00911.md))
 - On 87 tasks agents opened an available skill in only 43.4% of cases. An order to read it first added 18.4 points. Only one of four models gained clearly from skills without that order. ([is the skill read at all?](../../sources/papers/2612.01715.md))
@@ -155,7 +155,7 @@ Choose something else when:
 - [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](../../sources/papers/2612.37049.md), grade B
 - [A Taxonomy of Runtime Faults in Model Context Protocol Servers](../../sources/papers/2606.05339.md), grade B
 - [When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations](../../sources/papers/2612.10809.md), grade B
-- [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](../../sources/papers/2605.21027.md), grade B
+- [Beyond Text-to-SQL: An Agentic LLM System for Governed Enterprise Analytics APIs](../../sources/papers/2605.21027.md), grade C
 - [EHR-MCP: Real-world Evaluation of Clinical Information Retrieval by Large Language Models via Model Context Protocol](../../sources/papers/2509.15957.md), grade B
 - [MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers](../../sources/papers/2611.35948.md), grade B
 - [MCP vs CLI for AI Agents: A Comparative Analysis of Tool Integration Strategies for Autonomous Systems](../../sources/papers/2610.30157.md), grade D
@@ -164,7 +164,7 @@ Choose something else when:
 - [Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](../../sources/papers/2612.27668.md), grade B
 - [Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents](../../sources/papers/2612.07455.md), grade B
 - [How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts](../../sources/papers/2612.36540.md), grade B
-- [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade B
+- [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../../sources/papers/2405.15793.md), grade A
 - [Executable Code Actions Elicit Better LLM Agents](../../sources/papers/2402.01030.md), grade A
 - [Gorilla: Large Language Model Connected with Massive APIs](../../sources/papers/2305.15334.md), grade B
 - [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../sources/papers/2612.21445.md), grade C
