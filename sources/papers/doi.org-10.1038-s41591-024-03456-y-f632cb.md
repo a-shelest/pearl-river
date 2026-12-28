@@ -12,6 +12,7 @@ topics: [industry-health,human-oversight]
 ## What the source says
 
 - In a trial with 92 physicians, those with GPT-4 scored 6.5 points higher on decisions about treatment, and took two minutes longer for each case. The model alone was as good as physicians with the model.
+- Part of the gain came with longer answers. After correcting for length 3.7 points were left. The share of answers that could do harm was about the same in both groups.
 
 ## What we conclude
 
@@ -20,3 +21,4 @@ topics: [industry-health,human-oversight]
 ## Limits
 
 Written cases based on real patients. Chance assignment, tested for chance. Published in Nature Medicine.
+Five cases, and wrong answers cost no points.

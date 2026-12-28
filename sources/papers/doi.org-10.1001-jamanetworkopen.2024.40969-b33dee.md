@@ -20,3 +20,4 @@ topics: [industry-health,human-oversight]
 ## Limits
 
 Written cases, and few physicians. Chance assignment, tested for chance. Published in JAMA Network Open.
+The difference of 2 points could lie between 4 points worse and 8 points better (95% interval).
