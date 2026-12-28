@@ -36,7 +36,7 @@ Do not let an agent finish office jobs alone yet. In tests it completed only a p
 - Agents that could use the Office programs, check their result and repair it got 53.0 and 68.8% in an office exam. The same models in one try got 36%. People are reported at 95.5%. ([an office exam for agents](../../sources/papers/2606.10956.md))
 - Rebuilt slides opened without trouble and were often wrong inside. ([drawing slides again](../../sources/papers/2609.29718.md))
 - On a full personal computer the best model finished 55.4% of the tasks, and jobs across several programs were the hardest. ([a personal computer with everything on it](../../sources/papers/2606.16748.md))
-- In a made-up company the best agent of 2024 finished 30% of the tasks alone. ([a made-up software company](../../sources/papers/2412.14161.md))
+- In a made-up company the best agent of early 2025 finished 30% of the tasks alone. ([a made-up software company](../../sources/papers/2412.14161.md))
 
 ### What goes wrong
 
