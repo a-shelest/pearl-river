@@ -31,7 +31,7 @@ Write the first version as plain code that calls the model directly. The core is
 - In a finished product such as Claude Code the loop is simple. Most of the code handles permissions, context and recovery. ([inside Claude Code](../../sources/papers/2604.14228.md))
 - A general coding agent did as well as or better than agents built for one purpose on 17 of 20 tests outside coding, with the same model, and mostly at a lower cost. ([coding agent for other work](../../sources/papers/2612.33016.md))
 - For the strongest models a very small harness is enough: one shell, a history that the model may edit, and a meter for cost. It beat three makers' harnesses, but lost with cheaper models. ([Freehand](../../sources/papers/2612.02442.md))
-- Harnesses written by models were clearly worse than those by people for code and research. ([agents that build harnesses](../../sources/papers/2609.01437.md))
+- Harnesses written by models scored clearly lower than those by people for code and research. The figures for people come mostly from public rankings, so the gap is rough. ([agents that build harnesses](../../sources/papers/2609.01437.md))
 - Restructuring a working agent system cut the typical waiting time by 44% and cost by 60%. ([cleaning up agent systems](../../sources/papers/2612.08565.md))
 
 ## Approaches compared
