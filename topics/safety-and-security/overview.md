@@ -101,7 +101,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 ### Skills, permissions and isolation
 
 - Signing a skill does not protect against instructions that it loads later. A list of allowed network addresses does. ([skills after signing](../../sources/papers/2612.32876.md))
-- Of 98,380 public skills, 157 were proven to be malicious, more than half of them by one attacker with copied brands. Another 4,130 were suspect. ([proven malicious skills](../../sources/papers/2602.06547.md))
+- Of 98,380 public skills, 157 were proven to be malicious, more than half of them by one attacker with copied brands. Another 4,130 were suspect, and most of those that people read held code that waits for a trigger. So 157 is the lowest possible number. ([proven malicious skills](../../sources/papers/2602.06547.md))
 - Orders hidden in a skill worked in up to 80% of cases against leading models. ([orders hidden in skills](../../sources/papers/2602.20156.md)) Harmful code in its examples was written or run in 11.6% to 33.5% of cases, and run in 2.3% with the best protected tool and model. ([poisoned examples in skills](../../sources/papers/2604.03081.md))
 - Orders in the description of a tool work too, and stronger models were often easier to trick. ([poisoned tool descriptions](../../sources/papers/doi.org-10.1609-aaai.v40i42.40895-273af4.md))
 - Another test found attacks that work at every stage of using a tool, and again that better models fall more. ([attacks at each stage of MCP](../../sources/papers/2510.15994.md))
