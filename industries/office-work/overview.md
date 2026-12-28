@@ -33,14 +33,14 @@ Do not let an agent finish office jobs alone yet. In tests it completed only a p
 - The best model passed 33.5% of 206 email tasks, although almost every tool call ran without an error. ([work in an inbox](../../sources/papers/2609.31906.md))
 - Over several days the best one finished 20.0% of the tasks completely, and results fell when something changed on the way. ([office work over several days](../../sources/papers/2604.23781.md))
 - In long spreadsheets the best model did 34.89% right and found faults in only 12.00%. ([long work in spreadsheets](../../sources/papers/2606.29955.md)) Another test with real files found 38.4%. ([real spreadsheets](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md))
-- An agent that opened its result and repaired it got 68.8% in an office exam, against 36.6% without. ([an office exam for agents](../../sources/papers/2606.10956.md))
+- Agents that could use the Office programs, check their result and repair it got 53.0 and 68.8% in an office exam. The same models in one try got 36%. People are reported at 95.5%. ([an office exam for agents](../../sources/papers/2606.10956.md))
 - Rebuilt slides opened without trouble and were often wrong inside. ([drawing slides again](../../sources/papers/2609.29718.md))
 - On a full personal computer the best model finished 55.4% of the tasks, and jobs across several programs were the hardest. ([a personal computer with everything on it](../../sources/papers/2606.16748.md))
 - In a made-up company the best agent of 2024 finished 30% of the tasks alone. ([a made-up software company](../../sources/papers/2412.14161.md))
 
 ### What goes wrong
 
-- False emails took over all 63 real email programs with agents that were tried. ([emails that take over the assistant](../../sources/papers/2507.02699.md))
+- False emails took over all 63 real email programs with agents that were tried. Warnings in the prompt hardly helped, and rules for each tool call still let a quarter through. Asking the mail provider whether a claim is true stopped them, in its makers' own test. ([emails that take over the assistant](../../sources/papers/2507.02699.md))
 - Four of nine agents fell for emails that were written to deceive agents. ([agents that fall for fraud by email](../../sources/papers/2610.31404.md))
 
 ## Approaches compared

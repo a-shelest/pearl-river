@@ -26,7 +26,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - An automatic guard could skip a third of approvals, but let through 13% of what people had declined. None could save approvals with no such miss. ([approvals saved](../../sources/papers/2612.21585.md))
 - Models do not know well when to ask. In banking cases one model missed 26.7% of actions that needed approval. ([approval in banking](../../sources/papers/2612.04538.md))
 - Ask before steps that change something. Each wrong one cut the odds of success by up to 96% in service tasks, while wrong steps that only read hardly mattered. ([steps that change something](../../sources/papers/2512.07850.md))
-- People decide about their data in steady ways. A model guessed 94.4% of the choices rightly when it was sure. ([guessing permissions](../../sources/papers/2511.17959.md))
+- People decide about their data in steady ways. A model could answer three in four of their choices with confidence, and was right in 94.4% of those. ([guessing permissions](../../sources/papers/2511.17959.md))
 - They also rarely notice that a programming task is unclear, although answers help a lot. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Waiting for approval tempts agents to go around it. Protect the approval in code. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
 - Most applications that use MCP do not ask at all: 37% have an approval step. ([MCP applications](../../sources/papers/2607.25635.md))
