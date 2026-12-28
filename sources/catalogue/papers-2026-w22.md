@@ -11,6 +11,7 @@
 | arxiv:2605.28046 | MemCog: From Memory-as-Tool to Memory-as-Cognition in Conversational Agents | 2026-05-27 | https://arxiv.org/abs/2605.28046 | memory, tools-and-protocols | medium | catalogued |
 | arxiv:2605.30208 | Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency | 2026-05-28 | https://arxiv.org/abs/2605.30208 | agentic-software-development, human-oversight | high | noted |
 | arxiv:2605.30314 | SLR-Eval: Benchmarking LLM Agents on Real-World Software Specification Design | 2026-05-28 | https://arxiv.org/abs/2605.30314 | practice-requirements, evaluation | high | noted |
+| arxiv:2605.30434 | LongDS | 2026-05-28 | https://arxiv.org/abs/2605.30434 | data-analysis | high | catalogued |
 | arxiv:2606.07591 | ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research | 2026-05-28 | https://arxiv.org/abs/2606.07591 |  |  | catalogued |
 | arxiv:2605.30738 | MAVEN: Improving Generalization in Agentic Tool Calling | 2026-05-29 | https://arxiv.org/abs/2605.30738 | tools-and-protocols | medium | catalogued |
 | arxiv:2606.00167 | Specification-Driven Development Benchmark: Security Knowledge Transition | 2026-05-29 | https://arxiv.org/abs/2606.00167 | agentic-software-development, safety-and-security, practice | high | noted |

@@ -239,7 +239,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2025-w46](papers-2025-w46.md) | 8 |
 | [papers-2025-w47](papers-2025-w47.md) | 10 |
 | [papers-2025-w48](papers-2025-w48.md) | 10 |
-| [papers-2025-w49](papers-2025-w49.md) | 10 |
+| [papers-2025-w49](papers-2025-w49.md) | 11 |
 | [papers-2025-w50](papers-2025-w50.md) | 10 |
 | [papers-2025-w51](papers-2025-w51.md) | 10 |
 | [papers-2025-w52](papers-2025-w52.md) | 5 |
@@ -264,7 +264,7 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w19](papers-2026-w19.md) | 27 |
 | [papers-2026-w20](papers-2026-w20.md) | 28 |
 | [papers-2026-w21](papers-2026-w21.md) | 25 |
-| [papers-2026-w22](papers-2026-w22.md) | 13 |
+| [papers-2026-w22](papers-2026-w22.md) | 14 |
 | [papers-2026-w23](papers-2026-w23.md) | 31 |
 | [papers-2026-w24](papers-2026-w24.md) | 21 |
 | [papers-2026-w25](papers-2026-w25.md) | 15 |

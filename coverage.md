@@ -5,7 +5,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | Status | Pages |
 |---|---|
 | Answered | 26 |
-| Partial | 66 |
+| Partial | 67 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -13,6 +13,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 |---|---|---|---|---|---|
 | [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 61 | 2026-12-29 | 2027-03-29 |
 | [Context](topics/context/overview.md) | Answered | medium | 21 | 2026-12-29 | 2027-03-29 |
+| [Data analysis](topics/data-analysis/overview.md) | Partial | medium | 14 | 2026-12-29 | 2027-03-29 |
 | [Effects on jobs](topics/effects-on-jobs/overview.md) | Partial | medium | 6 | 2026-12-29 | 2027-03-29 |
 | [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Partial | medium | 25 | 2026-12-29 | 2027-03-29 |

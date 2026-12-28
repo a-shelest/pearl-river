@@ -100,3 +100,4 @@ done: [read:1-01-topics-agentic-software-development, read:1-02-topics-multi-age
 - **Gap found (reason 4, gap:subjects-without-page):** No page on agents for data science, proofs in mathematics and chip design
 - **gap:review-share-agent-teams:** Found a study of 655 firms by researchers without a product to sell. Review time rose by 56.1%. Hypothesis stays open.
 - **Gap found (reason 3, gap:review-against-release):** Hypothesis human-review-limits-delivery: time for review compared with the release step, in teams where agents write most changes
+- **Gap found (reason 4, gap:subjects-without-page):** No page on agents for proofs in mathematics and for chip design

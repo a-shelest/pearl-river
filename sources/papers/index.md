@@ -260,6 +260,7 @@ Built by `scripts/run.py`. Do not edit.
 | [An Empirical Study of Agent Developer Practices in AI Agent Frameworks](2512.01939.md) | 2025-12-01 | B | frameworks-and-platforms |
 | [Is Vibe Coding Safe? Benchmarking Vulnerability of Agent-Generated Code in Real-World Tasks](2512.03262.md) | 2025-12-02 | A | practice, safety-and-security |
 | [Measuring Agents in Production](2512.04123.md) | 2025-12-02 | A | workflows-and-orchestration, frameworks-and-platforms, human-oversight, evaluation, operations-and-cost, models-for-agents |
+| [DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle](2512.04324.md) | 2025-12-03 | B | data-analysis |
 | [Natural Language Summarization Enables Multi-Repository Bug Localization by LLMs in Microservice Architectures](2512.05908.md) | 2025-12-05 | B | retrieval-and-rag, agentic-software-development, practice |
 | [SABER: Small Actions, Big Errors -- Safeguarding Mutating Steps in LLM Agents](2512.07850.md) | 2025-11-26 | B | safety-and-security, evaluation, human-oversight |
 | [Towards a Science of Scaling Agent Systems](2512.08296.md) | 2025-12-09 | A | multi-agent-systems, evaluation, operations-and-cost |
@@ -421,6 +422,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows](2605.27922.md) | 2026-05-27 | B | evaluation, frameworks-and-platforms |
 | [Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency](2605.30208.md) | 2026-05-28 | C | agentic-software-development, human-oversight |
 | [SLR-Eval: Benchmarking LLM Agents on Real-World Software Specification Design](2605.30314.md) | 2026-05-28 | B | practice-requirements, evaluation |
+| [LongDS: Long-horizon multi-turn data analysis](2605.30434.md) | 2026-05-28 | B | data-analysis |
 | [Specification-Driven Development Benchmark: Security Knowledge Transition](2606.00167.md) | 2026-05-29 | B | agentic-software-development, safety-and-security, practice |
 | [Which Institutional Frameworks Do Chatbots Assume? Auditing Jurisdictional Defaults in Multilingual LLMs](2606.00333.md) | 2026-05-29 | B | industry-legal, industry-public-sector |
 | [Type-Error Ablation and AI Coding Agents](2606.01522.md) | 2026-06-01 | B | practice, tools-and-protocols |

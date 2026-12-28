@@ -6,6 +6,7 @@ Built by `scripts/run.py`. Do not edit.
 |---|---|
 | [agentic-software-development](agentic-software-development/index.md) | 1 |
 | [context](context/index.md) | 1 |
+| [data-analysis](data-analysis/index.md) | 1 |
 | [effects-on-jobs](effects-on-jobs/index.md) | 1 |
 | [evaluation](evaluation/index.md) | 1 |
 | [foundations](foundations/index.md) | 1 |
