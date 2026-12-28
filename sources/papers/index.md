@@ -306,7 +306,7 @@ Built by `scripts/run.py`. Do not edit.
 | [FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights](2602.02905.md) | 2026-02-02 | A | industry-science, evaluation |
 | [AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments?](2602.03117.md) | 2026-02-03 | B | safety-and-security, evaluation |
 | [A-RAG: Scaling Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfaces](2602.03442.md) | 2026-02-03 | B | retrieval-and-rag |
-| [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](2602.06052.md) | 2026-01-14 | B | memory, foundations |
+| [A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents](2602.06052.md) | 2026-01-14 | C | memory, foundations |
 | ["Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild](2602.06547.md) | 2026-02-06 | A | safety-and-security, tools-and-protocols |
 | [On Randomness in Agentic Evals](2602.07150.md) | 2026-02-06 | B | evaluation |
 | [Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning](2602.10090.md) | 2026-02-10 | A | training-agents, evaluation |

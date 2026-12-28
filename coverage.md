@@ -4,8 +4,8 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 
 | Status | Pages |
 |---|---|
-| Answered | 30 |
-| Partial | 63 |
+| Answered | 31 |
+| Partial | 62 |
 | Pointers only | 0 |
 | Not started | 0 |
 
@@ -88,7 +88,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Construction and building design](industries/construction/overview.md) | Partial | low | 8 | 2026-12-29 | 2027-03-29 |
 | [Customer service](industries/customer-service/overview.md) | Answered | medium | 12 | 2026-12-29 | 2027-03-29 |
 | [Cybersecurity](industries/cybersecurity/overview.md) | Partial | medium | 14 | 2026-12-29 | 2027-03-29 |
-| [Education](industries/education/overview.md) | Partial | high | 15 | 2026-12-29 | 2027-03-29 |
+| [Education](industries/education/overview.md) | Answered | high | 15 | 2026-12-29 | 2027-03-29 |
 | [Energy](industries/energy/overview.md) | Partial | low | 10 | 2026-12-29 | 2027-03-29 |
 | [Finance](industries/finance/overview.md) | Partial | low | 25 | 2026-12-29 | 2027-03-29 |
 | [Health and life sciences](industries/health-and-life-sciences/overview.md) | Answered | medium | 44 | 2026-12-29 | 2027-03-29 |
