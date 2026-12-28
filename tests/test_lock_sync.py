@@ -20,7 +20,7 @@ def nosleep(seconds):
     pass
 
 
-class LockAndSync(unittest.TestCase):
+class TwoRuns(unittest.TestCase):
     def setUp(self):
         self.remote, self.owner = make_repo()
         commit(self.owner, "topics/rag.md", "first line\nsecond line\n")
@@ -47,6 +47,8 @@ class LockAndSync(unittest.TestCase):
         hook.chmod(0o755)
         return hook
 
+
+class LockAndSync(TwoRuns):
     def test_only_one_of_two_gets_the_lock(self):
         acquire(self.a, "run-a", NOW, 0, nosleep)
         with self.assertRaises(LockBusy):
@@ -219,6 +221,73 @@ class LockAndSync(unittest.TestCase):
         meta, body = read_page(self.a / "ledger/lock.md")
         self.assertEqual(meta["run"], "run-a")
         self.assertIn("one run", body)
+
+
+class RuleOnMain(TwoRuns):
+    """GitHub accepts a commit on main only after the gate has passed it."""
+
+    def setUp(self):
+        super().setUp()
+        self.passed = self.remote / "passed"
+        self.passed.write_text("")
+        hook = self.remote / "hooks" / "pre-receive"
+        hook.parent.mkdir(exist_ok=True)
+        hook.write_text("#!/bin/sh\nwhile read old new ref; do\n"
+                        "  if [ $ref = refs/heads/main ] && ! grep -q $new passed; then\n"
+                        "    echo 'error: GH013: Repository rule violations found for refs/heads/main.' >&2; exit 1\n"
+                        "  fi\ndone\n")
+        hook.chmod(0o755)
+
+    def gate(self, seconds):
+        """Stands in for the check on GitHub, which looks at every branch with work to save."""
+        for branch in self.branches():
+            if branch.startswith("claude/save-"):
+                with self.passed.open("a") as file:
+                    file.write(git(self.remote, "rev-parse", branch) + "\n")
+
+    def test_saves_after_the_gate_has_passed_the_commit(self):
+        acquire(self.a, "run-a", NOW, 0, self.gate)
+        self.write(self.a, "topics/mcp.md", "x\n")
+        pushed = push_batch(self.a, "run-a", "Add MCP", later(9), self.gate)
+        self.assertEqual(pushed, self.main())
+        self.assertEqual(self.on_main("topics/mcp.md"), "x")
+        self.assertEqual(self.branches(), ["main"])
+
+    def test_main_moves_while_the_gate_looks(self):
+        acquire(self.a, "run-a", NOW, 0, self.gate)
+        self.write(self.a, "topics/mcp.md", "x\n")
+        moved = []
+
+        def sleep(seconds):
+            if not moved:
+                git(self.owner, "pull", "-q")
+                moved.append(commit(self.owner, "AGENTS.md", "new rule\n"))
+                self.passed.write_text(self.passed.read_text() + moved[0] + "\n")
+                git(self.owner, "push", "-q")
+            self.gate(seconds)
+
+        push_batch(self.a, "run-a", "Add MCP", later(9), sleep)
+        self.assertEqual(self.on_main("topics/mcp.md"), "x")
+        self.assertEqual(self.on_main("AGENTS.md"), "new rule")
+        self.assertEqual(self.branches(), ["main"])
+
+    def test_work_is_kept_when_the_gate_never_passes_it(self):
+        acquire(self.a, "run-a", NOW, 0, self.gate)
+        self.write(self.a, "topics/mcp.md", "x\n")
+        before, waits = self.main(), []
+        with self.assertRaisesRegex(Rescued, "did not pass"):
+            push_batch(self.a, "run-a", "Add MCP", later(9), waits.append)
+        self.assertEqual(self.main(), before)
+        self.assertEqual(sorted(self.branches()), ["claude/rescue-run-a", "main"])
+        self.assertLess(sum(waits), 8 * 60)
+
+    def test_start_leaves_a_clean_folder_when_the_gate_never_passes_it(self):
+        before = self.main()
+        with self.assertRaises(RuntimeError):
+            acquire(self.a, "run-a", NOW, 0, nosleep)
+        self.assertEqual(self.main(), before)
+        self.assertEqual(self.branches(), ["main"])
+        self.assertEqual(git(self.a, "rev-parse", "HEAD"), before)
 
 
 if __name__ == "__main__":

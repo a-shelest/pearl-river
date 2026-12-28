@@ -39,7 +39,7 @@ A run follows one file in `tasks/`. These rules apply to every run.
 ### Start
 
 - Run `python3 scripts/run.py start --task news --minutes 30` with the task and length from the task file. It takes the writing lock and prints the items to work on.
-- It may wait for another run for ten minutes, so let the command run for at least 12 minutes before you give up on it. Allow 5 minutes for `fetch`, `save` and `finish`. If `start` was cut off, run it again in the same folder.
+- It may wait for another run for ten minutes, so let the command run for at least 12 minutes before you give up on it. Allow 5 minutes for `fetch` and 10 for `save` and `finish`. If `start` was cut off, run it again in the same folder.
 - Exit code 3 means another run is writing. Stop. Change nothing. The work stays in the queue.
 - Exit code 5, from any command, means stop now. The output says where the work was saved.
 - Exit code 8 means the engine itself is broken. Stop, and quote the error in your last message.
@@ -54,7 +54,7 @@ Take one item at a time:
 4. Compare it with the topic page. Add what is new or conflicting. If it only repeats what is known, add it as another source.
 5. A topic is done when its page is useful, its status is honest, and each important thing it lacks is a gap in the queue. It does not have to be "Answered". Record it with `python3 scripts/run.py done ITEM --result "Note written. Memory page now covers forgetting."`.
 6. Record what is missing with `python3 scripts/run.py gap --reason 3 --what "No independent test of agent memory"`. The reasons are in [the queue](ledger/queue.md). Give a gap that later runs may find again a fixed name, such as `--id gap:test-f2`, so that it stays one item.
-7. Save after each small batch, at least every ten minutes: `python3 scripts/run.py save -m "Add three notes on memory"`.
+7. Save after each small batch, at least every ten minutes: `python3 scripts/run.py save -m "Add three notes on memory"`. A save can wait about a minute for the check on GitHub, so every five minutes is often enough.
 8. Look at the clock between items: `python3 scripts/run.py time`. When it says `close`, stop researching.
 
 If a source cannot be reached, record it with `gap`, move on, and add one to its failures in [the registry](sources/registry.md).

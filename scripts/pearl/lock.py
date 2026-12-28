@@ -9,6 +9,8 @@ from scripts.pearl.safety import run_git
 
 LOCK = "ledger/lock.md"
 WAITS = (2, 4, 8, 16)
+GATE_WAITS = (15,) * 24  # six minutes, although the gate normally needs less than one
+SAVE = "claude/save-"
 _BODY = """# Writer lock
 
 Only one run writes to `main` at a time. This file names that run and says when its turn ends.
@@ -18,6 +20,37 @@ Each push renews the turn. After that time, the next run may take over.
 
 class LockBusy(Exception):
     pass
+
+
+class NotPassed(RuntimeError):
+    """The check on GitHub did not pass this commit, or did not answer."""
+
+
+def _push_main(root):
+    """Returns False if GitHub wants to see the gate pass this commit first."""
+    try:
+        run_git(root, "push", "-q", "origin", "HEAD:refs/heads/main")
+        return True
+    except RuntimeError as error:
+        if "GH013" in str(error) or "GH006" in str(error):
+            return False
+        raise
+
+
+def publish(root, sleep=time.sleep):
+    """Push HEAD to main. If main has the rule that asks for the gate, show the commit to the gate first."""
+    if _push_main(root):
+        return
+    branch = f"{SAVE}{run_git(root, 'rev-parse', 'HEAD').strip()[:12]}"
+    run_git(root, "push", "-q", "origin", f"HEAD:refs/heads/{branch}")
+    try:
+        for wait in GATE_WAITS:
+            sleep(wait)
+            if _push_main(root):
+                return
+    finally:
+        run_git(root, "push", "-q", "origin", "--delete", branch, check=False)
+    raise NotPassed("The check on GitHub did not pass this work.")
 
 
 def fetch(root):
@@ -72,11 +105,11 @@ def acquire(root, run_id, now, wait_minutes, sleep=time.sleep, before_push=None)
         if before_push:
             before_push(failures)
         try:
-            run_git(root, "push", "-q", "origin", "HEAD:refs/heads/main")
+            publish(root, sleep)
             return
-        except RuntimeError:
+        except RuntimeError as error:
             run_git(root, "reset", "-q", "--hard", "origin/main")
-            if failures == len(WAITS):
+            if failures == len(WAITS) or isinstance(error, NotPassed):
                 raise
             sleep(WAITS[failures])
             failures += 1

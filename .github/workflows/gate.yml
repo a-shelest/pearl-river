@@ -1,0 +1,60 @@
+# Decides what may go into main. Both events use this file and the scripts from main, so a branch cannot change its own
+# check. The code of the branch is fetched and read, never run.
+name: Gate
+
+on:
+  workflow_run:
+    workflows: [Save]
+    types: [requested]
+  pull_request_target:
+    branches: [main]
+
+permissions:
+  contents: read
+  statuses: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  REPO: ${{ github.repository }}
+  COMMIT: ${{ github.event.pull_request.head.sha || github.event.workflow_run.head_sha }}
+  RUN_PAGE: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+jobs:
+  look:
+    if: github.event_name == 'pull_request_target' || github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      result: ${{ steps.look.outputs.result }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - id: look
+        name: Look at every commit
+        run: |
+          set -euo pipefail
+          git fetch -q origin "$COMMIT"
+          if python3 scripts/gate.py "$COMMIT" | tee -a "$GITHUB_STEP_SUMMARY"; then
+            echo "result=passed" >> "$GITHUB_OUTPUT"
+            gh api "repos/$REPO/statuses/$COMMIT" -f state=success -f context=gate -f target_url="$RUN_PAGE" \
+              -f description="Only knowledge pages"
+          else
+            echo "result=owner" >> "$GITHUB_OUTPUT"
+            gh api "repos/$REPO/statuses/$COMMIT" -f state=pending -f context=gate -f target_url="$RUN_PAGE" \
+              -f description="Needs the owner: see the list on this page"
+          fi
+
+  owner:
+    name: The owner approves
+    needs: look
+    if: github.event_name == 'pull_request_target' && needs.look.outputs.result == 'owner'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: protected-files
+    steps:
+      - run: |
+          gh api "repos/$REPO/statuses/$COMMIT" -f state=success -f context=gate -f target_url="$RUN_PAGE" \
+            -f description="Approved by the owner"

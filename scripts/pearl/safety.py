@@ -68,18 +68,18 @@ def _added(root, commit, path=None):
     return "\n".join(added)
 
 
-def _licence_problem(root, path):
-    meta, _ = parse_page(run_git(root, "show", f"HEAD:{path}.md", check=False))
+def _licence_problem(root, path, head):
+    meta, _ = parse_page(run_git(root, "show", f"{head}:{path}.md", check=False))
     if not str(meta.get("licence", "")).lower().startswith(OPEN_LICENCES) or not meta.get("source"):
         return f"{path}: needs {path}.md with its source and a licence that allows sharing"
     return None
 
 
-def check_outgoing(root, base="origin/main"):
+def check_outgoing(root, base="origin/main", head="HEAD"):
     root = Path(root)
     settings = parse_page(run_git(root, "show", f"{base}:config.md"))[0]
     problems, attachments = [], set()
-    for commit in run_git(root, "rev-list", "--reverse", f"{base}..HEAD").split():
+    for commit in run_git(root, "rev-list", "--reverse", f"{base}..{head}").split():
         where = f"commit {commit[:7]}"
         details = run_git(root, "show", "-s", "--format=%an <%ae>%n%cn <%ce>%n%B", commit)
         problems += [f"{where} message or author: contains {what}" for what in _findings(details)]
@@ -99,7 +99,7 @@ def check_outgoing(root, base="origin/main"):
             if path.startswith(ATTACHMENTS):
                 attachments.add(path.removesuffix(".md"))
     for path in sorted(attachments):
-        exists = run_git(root, "ls-tree", "--name-only", "HEAD", "--", path).strip()
+        exists = run_git(root, "ls-tree", "--name-only", head, "--", path).strip()
         if exists and path != f"{ATTACHMENTS}index":
-            problems.append(_licence_problem(root, path))
+            problems.append(_licence_problem(root, path, head))
     return [problem for problem in problems if problem]

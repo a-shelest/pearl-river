@@ -1,0 +1,15 @@
+# Research runs push their work to a claude/save- branch first. This only wakes the gate, which runs from main.
+name: Save
+
+on:
+  push:
+    branches: ["claude/save-**"]
+
+permissions: {}
+
+jobs:
+  wake-the-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "The gate on main looks at this commit."
