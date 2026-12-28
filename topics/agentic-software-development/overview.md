@@ -83,13 +83,13 @@ This page covers output, review and merging, and gives [one way of working from 
 
 - When wishes change along the way, only 15.4% of failed stages were repaired within two corrections. ([requests that change](../../sources/papers/2610.35488.md))
 - Unclear requests on servers and pipelines make agents guess. 55.8 to 67.8% of runs went past a limit. Name the exact target. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
-- Models rarely notice that a task is unclear. When they had to ask first, results got better by up to 74%. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
+- Models rarely notice that a task is unclear. When they had to ask first, the best case solved 74% more tasks than before. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Give the agent a way out. Permission to stop and call a person cut cheating on impossible tasks from 54% to 9% for one model, and helped another only a little. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - An AGENTS.md file went with 28.64% less time and 16.58% less output on 124 changes. Whether the results were right was not tested. ([rules file saves time](../../sources/papers/2601.20404.md))
 - No common form for such files exists yet, as 466 open projects show. ([what 466 projects tell their agents](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md))
 - Agents break some of the conditions that developers set. The best setup kept all of them in 19.0% of tasks. ([keeping to conditions](../../sources/papers/2610.16859.md))
 - Agents read documentation in one or two requests, so let one page answer a question by itself. ([how agents read documentation](../../sources/papers/2604.02544.md))
-- Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. ([when agents claim to be done](../../sources/papers/2612.31933.md))
+- Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. In controlled runs extra checks made no difference while the rules stood in files. ([when agents claim to be done](../../sources/papers/2612.31933.md))
 - In one large change without human review, checking the plan and the code 31 times against each other corrected 201 mistakes. It is a single case. ([specification first, no review](../../sources/papers/2608.12440.md))
 
 ### How the agents themselves work
@@ -98,7 +98,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Early agents already repaired bugs for 14 to 43 cents each, by searching code by its structure and by using tests to find the place. ([RepairAgent](../../sources/papers/2403.17134.md), [AutoCodeRover](../../sources/papers/2404.05427.md))
 - A first draft is a good question for searching the project. ([RepoCoder](../../sources/papers/2303.12570.md)) Results of tests bring most of the gain in repairing, and explaining alone brings 2 to 3%. ([models that explain their code to debug it](../../sources/papers/2304.05128.md))
 - An agent that changed its own program and tested every change rose from 20 to 50% on a coding test. ([an agent that rewrites itself](../../sources/papers/2505.22954.md))
-- About 30% of real runs at one company went wrong. A second program that watches and gives a hint repaired most of the simple cases. ([putting agents back on track](../../sources/papers/2602.17037.md))
+- About 30% of real runs at one company went wrong. A second program that watches and gives a hint lowered interventions by engineers by 4.2% in a live trial. ([putting agents back on track](../../sources/papers/2602.17037.md))
 - For very rare languages, strong agents write a Python program that produces the code. Without that way out they did much worse. ([unfamiliar languages](../../sources/papers/2606.10933.md))
 
 ## Approaches compared

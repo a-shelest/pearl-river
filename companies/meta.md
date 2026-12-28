@@ -21,7 +21,7 @@ Read Meta for its engineering reports, and not for a product to build on. Its re
 ### Agents at work inside Meta
 
 - A program that only routes work to 14 specialised agents replaced one agent that knew everything and mixed up its rules. Preparing a data column fell from about a day to under an hour. ([Meta's thin orchestrator](../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md))
-- In real use about 30% of the runs of a coding agent went wrong. A second program that watches and gives hints lowered tool failures and interventions in a live trial. ([putting agents back on track](../sources/papers/2602.17037.md))
+- In real use about 30% of the runs of a coding agent went wrong. A second program that watches and gives hints lowered tool failures and interventions by about 4% each in a live trial. ([putting agents back on track](../sources/papers/2602.17037.md))
 - A small team built an app in eight weeks with agents that test their own work. The largest gains came from simpler code and better tools, not from prompts. ([Meta builds an app with agents](../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md))
 - Expert corrections become changes to knowledge files, which must pass all older cases before a person approves them. ([Meta's second brain](../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
 - Investigating slow code takes about 30 minutes in place of ten hours, with shared tools and skills written by experts. ([Meta's efficiency agents](../sources/articles/engineering.fb.com-2026-04-16-developer-tools-capacity-efficiency-at-meta-how-un-44a040.md))

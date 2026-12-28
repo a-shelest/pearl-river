@@ -23,7 +23,7 @@ Do not give managers numbers that nobody checked. With the tables alone, strong 
 ### How good it is
 
 - In a test with real company databases, an agent solved 21.3% of the tasks in 2024, against 91.2% in an older and simpler test. ([Spider 2.0](../../sources/papers/2411.07763.md))
-- On the usual public test the best model of 2023 was right in 40% and people in 93%. ([the BIRD test](../../sources/papers/2305.03111.md))
+- On the usual public test the best system of 2023 was right in 56% and people in 93%. ([the BIRD test](../../sources/papers/2305.03111.md))
 - A good result in one kind of SQL does not carry over to all. Over 16 kinds, the average ran from 29.0 to 48.9%. ([the same question in 16 kinds of SQL](../../sources/papers/2606.08018.md))
 - By 2026 an agent that looks at the data first reached about 60% on versions of that test. ([look at the data, then ask](../../sources/papers/2606.05836.md))
 - Experts judged 53% of the answers of LinkedIn's chatbot correct or close. More than 300 people use it each week. ([LinkedIn's data chatbot](../../sources/papers/2507.14372.md))
