@@ -22,7 +22,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 
 - People refused only about 3.5% of an agent's requests to change a file. ([who is watching](../../sources/papers/2612.36092.md))
 - When they explained a refusal, 64% gave a new direction and 5% named a danger. Most of those directions were needs the agent had not been told. ([who is watching](../../sources/papers/2612.36092.md))
-- After moving to automatic approval, 47 people refused less, and their guidance did not clearly appear elsewhere. ([who is watching](../../sources/papers/2612.36092.md))
+- After moving to automatic approval, 47 people refused in 2.3 points fewer of their tasks (from 4.0%), and their guidance did not clearly appear elsewhere. ([who is watching](../../sources/papers/2612.36092.md))
 - An automatic guard could skip a third of approvals, but let through 13% of what people had declined. None could save approvals with no such miss. ([approvals saved](../../sources/papers/2612.21585.md))
 - Models do not know well when to ask. In banking cases one model missed 26.7% of actions that needed approval. ([approval in banking](../../sources/papers/2612.04538.md))
 - Ask before steps that change something. Each wrong one cut the odds of success by up to 96% in service tasks, while wrong steps that only read hardly mattered. ([steps that change something](../../sources/papers/2512.07850.md))
