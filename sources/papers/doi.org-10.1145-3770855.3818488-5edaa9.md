@@ -31,14 +31,14 @@ Large mobile applications are still hard for agents. Plan for close review, and 
 
 ## Claim check
 
-- Measured: share of tasks where the text of the change passed all checks, and share of checks passed.
-- Compared with: other agents and models. No person was measured on the same checks. The engineers' own change passes all of them.
-- Size of the effect: 12% at best, 28.1% of the checks at best.
-- Typical or best: 12% is the best. The setups range from 0 or 2 to 12%, and most lie between 4 and 10%.
-- Sample and chance: 50 tasks. One setup was run three times and gave 6, 8 and 6%, another gave 4% each time. Ranges for the number of files are shown, no test between agents.
-- Costs: 0.02 to 9.33 dollars for a task. The cheapest of the best three cost 1.30 dollars.
-- End result: no. A change that looks right, not a working function.
-- Holds for: one large iPhone application of 2025 and models up to early 2026.
-- Cause or link: agent and prompt are causes, within the small sample. The number of files is only a link, since harder tasks touch more files.
-- Version: open version 1, arXiv 2602.09540, February 2026. The published one was not compared.
-- Where: 12% and 22 setups: Figure 4, p. 5. Way of testing: section 2.5, p. 4. Six times: Figure 6, p. 5. Files: Figure 5, p. 5. Prompts: Table 4, p. 6. Missing switch: section 3.9, p. 6. Limits: p. 8.
+- **Measured:** share of tasks where the text of the change passed all checks, and share of checks passed.
+- **Compared with:** other agents and models. No person was measured on the same checks. The engineers' own change passes all of them.
+- **Size of the effect:** 12% at best, 28.1% of the checks at best.
+- **Typical or best:** 12% is the best. The setups range from 0 or 2 to 12%, and most lie between 4 and 10%.
+- **Sample and chance:** 50 tasks. One setup was run three times and gave 6, 8 and 6%, another gave 4% each time. Ranges for the number of files are shown, no test between agents.
+- **Costs:** 0.02 to 9.33 dollars for a task. The cheapest of the best three cost 1.30 dollars.
+- **End result:** no. A change that looks right, not a working function.
+- **Holds for:** one large iPhone application of 2025 and models up to early 2026.
+- **Cause or link:** agent and prompt are causes, within the small sample. The number of files is only a link, since harder tasks touch more files.
+- **Version:** open version 1, arXiv 2602.09540, February 2026. The published one was not compared.
+- **Where:** 12% and 22 setups: Figure 4, p. 5. Way of testing: section 2.5, p. 4. Six times: Figure 6, p. 5. Files: Figure 5, p. 5. Prompts: Table 4, p. 6. Missing switch: section 3.9, p. 6. Limits: p. 8.

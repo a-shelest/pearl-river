@@ -32,14 +32,14 @@ Corrected on 2026-12-29: the small gain over methods without a model was missing
 
 ## Claim check
 
-- Measured: share of failures where the right service is named first.
-- Compared with: methods with and without a language model.
-- Size of the effect: about 26 points over other agents, 7 to 8 over the best statistics.
-- Typical or best: averages of three runs.
-- Sample and chance: 90 failures in each set. Against the best other agent 27 to 4 and 35 to 12 cases in favour (p below 0.001).
-- Costs: about 53 to 63 seconds and 33,000 to 90,000 tokens for each failure, about 2 cents.
-- End result: the right name, not a repaired service.
-- Holds for: planted failures in two demonstration shops.
-- Cause or link: cause.
-- Version: arXiv 2608.08968, the open version of the ASE 2026 paper.
-- Where: accuracy: Table 1, section 5.3.1. Test for chance and third set: the same section. Cost: section on the choice of model. Limits: section 8.
+- **Measured:** share of failures where the right service is named first.
+- **Compared with:** methods with and without a language model.
+- **Size of the effect:** about 26 points over other agents, 7 to 8 over the best statistics.
+- **Typical or best:** averages of three runs.
+- **Sample and chance:** 90 failures in each set. Against the best other agent 27 to 4 and 35 to 12 cases in favour (p below 0.001).
+- **Costs:** about 53 to 63 seconds and 33,000 to 90,000 tokens for each failure, about 2 cents.
+- **End result:** the right name, not a repaired service.
+- **Holds for:** planted failures in two demonstration shops.
+- **Cause or link:** cause.
+- **Version:** arXiv 2608.08968, the open version of the ASE 2026 paper.
+- **Where:** accuracy: Table 1, section 5.3.1. Test for chance and third set: the same section. Cost: section on the choice of model. Limits: section 8.

@@ -29,14 +29,14 @@ The tutor helps with the topic at hand, about as much as a human one. Do not pro
 
 ## Claim check
 
-- Measured: right answers in the platform, a test of eight questions, and an outside test before and after.
-- Compared with: videos and hints, and expert human tutors.
-- Size of the effect: 13 points right after help, 8 on the next kind of question, 2 to 4 on the test in the middle.
-- Typical or best: averages.
-- Sample and chance: 1,179 pupils. The first two results are almost certain, the test in the middle is 88 to 97% sure.
-- Costs: not found in the parts read.
-- End result: none that is clear on the outside test.
-- Holds for: mathematics in British state schools, with a person who checks.
-- Cause or link: an experiment.
-- Version: 29 October 2026.
-- Where: safety: section 3.1. Learning: section 3.2, Figure 4. Outside test: summary. 94.7%: section 3.1.
+- **Measured:** right answers in the platform, a test of eight questions, and an outside test before and after.
+- **Compared with:** videos and hints, and expert human tutors.
+- **Size of the effect:** 13 points right after help, 8 on the next kind of question, 2 to 4 on the test in the middle.
+- **Typical or best:** averages.
+- **Sample and chance:** 1,179 pupils. The first two results are almost certain, the test in the middle is 88 to 97% sure.
+- **Costs:** not found in the parts read.
+- **End result:** none that is clear on the outside test.
+- **Holds for:** mathematics in British state schools, with a person who checks.
+- **Cause or link:** an experiment.
+- **Version:** 29 October 2026.
+- **Where:** safety: section 3.1. Learning: section 3.2, Figure 4. Outside test: summary. 94.7%: section 3.1.

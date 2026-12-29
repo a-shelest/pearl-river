@@ -23,14 +23,14 @@ Written by the seller. The page names no prices and no limits on the number of r
 
 ## Claim check
 
-- Measured: does not apply. The documentation of a product.
-- Compared with: nothing. The comparison with AWS is ours.
-- Size of the effect: does not apply. The page says that leaks become less likely, without a number.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: not on this page. It links to the prices.
-- End result: does not apply.
-- Holds for: Azure.
-- Cause or link: does not apply.
-- Version: page as read on 30 December 2026.
-- Where: three uses and two tiers: opening lists. Addresses: "Centralize application secrets". Roles and hardware: "Securely store secrets and keys". Logs: "Monitor access and use". Copies: "Simplified administration of application secrets".
+- **Measured:** does not apply. The documentation of a product.
+- **Compared with:** nothing. The comparison with AWS is ours.
+- **Size of the effect:** does not apply. The page says that leaks become less likely, without a number.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** not on this page. It links to the prices.
+- **End result:** does not apply.
+- **Holds for:** Azure.
+- **Cause or link:** does not apply.
+- **Version:** page as read on 30 December 2026.
+- **Where:** three uses and two tiers: opening lists. Addresses: heading "Centralize application secrets". Roles and hardware: "Securely store secrets and keys". Logs: "Monitor access and use". Copies: "Simplified administration of application secrets".

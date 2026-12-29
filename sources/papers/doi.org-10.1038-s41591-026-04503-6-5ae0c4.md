@@ -33,14 +33,14 @@ Fewer mistakes on paper do not have to mean healthier patients. An earlier study
 
 ## Claim check
 
-- Measured: treatment failure within 14 days, and experts' judgement of records.
-- Compared with: the same record system without the model.
-- Size of the effect: none shown for patients. The odds of a fitting treatment plan were 1.71 times as high.
-- Typical or best: averages of all patients.
-- Sample and chance: 9,691 patients of 103 officers, assigned by chance. P = 0.13 for the main measure.
-- Costs: 0.04 dollars for each patient for the model.
-- End result: yes, patients' health.
-- Holds for: primary care in a private network in Nairobi.
-- Cause or link: cause.
-- Version: published version, free copy of the London School of Hygiene and Tropical Medicine.
-- Where: failure and range: summary, "Primary outcome" and Table 2, p. 3 and 4. Warnings, records and drugs: "Secondary outcomes", p. 3, Figure 2. Cost: Results, p. 3. Limits: Discussion.
+- **Measured:** treatment failure within 14 days, and experts' judgement of records.
+- **Compared with:** the same record system without the model.
+- **Size of the effect:** none shown for patients. The odds of a fitting treatment plan were 1.71 times as high.
+- **Typical or best:** averages of all patients.
+- **Sample and chance:** 9,691 patients of 103 officers, assigned by chance. P = 0.13 for the main measure.
+- **Costs:** 0.04 dollars for each patient for the model.
+- **End result:** yes, patients' health.
+- **Holds for:** primary care in a private network in Nairobi.
+- **Cause or link:** cause.
+- **Version:** published version, free copy of the London School of Hygiene and Tropical Medicine.
+- **Where:** failure and range: summary, "Primary outcome" and Table 2, p. 3 and 4. Warnings, records and drugs: "Secondary outcomes", p. 3, Figure 2. Cost: Results, p. 3. Limits: Discussion.

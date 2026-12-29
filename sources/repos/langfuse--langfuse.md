@@ -26,14 +26,14 @@ The maker's documentation. Nothing was run, and no independent comparison of qua
 
 ## Claim check
 
-- Measured: does not apply. Licence and documentation were read.
-- Compared with: nothing.
-- Size of the effect: does not apply.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: free to host apart from the paid folders. The price of the paid licence is not on the pages read.
-- End result: does not apply.
-- Holds for: version 4.
-- Cause or link: does not apply.
-- Version: pages and main branch opened on 30 December 2026.
-- Where: licence: LICENSE, first list, and "Open source" page. Ways to host: "Self-host Langfuse", table of options. Services: diagram on the "Open source" page. Owner: copyright line of LICENSE.
+- **Measured:** does not apply. Licence and documentation were read.
+- **Compared with:** nothing.
+- **Size of the effect:** does not apply.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** free to host apart from the paid folders. The price of the paid licence is not on the pages read.
+- **End result:** does not apply.
+- **Holds for:** version 4.
+- **Cause or link:** does not apply.
+- **Version:** pages and main branch opened on 30 December 2026.
+- **Where:** licence: LICENSE, first list, and "Open source" page. Ways to host: "Self-host Langfuse", table of options. Services: diagram on the "Open source" page. Owner: copyright line of LICENSE.

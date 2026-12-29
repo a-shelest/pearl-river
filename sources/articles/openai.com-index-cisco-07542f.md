@@ -26,14 +26,14 @@ topics: [agentic-software-development,practice-coding,companies]
 
 ## Claim check
 
-- Measured: not stated how. Defects repaired in a given time, and length of builds.
-- Compared with: work by hand before, without numbers.
-- Size of the effect: 10 to 15 times, about 20%.
-- Typical or best: one company's chosen successes.
-- Sample and chance: not stated.
-- Costs: not stated.
-- End result: repairs done. Whether they held is not said.
-- Holds for: a very large company that worked closely with the seller.
-- Cause or link: a claim.
-- Version: the page of 27 May 2026, read on 2026-12-30.
-- Where: section "Using Codex for critical engineering workflows".
+- **Measured:** not stated how. Defects repaired in a given time, and length of builds.
+- **Compared with:** work by hand before, without numbers.
+- **Size of the effect:** 10 to 15 times, about 20%.
+- **Typical or best:** one company's chosen successes.
+- **Sample and chance:** not stated.
+- **Costs:** not stated.
+- **End result:** repairs done. Whether they held is not said.
+- **Holds for:** a very large company that worked closely with the seller.
+- **Cause or link:** a claim.
+- **Version:** the page of 27 May 2026, read on 2026-12-30.
+- **Where:** section "Using Codex for critical engineering workflows".

@@ -26,14 +26,14 @@ List prices for one region. Traffic out of the cloud, storage and records cost e
 
 ## Claim check
 
-- Measured: does not apply. A list of prices.
-- Compared with: nothing on the page.
-- Size of the effect: does not apply.
-- Typical or best: list price in Iowa, one of the cheapest regions.
-- Sample and chance: does not apply.
-- Costs: see above.
-- End result: does not apply.
-- Holds for: Iowa.
-- Cause or link: does not apply.
-- Version: opened again on 30 December 2026, prices unchanged since 28 December.
-- Where: table "Requests-based billing" and the one for billing by instance.
+- **Measured:** does not apply. A list of prices.
+- **Compared with:** nothing on the page.
+- **Size of the effect:** does not apply.
+- **Typical or best:** list price in Iowa, one of the cheapest regions.
+- **Sample and chance:** does not apply.
+- **Costs:** see above.
+- **End result:** does not apply.
+- **Holds for:** Iowa.
+- **Cause or link:** does not apply.
+- **Version:** opened again on 30 December 2026, prices unchanged since 28 December.
+- **Where:** table "Requests-based billing" and the one for billing by instance.

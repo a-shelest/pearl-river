@@ -25,14 +25,14 @@ The maker's documentation, with no prices or measurements. The page does not say
 
 ## Claim check
 
-- Measured: does not apply. The page lists parts of a product.
-- Compared with: nothing.
-- Size of the effect: does not apply. "Sub-second cold starts" is a promise without a measurement.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: not stated.
-- End result: does not apply.
-- Holds for: Google Cloud.
-- Cause or link: does not apply.
-- Version: no date on the page. Opened again on 30 December 2026.
-- Where: introduction, and the lists "Build", "Scale" and "Govern".
+- **Measured:** does not apply. The page lists parts of a product.
+- **Compared with:** nothing.
+- **Size of the effect:** does not apply. "Sub-second cold starts" is a promise without a measurement.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** not stated.
+- **End result:** does not apply.
+- **Holds for:** Google Cloud.
+- **Cause or link:** does not apply.
+- **Version:** no date on the page. Opened again on 30 December 2026.
+- **Where:** introduction, and the lists under the heading "Build", "Scale" and "Govern".

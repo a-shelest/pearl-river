@@ -26,14 +26,14 @@ Written by the seller, without prices or measured speed.
 
 ## Claim check
 
-- Measured: does not apply. The page describes features.
-- Compared with: the three services of Microsoft with each other.
-- Size of the effect: does not apply.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: not stated.
-- End result: does not apply.
-- Holds for: Azure, on the date of the page. Some features need a higher edition, which the page does not say for each one.
-- Cause or link: does not apply.
-- Version: page of 12 June 2026, opened again on 30 December 2026.
-- Where: tables "Choose a candidate service", "Scalability and throughput" and "Messaging features".
+- **Measured:** does not apply. The page describes features.
+- **Compared with:** the three services of Microsoft with each other.
+- **Size of the effect:** does not apply.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** not stated.
+- **End result:** does not apply.
+- **Holds for:** Azure, on the date of the page. Some features need a higher edition, which the page does not say for each one.
+- **Cause or link:** does not apply.
+- **Version:** page of 12 June 2026, opened again on 30 December 2026.
+- **Where:** table under the heading "Choose a candidate service", "Scalability and throughput" and "Messaging features".

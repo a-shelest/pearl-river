@@ -29,14 +29,14 @@ topics: [workflows-and-orchestration]
 
 ## Claim check
 
-- Measured: tasks solved, questions right, and calculated scores for molecules and plans.
-- Compared with: the model alone, an earlier method of criticism, and DSPy.
-- Size of the effect: 5 points in programming, 1.4 to 4 points in science, 0 to 7 points against DSPy.
-- Typical or best: averages. The earlier method had one example in its prompt and this one none.
-- Sample and chance: five runs in programming with a spread of 1 to 2 points. For science and prompts no spread is given in the parts read.
-- Costs: up to one more call for each link between steps in each round. No amount in money.
-- End result: for programming and questions yes, for medicine and chemistry no.
-- Holds for: tasks where a result can be criticised or tested.
-- Cause or link: cause, with the unequal number of answers as an exception.
-- Version: open version, arXiv 2406.07496, June 2024.
-- Where: programming: Table 1, p. 8. Science: Table 2, p. 10, and the vote: section 3.2, p. 9. Prompts: Table 3, p. 11.
+- **Measured:** tasks solved, questions right, and calculated scores for molecules and plans.
+- **Compared with:** the model alone, an earlier method of criticism, and DSPy.
+- **Size of the effect:** 5 points in programming, 1.4 to 4 points in science, 0 to 7 points against DSPy.
+- **Typical or best:** averages. The earlier method had one example in its prompt and this one none.
+- **Sample and chance:** five runs in programming with a spread of 1 to 2 points. For science and prompts no spread is given in the parts read.
+- **Costs:** up to one more call for each link between steps in each round. No amount in money.
+- **End result:** for programming and questions yes, for medicine and chemistry no.
+- **Holds for:** tasks where a result can be criticised or tested.
+- **Cause or link:** cause, with the unequal number of answers as an exception.
+- **Version:** open version, arXiv 2406.07496, June 2024.
+- **Where:** programming: Table 1, p. 8. Science: Table 2, p. 10, and the vote: section 3.2, p. 9. Prompts: Table 3, p. 11.

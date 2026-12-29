@@ -29,14 +29,14 @@ Corrected on 2026-12-29: this note said that the scanners disagree. One is stric
 
 ## Claim check
 
-- Measured: share of valid setups that pass every rule of a scanner.
-- Compared with: seven models and three levels of instruction. No people.
-- Size of the effect: for the best model 3 to 92.5% on Trivy, 0 to 23.1% on Checkov.
-- Typical or best: the best of seven models.
-- Sample and chance: 3,570 runs. 134 valid ones behind the main numbers, intervals 86.8 to 95.9 and 16.8 to 31.0. Tested for chance.
-- Costs: not stated in the parts read.
-- End result: a clean scan, not an attack that was stopped.
-- Holds for: AWS and Terraform.
-- Cause or link: cause for the instructions.
-- Version: arXiv 2608.02672, the open version of the SBSeg 2026 paper.
-- Where: passes: table in section 4.2. Both scanners: Table 7. Sending back: Table 8. Limits: section 4.7.
+- **Measured:** share of valid setups that pass every rule of a scanner.
+- **Compared with:** seven models and three levels of instruction. No people.
+- **Size of the effect:** for the best model 3 to 92.5% on Trivy, 0 to 23.1% on Checkov.
+- **Typical or best:** the best of seven models.
+- **Sample and chance:** 3,570 runs. 134 valid ones behind the main numbers, intervals 86.8 to 95.9 and 16.8 to 31.0. Tested for chance.
+- **Costs:** not stated in the parts read.
+- **End result:** a clean scan, not an attack that was stopped.
+- **Holds for:** AWS and Terraform.
+- **Cause or link:** cause for the instructions.
+- **Version:** arXiv 2608.02672, the open version of the SBSeg 2026 paper.
+- **Where:** passes: table in section 4.2. Both scanners: Table 7. Sending back: Table 8. Limits: section 4.7.

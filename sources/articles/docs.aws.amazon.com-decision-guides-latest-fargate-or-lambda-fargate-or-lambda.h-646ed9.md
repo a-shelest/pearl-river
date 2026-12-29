@@ -29,14 +29,14 @@ Written by the seller. It leaves out the comparison of cost at a steady load. At
 
 ## Claim check
 
-- Measured: does not apply. A guide to products.
-- Compared with: the two services with each other. Not with other clouds or with a rented machine.
-- Size of the effect: does not apply.
-- Typical or best: limits are the highest possible values.
-- Sample and chance: does not apply.
-- Costs: how each is charged, without a price.
-- End result: does not apply.
-- Holds for: AWS.
-- Cause or link: does not apply. The advice is the seller's experience.
-- Version: page as read on 30 December 2026.
-- Where: fit, memory and time: table "side-by-side comparison". Waiting: "Runtime/use cases". Start from rest: "Cold start and cold-start mitigation".
+- **Measured:** does not apply. A guide to products.
+- **Compared with:** the two services with each other. Not with other clouds or with a rented machine.
+- **Size of the effect:** does not apply.
+- **Typical or best:** limits are the highest possible values.
+- **Sample and chance:** does not apply.
+- **Costs:** how each is charged, without a price.
+- **End result:** does not apply.
+- **Holds for:** AWS.
+- **Cause or link:** does not apply. The advice is the seller's experience.
+- **Version:** page as read on 30 December 2026.
+- **Where:** fit, memory and time: table "side-by-side comparison". Waiting: "Runtime/use cases". Start from rest: "Cold start and cold-start mitigation".

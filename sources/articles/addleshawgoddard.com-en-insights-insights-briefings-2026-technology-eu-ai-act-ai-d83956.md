@@ -27,14 +27,14 @@ A law firm's summary of 1 July 2026, a few weeks before the change took effect. 
 
 ## Claim check
 
-- Measured: does not apply. A summary of a law.
-- Compared with: the dates before the change.
-- Size of the effect: 16 months more for high-risk uses.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: not stated.
-- End result: a duty, not a result.
-- Holds for: the European Union.
-- Cause or link: does not apply.
-- Version: 1 July 2026.
-- Where: dates: "High-risk AI". Marking: "AI transparency". Staff: "AI literacy". Ban: "Ban on explicit deepfakes". Machines: "Overlap between AI Act and sectoral legislation".
+- **Measured:** does not apply. A summary of a law.
+- **Compared with:** the dates before the change.
+- **Size of the effect:** 16 months more for high-risk uses.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** not stated.
+- **End result:** a duty, not a result.
+- **Holds for:** the European Union.
+- **Cause or link:** does not apply.
+- **Version:** 1 July 2026.
+- **Where:** dates: heading "High-risk AI". Marking: "AI transparency". Staff: "AI literacy". Ban: "Ban on explicit deepfakes". Machines: "Overlap between AI Act and sectoral legislation".

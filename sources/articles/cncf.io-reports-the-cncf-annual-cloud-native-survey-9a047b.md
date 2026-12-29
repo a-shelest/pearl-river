@@ -31,14 +31,14 @@ Kubernetes is common, so skills and tools for it are easy to find. That does not
 
 ## Claim check
 
-- Measured: answers of people about their organization.
-- Compared with: the same survey in 2023 and 2024. The people are not the same.
-- Size of the effect: 66 to 82% with Kubernetes in production in two years.
-- Typical or best: shares of all who answered the question. "Do not know" was left out.
-- Sample and chance: 628 people, 351 for the 82% and 213 for the use with AI. No test of the change over the years.
-- Costs: not stated.
-- End result: use, not success.
-- Holds for: organizations that use the software themselves and already use containers.
-- Cause or link: neither. The report explains the growth with its own opinion.
-- Version: report of January 2026, survey of September 2025.
-- Where: 82%: Figure 8, p. 11. 56% and the challenges: Figures 6 and 7, p. 10. 66% and 23%: Figure 1, p. 6. Method: p. 22.
+- **Measured:** answers of people about their organization.
+- **Compared with:** the same survey in 2023 and 2024. The people are not the same.
+- **Size of the effect:** 66 to 82% with Kubernetes in production in two years.
+- **Typical or best:** shares of all who answered the question. "Do not know" was left out.
+- **Sample and chance:** 628 people, 351 for the 82% and 213 for the use with AI. No test of the change over the years.
+- **Costs:** not stated.
+- **End result:** use, not success.
+- **Holds for:** organizations that use the software themselves and already use containers.
+- **Cause or link:** neither. The report explains the growth with its own opinion.
+- **Version:** report of January 2026, survey of September 2025.
+- **Where:** 82%: Figure 8, p. 11. 56% and the challenges: Figures 6 and 7, p. 10. 66% and 23%: Figure 1, p. 6. Method: p. 22.

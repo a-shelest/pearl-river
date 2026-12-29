@@ -28,14 +28,14 @@ topics: [industry-finance,industry-customer-service,tools-and-protocols]
 
 ## Claim check
 
-- Measured: rating by experts in four qualities, and time.
-- Compared with: the summary that a person had written earlier for the same complaint.
-- Size of the effect: 24.6% better, 65.8% equal.
-- Typical or best: the middle time. The slowest 5% took over 95 seconds.
-- Sample and chance: 187 cases drawn by chance, 18 experts, ranges given. Between 18 and 31% were better.
-- Costs: not found in the parts read.
-- End result: a summary that a person then uses. The outcome for customers is not in the parts read.
-- Holds for: one bank, with GPT-4.1.
-- Cause or link: a paired comparison.
-- Version: EMNLP 2026, industry track.
-- Where: ratings: section 5.1 and its table. Time: section after 5.3, Figure 3. Tools: section 4.1. Limits: section 7.
+- **Measured:** rating by experts in four qualities, and time.
+- **Compared with:** the summary that a person had written earlier for the same complaint.
+- **Size of the effect:** 24.6% better, 65.8% equal.
+- **Typical or best:** the middle time. The slowest 5% took over 95 seconds.
+- **Sample and chance:** 187 cases drawn by chance, 18 experts, ranges given. Between 18 and 31% were better.
+- **Costs:** not found in the parts read.
+- **End result:** a summary that a person then uses. The outcome for customers is not in the parts read.
+- **Holds for:** one bank, with GPT-4.1.
+- **Cause or link:** a paired comparison.
+- **Version:** EMNLP 2026, industry track.
+- **Where:** ratings: section 5.1 and its table. Time: section after 5.3, Figure 3. Tools: section 4.1. Limits: section 7.

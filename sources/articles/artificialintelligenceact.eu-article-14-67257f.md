@@ -33,14 +33,14 @@ A website by a private institute that shows the text of the law. The dates come 
 
 ## Claim check
 
-- Measured: does not apply. A law.
-- Compared with: does not apply.
-- Size of the effect: does not apply. The law does not say how well oversight works.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: not stated.
-- End result: a duty, not a result.
-- Holds for: high-risk uses in the European Union, from the dates above.
-- Cause or link: does not apply.
-- Version: as shown on 30 December 2026.
-- Where: duties: Article 14, paragraph 4, points a to e. Fit to the risk: paragraph 3. Two people: paragraph 5. Dates: note above the article.
+- **Measured:** does not apply. A law.
+- **Compared with:** does not apply.
+- **Size of the effect:** does not apply. The law does not say how well oversight works.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** not stated.
+- **End result:** a duty, not a result.
+- **Holds for:** high-risk uses in the European Union, from the dates above.
+- **Cause or link:** does not apply.
+- **Version:** as shown on 30 December 2026.
+- **Where:** duties: Article 14, paragraph 4, points a to e. Fit to the risk: paragraph 3. Two people: paragraph 5. Dates: note above the article.

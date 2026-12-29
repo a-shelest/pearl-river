@@ -4,6 +4,7 @@ Newest first. Built by `scripts/run.py`. Do not edit.
 
 | run | task | status | started (UTC) | finished (UTC) | items done |
 |---|---|---|---|---|---|
+| [2026-12-30-0210-snapshot-reading-ef58](runs/2026-12-30-0210-snapshot-reading-ef58.md) | snapshot-reading | running | 2026-12-29T16:11:08Z |  | 0 |
 | [2026-12-30-0100-snapshot-reading-e2a1](runs/2026-12-30-0100-snapshot-reading-e2a1.md) | snapshot-reading | finished | 2026-12-29T15:01:27Z | 2026-12-29T15:34:37Z | 0 |
 | [2026-12-29-1021-gap-research-397d](runs/2026-12-29-1021-gap-research-397d.md) | gap-research | finished | 2026-12-29T00:22:02Z | 2026-12-29T00:24:07Z | 3 |
 | [2026-12-29-0636-trends-89d5](runs/2026-12-29-0636-trends-89d5.md) | trends | finished | 2026-12-28T20:36:35Z | 2026-12-28T20:38:29Z | 0 |

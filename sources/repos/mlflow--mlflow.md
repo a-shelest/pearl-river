@@ -25,14 +25,14 @@ The maker's documentation. Nothing was run, and no independent comparison of qua
 
 ## Claim check
 
-- Measured: does not apply. Licence and documentation were read.
-- Compared with: nothing.
-- Size of the effect: does not apply.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: free software. The cost of running it is not stated.
-- End result: does not apply.
-- Holds for: SQLite is the default since version 3.7.0.
-- Cause or link: does not apply.
-- Version: documentation "latest" and the main branch, opened on 30 December 2026.
-- Where: licence: LICENSE.txt. Start and storage: "Self-hosting", with "Default Storage Backend Change" and "Docker Compose". Format and tokens: page "MLflow Tracing".
+- **Measured:** does not apply. Licence and documentation were read.
+- **Compared with:** nothing.
+- **Size of the effect:** does not apply.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** free software. The cost of running it is not stated.
+- **End result:** does not apply.
+- **Holds for:** SQLite is the default since version 3.7.0.
+- **Cause or link:** does not apply.
+- **Version:** documentation "latest" and the main branch, opened on 30 December 2026.
+- **Where:** licence: LICENSE.txt. Start and storage: "Self-hosting", with "Default Storage Backend Change" and "Docker Compose". Format and tokens: page "MLflow Tracing".

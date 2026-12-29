@@ -537,7 +537,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Benchmarking the Titans: A Multi-Dimensional Empirical Evaluation of LLM Code Generation Quality in the .NET Ecosystem](2608.22529.md) | 2026-08-23 | B | practice-languages, practice-coding |
 | [Does Rank Still Matter? Position Bias When AI Agents Shop on Our Behalf](2608.22697.md) | 2026-08-24 | B | industry-retail, evaluation |
 | [Who is the Agent to Blame? Localizing Faithfulness and Citation Mistakes in Agentic Deep Research](2608.24306.md) | 2026-08-25 | B | retrieval-and-rag, multi-agent-systems |
-| [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](2608.24314.md) | 2026-08-25 | B | evaluation, industry-customer-service |
+| [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](2608.24314.md) | 2026-08-25 | C | evaluation, industry-customer-service |
 | [When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs](2608.24569.md) | 2026-08-25 | B | multi-agent-systems, safety-and-security, workflows-and-orchestration |
 | [Spec-Driven Development as Prescribed and as Practiced](2608.25202.md) | 2026-08-25 | B | agentic-software-development |
 | [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](2608.25241.md) | 2026-08-26 | B | agentic-software-development |
@@ -993,7 +993,7 @@ Built by `scripts/run.py`. Do not edit.
 | [SmartC2Rust: Iterative, Feedback-Driven C-to-Rust Translation via Large Language Models for Safety and Equivalence](doi.org-10.1145-3744916.3773259-7c6ae5.md) | 2026-04-12 | A | practice-languages, practice-coding |
 | [Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?](doi.org-10.1145-3769733.3769747-9e2f50.md) | 2025-06-01 | A | industry-scientific-research, evaluation |
 | [LiveMCPBench: Can Agents Navigate an Ocean of MCP Tools?](doi.org-10.1145-3770855.3817478-6d7937.md) | 2026-08-08 | A | tools-and-protocols, evaluation |
-| [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](doi.org-10.1145-3770855.3818488-5edaa9.md) | 2026-08-08 | A | practice, evaluation |
+| [SWE-Bench Mobile: Can Large Language Model Agents Develop Industry-Level Mobile Applications?](doi.org-10.1145-3770855.3818488-5edaa9.md) | 2026-08-08 | B | practice, evaluation |
 | [Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows](doi.org-10.1145-3772318.3790850-d6b8a7.md) | 2026-04-13 | A | agentic-software-development, human-oversight |
 | [The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason](doi.org-10.1145-3786583.3786882-affaf6.md) | 2026-04-12 | A | evaluation, models-for-agents |
 | [TerraFormer: Automated Infrastructure-as-Code with LLMs Fine-Tuned via Policy-Guided Verifier Feedback](doi.org-10.1145-3786583.3786898-943ab4.md) | 2026-04-12 | A | languages, cloud, models-for-agents |

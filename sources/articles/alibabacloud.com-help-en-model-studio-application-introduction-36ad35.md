@@ -25,14 +25,14 @@ The maker's documentation. We did not check the regions in China.
 
 ## Claim check
 
-- Measured: does not apply. The page describes a product.
-- Compared with: its two kinds of application with each other.
-- Size of the effect: does not apply.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: not stated.
-- End result: does not apply.
-- Holds for: the Singapore region.
-- Cause or link: does not apply.
-- Version: page of 22 December 2026, opened on 30 December 2026.
-- Where: box "Important" for the limits, "Quick selection" and "Application comparison" for the two kinds.
+- **Measured:** does not apply. The page describes a product.
+- **Compared with:** its two kinds of application with each other.
+- **Size of the effect:** does not apply.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** not stated.
+- **End result:** does not apply.
+- **Holds for:** the Singapore region.
+- **Cause or link:** does not apply.
+- **Version:** page of 22 December 2026, opened on 30 December 2026.
+- **Where:** box "Important" for the limits, heading "Quick selection" and "Application comparison" for the two kinds.

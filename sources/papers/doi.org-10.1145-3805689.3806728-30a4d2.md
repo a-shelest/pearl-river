@@ -29,14 +29,14 @@ A good place to look up a product before using it. Missing safety information is
 
 ## Claim check
 
-- Measured: whether public information exists for 45 questions about each product.
-- Compared with: kinds of products and countries.
-- Size of the effect: 135 of 240, which is 56%.
-- Typical or best: all 30 products.
-- Sample and chance: chosen by rules, not at random. A second person checked every entry, and 37 of 1,350 differed.
-- Costs: does not apply.
-- End result: what is published, not how safe the products are.
-- Holds for: widely used products at the end of 2025.
-- Cause or link: does not apply.
-- Version: version 2 of 6 May 2026 on arXiv. Published at FAccT 2026.
-- Where: 135, four and 21: introduction, sections 4.5 and 4.6, Figure 6. No way to stop: section 4.4. Answers of makers and checking: section 3.4. Limits: section 6.2.
+- **Measured:** whether public information exists for 45 questions about each product.
+- **Compared with:** kinds of products and countries.
+- **Size of the effect:** 135 of 240, which is 56%.
+- **Typical or best:** all 30 products.
+- **Sample and chance:** chosen by rules, not at random. A second person checked every entry, and 37 of 1,350 differed.
+- **Costs:** does not apply.
+- **End result:** what is published, not how safe the products are.
+- **Holds for:** widely used products at the end of 2025.
+- **Cause or link:** does not apply.
+- **Version:** version 2 of 6 May 2026 on arXiv. Published at FAccT 2026.
+- **Where:** 135, four and 21: introduction, sections 4.5 and 4.6, Figure 6. No way to stop: section 4.4. Answers of makers and checking: section 3.4. Limits: section 6.2.

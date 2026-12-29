@@ -25,14 +25,14 @@ The project describes itself. The front page, the introduction of the documentat
 
 ## Claim check
 
-- Measured: does not apply. The pages describe a product.
-- Compared with: nothing in the parts read.
-- Size of the effect: does not apply.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: the library is free. No price for the platform on the pages read.
-- End result: does not apply.
-- Holds for: version 1.15 of the documentation.
-- Cause or link: does not apply.
-- Version: pages and main branch opened on 30 December 2026.
-- Where: styles: front page and "Introduction" of the documentation. Platform: "CrewAI AMP Suite". Licence: LICENSE.
+- **Measured:** does not apply. The pages describe a product.
+- **Compared with:** nothing in the parts read.
+- **Size of the effect:** does not apply.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** the library is free. No price for the platform on the pages read.
+- **End result:** does not apply.
+- **Holds for:** version 1.15 of the documentation.
+- **Cause or link:** does not apply.
+- **Version:** pages and main branch opened on 30 December 2026.
+- **Where:** styles: front page and "Introduction" of the documentation. Platform: "CrewAI AMP Suite". Licence: LICENSE.

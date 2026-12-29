@@ -38,4 +38,4 @@ Clean project data comes first, and simple search is a good start. Treat the tim
 - **Holds for:** One large builder whose data were already in order.
 - **Cause or link:** Neither is shown.
 - **Version:** The page as read on 2026-12-30. It has no date.
-- **Where:** The list "The Results", and the sections "A foundation built on structured data" and "Turning weeks into minutes".
+- **Where:** The list under the heading "The Results", and the sections "A foundation built on structured data" and "Turning weeks into minutes".

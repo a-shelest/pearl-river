@@ -29,14 +29,14 @@ A guided process may pay for new features and for changes to three or more files
 
 ## Claim check
 
-- Measured: share of tasks a reviewer accepts without a rewrite, faults, time and cost.
-- Compared with: a direct request with the same text and time limit.
-- Size of the effect: 80 to 84% against 72% over all.
-- Typical or best: over all tasks. The 90% is the best process on ten tasks.
-- Sample and chance: 50 tasks once in each way, ten of them twice. No test for chance.
-- Costs: 7 to 26 minutes more for each task. Setting up is not counted.
-- End result: code accepted by a reviewer. Later faults were not followed.
-- Holds for: Python work for customers with experienced engineers.
-- Cause or link: cause, but small numbers.
-- Version: the page of 13 December 2026, run of 15 October 2026.
-- Where: "Key findings", Tables 1 to 3, "How we ran each task" and "How we scored".
+- **Measured:** share of tasks a reviewer accepts without a rewrite, faults, time and cost.
+- **Compared with:** a direct request with the same text and time limit.
+- **Size of the effect:** 80 to 84% against 72% over all.
+- **Typical or best:** over all tasks. The 90% is the best process on ten tasks.
+- **Sample and chance:** 50 tasks once in each way, ten of them twice. No test for chance.
+- **Costs:** 7 to 26 minutes more for each task. Setting up is not counted.
+- **End result:** code accepted by a reviewer. Later faults were not followed.
+- **Holds for:** Python work for customers with experienced engineers.
+- **Cause or link:** cause, but small numbers.
+- **Version:** the page of 13 December 2026, run of 15 October 2026.
+- **Where:** heading "Key findings", Table 1 to 3, "How we ran each task" and "How we scored".

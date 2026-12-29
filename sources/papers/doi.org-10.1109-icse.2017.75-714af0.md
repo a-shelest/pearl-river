@@ -23,14 +23,14 @@ The types were added after the fact, by researchers who knew the bug and its fix
 
 ## Claim check
 
-- Measured: share of fixed bugs on which the type checker reports an error once types are added.
-- Compared with: the same code without types. Two type checkers.
-- Size of the effect: 15%.
-- Typical or best: an average over the sample.
-- Sample and chance: 400 bugs drawn at random from closed reports on GitHub. Interval 11.5 to 18.5%.
-- Costs: the authors measure the work of adding types. Not read closely.
-- End result: bugs that could have been stopped, not bugs stopped.
-- Holds for: public bugs of JavaScript projects of 2015.
-- Cause or link: shows what is possible.
-- Version: the published version of 2017.
-- Where: 60 bugs, 15% and the interval: section IV-B. 58%: section V. Sample: section III, on the size of the sample.
+- **Measured:** share of fixed bugs on which the type checker reports an error once types are added.
+- **Compared with:** the same code without types. Two type checkers.
+- **Size of the effect:** 15%.
+- **Typical or best:** an average over the sample.
+- **Sample and chance:** 400 bugs drawn at random from closed reports on GitHub. Interval 11.5 to 18.5%.
+- **Costs:** the authors measure the work of adding types. Not read closely.
+- **End result:** bugs that could have been stopped, not bugs stopped.
+- **Holds for:** public bugs of JavaScript projects of 2015.
+- **Cause or link:** shows what is possible.
+- **Version:** the published version of 2017.
+- **Where:** 60 bugs, 15% and the interval: section IV-B. 58%: section V. Sample: section III, on the size of the sample.

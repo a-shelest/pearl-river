@@ -23,14 +23,14 @@ A press release three weeks after the start, without a method. It is about time 
 
 ## Claim check
 
-- Measured: time to respond to complex faults. How is not stated.
-- Compared with: analysis by hand before. Period and number of faults not stated.
-- Size of the effect: more than 50% less time.
-- Typical or best: not stated.
-- Sample and chance: not stated.
-- Costs: not stated.
-- End result: no. A shorter failure is claimed, without a number.
-- Holds for: one large network with much data of its own.
-- Cause or link: not shown.
-- Version: press release of 25 February 2026.
-- Where: paragraphs 1, 3, 5 and 6 of the release.
+- **Measured:** time to respond to complex faults. How is not stated.
+- **Compared with:** analysis by hand before. Period and number of faults not stated.
+- **Size of the effect:** more than 50% less time.
+- **Typical or best:** not stated.
+- **Sample and chance:** not stated.
+- **Costs:** not stated.
+- **End result:** no. A shorter failure is claimed, without a number.
+- **Holds for:** one large network with much data of its own.
+- **Cause or link:** not shown.
+- **Version:** press release of 25 February 2026.
+- **Where:** paragraph 1, 3, 5 and 6 of the release.

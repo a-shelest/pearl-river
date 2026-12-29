@@ -29,14 +29,14 @@ A report by one author about a project of their own company, not reviewed. The t
 
 ## Claim check
 
-- Measured: broken rules, repairs after a failed build, and weak spots in the code.
-- Compared with: earlier stages of the same project, and messages without detail.
-- Size of the effect: 24.3 to 2.1 weak spots in 1,000 lines. 75.0 to 21.9% repaired at the first try.
-- Typical or best: totals of one project.
-- Sample and chance: one project, 465 sessions. No test for chance seen for the stages.
-- Costs: about 18 days of work to write the rules, by the author's count.
-- End result: code that passes the project's own rules.
-- Holds for: one company's program for laboratories.
-- Cause or link: a link for the stages, closer to a cause for the messages.
-- Version: Zenodo record 23134432 of October 2026.
-- Where: 89.3, 45.0 and 94.6%: section on compliance, Figure 1. 97%: Factor 2 in the same section. Weak spots: Table III. Repairs and messages: Table V and "Ablation Study". 8%: Probe P10.
+- **Measured:** broken rules, repairs after a failed build, and weak spots in the code.
+- **Compared with:** earlier stages of the same project, and messages without detail.
+- **Size of the effect:** 24.3 to 2.1 weak spots in 1,000 lines. 75.0 to 21.9% repaired at the first try.
+- **Typical or best:** totals of one project.
+- **Sample and chance:** one project, 465 sessions. No test for chance seen for the stages.
+- **Costs:** about 18 days of work to write the rules, by the author's count.
+- **End result:** code that passes the project's own rules.
+- **Holds for:** one company's program for laboratories.
+- **Cause or link:** a link for the stages, closer to a cause for the messages.
+- **Version:** Zenodo record 23134432 of October 2026.
+- **Where:** 89.3, 45.0 and 94.6%: section on compliance, Figure 1. 97%: Factor 2 in the same section. Weak spots: Table III. Repairs and messages: Table V and "Ablation Study". 8%: Probe P10.

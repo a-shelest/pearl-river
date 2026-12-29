@@ -26,14 +26,14 @@ The company and its supplier Google about themselves, with no word about wrong a
 
 ## Claim check
 
-- Measured: number of actions, and time to prepare for an event.
-- Compared with: the time before, without details.
-- Size of the effect: "more than 95%" less time.
-- Typical or best: not stated.
-- Sample and chance: not stated.
-- Costs: not stated.
-- End result: not given. The text does not say whether customers had fewer problems.
-- Holds for: mobile sites at large events in Germany.
-- Cause or link: a claim without a comparison.
-- Version: press release of 25 February 2026.
-- Where: all numbers: section "Building on RAN Guardian success". Wider system: "Multi-Agent Intelligence for Service Operations".
+- **Measured:** number of actions, and time to prepare for an event.
+- **Compared with:** the time before, without details.
+- **Size of the effect:** "more than 95%" less time.
+- **Typical or best:** not stated.
+- **Sample and chance:** not stated.
+- **Costs:** not stated.
+- **End result:** not given. The text does not say whether customers had fewer problems.
+- **Holds for:** mobile sites at large events in Germany.
+- **Cause or link:** a claim without a comparison.
+- **Version:** press release of 25 February 2026.
+- **Where:** all numbers: section "Building on RAN Guardian success". Wider system: "Multi-Agent Intelligence for Service Operations".

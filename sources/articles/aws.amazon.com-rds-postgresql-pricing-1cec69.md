@@ -23,14 +23,14 @@ The hourly price comes from the price file that the page loads. Storage, backups
 
 ## Claim check
 
-- Measured: does not apply. A price list.
-- Compared with: nothing. The older machine of the same size (db.t3.micro) costs 0.018 dollars.
-- Size of the effect: does not apply.
-- Typical or best: the lowest price without a contract.
-- Sample and chance: does not apply.
-- Costs: 0.016 dollars an hour, times 730 hours is 11.68 dollars a month. Our own calculation.
-- End result: does not apply.
-- Holds for: US East (N. Virginia), one location, paid by the hour.
-- Cause or link: does not apply.
-- Version: price file of 18 December 2026, read on 30 December 2026.
-- Where: price file "rds-postgresql-ondemand", rows "db t4g.micro", Single-AZ and Multi-AZ. Free hours: the page itself, section on the free tier.
+- **Measured:** does not apply. A price list.
+- **Compared with:** nothing. The older machine of the same size (db.t3.micro) costs 0.018 dollars.
+- **Size of the effect:** does not apply.
+- **Typical or best:** the lowest price without a contract.
+- **Sample and chance:** does not apply.
+- **Costs:** 0.016 dollars an hour, times 730 hours is 11.68 dollars a month. Our own calculation.
+- **End result:** does not apply.
+- **Holds for:** US East (N. Virginia), one location, paid by the hour.
+- **Cause or link:** does not apply.
+- **Version:** price file of 18 December 2026, read on 30 December 2026.
+- **Where:** price file "rds-postgresql-ondemand", rows "db t4g.micro", Single-AZ and Multi-AZ. Free hours: the page itself, section on the free tier.

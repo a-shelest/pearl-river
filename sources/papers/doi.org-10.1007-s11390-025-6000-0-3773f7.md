@@ -29,14 +29,14 @@ topics: [industry-education,multi-agent-systems]
 
 ## Claim check
 
-- Measured: answers to questions, test results, and messages in class.
-- Compared with: nothing. Some answers were compared before and after the course.
-- Size of the effect: a link of 0.35 between number of messages and the final test, and 0.17 (not clear) after the first test was taken into account.
-- Typical or best: averages.
-- Sample and chance: more than 500 students, 111 of them for the questions before and after. Tested for chance.
-- Costs: not stated in the parts read.
-- End result: test results are given, but without a comparison.
-- Holds for: students of a leading university who volunteered, in a course about AI and one about studying.
-- Cause or link: a link only.
-- Version: open version, arXiv 2409.03512, September 2024. The published one was not compared.
-- Where: students and questions: section 5, p. 10. Ratings: Figure 5, p. 10. Tests: section 5.3, p. 11. Messages: Table 2, p. 12.
+- **Measured:** answers to questions, test results, and messages in class.
+- **Compared with:** nothing. Some answers were compared before and after the course.
+- **Size of the effect:** a link of 0.35 between number of messages and the final test, and 0.17 (not clear) after the first test was taken into account.
+- **Typical or best:** averages.
+- **Sample and chance:** more than 500 students, 111 of them for the questions before and after. Tested for chance.
+- **Costs:** not stated in the parts read.
+- **End result:** test results are given, but without a comparison.
+- **Holds for:** students of a leading university who volunteered, in a course about AI and one about studying.
+- **Cause or link:** a link only.
+- **Version:** open version, arXiv 2409.03512, September 2024. The published one was not compared.
+- **Where:** students and questions: section 5, p. 10. Ratings: Figure 5, p. 10. Tests: section 5.3, p. 11. Messages: Table 2, p. 12.

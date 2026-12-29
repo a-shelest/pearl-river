@@ -29,14 +29,14 @@ Corrected on 2026-12-30: this note gave the 977 households without saying that o
 
 ## Claim check
 
-- Measured: area, harvest for each field, and output for all inputs, as the farmers stated them.
-- Compared with: 95.7% of the households, who did not use AI.
-- Size of the effect: harvest 0.077 to 0.137 on a logarithmic scale, which is about 8 to 15%.
-- Typical or best: averages from two methods.
-- Sample and chance: 972 to 977 households. Harvest and area pass the test for chance, productivity does not.
-- Costs: not stated.
-- End result: the harvest, but not income.
-- Holds for: peanut farmers in six provinces of China.
-- Cause or link: a link with corrections. The authors avoid calling the simple comparison a cause.
-- Version: version 1 of 26 August 2026.
-- Where: users and simple comparison: Table 3. Effects: Table 4. Who gains: section on differences between households. Method: section 3.
+- **Measured:** area, harvest for each field, and output for all inputs, as the farmers stated them.
+- **Compared with:** 95.7% of the households, who did not use AI.
+- **Size of the effect:** harvest 0.077 to 0.137 on a logarithmic scale, which is about 8 to 15%.
+- **Typical or best:** averages from two methods.
+- **Sample and chance:** 972 to 977 households. Harvest and area pass the test for chance, productivity does not.
+- **Costs:** not stated.
+- **End result:** the harvest, but not income.
+- **Holds for:** peanut farmers in six provinces of China.
+- **Cause or link:** a link with corrections. The authors avoid calling the simple comparison a cause.
+- **Version:** version 1 of 26 August 2026.
+- **Where:** users and simple comparison: Table 3. Effects: Table 4. Who gains: section on differences between households. Method: section 3.

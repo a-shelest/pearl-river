@@ -28,14 +28,14 @@ topics: [industry-health,evaluation]
 
 ## Claim check
 
-- Measured: shares of studies by kind of data, task and quality looked at.
-- Compared with: nothing. It is a count.
-- Size of the effect: does not apply.
-- Typical or best: all studies found.
-- Sample and chance: 519 of 749 studies screened. No range of chance is given, and none is needed for a full count.
-- Costs: does not apply.
-- End result: does not apply. It says how models are tested, not how well they work.
-- Holds for: studies in PubMed and Web of Science from January 2022 to 19 February 2024.
-- Cause or link: does not apply.
-- Version: published 15 October 2024. Early copy of 16 April 2024.
-- Where: 5%: section 4.2, p. 9 of the early copy, and the summary of the published paper. Other shares: summary of the published paper. Search: section 3.2, p. 4. Sorting: section 3.5, p. 8.
+- **Measured:** shares of studies by kind of data, task and quality looked at.
+- **Compared with:** nothing. It is a count.
+- **Size of the effect:** does not apply.
+- **Typical or best:** all studies found.
+- **Sample and chance:** 519 of 749 studies screened. No range of chance is given, and none is needed for a full count.
+- **Costs:** does not apply.
+- **End result:** does not apply. It says how models are tested, not how well they work.
+- **Holds for:** studies in PubMed and Web of Science from January 2022 to 19 February 2024.
+- **Cause or link:** does not apply.
+- **Version:** published 15 October 2024. Early copy of 16 April 2024.
+- **Where:** 5%: section 4.2, p. 9 of the early copy, and the summary of the published paper. Other shares: summary of the published paper. Search: section 3.2, p. 4. Sorting: section 3.5, p. 8.

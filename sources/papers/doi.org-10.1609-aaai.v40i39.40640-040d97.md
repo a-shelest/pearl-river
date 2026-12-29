@@ -29,14 +29,14 @@ Corrected on 2026-12-30: this note said that there was no comparison with people
 
 ## Claim check
 
-- Measured: share of tasks where every condition is met, checked by a program.
-- Compared with: 17 models, a trained small model, and three people on 200 tasks.
-- Size of the effect: 48.2% on average, 30.4% with vouchers.
-- Typical or best: the best large model.
-- Sample and chance: 900 tasks for the test. No test for chance found.
-- Costs: not stated.
-- End result: the right basket in a made-up shop. No money moved.
-- Holds for: a copy of one online shop in South East Asia.
-- Cause or link: does not apply.
-- Version: AAAI 2026, read as arXiv 2508.04266.
-- Where: shares: Table 1. People: section "Compared with human performance", Figure 6, values read from the chart. Test size: section "Dataset".
+- **Measured:** share of tasks where every condition is met, checked by a program.
+- **Compared with:** 17 models, a trained small model, and three people on 200 tasks.
+- **Size of the effect:** 48.2% on average, 30.4% with vouchers.
+- **Typical or best:** the best large model.
+- **Sample and chance:** 900 tasks for the test. No test for chance found.
+- **Costs:** not stated.
+- **End result:** the right basket in a made-up shop. No money moved.
+- **Holds for:** a copy of one online shop in South East Asia.
+- **Cause or link:** does not apply.
+- **Version:** AAAI 2026, read as arXiv 2508.04266.
+- **Where:** shares: Table 1. People: section "Compared with human performance", Figure 6, values read from the chart. Test size: section "Dataset".

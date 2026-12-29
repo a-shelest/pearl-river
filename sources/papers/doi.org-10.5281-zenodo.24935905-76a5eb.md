@@ -28,14 +28,14 @@ Spend on cheaper checking, not on faster writing, once review is what holds you 
 
 ## Claim check
 
-- Measured: nothing in a real team. The simulation counts finished changes, lines and waiting time.
-- Compared with: a simulated team with changes by people only.
-- Size of the effect: 58% fewer finished changes in the bad case, 26% more in the good one.
-- Typical or best: both ends are shown.
-- Sample and chance: 20 random runs for each case, with the spread given.
-- Costs: about 10% of the lines for the limit on open work.
-- End result: accepted changes in a model.
-- Holds for: teams where review is the tight spot.
-- Cause or link: follows from the assumptions.
-- Version: 7 December 2026.
-- Where: 0 to 65%: Table 5. Cases: Table 6 and the text after it. Method: section 3.3 and 3.4. Limits: section on validity.
+- **Measured:** nothing in a real team. The simulation counts finished changes, lines and waiting time.
+- **Compared with:** a simulated team with changes by people only.
+- **Size of the effect:** 58% fewer finished changes in the bad case, 26% more in the good one.
+- **Typical or best:** both ends are shown.
+- **Sample and chance:** 20 random runs for each case, with the spread given.
+- **Costs:** about 10% of the lines for the limit on open work.
+- **End result:** accepted changes in a model.
+- **Holds for:** teams where review is the tight spot.
+- **Cause or link:** follows from the assumptions.
+- **Version:** 7 December 2026.
+- **Where:** 0 to 65%: Table 5. Cases: Table 6 and the text after it. Method: section 3.3 and 3.4. Limits: section on validity.

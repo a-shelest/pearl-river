@@ -28,14 +28,14 @@ topics: [industry-legal]
 
 ## Claim check
 
-- Measured: share of answers that contradict the records of the court. For open questions, share of answers in which the model contradicts itself, which gives a lower limit.
-- Compared with: the four models with each other. No lawyer and no search tool was tested.
-- Size of the effect: 58, 69, 72 and 88%.
-- Typical or best: averages over many kinds of question. The easiest ones went much better.
-- Sample and chance: 5,000 random cases from each of three levels of court. Standard errors are given.
-- Costs: not stated.
-- End result: right or wrong facts. Not harm in a real case.
-- Holds for: ChatGPT 4 and 3.5, PaLM 2 and Llama 2 (13 billion parameters).
-- Cause or link: links only for age, court and fame of a case.
-- Version: the authors' copy on arXiv.
-- Where: 58 and 88%: introduction and Figure 1. Sample: section 4.1. Harder questions: section 5.1.1. Courts and fame: 5.1.2 to 5.1.5. Wrong assumptions: section 5.2 and Figure 8. Knowing when wrong: section 5.3.
+- **Measured:** share of answers that contradict the records of the court. For open questions, share of answers in which the model contradicts itself, which gives a lower limit.
+- **Compared with:** the four models with each other. No lawyer and no search tool was tested.
+- **Size of the effect:** 58, 69, 72 and 88%.
+- **Typical or best:** averages over many kinds of question. The easiest ones went much better.
+- **Sample and chance:** 5,000 random cases from each of three levels of court. Standard errors are given.
+- **Costs:** not stated.
+- **End result:** right or wrong facts. Not harm in a real case.
+- **Holds for:** ChatGPT 4 and 3.5, PaLM 2 and Llama 2 (13 billion parameters).
+- **Cause or link:** links only for age, court and fame of a case.
+- **Version:** the authors' copy on arXiv.
+- **Where:** 58 and 88%: introduction and Figure 1. Sample: section 4.1. Harder questions: section 5.1.1. Courts and fame: 5.1.2 to 5.1.5. Wrong assumptions: section 5.2 and Figure 8. Knowing when wrong: section 5.3.

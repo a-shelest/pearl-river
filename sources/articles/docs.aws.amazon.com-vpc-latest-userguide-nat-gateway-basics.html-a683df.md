@@ -25,14 +25,14 @@ The maker's documentation. Prices are on another page and were not read here.
 
 ## Claim check
 
-- Measured: does not apply. The page describes how a service behaves.
-- Compared with: one shared gateway with one in each zone.
-- Size of the effect: does not apply.
-- Typical or best: does not apply.
-- Sample and chance: does not apply.
-- Costs: not stated on this page.
-- End result: does not apply.
-- Holds for: gateways that stand in one zone, as described here.
-- Cause or link: does not apply.
-- Version: no date on the page. Opened again on 30 December 2026.
-- Where: first two paragraphs, and the list of characteristics for the speed.
+- **Measured:** does not apply. The page describes how a service behaves.
+- **Compared with:** one shared gateway with one in each zone.
+- **Size of the effect:** does not apply.
+- **Typical or best:** does not apply.
+- **Sample and chance:** does not apply.
+- **Costs:** not stated on this page.
+- **End result:** does not apply.
+- **Holds for:** gateways that stand in one zone, as described here.
+- **Cause or link:** does not apply.
+- **Version:** no date on the page. Opened again on 30 December 2026.
+- **Where:** paragraph 1 and 2, and the list of characteristics for the speed.

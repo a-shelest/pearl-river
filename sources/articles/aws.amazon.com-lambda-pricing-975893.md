@@ -26,14 +26,14 @@ topics: [practice,cloud]
 
 ## Claim check
 
-- Measured: does not apply. A price list.
-- Compared with: a container on Fargate, by our own sums.
-- Size of the effect: 43 against 18 dollars a month at full use.
-- Typical or best: list prices without a contract.
-- Sample and chance: does not apply.
-- Costs: 2,592,000 seconds in 30 days times the price is 43.20 dollars. 18 of 43.20 is 41%.
-- End result: does not apply.
-- Holds for: US East, a small program with a steady load.
-- Cause or link: does not apply.
-- Version: page as read on 30 December 2026.
-- Where: x86 price and free amount: worked example with 1,536 MB. Arm price: worked example with durable functions. Calls: "Request charges".
+- **Measured:** does not apply. A price list.
+- **Compared with:** a container on Fargate, by our own sums.
+- **Size of the effect:** 43 against 18 dollars a month at full use.
+- **Typical or best:** list prices without a contract.
+- **Sample and chance:** does not apply.
+- **Costs:** 2,592,000 seconds in 30 days times the price is 43.20 dollars. 18 of 43.20 is 41%.
+- **End result:** does not apply.
+- **Holds for:** US East, a small program with a steady load.
+- **Cause or link:** does not apply.
+- **Version:** page as read on 30 December 2026.
+- **Where:** x86 price and free amount: worked example with 1,536 MB. Arm price: worked example with durable functions. Calls: heading "Request charges".

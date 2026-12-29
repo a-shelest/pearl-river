@@ -28,14 +28,14 @@ Agents give a draft of legal work, not a finished product. Plan a lawyer's time 
 
 ## Claim check
 
-- Measured: share of tasks with every point right, cost and time.
-- Compared with: models with each other. No lawyer did the same tasks.
-- Size of the effect: 7.1% for the best and 0.8% for the last model named.
-- Typical or best: 7.1% is the best model.
-- Sample and chance: not stated. Each result was graded several times by different models and averaged.
-- Costs: about 50.90 dollars and 22 minutes a task for the best.
-- End result: a finished document, judged by models against points set by experts.
-- Holds for: long tasks of law firms, with one simple frame of six actions.
-- Cause or link: does not apply.
-- Version: post of 26 May 2026.
-- Where: shares: "Legal Agent Performance", Figure 1. Fields: Figure 2. Cost and time: "Cost and Latency", Figure 3.
+- **Measured:** share of tasks with every point right, cost and time.
+- **Compared with:** models with each other. No lawyer did the same tasks.
+- **Size of the effect:** 7.1% for the best and 0.8% for the last model named.
+- **Typical or best:** 7.1% is the best model.
+- **Sample and chance:** not stated. Each result was graded several times by different models and averaged.
+- **Costs:** about 50.90 dollars and 22 minutes a task for the best.
+- **End result:** a finished document, judged by models against points set by experts.
+- **Holds for:** long tasks of law firms, with one simple frame of six actions.
+- **Cause or link:** does not apply.
+- **Version:** post of 26 May 2026.
+- **Where:** shares: "Legal Agent Performance", Figure 1. Fields: Figure 2. Cost and time: "Cost and Latency", Figure 3.

@@ -27,14 +27,14 @@ topics: [practice-security,practice-languages]
 
 ## Claim check
 
-- Measured: share of extensions with a risky path of data.
-- Compared with: the nine models with each other.
-- Size of the effect: 18 to 50%.
-- Typical or best: averages over all requests, and the worst groups by name.
-- Sample and chance: 140 requests, 1,680 tries for each model. The group for signing in has only 6 requests. No test for chance found.
-- Costs: not stated.
-- End result: no. A possible weakness, not an attack.
-- Holds for: small extensions for Chrome, of about 200 lines.
-- Cause or link: does not apply.
-- Version: open version, arXiv 2510.16823.
-- Where: shares and groups: Table 1, section 4.1. Models that think longer: section 4.2. Check of 200 results without a false alarm: start of section 4. Attack not tested: section 3.3. Limits: section 5.4.
+- **Measured:** share of extensions with a risky path of data.
+- **Compared with:** the nine models with each other.
+- **Size of the effect:** 18 to 50%.
+- **Typical or best:** averages over all requests, and the worst groups by name.
+- **Sample and chance:** 140 requests, 1,680 tries for each model. The group for signing in has only 6 requests. No test for chance found.
+- **Costs:** not stated.
+- **End result:** no. A possible weakness, not an attack.
+- **Holds for:** small extensions for Chrome, of about 200 lines.
+- **Cause or link:** does not apply.
+- **Version:** open version, arXiv 2510.16823.
+- **Where:** shares and groups: Table 1, section 4.1. Models that think longer: section 4.2. Check of 200 results without a false alarm: start of section 4. Attack not tested: section 3.3. Limits: section 5.4.
