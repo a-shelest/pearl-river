@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 from scripts.pearl.catalogue import COLUMNS, FOLDER, load_catalogue, note_path
-from scripts.pearl.files import load_config, name_problem, read_page, read_table, table, write_text
+from scripts.pearl.files import load_config, name_problem, read_cells, read_page, read_table, table, write_text
 from scripts.pearl.ledger import QUEUE, RUNS
 
 STATUSES = ["Answered", "Partial", "Pointers only", "Not started"]
@@ -15,7 +15,11 @@ NOTE_FIELDS = ["id", "url", "published", "read", "depth", "grade", "topics"]
 DEPTHS = ["L1", "L2", "L3", "L4"]  # what each level means is in AGENTS.md
 CRITICAL = ("L3", "L4")
 CLAIM_CHECK = ["Measured", "Compared with", "Size of the effect", "Typical or best", "Sample and chance", "Costs", "End result",
-               "Holds for", "Cause or link", "Version"]
+               "Holds for", "Cause or link", "Version", "Where"]
+CONFIRMED, CONFIRMED_COLUMNS = "Confirmed findings", ["Finding", "Confirmed by", "Where", "Why independent"]
+HIGH, HIGH_COLUMNS = "Why confidence is high", ["Recommendation", "Reviewed source", "What it shows", "Holds for"]
+BEST_FIT = Path("best-fit.md")
+BEST_FIT_COLUMNS = ["Job", "Default choice", "Choose something else when", "Evidence", "Reviewed"]
 LESSONS = Path("ledger/lessons.md")
 LESSON_FIELDS = ["Observation", "Change", "Expected benefit", "Baseline", "Validation", "Success criterion", "Status"]
 LESSON_STATUSES = ["Proposed", "Approved", "Testing", "Validated", "Rejected"]
@@ -25,7 +29,11 @@ TOPIC_FIELDS = ["status", "confidence", "applies_to", "tested", "reviewed", "nex
 TOPIC_SECTIONS = ["Short answer", "What is known", "Open questions", "Sources"]
 HYPOTHESIS_FIELDS = ["status", "job", "opened", "result_expires"]
 HYPOTHESIS_SECTIONS = ["Null hypothesis", "What would disprove it", "Evidence it came from", "Evidence for", "Evidence against", "History"]
+BEST_CHOICE = "Best choice for each type of job"
+_SAYS_HIGH = re.compile(r"\bhigh confidence\b|\bconfidence is high\b", re.IGNORECASE)
 _LINK = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
+_PLACE = re.compile(r"\b(table|figure|fig|section|sec|page|p|pp|appendix|abstract|chapter|paragraph|heading|line|equation)\b|§"
+                    r"|does not apply", re.IGNORECASE)
 _CODE = re.compile(r"^```.*?^```[^\n]*$|`[^`\n]*`", re.MULTILINE | re.DOTALL)
 
 
@@ -109,6 +117,74 @@ def _one_of(meta, field, allowed):
     return [f"{field} must be one of {', '.join(allowed)}, not {value!r}"] if value and value not in allowed else []
 
 
+def _rows(text, columns, name):
+    """The rows of the table that a section needs, and what is missing in it."""
+    rows = read_table(text, columns)
+    missing = [f"'{name}' needs {column} in every row" for column in columns if any(not row[column] for row in rows)]
+    return rows, missing if rows else [f"needs the section '{name}' with the columns {', '.join(columns)}"]
+
+
+def _confirmed(root, path, text):
+    """Each finding names a reviewed note that found the same, where it says so, and why the two are independent."""
+    rows, problems = _rows(text, CONFIRMED_COLUMNS, CONFIRMED)
+    for row in rows:
+        others = note_links(root, path, row["Confirmed by"])
+        if path.resolve() in others:
+            problems.append("a note cannot confirm itself")
+        elif not others:
+            problems.append(f"'{CONFIRMED}' needs a link to a note under Confirmed by")
+        problems += [f"{other.name} is not reviewed critically (L3), so it cannot confirm a finding"
+                     for other in sorted(others - {path.resolve()}) if _meta(other).get("depth") not in CRITICAL]
+        if row["Where"] and not _PLACE.search(row["Where"]):
+            problems.append("Where needs the place in the confirming source, such as Table 2 or p. 5")
+    return problems
+
+
+def _check_high(root, path, sections):
+    """High confidence belongs to one recommendation, and rests on reviewed evidence for that one."""
+    rows, problems = _rows(sections.get(HIGH, ""), HIGH_COLUMNS, HIGH)
+    jobs = {"Short answer", *_jobs(sections)}
+    known = note_links(root, path, sections.get("What is known", ""))
+    for row in rows:
+        if row["Recommendation"] and row["Recommendation"] not in jobs:
+            problems.append(f"'{HIGH}' names {row['Recommendation']}, which is not a job in the table of best choices")
+        notes = note_links(root, path, row["Reviewed source"])
+        if not notes:
+            problems.append(f"'{HIGH}' needs a link to a note in every row")
+        for note in sorted(notes):
+            meta = _meta(note)
+            if meta.get("depth") not in CRITICAL:
+                problems.append(f"{note.name} is not reviewed critically (L3), so it cannot support high confidence")
+            elif meta.get("grade") not in ("A", "B"):
+                problems.append(f"{note.name} is not graded A or B, so it cannot support high confidence")
+            elif note not in known:
+                problems.append(f"{note.name} supports high confidence, but no line under 'What is known' uses it")
+    return problems
+
+
+def _jobs(sections):
+    rows = read_cells(sections.get(BEST_CHOICE, ""))
+    return [_LINK.sub(r"\1", row[0]) for row in rows[1:]]
+
+
+def _check_best_fit(root, path, meta, sections, catalogue):
+    """A row with high confidence names a source that its page gives as the reason for this very job."""
+    problems = []
+    for row in read_table(path.read_text("utf-8"), BEST_FIT_COLUMNS):
+        if not _SAYS_HIGH.search(row["Default choice"]):
+            continue
+        job, reasons = _LINK.sub(r"\1", row["Job"]), set()
+        for page in links_to_pages(path, row["Job"]):
+            if page.exists():
+                text = _sections(read_page(page)[1]).get(HIGH, "")
+                for reason in read_table(text, HIGH_COLUMNS):
+                    if reason["Recommendation"] == job:
+                        reasons |= note_links(root, page, reason["Reviewed source"])
+        if not reasons & note_links(root, path, row["Evidence"]):
+            problems.append(f"{job}: high confidence needs a source that its page names for this job under '{HIGH}'")
+    return problems
+
+
 def _check_note(root, path, meta, sections, catalogue):
     problems = _basics(meta, sections, NOTE_FIELDS, NOTE_SECTIONS)
     problems += _one_of(meta, "grade", ["A", "B", "C", "D"]) + _one_of(meta, "depth", DEPTHS)
@@ -120,10 +196,11 @@ def _check_note(root, path, meta, sections, catalogue):
         check = sections.get("Claim check", "")
         problems += ([f"{meta['depth']} needs an answer under 'Claim check' for {name}" for name in CLAIM_CHECK
                       if not _answer(check, name)] if check else [f"{meta['depth']} needs the section 'Claim check'"])
-    if meta.get("depth") == "L4":
-        others = meta.get("confirmed_by") if isinstance(meta.get("confirmed_by"), list) else []
-        if not others or not all(other != item and other in catalogue for other in others):
-            problems.append("L4 needs confirmed_by at the top, with the ids of independent sources in the catalogue")
+        where = _answer(check, "Where")
+        if where and not _PLACE.search(where):
+            problems.append("Where needs the places in the source, such as Table 2 or p. 5, or 'does not apply'")
+    if meta.get("depth") == "L4" or sections.get(CONFIRMED):
+        problems += _confirmed(root, path, sections.get(CONFIRMED, ""))
     if item and item not in catalogue:
         problems.append(f"{item} is not in the catalogue")
     if item and re.match(r"(arxiv|github|web):", item) and path.name != note_path(item).name:
@@ -154,9 +231,9 @@ def _check_topic(root, path, meta, sections, catalogue):
             problems.append(f"Answered needs at least three sources read beyond the summary, not {len(read)}")
         elif not any(meta.get("grade") in ("A", "B") for meta in read):
             problems.append("Answered needs at least one strong source, graded A or B and read beyond the summary")
-    if meta.get("confidence") == "high" and not any(
-            note.get("depth") in CRITICAL and note.get("grade") in ("A", "B") for note in map(_meta, notes)):
-        problems.append("high confidence needs a source graded A or B that was reviewed critically (L3)")
+    said = " ".join(sections.get(name, "") for name in ("Short answer", BEST_CHOICE))
+    if meta.get("confidence") == "high" or _SAYS_HIGH.search(said) or sections.get(HIGH):
+        problems += _check_high(root, path, sections)
     if status == "Pointers only":
         pointers = [claim for claim in _claims(look) if _LINK.search(claim)]
         if not pointers:
@@ -204,8 +281,8 @@ def _check_lessons(root, path, meta, sections, catalogue):
 
 def _rules_for(path):
     folder = path.as_posix()
-    if path == LESSONS:
-        return _check_lessons
+    if path in (LESSONS, BEST_FIT):
+        return _check_lessons if path == LESSONS else _check_best_fit
     if path.suffix != ".md" or path.name == "index.md":
         return None
     if any(folder.startswith(f"{name}/") for name in NOTE_FOLDERS):

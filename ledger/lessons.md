@@ -11,12 +11,13 @@ The first 30 proposals were reviewed by the owner on 2026-12-29. Most were appro
 ### L-001 Critical review with a claim check
 
 - **Observation:** Notes mostly have the right numbers with the wrong meaning. On 2026-12-29 a reading run compared about 330 notes with their papers and found 56 wrong or misleading, about one in six. Eight faults came up again and again: the best case given as usual, a share taken for points, odds taken for chance, the strongest alternative left out, costs left out, a first step given as the end result, records preferred over the experiment, and an average over groups that differ.
-- **Change:** Reading levels L0 to L4 replace `summary`, `main` and `full`. Level L3 needs ten answers in the note, the [claim check](../templates/claim-check.md). High confidence needs a strong source at L3.
+- **Change:** Reading levels L0 to L4 replace `summary`, `main` and `full`. Level L3 needs every answer of the [claim check](../templates/claim-check.md), with the exact place of the numbers. L4 names the confirmed findings, the reviewed notes that confirm them and why they are independent. High confidence names the reviewed evidence for that very recommendation.
 - **Expected benefit:** Fewer misleading notes, above all behind default choices.
-- **Baseline:** The share of misleading notes at level L2, from about 40 notes drawn by chance on 2026-12-30. The "one in six" is no baseline, because that run chose its notes itself.
-- **Validation:** Each week another run draws five notes at L3 and five at L2 and compares them with their sources. The result is in [audits](audits.md).
-- **Success criterion:** At least 40 audited notes at each level, a share at L3 that is at most half the share at L2, and a difference larger than chance. Otherwise it is "not shown". Forty at each level can show only a large difference, such as 20% against 2%, so the audits go on if the ranges overlap.
-- **Status:** Testing, since 2026-12-29. First judgement about 2027-01-31, when four to five weeks of audits are there
+- **Baseline:** The share of misleading notes at level L2, from an audit of about 45 minutes on 2026-12-30, in a random order that is fixed before the first note. The "one in six" is no baseline, because that run chose its notes itself.
+- **Validation:** Each week another run audits reviewed notes for 15 minutes. [The results](audit-results.md) keep three questions apart: what all audits found, how good recent work is, and what changed from before to after this lesson. The first outcome counts, whatever is corrected later.
+- **Success criterion:** The share after is at most half the share before, and the 95% confidence interval of the difference does not include 0. Otherwise it is "not shown", which is not proof that the check is useless. It is judged once, when 60 reviewed notes have been compared or on 2027-03-31, whichever comes first. Looking every week and stopping at a good moment would find a difference by chance.
+- **Limits:** This compares two groups and is no experiment. Reviewed notes are chosen because they matter and are read a second time, so part of a difference can come from that. Small numbers show only large differences: for example 20% against 2% with 40 notes in each group.
+- **Status:** Testing, since 2026-12-29
 
 ### L-002 Order of reading, with a part left to chance
 

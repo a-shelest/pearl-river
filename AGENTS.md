@@ -69,7 +69,7 @@ An item that starts with `rescue:` is work from an interrupted run that clashed 
 - Every line under "What is known" links to its note. Write "Nothing yet." in a section with nothing to say.
 - A page holds enough when a reader can make the choice without opening a source. A page that only lists what sources say is not finished.
 - A number on a page says what it is a share of, what it was compared with, and what it costs. Prefer the end result over a first step, an experiment over records, and the usual case over the best one.
-- Confidence is "high" only if a strong source behind the claim was reviewed critically (L3).
+- "High" confidence belongs to one recommendation. The page then needs a section "Why confidence is high" with the table `| Recommendation | Reviewed source | What it shows | Holds for |`. Each row names a job from the table of best choices, or "Short answer", and links a source graded A or B at level L3 that a line under "What is known" uses. It says what that source shows for this very recommendation, and for which conditions. A strong source about something else on the page does not count.
 - Give each type of job one default choice, and the priorities that would change it. Add it to [best-fit.md](best-fit.md) with its evidence. "It depends" is never the whole answer. If the evidence is too thin to choose, say so.
 - Look for evidence against the current conclusion, not only for it. Say when credible sources disagree.
 - When a conclusion changes, replace it and leave one dated line that says what changed and why.
@@ -103,12 +103,14 @@ This says how well we know a source. The grade says how good the source is. A pa
 | L0 | Catalogued: title, date and address. No note |
 | L1 | Summary read. The note repeats what the authors claim |
 | L2 | Targeted: the passages behind the numbers in the note, and the stated limits |
-| L3 | Critical review: method, comparison, results and limits, with all ten answers of [the claim check](templates/claim-check.md) in the note |
-| L4 | Confirmed: L3, and independent sources found the same. Their ids are in `confirmed_by`. Aim for it only behind a default choice |
+| L3 | Critical review: method, comparison, results and limits, with every answer of [the claim check](templates/claim-check.md) in the note |
+| L4 | Confirmed: L3, and other reviewed notes (L3) from independent sources found the same. Aim for it only behind a default choice |
 
+- L4 needs a section "Confirmed findings" with the table `| Finding | Confirmed by | Where | Why independent |`: which finding, a link to the note that confirms it, the place in that source, and why the two are independent, such as other authors, other data and no common funder. A finding without a row is not confirmed.
+- Every number that matters in an L3 note has its exact place in the source under "Where", such as `28.7%: Table 2, p. 5`. A new note at L2 names the place beside the number if it can.
 - Write "does not apply" with the reason if a question of the claim check has no answer, as for the documentation of a product. Write "not stated" if the source leaves it out. That is a finding too.
 - `python3 scripts/run.py pick` offers the notes to review next.
-- [Audits](ledger/audits.md) compare notes drawn by chance with their sources, and show how often each level misleads.
+- [Audits](ledger/audit-results.md) compare notes with their sources, in a random order that is fixed beforehand, and for a fixed time. Read the source with care, and do not hurry to reach more notes. The outcome is written before the note is corrected, and [the record](ledger/audits.md) is never changed afterwards. Add what happened later with `audit --after`.
 
 ### Hypotheses
 

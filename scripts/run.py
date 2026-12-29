@@ -21,7 +21,8 @@ from scripts.pearl.ledger import (FINAL, close_dead_runs, cut_off, drop, finish_
                                   local_date, new_run_id, note_gap, plan_more, put, remember_rescue, replay_run,
                                   rescued, run_file, start_run, take)
 from scripts.pearl.lock import LockBusy, acquire, fetch, holder  # noqa: E402
-from scripts.pearl.reading import draw, overlaps, record, to_read  # noqa: E402
+from scripts.pearl.reading import (FOLLOW_UPS, OUTCOMES, draw, follow_up, judge, overlaps, to_read,  # noqa: E402
+                                   waiting)
 from scripts.pearl.safety import run_git  # noqa: E402
 from scripts.pearl.sources import (OPENALEX_ORDERS, ORDERS, FetchFailed, arxiv_search, arxiv_state, facts,  # noqa: E402
                                    github_search, openalex_search, openalex_state)
@@ -309,19 +310,33 @@ class Runner:
         return OK
 
     def audit(self, args):
-        run_id = self.state["run"]
-        if args.file:
-            lines = [(fields + ["", ""])[:3] for _, fields in lines_of(args.file, 2)]
-            try:
-                record(self.root, run_id, lines)
-            except ValueError as error:
-                raise BadLines(f"Nothing was changed. {error}") from None
-            print(f"{len(lines)} recorded in ledger/audits.md.")
-            return OK
-        today = datetime.date.fromisoformat(local_date(self.clock()))
-        items = draw(self.root, args.count, run_id, today, args.level and [args.level])
-        print("Read each source first, then compare the note with it:")
-        print("\n".join(f"- {item}" for item in items) or "No note can be drawn.")
+        state, today = self.state, datetime.date.fromisoformat(local_date(self.clock()))
+        try:
+            if args.after:
+                follow_up(self.root, state["run"], today, args.after, args.result, args.what)
+                print("Added to the record. The outcome of the audit stays as it was.")
+                return OK
+            if args.result:
+                if not state.get("audit"):
+                    raise ValueError("no audit is open. Begin one with --minutes and --level")
+                judge(self.root, state["run"], today, state["audit"]["level"], args.result, args.what)
+            elif not args.minutes or not args.level:
+                raise ValueError("begin with --minutes and --level, or give a --result")
+            elif args.level in state.get("audited", []):
+                raise ValueError(f"this run has already audited {args.level}")
+            else:
+                draw(self.root, state["run"], today, args.level)
+                until = (self.clock() + datetime.timedelta(minutes=args.minutes)).isoformat()
+                state = {**state, "audit": {"level": args.level, "until": until},
+                         "audited": [*state.get("audited", []), args.level]}
+                self.remember(**state)
+        except ValueError as error:
+            raise BadLines(f"Nothing was changed: {error}.") from None
+        item, left = waiting(self.root, state["run"], state["audit"]["level"]), -self.minutes_since(state["audit"]["until"])
+        if left <= 0 or not item:
+            print("Time is up. The notes that were not reached stay in the record." if item else "No note is left to audit.")
+        else:
+            print(f"{math.ceil(left)} minutes left. Read the source first, then compare the note with it: {item}")
         return OK
 
     def versions(self, args):
@@ -460,11 +475,12 @@ def read_arguments(argv):
     command("versions", "Look for withdrawn papers and newer versions of every paper with a note, and queue them.")
     pick = command("pick", "Notes to review critically next. Those behind default choices come first, every fifth by chance.")
     pick.add_argument("--count", type=int, default=5)
-    audit = command("audit", "Draw notes by chance to compare with their source, or record the results.")
-    audit.add_argument("--count", type=int, default=10)
-    audit.add_argument("--level", choices=DEPTHS, help="only notes at this level. Without it, all from L2 up")
-    audit.add_argument("--file", help="a file outside this folder with lines such as: item | misleading | what was wrong. "
-                                      "Results: right, wording, misleading, closed")
+    audit = command("audit", "Compare notes with their sources, in a random order and for a fixed time. It shows one at a time.")
+    audit.add_argument("--minutes", type=int, help="begin an audit of this length")
+    audit.add_argument("--level", choices=DEPTHS, help="the level to audit")
+    audit.add_argument("--result", choices=[*OUTCOMES, *FOLLOW_UPS], help="the outcome for the note that was shown")
+    audit.add_argument("--what", default="", help="what was found, with its place in the source, such as: Table 2: 42 points, not 42%%")
+    audit.add_argument("--after", metavar="ITEM", help="add what happened to an audited note later: corrected, verified or disputed")
     tag = command("tag", "Set the topics, importance or status of catalogued items.")
     tag.add_argument("items", nargs="*", metavar="item")
     tag.add_argument("--file", help="a file outside this folder with lines such as: item | topics | importance | status")

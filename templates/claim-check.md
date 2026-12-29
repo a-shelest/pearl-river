@@ -1,5 +1,5 @@
 ---
-use: Copy these ten lines into a note that is reviewed critically (level L3)
+use: Copy these eleven lines into a note that is reviewed critically (level L3)
 ---
 
 ## Claim check
@@ -14,3 +14,4 @@ use: Copy these ten lines into a note that is reviewed critically (level L3)
 - **Holds for:** The conditions, models and kinds of task, and where it stops.
 - **Cause or link:** Whether an experiment shows the cause, or records show only that two things go together.
 - **Version:** Which version was read, whether it is the latest, and whether it was withdrawn.
+- **Where:** The exact place of every number that matters, such as `28.7%: Table 2, p. 5`. For a web page, the heading.

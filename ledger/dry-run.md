@@ -110,4 +110,4 @@ Both conditions for the second burst are met, so it runs on 30 December. The rea
 
 ### Added later that day
 
-The words `summary`, `main` and `full` were replaced by the reading levels L1 to L4. All 1,184 notes marked `main` or `full` became L2, and none became L3, because no note recorded a critical review. The second burst therefore starts with an audit of 40 notes drawn by chance, and then reviews the notes behind default choices. The [lessons](lessons.md) say how we will know whether that helps.
+The words `summary`, `main` and `full` were replaced by the reading levels L1 to L4. All 1,184 notes marked `main` or `full` became L2, and none became L3, because no note recorded a critical review. The second burst therefore starts with an audit of 45 minutes, in a random order that is fixed beforehand, and then reviews the notes behind default choices. The [lessons](lessons.md) say how we will know whether that helps.

@@ -1,5 +1,6 @@
 import datetime
 import random
+import re
 import shutil
 import tempfile
 import unittest
@@ -7,7 +8,9 @@ from pathlib import Path
 
 from scripts.pearl.catalogue import add_items
 from scripts.pearl.files import write_page, write_text
-from scripts.pearl.reading import draw, load_audits, overlaps, record, spread, to_read
+from scripts.pearl.reading import (AUDITS, RESULTS, difference, draw, follow_up, judge, load_audits, overlaps, spread,
+                                   to_read, waiting)
+from tests.helpers import git, make_repo
 
 TODAY = datetime.date(2026, 12, 30)
 
@@ -56,35 +59,113 @@ class Reading(unittest.TestCase):
         self.note(4, blocked="2026-08-01")
         self.assertEqual(self.offered(5), ["arxiv:2601.00004"])
 
-    def test_an_audit_is_drawn_by_chance_and_kept(self):
-        for number in range(1, 31):
+    def audited(self, run="run-a", today=TODAY, level="L2", **results):
+        """Draw, and give the first notes these numbers of outcomes, in this order."""
+        draw(self.root, run, today, level)
+        for outcome, count in results.items():
+            for _ in range(count):
+                judge(self.root, run, today, level, outcome, "" if outcome == "right" else "Table 2 says otherwise")
+
+    def test_an_audit_has_a_random_order_that_is_fixed_beforehand(self):
+        items = [self.note(number) for number in range(1, 31)]
+        draw(self.root, "run-a", TODAY, "L2")
+        log = (self.root / AUDITS).read_text("utf-8")
+        order = [row["item"] for row in load_audits(self.root)]
+        self.assertEqual(sorted(order), items)
+        self.assertNotEqual(order, items)
+        draw(self.root, "run-a", TODAY, "L2")
+        self.assertEqual((self.root / AUDITS).read_text("utf-8"), log, "asking again must not give easier ones")
+        for expected in order[:3]:
+            self.assertEqual(waiting(self.root, "run-a", "L2"), expected)
+            judge(self.root, "run-a", TODAY, "L2", "right", "")
+
+    def test_stopping_early_keeps_what_was_not_reached_in_the_record(self):
+        for number in range(1, 11):
             self.note(number)
-        first = draw(self.root, 5, "run-a", TODAY)
-        self.assertEqual(len(set(first)), 5)
-        self.assertEqual(draw(self.root, 5, "run-a", TODAY), first, "asking again must not give easier ones")
-        self.assertEqual({row["result"] for row in load_audits(self.root)}, {"open"})
-        self.assertFalse(set(draw(self.root, 5, "run-b", TODAY)) & set(first))
+        self.audited(right=2, misleading=1, closed=1, unfinished=1)
+        text = (self.root / RESULTS).read_text("utf-8")
+        self.assertIn("| L2 | 10 | 3 | 1 | 33% | 6 to 79% | 0 | 1 | 1 | 5 |", text)
 
-    def test_an_audit_can_take_one_level_and_never_todays_own_work(self):
+    def test_only_one_level_and_never_todays_own_work(self):
         self.note(1), self.note(2, depth="L3"), self.note(3, depth="L3", read="2026-12-30")
-        self.assertEqual(draw(self.root, 5, "run-a", TODAY, ["L3"]), ["arxiv:2601.00002"])
+        draw(self.root, "run-a", TODAY, "L3")
+        self.assertEqual([row["item"] for row in load_audits(self.root)], ["arxiv:2601.00002"])
 
-    def test_results_and_the_share_of_misleading_notes(self):
+    def test_an_audited_note_is_not_drawn_again_soon_but_an_unreached_one_is(self):
+        self.note(1), self.note(2)
+        self.audited(right=1)
+        done = load_audits(self.root)[0]["item"]
+        draw(self.root, "run-b", TODAY, "L2")
+        again = [row["item"] for row in load_audits(self.root) if row["run"] == "run-b"]
+        self.assertEqual(len(again), 1)
+        self.assertNotIn(done, again)
+
+    def test_a_correction_never_changes_the_measured_share(self):
+        """The note is corrected after the audit, and a later check may even disagree. The first outcome stays."""
         items = [self.note(number) for number in range(1, 5)]
-        draw(self.root, 4, "run-a", TODAY)
-        record(self.root, "run-a", [(items[0], "right", ""), (items[1], "misleading", "Best case given as usual"),
-                                    (items[2], "closed", "Publisher refuses")])
-        text = (self.root / "ledger/audits.md").read_text("utf-8")
-        self.assertIn("| L2 | 2 | 1 | 50% | 9 to 91% | 1 | 1 |", text)
-        for wrong in ([(items[0], "fine", "")], [(items[1], "misleading", "")], [("arxiv:2601.99999", "right", "")]):
+        self.audited(misleading=2, right=2)
+        wrong = load_audits(self.root)[0]["item"]
+        self.assertIn(wrong, items)
+        log, share = (self.root / AUDITS).read_text("utf-8"), "| L2 | 4 | 4 | 2 | 50% | 15 to 85% |"
+        self.assertIn(share, (self.root / RESULTS).read_text("utf-8"))
+        follow_up(self.root, "run-b", TODAY, wrong, "corrected", "Now says 42 points")
+        self.note(int(wrong[-5:]), depth="L3", read="2026-12-30")
+        follow_up(self.root, "run-c", TODAY, wrong, "disputed", "The note was right before")
+        after = (self.root / AUDITS).read_text("utf-8")
+        self.assertTrue(after.startswith(log), "the record only grows")
+        self.assertIn(share, (self.root / RESULTS).read_text("utf-8"))
+        with self.assertRaises(ValueError):
+            judge(self.root, "run-a", TODAY, "L2", "right", "")  # every note has its outcome
+        with self.assertRaises(ValueError):
+            follow_up(self.root, "run-b", TODAY, "arxiv:2601.99999", "corrected", "Never audited")
+
+    def test_the_record_names_the_version_that_was_audited(self):
+        _, repo = make_repo()
+        self.root = repo
+        self.note(1)
+        git(repo, "add", "-A"), git(repo, "commit", "-q", "-m", "note")
+        self.audited(misleading=1)
+        version = load_audits(repo)[0]["version"]
+        before = (repo / "sources/papers/2601.00001.md").read_text("utf-8")
+        self.note(1, depth="L3")
+        self.assertEqual(git(repo, "show", version), before.strip())
+
+    def test_an_outcome_needs_its_reason(self):
+        self.note(1)
+        for outcome, what in (("fine", ""), ("misleading", ""), ("corrected", "x")):
             with self.assertRaises(ValueError):
-                record(self.root, "run-a", wrong)
-        self.assertEqual((self.root / "ledger/audits.md").read_text("utf-8"), text)
+                draw(self.root, "run-a", TODAY, "L2")
+                judge(self.root, "run-a", TODAY, "L2", outcome, what)
+
+    def test_history_recent_work_and_the_effect_of_a_lesson_are_kept_apart(self):
+        for number in range(1, 11):
+            self.note(number)
+        self.audited(misleading=5, right=5)
+        later = datetime.date(2027, 4, 15)
+        for number in range(11, 21):
+            self.note(number, depth="L3", read="2027-04-01")
+        self.audited("run-b", later, "L3", misleading=1, right=9)
+        history, recent, lesson = re.split(r"^## ", (self.root / RESULTS).read_text("utf-8"), flags=re.MULTILINE)[1:]
+        self.assertIn("| L2 | 10 | 10 | 5 |", history)
+        self.assertIn("| L3 | 10 | 10 | 1 |", history)
+        self.assertNotIn("| L2 |", recent)
+        self.assertIn("| L3 | 10 | 10 | 1 |", recent)
+        self.assertIn("| Before | 10 | 5 | 50% |", lesson)
+        self.assertIn("| After | 10 | 1 | 10% |", lesson)
+        self.assertIn("-40 points", lesson)
 
     def test_the_spread_of_a_share(self):
         self.assertEqual(spread(0, 0), (0, 100))
         self.assertEqual(spread(5, 30), (7, 34))
         self.assertEqual(spread(0, 40), (0, 9))
+
+    def test_the_difference_of_two_shares_has_its_own_range(self):
+        """Two ranges can overlap although the difference is larger than chance, so they are not compared by eye."""
+        low, high = difference(12, 40, 4, 40)
+        self.assertLess(spread(12, 40)[0], spread(4, 40)[1])
+        self.assertTrue(low < high < 0, (low, high))
+        low, high = difference(3, 20, 2, 20)
+        self.assertTrue(low < 0 < high)
 
     def test_pages_that_rest_on_the_same_notes(self):
         self.page("one", "Partial", 1, 2, 3, 4, 5)

@@ -1,18 +1,12 @@
-# Audits
+# Record of audits
 
-Notes drawn by chance and compared with their source by a later run. This measures how far the notes can be trusted. Written by `scripts/run.py audit`.
+A later run draws notes by chance and compares each with its source. This is the record, and `scripts/run.py audit` writes it. It only grows: a commit that changes an earlier line is refused. What it shows is in [the results](audit-results.md).
 
-- **Right:** nothing to correct. **Wording:** a detail to correct, and a reader would decide the same.
-- **Misleading:** a number or conclusion would lead a reader to another decision. **Closed:** the source could not be opened, so it does not count in the share.
-- **Range:** the share in all notes lies in it with 95% certainty. Two levels differ only if their ranges say so.
-- The auditor is the same kind of model as the reader, so both can miss the same fault.
+- **Drawn:** the notes in their random order, written down before the first one is opened. An audit follows the order until its time is over, so the notes at the end may have no outcome.
+- **Right**, **wording** (a reader would decide the same) or **misleading** (a reader could decide something else): the outcome. The first one counts for ever.
+- **Closed:** the source could not be opened. **Unfinished:** it was opened, and the time or the text was not enough to judge.
+- **Corrected**, **verified** or **disputed:** what a run did or found later. It never changes the outcome.
+- **Version:** the note as it was audited. `git show VERSION` prints it.
 
-## Result
-
-| level | compared | misleading | share | range | closed | open |
-|---|---|---|---|---|---|---|
-
-## Every note
-
-| date | run | item | level | read | result | what |
-|---|---|---|---|---|---|---|
+| date | run | item | event | level | read | version | what |
+|---|---|---|---|---|---|---|---|

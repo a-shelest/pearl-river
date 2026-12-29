@@ -107,7 +107,7 @@ def _merge(root, branch):
             raise  # it did not even start, which is not the same as a conflict
     # Main decides on the lock, the queue and the built pages. The branch decides on its own run file.
     for name in filter(None, run_git(root, "diff", "--name-only", "-z", "HEAD").split("\0")):
-        if name in (LOCK, "ledger/queue.md", "ledger/rescued.md", "coverage.md") or Path(name).name == "index.md":
+        if name in (LOCK, "ledger/queue.md", "ledger/rescued.md", "ledger/audit-results.md", "coverage.md") or Path(name).name == "index.md":
             _take(root, "HEAD", name)
         elif name == f"ledger/runs/{run_id}.md":
             _take(root, f"origin/{branch}", name)

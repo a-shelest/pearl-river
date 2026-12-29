@@ -488,14 +488,25 @@ class Run(unittest.TestCase):
             self.note(number)
         self.assertEqual(self.call(self.one, "pick", "--count", "3"), 0)
         self.assertEqual(self.output.count("- arxiv:"), 3)
-        self.assertEqual(self.call(self.one, "audit", "--count", "2"), 0)
-        first, second = re.findall(r"- (arxiv:\S+)", self.output)
-        lines = Path(tempfile.mkdtemp()) / "audit.txt"
-        lines.write_text(f"{first} | right\n{second} | misleading | Best case | given as usual\n", "utf-8")
-        self.assertEqual(self.call(self.one, "audit", "--file", str(lines)), 0)
-        self.assertIn("50%", (self.one / "ledger/audits.md").read_text("utf-8"))
-        lines.write_text(f"{first} | great\n", "utf-8")
-        self.assertEqual(self.call(self.one, "audit", "--file", str(lines)), 2)
+
+    def test_a_timed_audit_shows_one_note_at_a_time(self):
+        self.start(self.one)
+        for number in range(1, 9):
+            self.note(number)
+        self.assertEqual(self.call(self.one, "audit", "--result", "right"), 2)
+        self.assertEqual(self.call(self.one, "audit", "--minutes", "10", "--level", "L2"), 0)
+        self.assertEqual(self.output.count("arxiv:"), 1)
+        first = re.search(r"arxiv:\d+\.\d+", self.output).group()
+        self.assertEqual(self.call(self.one, "audit", "--result", "misleading"), 2)
+        self.assertEqual(self.call(self.one, "audit", "--result", "misleading", "--what", "Table 2: 42 points, not 42%"), 0)
+        self.assertNotIn(first, self.output)
+        self.assertEqual(self.output.count("arxiv:"), 1)
+        self.later(11)
+        self.call(self.one, "audit", "--result", "right")
+        self.assertIn("Time is up", self.output)
+        self.assertNotIn("arxiv:", self.output)
+        self.assertEqual(self.call(self.one, "audit", "--after", first, "--result", "corrected", "--what", "Points now"), 0)
+        self.assertEqual(self.call(self.one, "audit", "--minutes", "10", "--level", "L2"), 2)
 
     def test_gaps_can_ask_for_reading(self):
         self.start(self.one)

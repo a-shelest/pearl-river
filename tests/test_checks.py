@@ -45,7 +45,7 @@ class Checks(unittest.TestCase):
         (self.root / path).write_text(text.replace(old, new), "utf-8")
 
     def problems(self, *paths):
-        return final_checks(self.root, [Path(path) for path in paths or (*NOTES, TOPIC, HYPOTHESIS)])
+        return final_checks(self.root, [Path(path) for path in paths or (*NOTES, TOPIC, HYPOTHESIS, "best-fit.md")])
 
     def one_problem(self, path, about, *paths):
         found = self.problems(*paths)
@@ -94,25 +94,89 @@ class Checks(unittest.TestCase):
         (self.root / NOTES[0]).write_text(re.sub(r"(\*\*Costs:\*\*).*", r"\1", text), "utf-8")
         self.one_problem(NOTES[0], "Costs")
 
-    def test_a_confirmed_note_names_other_notes(self):
+    def test_a_number_needs_its_place_in_the_source(self):
+        self.reviewed(NOTES[0])
+        text = (self.root / NOTES[0]).read_text("utf-8")
+        for where, fine in (("In the paper.", False), ("28.7%: Table 2, p. 5", True), ("Does not apply, no numbers", True)):
+            (self.root / NOTES[0]).write_text(re.sub(r"(\*\*Where:\*\*).*", rf"\1 {where}", text), "utf-8")
+            if fine:
+                self.assertEqual(self.problems(), [])
+            else:
+                self.one_problem(NOTES[0], "Where")
+
+    def confirmed(self, by="2601.00002.md", where="Table 1, p. 4", why="Other authors, other data"):
+        self.copy("note.md", NOTES[0])
+        self.meta(NOTES[0], id="arxiv:2601.00001", url="https://arxiv.org/abs/2601.00001")
         self.reviewed(NOTES[0])
         self.meta(NOTES[0], depth="L4")
-        self.one_problem(NOTES[0], "confirmed_by")
-        self.meta(NOTES[0], confirmed_by=["arxiv:2601.00001"])
-        self.one_problem(NOTES[0], "confirmed_by")
-        self.meta(NOTES[0], confirmed_by=["arxiv:2601.99999"])
-        self.one_problem(NOTES[0], "confirmed_by")
-        self.meta(NOTES[0], confirmed_by=["arxiv:2601.00002"])
+        with (self.root / NOTES[0]).open("a", encoding="utf-8") as out:
+            out.write("\n## Confirmed findings\n\n| Finding | Confirmed by | Where | Why independent |\n|---|---|---|---|\n"
+                      f"| Memory helps | [Two]({by}) | {where} | {why} |\n")
+
+    def test_a_confirmed_note_needs_reviewed_notes_that_found_the_same(self):
+        self.reviewed(NOTES[0])
+        self.meta(NOTES[0], depth="L4", confirmed_by=["arxiv:2601.00002"])
+        self.one_problem(NOTES[0], "Confirmed findings")
+        self.confirmed()
+        self.one_problem(NOTES[0], "2601.00002.md is not reviewed critically")  # catalogued, with a note, but only at L1
+        self.meta(NOTES[1], depth="L2")
+        self.one_problem(NOTES[0], "not reviewed critically")
+        self.reviewed(NOTES[1])
         self.assertEqual(self.problems(), [])
 
-    def test_high_confidence_needs_a_critical_review(self):
-        self.answered("BCC")
-        self.meta(TOPIC, confidence="high")
-        self.one_problem(TOPIC, "high confidence")
+    def test_a_note_cannot_confirm_itself_or_leave_out_why(self):
         self.reviewed(NOTES[1])
-        self.one_problem(TOPIC, "high confidence")
-        self.reviewed(NOTES[0])
+        self.confirmed(by="2601.00001.md")
+        self.one_problem(NOTES[0], "itself")
+        self.confirmed(why="")
+        self.one_problem(NOTES[0], "Why independent")
+        self.confirmed(where="somewhere")
+        self.one_problem(NOTES[0], "Where")
+
+    HIGH = ("## Why confidence is high\n\n| Recommendation | Reviewed source | What it shows | Holds for |\n|---|---|---|---|\n"
+            "| {} | [Paper](../../{}) | {} | Chat agents |\n\n## Open questions")
+
+    def high(self, recommendation="Short answer", note=NOTES[0], shows="Search beat all stores"):
+        self.copy("topic.md", TOPIC)
+        self.meta(TOPIC, confidence="high")
+        self.swap(TOPIC, "## Open questions", self.HIGH.format(recommendation, note, shows))
+
+    def test_high_confidence_names_the_reviewed_evidence_for_its_recommendation(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.meta(TOPIC, confidence="high")
+        self.one_problem(TOPIC, "Why confidence is high")  # a strong L3 source on the page is not enough
+        self.high()
         self.assertEqual(self.problems(), [])
+        self.high(shows="")
+        self.one_problem(TOPIC, "What it shows")
+        self.high(recommendation="Another job")
+        self.one_problem(TOPIC, "Another job")
+        self.reviewed(NOTES[1], grade="B")
+        self.high(note=NOTES[1])
+        self.one_problem(TOPIC, "What is known")
+
+    def test_high_confidence_needs_strong_evidence_that_was_reviewed(self):
+        self.high()
+        self.one_problem(TOPIC, "reviewed critically")
+        self.reviewed(NOTES[0], grade="C")
+        self.one_problem(TOPIC, "graded A or B")
+
+    def test_high_confidence_in_a_sentence_counts_too(self):
+        self.swap(TOPIC, "Two or three sentences", "High confidence. Two or three sentences")
+        self.one_problem(TOPIC, "Why confidence is high")
+
+    def test_high_confidence_in_the_list_of_best_choices(self):
+        row = (f"# Best\n\n| Job | Default choice | Choose something else when | Evidence | Reviewed |\n|---|---|---|---|---|\n"
+               f"| [Remembering]({TOPIC}#best) | Search. High confidence | Never | [Paper]({{}}) | 2026-12-30 |\n")
+        (self.root / "best-fit.md").write_text(row.format(NOTES[0]), "utf-8")
+        self.reviewed(NOTES[0], grade="B")
+        self.swap(TOPIC, "## Best choice for each type of job", "## Best choice for each type of job\n\n| Job | Default |\n|---|---|\n| Remembering | Search |\n\n## Other")
+        self.swap(TOPIC, "## Practical examples", "## Best\n\nText.\n\n## Practical examples")
+        self.one_problem("best-fit.md", "Remembering")
+        self.swap(TOPIC, "## Open questions", self.HIGH.format("Remembering", NOTES[0], "Search beat all stores"))
+        self.assertEqual(self.problems(), [])
+        (self.root / "best-fit.md").write_text(row.format(NOTES[1]), "utf-8")
+        self.one_problem("best-fit.md", "Remembering")
 
     def test_a_lesson_needs_its_record(self):
         lessons = Path("ledger/lessons.md")

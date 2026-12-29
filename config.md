@@ -30,14 +30,17 @@ Times are Brisbane time. The daily schedule is the one in the approved snapshot 
 | Task | When | Minutes |
 |---|---|---|
 | `news` | Daily, about 6 am | 15 |
-| `gap-research` and `software-practice`, in turn | Monday, Wednesday and Friday evening | 60 |
-| `sample-check` | The same evenings, after the research | 5, or 15 if something relevant changed |
+| `snapshot-reading`, until every default choice in `best-fit.md` has a source at level L3 | Monday, Wednesday and Friday evening | 60 |
+| `gap-research` and `software-practice`, in turn, after that | The same evenings | 60 |
+| `sample-check` | The same evenings, after that run | 5, or 15 if something relevant changed |
 | `trends` | Sunday | 35 |
 | `learning-review` | Sunday, after `trends` | 30 |
 | `factory-check` | Sunday, after `learning-review` | 20 |
 | `source-check` | First Saturday of the month | 60 |
 | `learning-loop`, `snapshot-burst` | Done on 2026-12-28 | |
 | `snapshot-reading` | 29 and 30 December at 1:00, 2:10 and 3:20 am | 3 x 60 |
+
+Checking comes before collecting: until the sources behind the default choices are reviewed and the first audits show whether the new checks help, only `news` adds new papers, and it stays small.
 
 How long a run may be depends on the work, so these numbers are a start and not a rule. A run cannot see how much of the usage allowance is left. So every run saves early and often, keeps its closing time free, and loses at most a few minutes if it is cut off. Three hours of reading filled one five-hour allowance on 2026-12-28 and on 2026-12-29.
 

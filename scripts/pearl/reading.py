@@ -4,23 +4,56 @@ import math
 import random
 from pathlib import Path
 
-from scripts.pearl.checks import DEPTHS, NOTE_FOLDERS, PAGE_FOLDERS, links_to_pages, note_links
+from scripts.pearl.checks import CRITICAL, DEPTHS, NOTE_FOLDERS, PAGE_FOLDERS, links_to_pages, note_links
 from scripts.pearl.files import read_page, read_table, table, write_text
+from scripts.pearl.safety import run_git
 
-AUDITS = Path("ledger/audits.md")
-COLUMNS = ["date", "run", "item", "level", "read", "result", "what"]
-RESULTS = ("right", "wording", "misleading", "closed")
+AUDITS, RESULTS = Path("ledger/audits.md"), Path("ledger/audit-results.md")
+COLUMNS = ["date", "run", "item", "event", "level", "read", "version", "what"]
+COMPARED = ("right", "wording", "misleading")
+OUTCOMES = (*COMPARED, "closed", "unfinished")
+FOLLOW_UPS = ("corrected", "verified", "disputed")
 RETRY_DAYS = 90  # a blocked paper is offered again, and an audited note can be drawn again, after this many days
-HEAD = """# Audits
+RECENT_DAYS = 30
+MOST_DRAWN = 60  # more than any audit reaches, so the time decides where it stops
+LESSON_START = datetime.date(2026, 12, 30)  # the first day with the claim check, see L-001 in the lessons
+HEAD = """# Record of audits
 
-Notes drawn by chance and compared with their source by a later run. This measures how far the notes can be trusted. Written by `scripts/run.py audit`.
+A later run draws notes by chance and compares each with its source. This is the record, and `scripts/run.py audit` writes it. It only grows: a commit that changes an earlier line is refused. What it shows is in [the results](audit-results.md).
 
-- **Right:** nothing to correct. **Wording:** a detail to correct, and a reader would decide the same.
-- **Misleading:** a number or conclusion would lead a reader to another decision. **Closed:** the source could not be opened, so it does not count in the share.
-- **Range:** the share in all notes lies in it with 95% certainty. Two levels differ only if their ranges say so.
-- The auditor is the same kind of model as the reader, so both can miss the same fault.
+- **Drawn:** the notes in their random order, written down before the first one is opened. An audit follows the order until its time is over, so the notes at the end may have no outcome.
+- **Right**, **wording** (a reader would decide the same) or **misleading** (a reader could decide something else): the outcome. The first one counts for ever.
+- **Closed:** the source could not be opened. **Unfinished:** it was opened, and the time or the text was not enough to judge.
+- **Corrected**, **verified** or **disputed:** what a run did or found later. It never changes the outcome.
+- **Version:** the note as it was audited. `git show VERSION` prints it.
 
 """
+RESULTS_HEAD = """# Results of the audits
+
+Built by `scripts/run.py audit` on {today} from [the record](audits.md). Do not edit.
+
+How to read the numbers:
+
+- **Share** is the misleading notes among those compared. It is an estimate from a sample.
+- **95% interval** is a confidence interval. If many such samples were drawn and an interval worked out from each, about 95% of them would contain the true share. It is not a 95% chance that the true share lies in this one.
+- It covers chance only, and only notes that could be drawn. It does not cover faults that the auditor missed (the same kind of model wrote the notes), nor a bias from notes that were closed or unfinished. Look at those two numbers before you trust the share.
+- Do not compare two intervals by eye. They can overlap although the difference is larger than chance. The interval of the difference answers that.
+
+## All audits
+
+What the audits found at the time, whatever happened to the notes later. Many of the misleading ones have been corrected since, so this is not the state of the notes today.
+
+{history}
+## Recent work
+
+How good new work is: audits of the last {days} days, only of notes that had been read in the {read} days before their audit.
+
+{recent}
+## Effect of the claim check (L-001)
+
+Before: notes last read before {start}. After: notes reviewed critically (L3 or L4) from that day on. This compares two groups and is no experiment. Reviewed notes were chosen because they matter, and most had been read once before. [The lesson](lessons.md) says when it is judged.
+
+{lesson}"""
 
 
 def _day(value):
@@ -79,67 +112,138 @@ def to_read(root, count, today, chance):
     return offered
 
 
-# Audits
+# Audits. The record only grows: `check_outgoing` refuses a commit that changes an earlier line.
 
 def load_audits(root):
     path = Path(root) / AUDITS
     return read_table(path.read_text("utf-8"), COLUMNS) if path.exists() else []
 
 
-def spread(wrong, total):
-    """The 95% range of a share in per cent (Wilson)."""
+def _add(root, rows):
+    path = Path(root) / AUDITS
+    text = path.read_text("utf-8") if path.exists() else HEAD + table(COLUMNS, [])
+    write_text(path, text.rstrip("\n") + "\n" + table(COLUMNS, rows).split("\n", 2)[2])
+
+
+def _audited(rows):
+    """Each drawn note with its first outcome. What happened to the note afterwards does not count."""
+    drawn = {(row["run"], row["item"]): {**row, "outcome": ""} for row in rows if row["event"] == "drawn"}
+    for row in rows:
+        mine = drawn.get((row["run"], row["item"]))
+        if mine and row["event"] in OUTCOMES and not mine["outcome"]:
+            mine.update(outcome=row["event"], date=row["date"])
+    return list(drawn.values())
+
+
+def draw(root, run_id, today, level):
+    """Write down notes in a random order before the first is opened. The audit follows it until its time is over."""
+    root, rows = Path(root), load_audits(root)
+    if any(row["run"] == run_id and row["level"] == level for row in rows):
+        return
+    recent = {row["item"] for row in _audited(rows) if row["outcome"] and (today - _day(row["date"])).days < RETRY_DAYS}
+    notes = [(note, meta) for note, meta in _notes(root).items()
+             if meta["depth"] == level and meta["id"] not in recent and _day(meta.get("read")) < today]
+    picked = random.Random(f"{run_id} {level}").sample(notes, min(MOST_DRAWN, len(notes)))
+    _add(root, [{"date": today.isoformat(), "run": run_id, "item": meta["id"], "event": "drawn", "level": level,
+                 "read": meta.get("read", ""), "what": "", "version": run_git(
+                     root, "rev-parse", "-q", "--verify", f"HEAD:{note.relative_to(root.resolve()).as_posix()}", check=False).strip()[:12]}
+                for note, meta in picked])
+    _build_results(root, today)
+
+
+def waiting(root, run_id, level):
+    """The next note of this audit, or None."""
+    return next((row["item"] for row in _audited(load_audits(root))
+                 if row["run"] == run_id and row["level"] == level and not row["outcome"]), None)
+
+
+def judge(root, run_id, today, level, outcome, what):
+    """Write down the outcome for the note whose turn it is, so that no note can be skipped."""
+    item = waiting(root, run_id, level)
+    if outcome not in OUTCOMES:
+        raise ValueError(f"the outcome must be one of {', '.join(OUTCOMES)}, not {outcome!r}")
+    if not item:
+        raise ValueError("no note is waiting for an outcome. What was written stays, and --after adds to it")
+    if outcome != "right" and not what:
+        raise ValueError("say what was found, and where in the source it stands")
+    _event(root, run_id, today, item, outcome, what)
+
+
+def follow_up(root, run_id, today, item, event, what):
+    """What happened to an audited note later. This never changes what the audit measured."""
+    if event not in FOLLOW_UPS or not what:
+        raise ValueError(f"use one of {', '.join(FOLLOW_UPS)}, and say what was done")
+    if not any(row["item"] == item and row["outcome"] for row in _audited(load_audits(root))):
+        raise ValueError(f"{item} has not been audited")
+    _event(root, run_id, today, item, event, what)
+
+
+def _event(root, run_id, today, item, event, what):
+    _add(root, [{"date": today.isoformat(), "run": run_id, "item": item, "event": event, "what": what}])
+    _build_results(root, today)
+
+
+# What the audits show
+
+def _interval(wrong, total):
+    """Wilson's 95% confidence interval of a share."""
     if not total:
-        return 0, 100
+        return 0.0, 1.0
     z, share = 1.96, wrong / total
     middle, width = share + z * z / (2 * total), z * math.sqrt(share * (1 - share) / total + z * z / (4 * total * total))
-    low, high = (middle - width) / (1 + z * z / total), (middle + width) / (1 + z * z / total)
-    return round(100 * max(0, low)), round(100 * min(1, high))
+    return max(0.0, (middle - width) / (1 + z * z / total)), min(1.0, (middle + width) / (1 + z * z / total))
 
 
-def _write(root, rows):
-    levels = []
-    for level in DEPTHS:
-        mine = [row["result"] for row in rows if row["level"] == level]
-        counted = [result for result in mine if result in RESULTS and result != "closed"]
-        wrong = counted.count("misleading")
-        if mine:
-            low, high = spread(wrong, len(counted))
-            levels.append({"level": level, "compared": len(counted), "misleading": wrong,
-                           "share": f"{round(100 * wrong / len(counted))}%" if counted else "",
-                           "range": f"{low} to {high}%" if counted else "", "closed": mine.count("closed"),
-                           "open": mine.count("open")})
-    summary = table(["level", "compared", "misleading", "share", "range", "closed", "open"], levels)
-    write_text(Path(root) / AUDITS, f"{HEAD}## Result\n\n{summary}\n## Every note\n\n{table(COLUMNS, rows)}")
+def spread(wrong, total):
+    low, high = _interval(wrong, total)
+    return round(100 * low), round(100 * high)
 
 
-def draw(root, count, run_id, today, levels=None):
-    """Pick notes by chance and write them down at once, so that a run cannot swap a hard one for an easy one."""
-    root, rows = Path(root), load_audits(root)
-    mine = [row["item"] for row in rows if row["run"] == run_id and row["level"] in (levels or DEPTHS)]
-    if mine:
-        return mine
-    recent = {row["item"] for row in rows if (today - _day(row["date"])).days < RETRY_DAYS}
-    notes = [meta for meta in _notes(root).values() if meta["depth"] in (levels or DEPTHS[1:])
-             and meta["id"] not in recent and _day(meta.get("read")) < today]
-    picked = random.Random(run_id).sample(notes, min(count, len(notes)))
-    _write(root, rows + [{"date": today.isoformat(), "run": run_id, "item": meta["id"], "level": meta["depth"],
-                          "read": meta.get("read", ""), "result": "open", "what": ""} for meta in picked])
-    return [meta["id"] for meta in picked]
+def difference(before, all_before, after, all_after):
+    """Newcombe's 95% confidence interval of the second share minus the first, in points."""
+    first, second = before / all_before, after / all_after
+    (low_1, high_1), (low_2, high_2) = _interval(before, all_before), _interval(after, all_after)
+    middle = second - first
+    return (round(100 * (middle - math.hypot(second - low_2, high_1 - first)), 1),
+            round(100 * (middle + math.hypot(high_2 - second, first - low_1)), 1))
 
 
-def record(root, run_id, results):
-    """Fill in results as (item, result, what). Nothing changes if one line is wrong."""
-    rows = load_audits(root)
-    mine = {row["item"]: row for row in rows if row["run"] == run_id}
-    for item, result, what in results:
-        if item not in mine:
-            raise ValueError(f"{item} was not drawn for an audit in this run")
-        if result not in RESULTS:
-            raise ValueError(f"{item}: {result!r} must be one of {', '.join(RESULTS)}")
-        if result != "right" and not what:
-            raise ValueError(f"{item}: say what was wrong or closed")
-        mine[item].update(result=result, what=what)
-    _write(root, rows)
+def _count(rows):
+    compared = [row for row in rows if row["outcome"] in COMPARED]
+    wrong, low_high = sum(row["outcome"] == "misleading" for row in compared), "{} to {}%"
+    return {"compared": len(compared), "misleading": wrong, "share": f"{round(100 * wrong / len(compared))}%" if compared else "",
+            "95% interval": low_high.format(*spread(wrong, len(compared))) if compared else "", "drawn": len(rows),
+            **{name: sum(row["outcome"] == name for row in rows) for name in ("wording", "closed", "unfinished")},
+            "not reached": sum(not row["outcome"] for row in rows)}
+
+
+def _by_level(rows):
+    columns = ["level", "drawn", "compared", "misleading", "share", "95% interval", "wording", "closed", "unfinished", "not reached"]
+    levels = [(level, [row for row in rows if row["level"] == level]) for level in DEPTHS]
+    return table(columns, [{"level": level, **_count(mine)} for level, mine in levels if mine])
+
+
+def _lesson(rows):
+    before = [row for row in rows if _day(row["read"]) < LESSON_START]
+    after = [row for row in rows if _day(row["read"]) >= LESSON_START and row["level"] in CRITICAL]
+    counts = [{"notes": "Before", **_count(before)}, {"notes": "After", **_count(after)}]
+    text = table(["notes", "compared", "misleading", "share", "95% interval"], counts)
+    (first, all_first), (second, all_second) = ((count["misleading"], count["compared"]) for count in counts)
+    if not all_first or not all_second:
+        return text + "\nNothing to compare yet.\n"
+    low, high = difference(first, all_first, second, all_second)
+    change = round(100 * (second / all_second - first / all_first))
+    return text + (f"\nChange: {change:+d} points, with a 95% confidence interval from {low:+.1f} to {high:+.1f} points. "
+                   + ("It includes 0, so a difference is not shown.\n" if low <= 0 <= high else "It does not include 0.\n"))
+
+
+def _build_results(root, today):
+    rows = _audited(load_audits(root))
+    recent = [row for row in rows if row["outcome"] and (today - _day(row["date"])).days < RETRY_DAYS
+              and (_day(row["date"]) - _day(row["read"])).days <= RECENT_DAYS]
+    write_text(Path(root) / RESULTS, RESULTS_HEAD.format(
+        today=today.isoformat(), history=_by_level(rows), days=RETRY_DAYS, read=RECENT_DAYS, recent=_by_level(recent),
+        start=LESSON_START.isoformat(), lesson=_lesson(rows)))
 
 
 def overlaps(root, share=0.7, least=5):
