@@ -5,6 +5,7 @@ published: "2026-03-01"
 read: "2026-12-28"
 depth: L2
 grade: C
+blocked: "2026-12-30"
 topics: [industry-logistics]
 ---
 # In-house tech expands at C.H. Robinson, with growing system of AI agents and growing shipper impact
@@ -22,3 +23,4 @@ topics: [industry-logistics]
 ## Limits
 
 - The company's own analysis of its own product. It shows a relation, not a trial with random groups. Read in full.
+- On 2026-12-30 the site refused the download twice, so the numbers could not be checked again.
