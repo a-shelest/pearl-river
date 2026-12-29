@@ -28,7 +28,7 @@ The advice on libraries is general knowledge. No study was read that compares la
 - Once the request is clear, the best models write pandas, Polars, Ibis and PySpark equally well. Vague answers to their questions can make the result worse. ([agents that work with tables](../../sources/papers/2612.04701.md))
 - A workflow that names the statistical question first, and checks the conclusion against the numbers, raised right conclusions from 74.1% to 85.4% on average, and by about 6 points for the better models. ([does the conclusion follow?](../../sources/papers/2612.26972.md))
 - People vote for longer analyses with more charts. Votes do not show that the method is right. ([what users like in an analysis](../../sources/papers/2611.36888.md))
-- One agent that repairs until the numbers agree moved climate code from Fortran to JAX as well as a team did. ([climate code to a new language](../../sources/papers/2612.33732.md))
+- One agent that repairs until the numbers agree moved climate code from Fortran to JAX as well as a team did, with 9 model calls and not 32. ([climate code to a new language](../../sources/papers/2612.33732.md))
 - A weak SQL query can read 20 times more data than a good one. ([what a query costs](../../sources/papers/2512.22364.md))
 - The common databases differ little for models: 48.9% in Oracle, 46.6% in SQLite and MySQL, and 43.2% in PostgreSQL. Rare ones such as Teradata reach 29.0%. ([the same question in 16 kinds of SQL](../../sources/papers/2606.08018.md))
 

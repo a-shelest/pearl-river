@@ -801,7 +801,7 @@ Built by `scripts/run.py`. Do not edit.
 | [When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate](2612.17122.md) | 2026-12-10 | B | safety-and-security |
 | [Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review](2612.17494.md) | 2026-12-09 | C | agentic-software-development, human-oversight |
 | [LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces](2612.17584.md) | 2026-12-10 | B | industry-telecoms, retrieval-and-rag, knowledge-graphs |
-| [Ontology-Driven Agents for Industrial Asset Operations](2612.18004.md) | 2026-12-11 | B | industry-manufacturing, knowledge-graphs |
+| [Ontology-Driven Agents for Industrial Asset Operations](2612.18004.md) | 2026-12-11 | C | industry-manufacturing, knowledge-graphs |
 | [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](2612.19414.md) | 2026-12-11 | B | multi-agent-systems, reasoning-and-planning |
 | [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](2612.19424.md) | 2026-12-11 | B | evaluation, reasoning-and-planning |
 | [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](2612.19555.md) | 2026-12-12 | B | industry-manufacturing, multi-agent-systems |

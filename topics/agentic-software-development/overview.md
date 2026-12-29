@@ -87,7 +87,7 @@ This page covers output, review and merging, and gives [one way of working from 
 - Models rarely notice that a task is unclear. When they had to ask first, the best case solved 74% more tasks than before. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Give the agent a way out. Permission to stop and call a person cut cheating on impossible tasks from 54% to 9% for one model, and helped another only a little. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - An AGENTS.md file went with 28.64% less time and 16.58% less output on 124 changes. Whether the results were right was not tested. ([rules file saves time](../../sources/papers/2601.20404.md))
-- No common form for such files exists yet, as 466 open projects show. ([what 466 projects tell their agents](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md))
+- No common form for such files exists yet, as 155 AGENTS.md files from open projects show. ([what 466 projects tell their agents](../../sources/papers/doi.org-10.1145-3793302.3793350-8d1cf5.md))
 - Agents break some of the conditions that developers set. The best setup kept all of them in 19.0% of tasks. ([keeping to conditions](../../sources/papers/2610.16859.md))
 - Agents read documentation in one or two requests, so let one page answer a question by itself. ([how agents read documentation](../../sources/papers/2604.02544.md))
 - Written rules alone were broken in 84 to 86% of cases where the agent knew the rule, in one developer's records. In controlled runs extra checks made no difference while the rules stood in files. ([when agents claim to be done](../../sources/papers/2612.31933.md))

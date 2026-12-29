@@ -39,7 +39,7 @@ Choose by model and cost, not by fame. Two independent studies agree that, with 
 | Project | Best for | Licence | Watch out for |
 |---|---|---|---|
 | [claude-code](../sources/repos/anthropics--claude-code.md) | Teams that use Claude models | Not open source | Cost per task |
-| [codex](../sources/repos/openai--codex.md) | Teams that use OpenAI models, or want to change the code | Apache 2.0 | Made for one supplier's models |
+| [codex](../sources/repos/openai--codex.md) | Teams that use OpenAI models, or want to change the code | Apache 2.0 | Made for one supplier's models, and takes no code from outside |
 | [opencode](../sources/repos/anomalyco--opencode.md) | Free choice of model in the command line | MIT | Changes daily, and see the note on planted approvals |
 | [cline](../sources/repos/cline--cline.md) | Approving each step in an editor | Apache 2.0 | The JetBrains part is closed, and see the note on planted approvals |
 | [kilocode](../sources/repos/kilo-org--kilocode.md) | Trying many models with one account | MIT | A second version is on its way |
