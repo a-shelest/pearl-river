@@ -28,14 +28,14 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 40 | 6 | 2026-12-29 | 2027-03-29 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 3 | 2026-12-29 | 2027-03-29 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 3 | 2026-12-29 | 2027-03-29 |
-| [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 1 | 2026-12-29 | 2027-03-29 |
+| [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 2 | 2026-12-29 | 2027-03-29 |
 | [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 3 | 2026-12-29 | 2027-03-29 |
 | [Robots](topics/robots/overview.md) | Partial | low | 10 | 1 | 2026-12-29 | 2027-03-29 |
-| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 8 | 2026-12-29 | 2027-03-29 |
+| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 9 | 2026-12-29 | 2027-03-29 |
 | [Simulating people](topics/simulating-people/overview.md) | Partial | medium | 13 | 1 | 2026-12-29 | 2027-03-29 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 4 | 2026-12-28 | 2027-03-28 |
 | [Training agents](topics/training-agents/overview.md) | Answered | medium | 17 | 3 | 2026-12-29 | 2027-03-29 |
-| [Voice agents](topics/voice-agents/overview.md) | Partial | medium | 15 | 4 | 2026-12-29 | 2027-03-29 |
+| [Voice agents](topics/voice-agents/overview.md) | Partial | medium | 15 | 5 | 2026-12-29 | 2027-03-29 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 24 | 5 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 1 | 2026-12-28 | 2027-03-28 |
 | [Databases](practice/cloud/databases.md) | Partial | low | 7 | 2 | 2026-12-30 | 2027-03-28 |
@@ -43,9 +43,9 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Identity and secrets](practice/cloud/identity-and-secrets.md) | Partial | medium | 8 | 1 | 2026-12-28 | 2027-03-28 |
 | [Messaging and events](practice/cloud/messaging.md) | Partial | low | 6 | 1 | 2026-12-28 | 2027-03-28 |
 | [AI models and agent hosting](practice/cloud/models-and-agent-hosting.md) | Partial | low | 7 | 3 | 2026-12-28 | 2027-03-28 |
-| [Monitoring](practice/cloud/monitoring.md) | Partial | low | 5 | 2 | 2026-12-28 | 2027-03-28 |
+| [Monitoring](practice/cloud/monitoring.md) | Partial | low | 5 | 3 | 2026-12-28 | 2027-03-28 |
 | [Networking](practice/cloud/networking.md) | Partial | low | 5 | 2 | 2026-12-28 | 2027-03-28 |
-| [What a small system costs](practice/cloud/prices.md) | Partial | medium | 4 | 2 | 2026-12-28 | 2027-03-28 |
+| [What a small system costs](practice/cloud/prices.md) | Partial | medium | 4 | 3 | 2026-12-28 | 2027-03-28 |
 | [Running code](practice/cloud/running-code.md) | Partial | low | 7 | 4 | 2026-12-28 | 2027-03-28 |
 | [File and object storage](practice/cloud/storage.md) | Partial | low | 6 | 3 | 2026-12-28 | 2027-03-28 |
 | [Language for building agents](practice/languages/building-agents.md) | Partial | low | 8 | 1 | 2026-12-29 | 2027-03-29 |

@@ -22,7 +22,7 @@ Confidence is low, because the comparison rests on the suppliers' own guides. A 
 
 - CloudWatch is the main service on AWS, with X-Ray and Application Signals to follow requests. AWS also runs Prometheus and Grafana for you. ([AWS monitoring](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-monitoring-on-aws-how-to-choose-monit-10c76d.md))
 - Both clouds accept OpenTelemetry. AWS has its own build of it. ([AWS monitoring](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-monitoring-on-aws-how-to-choose-monit-10c76d.md), [Azure Monitor](../../sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md))
-- Logs cost 0.50 dollars for each gigabyte on AWS and Google Cloud after a free part. Full logs on Azure cost 2.30 and basic ones 0.50. ([CloudWatch prices](../../sources/articles/aws.amazon.com-cloudwatch-pricing-6be871.md))
+- Logs cost 0.50 dollars for each gigabyte on AWS and Google Cloud after a free part. AWS also has a class for 0.25 that can be searched less freely. Full logs on Azure cost 2.30 and basic ones 0.50. ([CloudWatch prices](../../sources/articles/aws.amazon.com-cloudwatch-pricing-6be871.md))
 - Azure Monitor has views for agents, with tokens, delay, errors and quality. ([Azure Monitor](../../sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md))
 - An agent at WhatsApp looks into each alarm as it fires. Among alarms whose cause was clear, it named the exact cause for 41%, pointed in the right direction for another 24% and misled for 4%. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
 - Records can count tokens almost three times, when several layers report the same call. Compare them with the bill. ([auditing test platforms](../../sources/papers/2612.29465.md))
@@ -57,7 +57,7 @@ Starting point: **OpenTelemetry in the code, and the cloud's own service behind 
 | If this matters most | Change the starting point like this |
 |---|---|
 | Several clouds at once | Prometheus and Grafana, run for you by one of them |
-| Running cost | Keep fewer logs for less time, because their volume drives the bill, as the sums above show. On Azure use basic logs for what you seldom read |
+| Running cost | Keep fewer logs for less time, because their volume drives the bill, as the sums above show. On Azure use basic logs, and on AWS the class "Infrequent Access", for what you seldom read |
 | Agents in real use | Record each step and check samples for quality. See [operations and cost](../../topics/operations-and-cost/overview.md) |
 
 ## Practical examples

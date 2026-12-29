@@ -23,7 +23,7 @@ For a small application with little traffic, use a container service that drops 
 - Container Apps and Cloud Run both give 180,000 processor-seconds, 360,000 gigabyte-seconds and 2 million requests free each month. ([Container Apps prices](../../sources/articles/azure.microsoft.com-en-us-pricing-details-container-apps-8c0b71.md), [Cloud Run prices](../../sources/articles/cloud.google.com-run-pricing-1e0413.md))
 - A busy processor-second costs 0.000024 dollars on both, and a waiting one an eighth to a tenth of that. ([Azure's price service](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md), [Cloud Run prices](../../sources/articles/cloud.google.com-run-pricing-1e0413.md))
 - Fargate costs 0.000011244 dollars for each processor-second, busy or waiting. ([Fargate prices](../../sources/articles/aws.amazon.com-fargate-pricing-bffc83.md))
-- Function Compute at Alibaba Cloud gives a million calls free, then takes 0.20 dollars for each million, and 0.00001668 for each gigabyte-second. ([Function Compute prices](../../sources/articles/alibabacloud.com-en-product-function-compute-pricing-939f8b.md))
+- Function Compute at Alibaba Cloud takes 0.00002 dollars for each processor-second and 0.15 for each million calls, by its billing guide of December 2026. A function that ran in an hour costs at least 0.01 dollars for that hour, and only new users get a free amount. Corrected on 2026-12-30: this line gave the prices of an older page. ([Function Compute prices](../../sources/articles/alibabacloud.com-en-product-function-compute-pricing-939f8b.md))
 
 ### Running the database
 
