@@ -80,7 +80,8 @@ Use [the lesson template](../templates/lesson.md) and the next free number.
 ### L-027 Keep the outcome of an audit out of the pages
 
 - **Observation:** The audit of 2026-12-30 corrected pages at once, with a dated line. A later run that reviews the note reads those pages, so the line can tell it that the note was found wrong. The comparison before and after is then less fair.
-- **Change:** In [AGENTS.md](../AGENTS.md), let the dated line say what changed on the page, and not that an audit or a note was the reason.
+- **Seen by the reviewing run (2026-12-30-0210):** It met such lines for eleven of the audited notes, because its task told it to read the pages that use a note. A search over all folders also showed it the outcome of two notes before their review, `arxiv:2609.38108` and `doi.org/10.1093/pnasnexus/pgag371`. Leave these two out of the comparison, and read that of the eleven with care.
+- **Change:** In [AGENTS.md](../AGENTS.md), let the dated line say what changed on the page, and not that an audit or a note was the reason. Let the task for the review say to keep `ledger/` out of every search, or let `pick` hide the outcome until the review is saved.
 - **Expected benefit:** The later review is not steered by the first outcome.
 - **Baseline:** Not needed, because this is a simple check.
 - **Validation:** The next audit looks at the dated lines that it wrote.
