@@ -33,7 +33,7 @@ Build it from three parts that you can test one by one: speech to text, a langua
 - None of five leading speaking models finished more than 25% of longer working tasks at the first try. Text agents finished 54 to 62% of the same tasks. ([whole jobs by voice](../../sources/papers/2609.34973.md))
 - Each of eleven systems failed at least a quarter of 160 sales and service cases, and each broke rules. ([voice in sales and service software](../../sources/papers/2612.23753.md))
 - Names that sound alike and long calls hurt most. Accuracy fell by 40.5 points in the second half of a long order, where one mistake made the next three times as likely. ([mistakes that grow in a call](../../sources/papers/2612.04598.md))
-- Korean and Mandarin were 14.7 and 8.4 points behind English. Spanish, Portuguese and Hindi were close to it. ([phone agents in six languages](../../sources/papers/2609.35820.md))
+- Korean and Mandarin were 14.7 and 8.4 points behind English, where 56% of the tasks were done. Spanish, Portuguese and Hindi were close to it. Finding the customer by name failed most often. ([phone agents in six languages](../../sources/papers/2609.35820.md))
 
 ### How to build and test them
 

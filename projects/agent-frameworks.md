@@ -39,7 +39,7 @@ Try plain code first. If you need a library, take LangGraph for Python or TypeSc
 | [agno](../sources/repos/agno-agi--agno.md) | Library and hosting in your own cloud from one maker | Python | No independent test |
 | [crewAI](../sources/repos/crewaiinc--crewai.md) | A quick trial with roles | Python | High token use in one test |
 | [deer-flow](../sources/repos/bytedance--deer-flow.md) | An example for long research tasks | Python | Rewritten once already |
-| [camel](../sources/repos/camel-ai--camel.md) | Research on many agents | Python | Not made for products |
+| [camel](../sources/repos/camel-ai--camel.md) | Research on many agents | Python | Aimed at research first |
 | [AutoGPT](../sources/repos/significant-gravitas--autogpt.md) | Ready roles for office work | Python | The platform's licence forbids a competing hosted service |
 | [eliza](../sources/repos/elizaos--eliza.md) | Nothing new yet | TypeScript | Being rebuilt |
 | [MetaGPT](../sources/repos/foundationagents--metagpt.md) | Reading | Python | Quiet since January 2026 |

@@ -29,7 +29,7 @@ Give the upkeep to agents as many small, named tasks, and never as an open reque
 - Much of the tidying by agents is on the surface, such as names. The gain in structure is small but real. ([refactoring by agents](../../sources/papers/2511.04824.md))
 - 22.7% of the problems that AI tools added to code were still in the latest version. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - Packages added by agents nearly always exist. More common faults are versions left open and a forgotten lockfile. ([packages by agents](../../sources/papers/doi.org-10.1109-access.2026.3764482-b6230e.md))
-- Tidier code makes later reviews by agents cheaper. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
+- Reviews by agents cost fewer tokens in tidier code, which also has shorter files. This is a link and not a proven saving. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
 
 ### Failures in use
 
