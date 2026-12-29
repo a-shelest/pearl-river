@@ -43,7 +43,7 @@ What a small system pays in a month in US East, by our own sums from list prices
 
 | Cloud | Logs | Measures and alarms | Together |
 |---|---|---|---|
-| Google Cloud | Free up to 50 gigabytes | Free | 0 dollars ([prices](../../sources/articles/cloud.google.com-products-observability-pricing-290200.md)) |
+| Google Cloud | Free up to 50 gigabytes | Free. Alarms will cost about 3.50 dollars from September 2027 at the earliest | 0 dollars ([prices](../../sources/articles/cloud.google.com-products-observability-pricing-290200.md)) |
 | AWS | 7.50 dollars | 6 dollars | 13.50 dollars ([prices](../../sources/articles/aws.amazon.com-cloudwatch-pricing-6be871.md)) |
 | Azure, full logs | 34.50 dollars | Under 1 dollar | About 35 dollars ([prices](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md)) |
 | Azure, basic logs | 10 dollars | Under 1 dollar | About 10 dollars ([prices](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md)) |

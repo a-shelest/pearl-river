@@ -40,7 +40,7 @@ Keep the raw history and search it, with a second round when the first finds too
 - Finding the cause of a failure first, and testing each lesson several times before keeping it, raised results by 4.8 to 10 points together. Lessons tested once could make it worse. ([lucky runs](../../sources/papers/2612.32088.md))
 - Change single entries of a growing list of lessons. Rewriting the whole text loses details. This raised results by 10.6%. ([playbook that grows](../../sources/papers/2510.04618.md))
 - Short lessons from failures as well as successes beat stored raw runs in one study. ([lessons from failures too](../../sources/papers/2509.25140.md))
-- Lessons written down during practice tasks helped as early as 2023. ([lessons from practice tasks](../../sources/papers/2308.10144.md))
+- Lessons written down during practice tasks helped as early as 2023. Together with similar solved cases they raised right answers to questions from 28 to 39%. ([lessons from practice tasks](../../sources/papers/2308.10144.md))
 - Meta keeps knowledge in files with tests. A correction becomes a change that must pass a set of test questions with all cases repaired before, and a person approves it. Meta gives no numbers on how right the answers are. ([Meta's second brain](../../sources/articles/engineering.fb.com-2026-09-02-ml-applications-organizational-second-brain-ai-lea-39ccb4.md))
 - Finding a fact is not the same as using it. The best existing method could find the deciding detail in 57.5% of cases and acted on it correctly in 27.9%. ([DC-Bench](../../sources/papers/2612.01503.md))
 

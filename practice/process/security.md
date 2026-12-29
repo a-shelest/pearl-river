@@ -26,7 +26,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 - In old C and C++ projects the best of five agents gave correct and safe code in 23.8% of 105 tasks. ([secure code in old projects](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.1107-94ef97.md))
 - As reviewers of real commits leading models found 32.5 to 78.1% of security holes, and eight together 91.3%. False alarms were not measured. ([security review of real commits](../../sources/papers/2610.33509.md))
 - To find faults, run an attack and look at what happens. Judging such a record was right in 88% of cases, against 61% when a model only read the code. ([attack first, then judge](../../sources/papers/2610.25916.md))
-- Agents solved about half of 22 moves to encryption that quantum computers cannot break. ([moving to new encryption](../../sources/papers/2612.06106.md))
+- Agents solved about half of 22 moves to encryption that quantum computers cannot break. Some passed their own test between two new copies and then failed with an old partner or with another program, so test against both. ([moving to new encryption](../../sources/papers/2612.06106.md))
 - Repairs of weaknesses look better than they are. Usual tests count 1.83 times too many as solved, because many only stop the crash. ([repairs that only hide the crash](../../sources/papers/2609.04075.md))
 - For missing checks of rights, models alone repaired 38% of cases and 66% when they could open files and saw whether their change fitted the code. ([repairing missing access checks](../../sources/papers/2610.34290.md))
 - AI tools added about 1.5 times as many security problems as they removed, in real projects. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
