@@ -22,7 +22,7 @@ Train a small model when one narrow step repeats many thousand times, the right 
 
 ### Tuning prompts
 
-- A program that reads failed runs and rewrites prompts beat training by reward on five of six tasks, by 6% on average, with up to 35 times fewer runs. ([prompts that learn from runs](../../sources/papers/2507.19457.md))
+- A program that reads failed runs and rewrites prompts beat training by reward on five of six tasks, by 6 points on average, with 3 to 13 times fewer runs. This was one small model with light training. ([prompts that learn from runs](../../sources/papers/2507.19457.md))
 - A simpler loop did as well or better in two tests. In some games training by reward was still ahead. ([simple tuning of prompts](../../sources/papers/2608.27266.md))
 - 70% of teams with agents in real use do no further training. ([agents in production](../../sources/papers/2512.04123.md))
 

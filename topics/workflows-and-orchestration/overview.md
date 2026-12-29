@@ -35,7 +35,7 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 - Tools that save each step let long work go on after a failure. A new open one comes from the makers of AgentScope. ([agents that outlive their process](../../sources/articles/alibabacloud.com-blog-603928-1131e2.md))
 - A search program can design workflows better than people when there is a reliable score. ([agents that design agents](../../sources/papers/2408.08435.md))
 - The same works for prompts. A program that tunes prompts and examples against a score beat standard prompts by over 25% with older models, and criticism of failed answers raised a first prompt by up to 31%. ([DSPy](../../sources/papers/2310.03714.md), [improving prompts by criticism](../../sources/papers/2305.03495.md))
-- Tuning prompts from written criticism of failed runs beat training a model by 6% on average, with up to 35 times fewer runs. ([GEPA](../../sources/papers/2507.19457.md)) A similar method in Nature works for prompts, code and molecules. ([TextGrad](../../sources/papers/doi.org-10.1038-s41586-025-08661-4-c226e2.md))
+- Tuning prompts from written criticism of failed runs beat light training of one small model by 6 points on average, with 3 to 13 times fewer runs. ([GEPA](../../sources/papers/2507.19457.md)) A similar method in Nature works for prompts, code and molecules. ([TextGrad](../../sources/papers/doi.org-10.1038-s41586-025-08661-4-c226e2.md))
 - An early study of this gained 5.7% on average, and small models then beat a larger one on some tasks at 4.55% of the cost. ([workflows found by search](../../sources/papers/2410.10762.md))
 - A model can direct other models that it picks by their descriptions. ([HuggingGPT](../../sources/papers/2303.17580.md))
 

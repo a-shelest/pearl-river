@@ -19,7 +19,7 @@ For private documents on one computer, start with AnythingLLM. For a team chat w
 ## What is known
 
 - Mem0 now only adds facts and never changes them. It reports 92.5 and 94.4 on two memory tests, for its paid service. ([mem0](../sources/repos/mem0ai--mem0.md))
-- An independent comparison found search over the raw history a strong default for memory. ([memory comparison](../sources/papers/2608.15008.md))
+- Independent comparisons do not fully agree on the best store for memory. Search over the raw history with a second round beat 11 memory systems on one test. In another study a graph beat plain search with one round, but took far longer. ([memory tax](../sources/papers/2610.34073.md), [11 stores compared](../sources/papers/2608.15008.md)) Corrected on 2026-12-30: the second study was cited here for the opposite.
 - LlamaIndex's makers have moved their main effort to reading documents. ([llama_index](../sources/repos/run-llama--llama_index.md))
 - No tool for reading documents is best at everything. None of 14 was good at tables, charts, exact text and layout at once, says a seller whose own product led. ([ParseBench](../sources/papers/2604.08538.md))
 - On photographs and prints 58 models lost 11.6 points on average against clean pages, and another one led for each kind. ([reading clean and photographed pages](../sources/papers/2605.07492.md))

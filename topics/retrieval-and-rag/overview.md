@@ -45,7 +45,7 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - Rewarding each good search step, and not only the answer, made search agents better on new subjects. ([training the search and not the answer](../../sources/papers/doi.org-10.1038-s41467-026-78807-z-8505bb.md))
 - Checking rights only by instruction or filter leaks secret documents. The search must see only what everyone in the conversation may see. ([rights in shared search](../../sources/papers/2509.14608.md))
 - Names of things stored beside each text, in an ordinary database, helped most on questions with several steps. ([graph at question time](../../sources/papers/2606.15971.md))
-- The same holds for memory of conversations: search over the raw text is a strong default. See [memory](../memory/overview.md). ([memory comparison](../../sources/papers/2608.15008.md))
+- The same holds for memory of conversations: search over the raw text, with a second round, is a strong default. See [memory](../memory/overview.md). ([memory tax](../../sources/papers/2610.34073.md)) Corrected on 2026-12-30: the source named here before does not show this.
 
 ## Approaches compared
 

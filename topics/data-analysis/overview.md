@@ -18,8 +18,8 @@ Use an agent for a fast first draft of an analysis, and have someone who knows s
 
 ## What is known
 
-- In 49.9% of pieces of analysis with models there was a mistake in method that gave no error, such as testing on data the model had already seen. ([silent failures](../../sources/papers/2610.14115.md))
-- Naming the statistical question first, and checking the conclusion against the numbers, raised supported conclusions from 74.1 to 85.4%. ([conclusions that hold](../../sources/papers/2612.26972.md))
+- In 49.9% of pieces of analysis with prediction models there was a mistake in method that gave no error, such as testing on data the model had already seen. Agents made for data work had fewer, 35 to 40% against 71% for a simple agent. ([silent failures](../../sources/papers/2610.14115.md))
+- Naming the statistical question first, and checking the conclusion against the numbers, raised right conclusions from 74.1 to 85.4% on average, and by about 6 points for the better models. ([conclusions that hold](../../sources/papers/2612.26972.md))
 - In long analyses the best model lost nearly 47 points from the first questions to the last. It lost track of earlier changes to the data. ([long analyses](../../sources/papers/2605.30434.md))
 - Agents finished under 20% of tasks that prepare data in several steps. ([data work in companies](../../sources/papers/2512.04324.md))
 - People prefer reports that look full, with many charts and tables. That does not show that they are right. ([what people prefer](../../sources/papers/2611.36888.md))
