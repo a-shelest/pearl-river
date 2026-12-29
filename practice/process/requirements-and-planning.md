@@ -22,7 +22,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 
 - Practitioners use specifications mostly for new features. They report more reliable agents, and more time for planning and review. ([specifications in practice](../../sources/papers/2608.25202.md))
 - Most specification files are saved once and never updated, so they describe a change and not the system. ([specifications in practice](../../sources/papers/2608.25202.md))
-- Among 114 open projects with specifications, the third with the best texts spent 11.8% of commits on bug fixes and the worst third 20.4%. The better ones also had more contributors. ([what good specifications contain](../../sources/papers/2610.07534.md))
+- Among 114 open projects with specifications, the middle one of the best third spent 11.8% of commits on bug fixes, and of the worst third 20.4%. The better ones also had four times as many contributors, and a code checker found about as many bugs in both, so this does not show that better texts prevent bugs. ([what good specifications contain](../../sources/papers/2610.07534.md))
 - Agents are weak at improving a design. The best of 23 got 0.447 of 1 on real proposals, and no agent saw 35.6% of the experts' points. ([agents that improve a design](../../sources/papers/2605.30314.md))
 - Security rules written for the application lowered failed tests of a server from 50 to 36 of 221. ([security in specifications](../../sources/papers/2606.00167.md))
 - Specifications go stale quietly. About 10% of later test edits contradicted the specification, and around 70% of those specifications were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))

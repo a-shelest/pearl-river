@@ -35,7 +35,7 @@ Build one program with strict modules, and split off a service only when you can
 - Agents are worst at keeping dependencies in order: 4.3% of such cases were solved. Of all results 13.3% passed every test and still broke the structure. ([structure that lasts](../../sources/papers/2603.27745.md))
 - Large clean-ups over about eleven files are hard: the best model did 41.2% of them. ([large clean-ups of code](../../sources/papers/2608.09802.md))
 - When agents act on a review comment about structure, 48.1% of the changes that pass all tests are turned down by at least one of three models that judge them. At least two of the three turn down 22.6%. Corrected on 2026-12-30: this line said that all of the 48.1% were not what the reviewer asked for. ([acting on review comments](../../sources/papers/2612.07307.md))
-- Meta gained most by making the code simpler, and by letting the agent look at the real state of the app. ([Meta builds an app with agents](../../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md))
+- Meta says, without a measurement, that it gained most by making the code simpler, and by letting the agent look at the real state of the app. ([Meta builds an app with agents](../../sources/articles/engineering.fb.com-2026-10-15-ml-applications-how-meta-built-forum-ai-native-eng-ec94dd.md))
 
 ### ACID and SOLID
 
