@@ -22,7 +22,8 @@ jobs:
           python-version: "3.13"
       - run: python3 -m unittest discover -s tests -t .
 
-  protected-files:
+  report-after-merge:
+    name: Report on main, after a merge
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 5

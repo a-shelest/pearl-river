@@ -38,6 +38,17 @@ Do this once, after the pull request with the gate is merged. It takes about fiv
 
 To switch it off again, open the rule and set **Enforcement status** to **Disabled**.
 
+## How to approve a change
+
+1. Open the pull request and scroll down to the checks. Next to `gate`, open **Details**. This is the page of the Gate run, and it lists what needs approval.
+2. Press **Review deployments**, tick `protected-files` and press **Approve and deploy**.
+
+Three things that can mislead:
+
+- The button **Approve** in the review of a pull request is something else. GitHub greys it out there, because the pull request was opened in your name.
+- Each new commit in the pull request needs a new approval.
+- A Gate run from before the reviewer was set ends green and asks nobody. Run it again with **Re-run all jobs**.
+
 ## How we know that it works
 
 Tested on 2026-12-29, on pull request 15: the gate ran from `main`, saw the protected files and held them back. Nobody was set as reviewer yet, so GitHub then let them pass by itself. Since then the gate passes nothing without a reviewer.
