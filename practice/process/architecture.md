@@ -29,7 +29,7 @@ Build one program with strict modules, and split off a service only when you can
 ### Keeping the structure
 
 - A few design rules in the request gave most of the gain in structure in a test with small programs. ([design rules in the request](../../sources/papers/doi.org-10.32604-cmc.2026.086004-b40fba.md))
-- In a nine-month build with agents, 89% of rules were kept at the start of a session and 45% in steps 41 to 60. Checks in the build stopped 41 of 128 tasks, and clear messages let the agent repair 38 of them within two tries. It is one project without a fair comparison. ([nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md))
+- In a nine-month build with agents, 89% of rules were kept at the start of a session and 45% in steps 41 to 60. Checks in the build stopped 41 of 128 tasks, and clear messages let the agent repair 38 of them within two tries. Without the detail in the messages it repaired 7 of 32 at the first try and not 24. It is one project without a fair comparison. ([nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md))
 - Faults between files, such as a missing setting or a route without its check for sign-in, pass types and tests. ([patchwork faults](../../sources/papers/2607.08981.md))
 - Tidier code costs fewer tokens to review, mostly because its files are smaller. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
 - Agents are worst at keeping dependencies in order: 4.3% of such cases were solved. Of all results 13.3% passed every test and still broke the structure. ([structure that lasts](../../sources/papers/2603.27745.md))
