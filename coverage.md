@@ -12,23 +12,23 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | page | status | confidence | sources | reviewed critically | reviewed | next review |
 |---|---|---|---|---|---|---|
 | [Agentic software development](topics/agentic-software-development/overview.md) | Answered | medium | 64 | 15 | 2026-12-29 | 2027-03-29 |
-| [Context](topics/context/overview.md) | Answered | medium | 21 | 8 | 2026-12-29 | 2027-03-29 |
-| [Data analysis](topics/data-analysis/overview.md) | Partial | low | 6 | 3 | 2026-12-29 | 2027-03-29 |
+| [Context](topics/context/overview.md) | Answered | medium | 21 | 9 | 2026-12-29 | 2027-03-29 |
+| [Data analysis](topics/data-analysis/overview.md) | Partial | low | 6 | 4 | 2026-12-29 | 2027-03-29 |
 | [Effects on jobs](topics/effects-on-jobs/overview.md) | Partial | medium | 6 | 0 | 2026-12-29 | 2027-03-29 |
-| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 17 | 2026-12-28 | 2027-03-28 |
+| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 18 | 2026-12-28 | 2027-03-28 |
 | [Foundations](topics/foundations/overview.md) | Answered | medium | 25 | 5 | 2026-12-29 | 2027-03-29 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 16 | 8 | 2026-12-28 | 2027-03-28 |
 | [Agents in languages other than English](topics/human-languages/overview.md) | Partial | medium | 4 | 3 | 2026-12-29 | 2027-03-29 |
 | [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 48 | 8 | 2026-12-28 | 2027-03-28 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 11 | 0 | 2026-12-29 | 2027-03-29 |
 | [Law and liability](topics/law/overview.md) | Partial | medium | 9 | 2 | 2026-12-29 | 2027-03-29 |
-| [Memory](topics/memory/overview.md) | Answered | medium | 38 | 6 | 2026-12-28 | 2027-03-28 |
-| [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 8 | 2026-12-28 | 2027-03-28 |
+| [Memory](topics/memory/overview.md) | Answered | medium | 38 | 7 | 2026-12-28 | 2027-03-28 |
+| [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 9 | 2026-12-28 | 2027-03-28 |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 45 | 6 | 2026-12-29 | 2027-03-29 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 40 | 13 | 2026-12-29 | 2027-03-29 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 3 | 2026-12-29 | 2027-03-29 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 4 | 2026-12-29 | 2027-03-29 |
-| [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 3 | 2026-12-29 | 2027-03-29 |
+| [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 4 | 2026-12-29 | 2027-03-29 |
 | [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 3 | 2026-12-29 | 2027-03-29 |
 | [Robots](topics/robots/overview.md) | Partial | low | 10 | 2 | 2026-12-29 | 2027-03-29 |
 | [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 14 | 2026-12-29 | 2027-03-29 |
@@ -48,11 +48,11 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [What a small system costs](practice/cloud/prices.md) | Partial | medium | 4 | 4 | 2026-12-28 | 2027-03-28 |
 | [Running code](practice/cloud/running-code.md) | Partial | low | 7 | 4 | 2026-12-28 | 2027-03-28 |
 | [File and object storage](practice/cloud/storage.md) | Partial | low | 6 | 3 | 2026-12-28 | 2027-03-28 |
-| [Language for building agents](practice/languages/building-agents.md) | Partial | low | 8 | 3 | 2026-12-29 | 2027-03-29 |
+| [Language for building agents](practice/languages/building-agents.md) | Partial | low | 8 | 4 | 2026-12-29 | 2027-03-29 |
 | [Language for command-line tools](practice/languages/command-line-tools.md) | Partial | low | 5 | 2 | 2026-12-29 | 2027-03-29 |
-| [Language for data and machine learning](practice/languages/data-and-machine-learning.md) | Partial | low | 11 | 6 | 2026-12-28 | 2027-03-28 |
+| [Language for data and machine learning](practice/languages/data-and-machine-learning.md) | Partial | low | 11 | 7 | 2026-12-28 | 2027-03-28 |
 | [Language for infrastructure](practice/languages/infrastructure.md) | Partial | medium | 13 | 5 | 2026-12-29 | 2027-03-29 |
-| [Language for mobile applications](practice/languages/mobile.md) | Partial | low | 10 | 3 | 2026-12-29 | 2027-03-29 |
+| [Language for mobile applications](practice/languages/mobile.md) | Partial | low | 10 | 4 | 2026-12-29 | 2027-03-29 |
 | [Language for systems software](practice/languages/systems.md) | Partial | medium | 8 | 3 | 2026-12-29 | 2027-03-29 |
 | [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 14 | 4 | 2026-12-29 | 2027-03-29 |
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 12 | 4 | 2026-12-29 | 2027-03-29 |

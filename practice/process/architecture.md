@@ -14,7 +14,7 @@ How to divide an application so that people and agents can change it safely.
 
 ## Short answer
 
-Build one program with strict modules, and split off a service only when you can name the reason, such as a part that must grow or be released by itself. Tell the agent which structure you want in a few concrete rules, and let the build fail when a rule is broken. Keep files small. Written rules alone fade during long sessions.
+Build one program with strict modules, and split off a service only when you can name the reason, such as a part that must grow or be released by itself. Tell the agent which structure you want in a few concrete rules, and let the build fail when a rule is broken. Keep files small, for which there is only indirect evidence. Written rules alone fade during long sessions.
 
 ## What is known
 

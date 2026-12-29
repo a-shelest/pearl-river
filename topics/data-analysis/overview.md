@@ -23,7 +23,7 @@ Use an agent for a fast first draft of an analysis, and have someone who knows s
 - In long analyses the best model lost nearly 47 points from the first questions to the last. It lost track of earlier changes to the data. ([long analyses](../../sources/papers/2605.30434.md))
 - Agents finished under 20% of tasks that prepare data in several steps. ([data work in companies](../../sources/papers/2512.04324.md))
 - People prefer reports that look full, with many charts and tables. That does not show that they are right. ([what people prefer](../../sources/papers/2611.36888.md))
-- In tests of 2024 the best agent solved 34.12% of 466 tasks from contests. ([contests in data analysis](../../sources/papers/2409.07703.md))
+- In tests of 2024 the best agent solved 34.12% of 466 tasks from contests, and people 64% of a sample. ([contests in data analysis](../../sources/papers/2409.07703.md))
 
 ## Approaches compared
 
