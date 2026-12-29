@@ -29,7 +29,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Subagents made one harness 3 times as dear on one test and 14 times on another, without better results that could be shown. ([HarnessTax](../../sources/papers/2612.05657.md))
 - In a team of agents that builds software, the rounds of review used 59.4% of the tokens. ([where the tokens go](../../sources/papers/2601.14470.md))
 - One framework used 11 to 18 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
-- Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
+- 29% of the coding tasks handed to GitHub's agent needed corrections. In those, the corrections produced 57% of the output. ([Copilot cost](../../sources/papers/2612.28460.md))
 - In a simulation a bought platform was cheaper than 12 agents built inside in 74% of the draws, but still needed 44% of the staff days. ([build, buy or share](../../sources/papers/2612.31632.md))
 - A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
 - Removing tools that a job does not need lowered the cost of two coding agents by 23 to 49% with four models, with the same success. On new tasks it saved 7 to 15%, which could be chance. ([fewer tools](../../sources/papers/2612.08852.md))

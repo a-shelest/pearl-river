@@ -20,7 +20,7 @@ This is the field where agents are used most, and where most is measured. Agents
 
 ### Building software
 
-- Of 363,624 tasks given to GitHub's cloud agent, 77% of the finished pull requests were merged. ([Copilot cost](../../sources/papers/2612.28460.md))
+- Of 363,624 tasks given to GitHub's cloud agent, 77% of the finished pull requests were merged. In 29% of the tasks the developer had to ask for corrections. ([Copilot cost](../../sources/papers/2612.28460.md))
 - An insurance platform rebuilt with agents was finished about twelve months before its first plan, by the team's own count. ([insurance platform](../../sources/papers/2612.15607.md))
 - One engineer with agents did a project planned for four people in half the planned time, in a single case that this engineer helped to report. The authors name knowledge of the company as the limit. ([one-person team](../../sources/papers/2605.18461.md))
 - A company repairs failing tests with agents in daily use. ([repair of failing tests](../../sources/papers/2612.14604.md))
