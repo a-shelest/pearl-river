@@ -20,7 +20,7 @@ A service that answers farmers by voice in their own language, from checked text
 
 ### Advice to farmers
 
-- Among 977 households in China, users of AI planted and harvested more, but were not more productive for all their work and money. Farmers with digital skills and training gained most. ([peanut farmers in China](../../sources/papers/doi.org-10.21203-rs.3.rs-10522514-v1-26600f.md))
+- Among 977 households in China only about 42 used AI. They ran larger farms and harvested about 8 to 15% more from each field, but were not more productive for all their work and money. The number of users was added on 2026-12-30, and it makes this weak evidence. ([peanut farmers in China](../../sources/papers/doi.org-10.21203-rs.3.rs-10522514-v1-26600f.md))
 - Five services in Kenya and India were liked by most of 800 farmers. A third found the answers not easy to understand. Speech, small languages and correct texts were the hard parts. ([five advice services for farmers](../../sources/papers/2601.11537.md))
 - A prototype for Bangladesh answers by voice in Bengali with a small open model. Experts rated 72.7% of its answers as high quality, on a very small set of questions written by its makers. The shares fit 8 of 11 questions, by our own calculation. It was not measured with farmers. Corrected on 2026-12-30: the line read as if farmers had called it. ([farm advice by telephone](../../sources/papers/2510.18355.md))
 - An assistant for cotton farmers joins guides with soil sensors and the weather forecast to advise on watering. Its makers give no result with farmers in their summary. ([CottonBot](../../sources/papers/doi.org-10.1016-j.atech.2025.101640-757a18.md))

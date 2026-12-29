@@ -20,7 +20,7 @@ Start with questions about documents and existing building models. That works we
 
 ### Finding and checking
 
-- An agent answered about 96% of 30 questions about each of three building models correctly, with a table store for properties and a graph for positions. Open models that run on your own machines did as well as a paid one. ([asking a building model](../../sources/papers/2605.13236.md))
+- An agent answered about 96% of 30 questions about each of three building models correctly, with a table store for properties and a graph for positions. Two open models that run on your own machines did as well as a small paid one. ([asking a building model](../../sources/papers/2605.13236.md))
 - On 679 questions about fire rules a system scored 84.3%, and 80.7% on whether a part of the building meets the rule. One agent with good tools reached 75.7%. ([fire rules in building models](../../sources/papers/2606.12065.md))
 - Models that write small checking programs found broken rules in a house and an office project, with 12 rules. A person had to run and repair the programs, and the gain in time was not properly measured. ([checking building rules](../../sources/papers/doi.org-10.3390-electronics14112146-1c5e0b.md))
 - The builder Haskell cut a check of suppliers' documents from a week to ten minutes, according to the seller of the software. The week includes waiting, and nothing is said about missed faults. ([document checks at Haskell](../../sources/articles/procore.com-casestudies-haskell-83059d.md))

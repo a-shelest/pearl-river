@@ -18,8 +18,8 @@ Expect an agent to solve about 9 points less in another language than in English
 
 ## What is known
 
-- Seven agents solved 8.8 to 18.4 points less in ten other languages. The loss is in the use of tools, and larger models did not close it. ([ten languages](../../sources/papers/2608.08775.md))
-- In an earlier test with eleven languages agents did 12% worse on daily tasks and hardly worse on programming and mathematics. ([performance and security in eleven languages](../../sources/papers/2505.15935.md))
+- Seven agents solved 8.8 to 18.4 points less in ten other languages. The loss is in the use of tools, and larger models did not close it. About 55% of it comes from the agent, and the rest from the translation and the marking. ([ten languages](../../sources/papers/2608.08775.md))
+- In an earlier test with eleven languages agents scored 12% lower on daily tasks, as a share of their English score, and hardly worse on programming and mathematics. ([performance and security in eleven languages](../../sources/papers/2505.15935.md))
 - Attacks on an agent worked 14.6% better in other languages. ([performance and security in eleven languages](../../sources/papers/2505.15935.md))
 - Models of 2023 gave more unsafe answers in other languages. An instruction to think in English cut this by 42% in one model. ([safety in ten languages](../../sources/papers/2310.00905.md))
 - On the phone Korean fell by 14.7 points and Mandarin by 8.4, while Spanish, Portuguese and Hindi came within 3.2 points of English. ([voice agents in six languages](../../sources/papers/2609.35820.md))
