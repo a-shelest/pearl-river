@@ -41,7 +41,7 @@ Build it from three parts that you can test one by one: speech to text, a langua
 - Models that choose the right tool equally often still differ widely over whole calls. ([the language model inside a phone agent](../../sources/papers/2609.20152.md))
 - Some agents say that a card is blocked and have not done it. Compare the words with the database. ([a call that must end right](../../sources/papers/2607.27453.md))
 - Test with sound, because a written record hides pauses and interruptions. ([one number for a phone agent](../../sources/papers/2609.30514.md))
-- Models can judge some qualities of a call and not others. Compare them with people first. ([models that judge calls](../../sources/papers/2608.24314.md))
+- Models can judge some qualities of a call, such as directness, and not others, such as safety and repairs after a hearing error. Compare them with people first. ([models that judge calls](../../sources/papers/2608.24314.md))
 
 ### People on the line
 
@@ -95,5 +95,5 @@ Build it from three parts that you can test one by one: speech to text, a langua
 - [MTVA-Bench: Evaluating the Language Model Inside Cascaded Voice Agents](../../sources/papers/2609.20152.md), grade B
 - [VAmoS Bench: Voice Agent Simulation Bench](../../sources/papers/2607.27453.md), grade B
 - [Inquesto Score: A reliability Protocol For Voice Agents](../../sources/papers/2609.30514.md), grade B
-- [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](../../sources/papers/2608.24314.md), grade B
+- [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](../../sources/papers/2608.24314.md), grade C
 - [Persona and Persuasive Framing in AI Voice Agents: A $2\times2$ Field Experiment with Children](../../sources/papers/2609.38782.md), grade B

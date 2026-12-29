@@ -38,7 +38,7 @@ When many teams are involved, the slow part is not writing the changes. It is ge
 - An agent can search for inputs that reach new parts of the old program. It reached 91.90% of the branches of a company-like one. ([tests that open closed paths](../../sources/papers/2607.28271.md))
 - An explanation in plain words, written first, improved about half of the weak translations of company code. ([describe COBOL in words first](../../sources/papers/doi.org-10.1109-saner67736.2026.00050-f41f17.md))
 - For library updates give the agent the supplier's guide. ([agents for library updates](../../sources/papers/doi.org-10.1109-asew67777.2025.00016-f49572.md))
-- Microsoft moved 350 projects by grouping 4,036 edits into 11 kinds, so that people reviewed the kinds. In ten old moves all checks passed, but four results were not complete at the first try. ([one plan for 350 projects](../../sources/papers/2612.06202.md))
+- Microsoft moved 350 projects by grouping 4,036 edits into 11 kinds, so that people reviewed the kinds. After the first round 81% passed their tests, and all after three. In ten old moves all checks passed, but four results were not complete at the first try. There was no comparison with a fixed rewrite program. ([one plan for 350 projects](../../sources/papers/2612.06202.md))
 
 ### What goes wrong
 

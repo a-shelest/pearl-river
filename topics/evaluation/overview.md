@@ -54,7 +54,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - For long work, a judge that opens files and runs things was as reliable as people. ([an agent as the judge](../../sources/papers/2410.10934.md))
 - Mark long texts by single facts. A program did this with under 2% error. ([FActScore](../../sources/papers/2305.14251.md))
 - Models found less than 55% of the faults placed in the work of research agents. ([research judges](../../sources/papers/2605.19196.md))
-- For voice conversations, models could judge some qualities well and others not. ([voice judges](../../sources/papers/2608.24314.md))
+- For voice conversations, models judged directness much as people did, but not safety. In telecoms people found 99% of risky steps confirmed, and the models about 19%. ([voice judges](../../sources/papers/2608.24314.md))
 - People are not a perfect measure either. Maintainers accepted only 68% of human changes that had really been merged, so include human work as a baseline. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
 - In real use 74% of teams rely mainly on people, and 75% have no formal benchmark. ([agents in production](../../sources/papers/2512.04123.md))
 - This is changing. In a supplier's survey from the end of 2026, 70% use a model as judge, but only 12% are very confident that they would quickly notice an agent getting worse. ([LangChain survey](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
@@ -179,7 +179,7 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [How Much of Agent-Benchmark Progress Is Certifiable?](../../sources/papers/2612.36344.md), grade B
 - [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](../../sources/papers/2612.27710.md), grade B
 - [Time to Reflect: Can We Trust LLM Judges for Evidence-based Research Agents?](../../sources/papers/2605.19196.md), grade B
-- [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](../../sources/papers/2608.24314.md), grade B
+- [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](../../sources/papers/2608.24314.md), grade C
 - [Measuring Agents in Production](../../sources/papers/2512.04123.md), grade A
 - [2027 State of Agent Engineering](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md), grade C
 - [Titrate: Evaluating LLM agents with fewer executions](../../sources/papers/2612.40453.md), grade B
