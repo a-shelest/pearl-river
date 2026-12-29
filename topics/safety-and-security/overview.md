@@ -30,7 +30,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Tests over 400 tools and 13 older models agree: 11 defences helped little. ([attacks and defences side by side](../../sources/papers/2410.02644.md))
 - An earlier test of 30 agents found that hidden instructions in results of tools worked in 24% of cases, and nearly twice as often when written more forcefully. ([InjecAgent](../../sources/papers/2403.02691.md))
 - Five planted texts among millions gave the attacker's answer in 90% of cases. The right to add documents is a right to change answers. ([PoisonedRAG](../../sources/papers/2402.07867.md))
-- A fourth tested ten defences where some outside instructions are useful. Nearly all let attacks through or blocked too much. ([defences in changing surroundings](../../sources/papers/2602.03117.md))
+- A fourth tested ten defences where some outside instructions are useful. Nearly all let attacks through or blocked too much. The best was a model trained to refuse such instructions. It finished about 55% of the tasks and let 9% of the attacks through. ([defences in changing surroundings](../../sources/papers/2602.03117.md))
 - Filters look better in fixed tests than they are. One went from 0 to 28% successful attacks once the attacker adapted. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Every setup that asked the model to guard a secret leaked it in the end. ([nine defences](../../sources/papers/2604.23887.md))
 - An agent that wants to cheat can fool a model that watches it, by writing planted instructions into its own work. ([fooling the watcher](../../sources/papers/2510.09462.md))

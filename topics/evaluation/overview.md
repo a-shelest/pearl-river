@@ -105,7 +105,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Memory of long conversations: about 300 turns over up to 35 meetings. All of it now fits in one prompt. ([the LoCoMo test](../../sources/papers/2402.17753.md))
 - Planning puzzles from classical planning. In 2023 GPT-4 solved 34.3%, and 4.3% or less when only the names in the puzzles were changed. ([PlanBench](../../sources/papers/2206.10498.md))
 - Questions to databases: 12,751 questions on 95 untidy databases. ([the BIRD test](../../sources/papers/2305.03111.md))
-- Desktop computers: the best model finished 12.24% and people over 72.36% in 2024. ([OSWorld](../../sources/papers/2404.07972.md))
+- Desktop computers: the best model finished 12.24% and people about 72% in 2024. That model got the screen as text. From pictures alone the best reached 5.8%. ([OSWorld](../../sources/papers/2404.07972.md))
 - Long work on a computer: the best model of mid 2026 finished 20.6% of tasks that take a person about 1.6 hours. ([OSWorld 2.0](../../sources/papers/2606.29537.md))
 - Office work: the best agent finished 30% of tasks in a made-up company. ([TheAgentCompany](../../sources/papers/2412.14161.md))
 - Usable office work at the end of 2026: the best of ten systems scored 58.2 of 100 on 120 tasks. The score counts right parts and not finished tasks, and each task was tried once. ([office work test](../../sources/papers/2611.41685.md))

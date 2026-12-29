@@ -26,7 +26,7 @@ Do not let an agent finish office jobs alone yet. In tests it completed only a p
 - At the British tax office, also with groups by chance, staff reported about an hour a week. ([Copilot at the tax office](../../sources/articles/gov.uk-government-publications-evaluation-report-phase-3-trial-of-microsoft-copi-fa9ec5.md))
 - At the Home Office short tasks took 28% less time, and outside assessors found the work clearly better. It could not show more output, and it adds that a third ministry found no measurable gain. ([Copilot at the Home Office](../../sources/articles/gov.uk-government-publications-m365-copilot-evaluation-report-m365-copilot-evalu-368821.md))
 - Two larger trials report more, by the guesses of the staff: 26 minutes a day for 20,000 civil servants and 19 at the ministry for work and pensions. ([Copilot for 20,000 civil servants](../../sources/articles/gov.uk-government-publications-microsoft-365-copilot-experiment-cross-government-d4a0b1.md), [Copilot at the ministry for work](../../sources/articles/gov.uk-government-publications-an-evaluation-of-dwps-microsoft-copilot-365-trial-ca353f.md))
-- Questions about the goal before writing improved the text, although people liked it less. ([questions before the writing](../../sources/papers/2610.30945.md))
+- Questions about the goal before writing improved the text a little, by 0.09 points on a scale of 1 to 4. They took eleven more minutes, and people liked it less. ([questions before the writing](../../sources/papers/2610.30945.md))
 
 ### How far agents get alone
 
