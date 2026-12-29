@@ -28,7 +28,7 @@ An agent can answer maintenance questions from an existing monitoring system, if
 - In a simulated aerospace plant, exact planning software that acts on facts stated by the agent did better than an agent that only asks it for advice. ([solver in control](../../sources/papers/2612.23805.md))
 - At Amazon's warehouses, agents write fixed rules for network changes and people approve them. New rules per week more than tripled. Amazon measured this itself. ([Amazon network rules](../../sources/papers/2612.20439.md))
 - Tata Steel says that more than 300 agents went to work in nine months and that complaints are answered in half the time. The seller tells this in one line, and nothing is said about output or faults. ([Google's customers in 2026](../../sources/articles/cloud.google.com-blog-products-ai-machine-learning-welcome-to-gemini-at-work-202-f695b4.md))
-- For control programs of machines, a team of agents can write the program, check it against formal rules and repair it. But only half of the easy programs passed in a test with models of 2024. ([control programs with proof](../../sources/papers/doi.org-10.1109-tse.2026.3667895-d2c90a.md))
+- For control programs of machines, a team of agents can write the program, check it against formal rules and repair it. But only half of 16 easy programs passed in a test with models of 2024. ([control programs with proof](../../sources/papers/doi.org-10.1109-tse.2026.3667895-d2c90a.md))
 
 ## Approaches compared
 

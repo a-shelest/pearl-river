@@ -18,7 +18,7 @@ Write the acceptance tests from the requirements first, and let the agent work u
 
 ## What is known
 
-- Tests first, from the requirements, improved new web applications by 15.5 to 23.7 points with a strong model. ([tests first for web applications](../../sources/papers/2605.17242.md))
+- Tests first, from the requirements, improved new web applications by 15.5 to 23.7 points with a strong model, for 1.5 to 4.3 million more tokens each. The agent without tests got no second round, so part of this may come from more tries. ([tests first for web applications](../../sources/papers/2605.17242.md))
 - A weak tester gives misleading feedback, and nearly half of the features were given up. ([tests first for web applications](../../sources/papers/2605.17242.md))
 - An agent that first wrote down what the code must keep found 9.8 points more real bugs at Google. A missing condition was a missing test. ([contracts before tests](../../sources/papers/2608.17177.md))
 - Tests from the specification and tests from the code find different bugs: nearly 60% of 169 bugs were found by only one of them. Where the specification only describes the code, both find the same ones. ([tests from the specification](../../sources/papers/2611.15920.md))

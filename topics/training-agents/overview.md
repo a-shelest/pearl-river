@@ -28,7 +28,7 @@ Train a small model when one narrow step repeats many thousand times, the right 
 
 ### Training a small model
 
-- A care service found the right behaviour with prompts first, then trained a small model on 11,600 recorded decisions. A professional who judged blind preferred it, and it was faster and cheaper. But it let through more unsuitable carers, and it was not in real use yet. ([first a prompt, then a small model](../../sources/papers/2610.14576.md))
+- A care service found the right behaviour with prompts first, then trained a small model on 11,600 recorded decisions. Where the two differed, a professional who judged blind preferred it 48 to 29, and it was faster. But it let through more unsuitable carers, and it was not in real use yet. ([first a prompt, then a small model](../../sources/papers/2610.14576.md))
 - One company went from 45 to 93% agreement on serious alarms with 3,098 past cases. A better prompt alone gave 60%. ([Zuora trains a small model](../../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md))
 - Training on 100,000 internal documents raised useful results from 37 to 60% in one company. ([trained small model in operations](../../sources/papers/2612.38017.md))
 - About 1,700 examples taught two small models a fixed set of tools, and both lost much general knowledge: from 84 to 67% and from 75 to 46% on general questions. ([tools learned by heart](../../sources/papers/2605.17774.md))
