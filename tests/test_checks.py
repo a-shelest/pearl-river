@@ -150,7 +150,7 @@ class Checks(unittest.TestCase):
         self.high(shows="")
         self.one_problem(TOPIC, "What it shows")
         self.high(recommendation="Another job")
-        self.one_problem(TOPIC, "Another job")
+        self.assertEqual(len(self.problems()), 2)  # the short answer has no row, and the row has no recommendation
         self.reviewed(NOTES[1], grade="B")
         self.high(note=NOTES[1])
         self.one_problem(TOPIC, "What is known")
@@ -160,6 +160,44 @@ class Checks(unittest.TestCase):
         self.one_problem(TOPIC, "reviewed critically")
         self.reviewed(NOTES[0], grade="C")
         self.one_problem(TOPIC, "graded A or B")
+
+    BEST = ("## Best choice for each type of job\n\n| Job | Default | Confidence |\n|---|---|---|\n"
+            "| Remembering | Search. High confidence | |\n| Forgetting | Delete by date | High |\n| Sharing | One store | Low |\n\n"
+            "**Moving.** Default: copy all. Confidence is high.\n\n## Before examples\n\nText.\n")
+
+    def high_rows(self, *jobs):
+        self.copy("topic.md", TOPIC)
+        self.swap(TOPIC, "## Best choice for each type of job\n\nNothing yet.\n", self.BEST)
+        rows = "".join(f"| {job} | [Paper](../../{NOTES[0]}) | Search beat all stores | Chat agents |\n" for job in jobs)
+        self.swap(TOPIC, "## Open questions", "## Why confidence is high\n\n| Recommendation | Reviewed source | What it shows | "
+                  f"Holds for |\n|---|---|---|---|\n{rows}\n## Open questions")
+
+    def test_every_recommendation_with_high_confidence_needs_its_own_row(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.high_rows("Remembering")
+        found = self.problems()
+        self.assertEqual(len(found), 2, found)  # three claim high confidence, and only one is justified
+        self.assertTrue(any("Forgetting" in problem for problem in found) and any("Moving" in problem for problem in found), found)
+        self.high_rows("Remembering", "Forgetting", "Moving")
+        self.assertEqual(self.problems(), [])
+
+    def test_a_row_must_belong_to_a_recommendation_that_claims_high_confidence(self):
+        self.reviewed(NOTES[0], grade="B")
+        for other in ("Sharing", "Short answer"):
+            self.high_rows("Remembering", "Forgetting", "Moving", other)
+            self.one_problem(TOPIC, other)
+
+    def test_high_confidence_must_say_for_what(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.high_rows("Remembering", "Forgetting", "Moving")
+        self.swap(TOPIC, "## Before examples", "Confidence is high for the first row.\n\n## Before examples")
+        self.one_problem(TOPIC, "does not say for which")
+
+    def test_high_confidence_of_the_whole_page_does_not_cover_its_jobs(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.high_rows("Short answer")
+        self.meta(TOPIC, confidence="high")
+        self.assertEqual(len(self.problems()), 3)
 
     def test_high_confidence_in_a_sentence_counts_too(self):
         self.swap(TOPIC, "Two or three sentences", "High confidence. Two or three sentences")
@@ -172,7 +210,7 @@ class Checks(unittest.TestCase):
         self.reviewed(NOTES[0], grade="B")
         self.swap(TOPIC, "## Best choice for each type of job", "## Best choice for each type of job\n\n| Job | Default |\n|---|---|\n| Remembering | Search |\n\n## Other")
         self.swap(TOPIC, "## Practical examples", "## Best\n\nText.\n\n## Practical examples")
-        self.one_problem("best-fit.md", "Remembering")
+        self.assertEqual([problem.split(":")[0] for problem in self.problems()], ["best-fit.md", TOPIC])  # the page must justify it
         self.swap(TOPIC, "## Open questions", self.HIGH.format("Remembering", NOTES[0], "Search beat all stores"))
         self.assertEqual(self.problems(), [])
         (self.root / "best-fit.md").write_text(row.format(NOTES[1]), "utf-8")

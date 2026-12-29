@@ -100,6 +100,53 @@ class Reading(unittest.TestCase):
         self.assertEqual(len(again), 1)
         self.assertNotIn(done, again)
 
+    def test_audited_notes_are_offered_first_without_their_outcome(self):
+        """The next run upgrades them, so that the same notes can be compared again. The outcome would influence it."""
+        for number in range(1, 7):
+            self.note(number)
+        write_text(self.root / "best-fit.md", "[P](sources/papers/2601.00006.md)\n")
+        self.audited(right=1, misleading=1)
+        first = {row["item"] for row in load_audits(self.root) if row["event"] in ("right", "misleading")}
+        offered = to_read(self.root, 2, TODAY, random.Random(1))
+        self.assertEqual({item for item, _, _ in offered}, first)
+        self.assertEqual({why for _, _, why in offered}, {"part of the baseline"})
+        same_run = to_read(self.root, 6, TODAY, random.Random(1), "run-a")
+        self.assertFalse(first & {item for item, _, _ in same_run}, "whoever audited a note knows its outcome")
+
+    def test_the_same_notes_are_compared_again_after_their_review(self):
+        for number in range(1, 5):
+            self.note(number)
+        self.audited(misleading=3, right=1)
+        for number in range(1, 5):
+            self.note(number, depth="L3", read="2026-12-30")
+        for number in range(5, 30):
+            self.note(number, depth="L3", read="2026-12-30")
+        later = datetime.date(2027, 1, 3)
+        draw(self.root, "run-b", later, "L3")
+        order = [int(row["item"][-5:]) <= 4 for row in load_audits(self.root) if row["run"] == "run-b"]
+        self.assertEqual(order[:8], [True, False] * 4, "every second one was compared before")
+        self.assertFalse(any(order[8:]))
+        for _ in range(8):
+            judge(self.root, "run-b", later, "L3", "right", "")
+        text = (self.root / RESULTS).read_text("utf-8")
+        self.assertIn("| 4 | 3 | 0 | 0 | 1 |", text)
+        self.assertIn("p = 0.25", text)
+        draw(self.root, "run-c", later, "L3")
+        self.assertFalse([row for row in load_audits(self.root) if row["run"] == "run-c" and int(row["item"][-5:]) <= 4],
+                         "a pair is complete after two audits")
+
+    def test_a_note_that_its_auditor_corrected_is_no_pair(self):
+        """Otherwise the audit's own correction would count as a success of the review."""
+        items = [self.note(number) for number in (1, 2)]
+        self.audited(misleading=2)
+        follow_up(self.root, "run-a", TODAY, items[0], "corrected", "Points now")
+        follow_up(self.root, "run-r", TODAY, items[1], "corrected", "Points now")
+        for number in (1, 2):
+            self.note(number, depth="L3", read="2026-12-30")
+        later = TODAY + datetime.timedelta(days=100)
+        self.audited("run-b", later, "L3", right=2)
+        self.assertIn("| 1 | 1 | 0 | 0 | 0 |", (self.root / RESULTS).read_text("utf-8"))
+
     def test_a_correction_never_changes_the_measured_share(self):
         """The note is corrected after the audit, and a later check may even disagree. The first outcome stays."""
         items = [self.note(number) for number in range(1, 5)]

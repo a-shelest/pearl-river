@@ -140,39 +140,74 @@ def _confirmed(root, path, text):
     return problems
 
 
-def _check_high(root, path, sections):
+def _check_high(root, path, meta, sections):
     """High confidence belongs to one recommendation, and rests on reviewed evidence for that one."""
+    claimed, unclear = _claims_high(root, path, meta, sections)
+    if not claimed and not unclear and not sections.get(HIGH):
+        return []
     rows, problems = _rows(sections.get(HIGH, ""), HIGH_COLUMNS, HIGH)
-    jobs = {"Short answer", *_jobs(sections)}
+    problems += [f"high confidence does not say for which job: {text[:80]}" for text in unclear]
+    if rows:
+        problems += [f"'{HIGH}' has no row for {job}" for job in sorted(claimed - {row["Recommendation"] for row in rows})]
     known = note_links(root, path, sections.get("What is known", ""))
     for row in rows:
-        if row["Recommendation"] and row["Recommendation"] not in jobs:
-            problems.append(f"'{HIGH}' names {row['Recommendation']}, which is not a job in the table of best choices")
+        if row["Recommendation"] and row["Recommendation"] not in claimed:
+            problems.append(f"'{HIGH}' has a row for {row['Recommendation']}, but nothing claims high confidence for it")
         notes = note_links(root, path, row["Reviewed source"])
         if not notes:
             problems.append(f"'{HIGH}' needs a link to a note in every row")
         for note in sorted(notes):
-            meta = _meta(note)
-            if meta.get("depth") not in CRITICAL:
+            source = _meta(note)
+            if source.get("depth") not in CRITICAL:
                 problems.append(f"{note.name} is not reviewed critically (L3), so it cannot support high confidence")
-            elif meta.get("grade") not in ("A", "B"):
+            elif source.get("grade") not in ("A", "B"):
                 problems.append(f"{note.name} is not graded A or B, so it cannot support high confidence")
             elif note not in known:
                 problems.append(f"{note.name} supports high confidence, but no line under 'What is known' uses it")
     return problems
 
 
-def _jobs(sections):
-    rows = read_cells(sections.get(BEST_CHOICE, ""))
-    return [_LINK.sub(r"\1", row[0]) for row in rows[1:]]
+def _choices(text):
+    """The best choices of a page as (job, what is said, whether a column says high). The job is None if it is not clear."""
+    found, header, last = [], [], ""
+    for line in re.sub(r"\*Changed on [^*]*\*", "", text).splitlines():
+        if line.startswith("|"):
+            cells = read_cells(line)
+            if cells and not last.startswith("|"):
+                header = [cell.lower() for cell in cells[0]]
+            elif cells:
+                column = dict(zip(header, cells[0])).get("confidence", "")
+                found.append((_LINK.sub(r"\1", cells[0][0]), line, column.lower().startswith("high")))
+        elif line.strip():
+            name = re.match(r"(?:[-*] )?\*\*(.+?)[.:]?\*\*|Default for (.+?):", line)
+            found.append(((name.group(1) or name.group(2)) if name else None, line, False))
+        last = line
+    jobs = {job for job, _, _ in found if job}
+    return [(job or (next(iter(jobs)) if len(jobs) == 1 else None), said, high) for job, said, high in found]
+
+
+def _best_fit_high(root):
+    """Rows of the list of best choices that claim high confidence."""
+    path = root / BEST_FIT
+    rows = read_table(path.read_text("utf-8"), BEST_FIT_COLUMNS) if path.exists() else []
+    return [row for row in rows if _SAYS_HIGH.search(row["Default choice"])]
+
+
+def _claims_high(root, path, meta, sections):
+    """Every recommendation of this page that claims high confidence, here or in the list, and claims that name none."""
+    choices = [(job, said) for job, said, high in _choices(sections.get(BEST_CHOICE, "")) if high or _SAYS_HIGH.search(said)]
+    claimed = {job for job, _ in choices if job}
+    if meta.get("confidence") == "high" or _SAYS_HIGH.search(sections.get("Short answer", "")):
+        claimed.add("Short answer")
+    claimed |= {_LINK.sub(r"\1", row["Job"]) for row in _best_fit_high(root)
+                if path.resolve() in links_to_pages(root / BEST_FIT, row["Job"])}
+    return claimed, [said for job, said in choices if not job]
 
 
 def _check_best_fit(root, path, meta, sections, catalogue):
     """A row with high confidence names a source that its page gives as the reason for this very job."""
     problems = []
-    for row in read_table(path.read_text("utf-8"), BEST_FIT_COLUMNS):
-        if not _SAYS_HIGH.search(row["Default choice"]):
-            continue
+    for row in _best_fit_high(root):
         job, reasons = _LINK.sub(r"\1", row["Job"]), set()
         for page in links_to_pages(path, row["Job"]):
             if page.exists():
@@ -231,9 +266,7 @@ def _check_topic(root, path, meta, sections, catalogue):
             problems.append(f"Answered needs at least three sources read beyond the summary, not {len(read)}")
         elif not any(meta.get("grade") in ("A", "B") for meta in read):
             problems.append("Answered needs at least one strong source, graded A or B and read beyond the summary")
-    said = " ".join(sections.get(name, "") for name in ("Short answer", BEST_CHOICE))
-    if meta.get("confidence") == "high" or _SAYS_HIGH.search(said) or sections.get(HIGH):
-        problems += _check_high(root, path, sections)
+    problems += _check_high(root, path, meta, sections)
     if status == "Pointers only":
         pointers = [claim for claim in _claims(look) if _LINK.search(claim)]
         if not pointers:

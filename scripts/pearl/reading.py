@@ -1,5 +1,6 @@
 """Which notes to read critically next, and random audits that measure how many notes are misleading."""
 import datetime
+import itertools
 import math
 import random
 from pathlib import Path
@@ -51,9 +52,12 @@ How good new work is: audits of the last {days} days, only of notes that had bee
 {recent}
 ## Effect of the claim check (L-001)
 
-Before: notes last read before {start}. After: notes reviewed critically (L3 or L4) from that day on. This compares two groups and is no experiment. Reviewed notes were chosen because they matter, and most had been read once before. [The lesson](lessons.md) says when it is judged.
+Before: notes last read before {start}. After: notes reviewed critically (L3 or L4) from that day on. This compares two groups and is no experiment. Reviewed notes were chosen because they matter, and most had been read once before. Some notes are in both groups. [The lesson](lessons.md) says when it is judged.
 
-{lesson}"""
+{lesson}
+**The same notes twice.** Notes that were compared at level L2, then reviewed by another run that was not told the outcome, and then compared again. The audit leaves such a note as it is, and one that its auditor corrected is not counted here. So a change comes from the review and not from the audit, and important notes are not compared with others.
+
+{pairs}"""
 
 
 def _day(value):
@@ -78,7 +82,7 @@ def _pages(root):
     return [path for folder in PAGE_FOLDERS for path in sorted((root / folder).rglob("*.md")) if path.name != "index.md"]
 
 
-def to_read(root, count, today, chance):
+def to_read(root, count, today, chance, run_id=None):
     """Notes below L3 as (item, file, why). Those that decide come first, and every fifth one is picked by chance."""
     root = Path(root)
     best = root / "best-fit.md"
@@ -93,18 +97,23 @@ def to_read(root, count, today, chance):
         if meta.get("status") == "Answered" or page.resolve() in deciding:
             important |= notes
 
+    record = _audited(load_audits(root))
+    baseline = {row["item"] for row in record if row["level"] == "L2" and row["outcome"] in COMPARED}
+    mine = {row["item"] for row in record if row["run"] == run_id and row["outcome"]}
+    ids = {note: meta["id"] for note, meta in _notes(root).items()}
+
     def tier(note):
-        return 0 if note in chosen else 1 if note in important else 2
+        return 0 if ids[note] in baseline else 1 if note in chosen else 2 if note in important else 3
 
     waiting = [note for note, meta in _notes(root).items()
-               if meta["depth"] in ("L1", "L2") and _day(meta.get("read")) < today
+               if meta["depth"] in ("L1", "L2") and meta["id"] not in mine and _day(meta.get("read")) < today
                and (today - _day(meta.get("blocked"))).days >= RETRY_DAYS]
     waiting.sort(key=lambda note: (tier(note), -cited.get(note, 0), note.stat().st_size, note.name))
-    whys = ("behind a default choice", "on a page that readers rely on", "next in line")
+    whys = ("part of the baseline", "behind a default choice", "on a page that readers rely on", "next in line")
     offered = []
     while waiting and len(offered) < count:
         if len(offered) % 5 == 4:
-            note, why = chance.choice([note for note in waiting if tier(note) == 2] or waiting), "picked by chance"
+            note, why = chance.choice([note for note in waiting if tier(note) == 3] or waiting), "picked by chance"
         else:
             note, why = waiting[0], whys[tier(waiting[0])]
         waiting.remove(note)
@@ -135,6 +144,17 @@ def _audited(rows):
     return list(drawn.values())
 
 
+def _baseline(rows):
+    """Notes that were first compared at L2, with all their outcomes. One that its auditor corrected at once is left out."""
+    corrected = {(row["run"], row["item"]) for row in rows if row["event"] == "corrected"}
+    compared = {}
+    for row in _audited(rows):
+        if row["outcome"] in COMPARED:
+            compared.setdefault(row["item"], []).append(row)
+    return {item: found for item, found in compared.items()
+            if found[0]["level"] == "L2" and (found[0]["run"], item) not in corrected}
+
+
 def draw(root, run_id, today, level):
     """Write down notes in a random order before the first is opened. The audit follows it until its time is over."""
     root, rows = Path(root), load_audits(root)
@@ -143,7 +163,16 @@ def draw(root, run_id, today, level):
     recent = {row["item"] for row in _audited(rows) if row["outcome"] and (today - _day(row["date"])).days < RETRY_DAYS}
     notes = [(note, meta) for note, meta in _notes(root).items()
              if meta["depth"] == level and meta["id"] not in recent and _day(meta.get("read")) < today]
-    picked = random.Random(f"{run_id} {level}").sample(notes, min(MOST_DRAWN, len(notes)))
+    chance = random.Random(f"{run_id} {level}")
+    chance.shuffle(notes)
+    if level in CRITICAL:  # every second one was compared before its review, so that the same notes are compared twice
+        again = {item: _day(found[0]["date"]) for item, found in _baseline(rows).items() if len(found) == 1}
+        pairs = [(note, meta) for note, meta in _notes(root).items()
+                 if meta["depth"] == level and meta["id"] in again and again[meta["id"]] <= _day(meta.get("read")) < today]
+        chance.shuffle(pairs)
+        rest = [entry for entry in notes if entry[1]["id"] not in again]
+        notes = [entry for pair in itertools.zip_longest(pairs, rest) for entry in pair if entry]
+    picked = notes[:MOST_DRAWN]
     _add(root, [{"date": today.isoformat(), "run": run_id, "item": meta["id"], "event": "drawn", "level": level,
                  "read": meta.get("read", ""), "what": "", "version": run_git(
                      root, "rev-parse", "-q", "--verify", f"HEAD:{note.relative_to(root.resolve()).as_posix()}", check=False).strip()[:12]}
@@ -237,13 +266,28 @@ def _lesson(rows):
                    + ("It includes 0, so a difference is not shown.\n" if low <= 0 <= high else "It does not include 0.\n"))
 
 
+def _pairs(rows):
+    """The same notes before and after their review. McNemar's exact test asks if the changes go one way by chance."""
+    pairs = [(found[0]["outcome"] == "misleading", found[1]["outcome"] == "misleading")
+             for found in _baseline(rows).values() if len(found) > 1 and found[1]["level"] in CRITICAL]
+    better, worse = pairs.count((True, False)), pairs.count((False, True))
+    text = table(["notes compared twice", "misleading only before", "misleading only after", "both times", "never"],
+                 [{"notes compared twice": len(pairs), "misleading only before": better, "misleading only after": worse,
+                   "both times": pairs.count((True, True)), "never": pairs.count((False, False))}])
+    if better + worse:
+        tail = sum(math.comb(better + worse, wrong) for wrong in range(min(better, worse) + 1)) / 2 ** (better + worse)
+        text += f"\nMcNemar's exact test: p = {min(1, 2 * tail):.2g}. Below 0.05 the change is larger than chance usually gives.\n"
+    return text
+
+
 def _build_results(root, today):
-    rows = _audited(load_audits(root))
+    record = load_audits(root)
+    rows = _audited(record)
     recent = [row for row in rows if row["outcome"] and (today - _day(row["date"])).days < RETRY_DAYS
               and (_day(row["date"]) - _day(row["read"])).days <= RECENT_DAYS]
     write_text(Path(root) / RESULTS, RESULTS_HEAD.format(
         today=today.isoformat(), history=_by_level(rows), days=RETRY_DAYS, read=RECENT_DAYS, recent=_by_level(recent),
-        start=LESSON_START.isoformat(), lesson=_lesson(rows)))
+        start=LESSON_START.isoformat(), lesson=_lesson(rows), pairs=_pairs(record)))
 
 
 def overlaps(root, share=0.7, least=5):

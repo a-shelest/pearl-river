@@ -305,7 +305,7 @@ class Runner:
 
     def pick(self, args):
         today = datetime.date.fromisoformat(local_date(self.clock()))
-        offered = to_read(self.root, args.count, today, random.Random())
+        offered = to_read(self.root, args.count, today, random.Random(), self.state["run"])
         print("\n".join(f"- {item} ({why}): {path}" for item, path, why in offered) or "No note waits for a critical review.")
         return OK
 
