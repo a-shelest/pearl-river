@@ -32,7 +32,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 - AI tools added about 1.5 times as many security problems as they removed, in real projects. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - Name the security rules that must hold. In one banking application this lowered faults from 11 to 3, by the inventors' own count. In an independent test the named rules were kept far better, while a general scanner saw no clear change. ([security rules in the specification](../../sources/papers/2602.02584.md), [a short frame of rules before the task](../../sources/papers/2609.23270.md))
 - Setup code that is valid is often not safe. With detailed instructions on security the best model passed a mild scanner in 92.5% of cases and a strict one in 23.1%. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
-- Scanners and types miss faults between files, such as a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
+- Scanners and types miss faults between files, such as a setting that nobody declared. Corrected on 2026-12-30: this line named a route without its check for sign-in, but the study looked for that and found none. ([patchwork faults](../../sources/papers/2607.08981.md))
 
 ### The packages
 
@@ -41,7 +41,7 @@ Treat every change by an agent as written by a skilled stranger. Run a security 
 
 ### The agent and the pipeline
 
-- Anyone who can write to a repository on GitHub can read its secrets. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md))
+- Anyone who can write to a repository on GitHub can read its secrets, except those kept behind an approval by a person. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md))
 - Hidden text on GitHub already tries to mislead coding agents. ([hidden text on GitHub](../../sources/papers/2611.28763.md))
 - Repairs of security holes in public packages are visible before any warning. The best agent missed 59% of 89 such repairs, so take new versions quickly. ([security fixes nobody announced](../../sources/papers/2612.13924.md))
 - Run two scanners on the workflow files of the project. Nine were compared, and each misses weaknesses that it claims to cover. ([scanners for workflows](../../sources/papers/2601.14455.md))

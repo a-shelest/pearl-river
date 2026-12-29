@@ -94,7 +94,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 
 | Approach | Good for | Weak point | Evidence |
 |---|---|---|---|
-| Plain function in your code | One application | Not shared | [Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md) |
+| Plain function in your code | One application | Not shared | Our reading of [Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md), which advises to start with direct calls |
 | MCP server | The same tool for many applications | Wider attack surface, and approvals go stale | [MCP applications](../../sources/papers/2607.25635.md), [stale approvals](../../sources/papers/2612.25397.md) |
 | Skill | Knowledge about how to do a job | Often no measurable gain | [skill libraries](../../sources/papers/2612.26833.md), [skills survey](../../sources/papers/2602.20867.md) |
 | A2A | Agents across organisations | No independent test found | [A2A and MCP](../../sources/articles/a2a-protocol.org-latest-topics-a2a-and-mcp-922155.md) |

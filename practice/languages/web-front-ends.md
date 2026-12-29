@@ -21,7 +21,7 @@ Confidence is low. One comparison of frameworks was found, with models of early 
 ## What is known
 
 - JavaScript is the most used language in a survey of 30,903 people, with 62.0%. TypeScript has 43.8%. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
-- Code by models can pass type checks and tests and still break, for example with a route without its check for sign-in. ([patchwork faults](../../sources/papers/2607.08981.md))
+- Code by models can pass type checks and tests and still break, for example with a setting that was never declared. Corrected on 2026-12-30: this line named a route without its check for sign-in, which the study did not find. ([patchwork faults](../../sources/papers/2607.08981.md))
 - Turning a picture of a page into code is harder for React, Vue and Angular than for plain HTML, because the project must also compile. ([page from a picture](../../sources/papers/2611.01383.md))
 - Applications met 87.69% of the task scores on average, but only 51.52% passed all their main tasks. ([front ends that must work as a whole](../../sources/papers/2611.14952.md))
 - From a design to a working web application the best of 14 agents scored 0.553. Dead buttons were found in 90.1% of results, and 44.5% of runs never opened the pictures. ([from design to working app](../../sources/papers/2605.26144.md))

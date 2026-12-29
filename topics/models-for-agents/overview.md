@@ -14,7 +14,7 @@ Which kind of model to use for an agent, and when a small or local one is enough
 
 ## Short answer
 
-Start with one of the strongest models available and get the job working. The model decides whether an agent succeeds far more than the [harness](../../glossary.md#harness) or the framework does. Then try cheaper models on your own test tasks, and keep the cheapest one that still passes. In coding this can cut the price to a tenth for a few points less. Automatic switching between models has not been shown to pay by anyone independent. Use a small local model for narrow steps, or when data must not leave your computers.
+Start with one of the strongest models available and get the job working. The model decides whether an agent succeeds far more than the [harness](../../glossary.md#harness) does. Then try cheaper models on your own test tasks, and keep the cheapest one that still passes. In coding this can cut the price to a tenth for a few points less. Automatic switching between models has not been shown to pay by anyone independent. Use a small local model for narrow steps, or when data must not leave your computers.
 
 ## What is known
 
