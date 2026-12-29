@@ -10,7 +10,7 @@ Runs read web pages, and two of them so far gave orders to AI agents. Until now 
 
 | What wants to go into `main` | What happens |
 |---|---|
-| Knowledge pages from a run | The run pushes them to a branch `claude/save-...`. The gate looks at every commit, which took about 15 seconds on a pull request, and the run then pushes the same commit to `main`. Nobody has to do anything |
+| Knowledge pages from a run | The run pushes them to a branch `claude/save-1`. The gate looks at every commit, which took about 15 seconds on a pull request, and the run then pushes the same commit to `main`. Nobody has to do anything |
 | A pull request with knowledge pages only | The gate passes it |
 | Anything else, such as instructions, scripts, settings, tests or the mission | Only a pull request can bring it in, and it waits until the owner presses **Approve** on GitHub |
 
@@ -51,13 +51,13 @@ Three things that can mislead:
 
 ## How we know that it works
 
-Tested on 2026-12-29, on pull request 15: the gate ran from `main`, saw the protected files and held them back. Nobody was set as reviewer yet, so GitHub then let them pass by itself. Since then the gate passes nothing without a reviewer.
+Tested on 2026-12-29, after the owner had switched it on:
 
-After the owner has switched it on:
+- [x] A run saves knowledge pages, and they reach `main`. [This run](../../../ledger/runs/2026-12-29-1021-gap-research-397d.md) did so five times, in 22 to 44 seconds each.
+- [x] A pull request that changes a protected file cannot be merged before the owner approves it. GitHub refused to merge pull request 17, and accepted it after the approval.
+- [x] A push of a protected file straight to `main` is refused by GitHub.
 
-- [ ] A run saves knowledge pages, and they reach `main`. Note how long a save takes.
-- [ ] A pull request that changes a protected file cannot be merged before the owner approves it.
-- [ ] A push of a protected file straight to `main` is refused by GitHub.
+Two faults came up on the way and are repaired. While no reviewer was set, GitHub let the change in pull request 15 pass by itself, so the gate now passes nothing without a reviewer. And a cloud run may not delete branches on GitHub, so each save left one behind. Saves now use `claude/save-1` again and again, and the next number only if a commit there never reached `main`.
 
 `scripts/run.py` first tries to push as before. So nothing changes for runs until the rule is on, and nothing has to change if it is switched off.
 
