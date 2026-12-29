@@ -15,7 +15,7 @@ What the audits found at the time, whatever happened to the notes later. Many of
 
 | level | drawn | compared | misleading | share | 95% interval | wording | closed | unfinished | not reached |
 |---|---|---|---|---|---|---|---|---|---|
-| L2 | 60 | 35 | 6 | 17% | 8 to 33% | 8 | 0 | 0 | 25 |
+| L2 | 60 | 40 | 6 | 15% | 7 to 29% | 10 | 0 | 0 | 20 |
 
 ## Recent work
 
@@ -23,7 +23,7 @@ How good new work is: audits of the last 90 days, only of notes that had been re
 
 | level | drawn | compared | misleading | share | 95% interval | wording | closed | unfinished | not reached |
 |---|---|---|---|---|---|---|---|---|---|
-| L2 | 35 | 35 | 6 | 17% | 8 to 33% | 8 | 0 | 0 | 0 |
+| L2 | 40 | 40 | 6 | 15% | 7 to 29% | 10 | 0 | 0 | 0 |
 
 ## Effect of the claim check (L-001)
 
@@ -31,7 +31,7 @@ Before: notes last read before 2026-12-30. After: notes reviewed critically (L3 
 
 | notes | compared | misleading | share | 95% interval |
 |---|---|---|---|---|
-| Before | 35 | 6 | 17% | 8 to 33% |
+| Before | 40 | 6 | 15% | 7 to 29% |
 | After | 0 | 0 |  |  |
 
 Nothing to compare yet.
