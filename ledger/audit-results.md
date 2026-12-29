@@ -1,6 +1,6 @@
 # Results of the audits
 
-Built by `scripts/run.py audit` on 2026-12-29 from [the record](audits.md). Do not edit.
+Built by `scripts/run.py audit` on 2026-12-30 from [the record](audits.md). Do not edit.
 
 How to read the numbers:
 
@@ -15,6 +15,7 @@ What the audits found at the time, whatever happened to the notes later. Many of
 
 | level | drawn | compared | misleading | share | 95% interval | wording | closed | unfinished | not reached |
 |---|---|---|---|---|---|---|---|---|---|
+| L2 | 60 | 10 | 3 | 30% | 11 to 60% | 2 | 0 | 0 | 50 |
 
 ## Recent work
 
@@ -22,14 +23,21 @@ How good new work is: audits of the last 90 days, only of notes that had been re
 
 | level | drawn | compared | misleading | share | 95% interval | wording | closed | unfinished | not reached |
 |---|---|---|---|---|---|---|---|---|---|
+| L2 | 10 | 10 | 3 | 30% | 11 to 60% | 2 | 0 | 0 | 0 |
 
 ## Effect of the claim check (L-001)
 
-Before: notes last read before 2026-12-30. After: notes reviewed critically (L3 or L4) from that day on. This compares two groups and is no experiment. Reviewed notes were chosen because they matter, and most had been read once before. [The lesson](lessons.md) says when it is judged.
+Before: notes last read before 2026-12-30. After: notes reviewed critically (L3 or L4) from that day on. This compares two groups and is no experiment. Reviewed notes were chosen because they matter, and most had been read once before. Some notes are in both groups. [The lesson](lessons.md) says when it is judged.
 
 | notes | compared | misleading | share | 95% interval |
 |---|---|---|---|---|
-| Before | 0 | 0 |  |  |
+| Before | 10 | 3 | 30% | 11 to 60% |
 | After | 0 | 0 |  |  |
 
 Nothing to compare yet.
+
+**The same notes twice.** Notes that were compared at level L2, then reviewed by another run that was not told the outcome, and then compared again. The audit leaves such a note as it is, and one that its auditor corrected is not counted here. So a change comes from the review and not from the audit, and important notes are not compared with others.
+
+| notes compared twice | misleading only before | misleading only after | both times | never |
+|---|---|---|---|---|
+| 0 | 0 | 0 | 0 | 0 |

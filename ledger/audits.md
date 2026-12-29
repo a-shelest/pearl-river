@@ -10,3 +10,73 @@ A later run draws notes by chance and compares each with its source. This is the
 
 | date | run | item | event | level | read | version | what |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1001/jama.2024.21700 | drawn | L2 | 2026-12-29 | c129efa2979a |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1038/s41591-026-04503-6 | drawn | L2 | 2026-12-29 | 9924204cd61b |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:alibabacloud.com/help/en/oss/user-guide/overview-53 | drawn | L2 | 2026-12-28 | 380355d049e3 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1093/jla/laae003 | drawn | L2 | 2026-12-29 | 274b5c5e904e |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2409.04109 | drawn | L2 | 2026-12-29 | 8588ffc244e0 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2510.18355 | drawn | L2 | 2026-12-29 | fa6e76520f80 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2609.38108 | drawn | L2 | 2026-12-29 | 4b73beb14d8d |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.06106 | drawn | L2 | 2026-12-29 | 0f858f048e7a |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.20708 | drawn | L2 | 2026-12-29 | 1f4f36f1fae3 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2611.26480 | drawn | L2 | 2026-12-28 | 8d97b8db8b77 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2510.24563 | drawn | L2 | 2026-12-29 | 9f8d019f5185 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2602.03117 | drawn | L2 | 2026-12-29 | 54b7a0532e36 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2611.41685 | drawn | L2 | 2026-12-29 | e089db7f5203 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2308.10144 | drawn | L2 | 2026-12-29 | e4b272d0e8d8 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:docomo.ne.jp/english/info/media_center/pr/2026/0225_01.html | drawn | L2 | 2026-12-28 | 39c3d3a9c57a |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2510.05244 | drawn | L2 | 2026-12-29 | 712a38d17d87 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1145/3805689.3806728 | drawn | L2 | 2026-12-29 | 59cf9cd152d4 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2610.13668 | drawn | L2 | 2026-12-29 | 2bbe17786477 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1093/pnasnexus/pgag371 | drawn | L2 | 2026-12-29 | 3bb2b6ae3ce6 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2611.34875 | drawn | L2 | 2026-12-29 | 938b127b1f63 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform | drawn | L2 | 2026-12-28 | 73d6b610f2ba |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2603.08640 | drawn | L2 | 2026-12-29 | 5e68e660bb76 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1109/icse.2017.75 | drawn | L2 | 2026-12-29 | a40043155439 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2610.30945 | drawn | L2 | 2026-12-29 | 805d414845e4 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2603.11213 | drawn | L2 | 2026-12-29 | 7a7df5daa0d5 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-ai-act-ai-omnibus-formally-adopted | drawn | L2 | 2026-12-29 | ee82c6d829f4 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:artificialintelligenceact.eu/article/14 | drawn | L2 | 2026-12-28 | 699e79c068e1 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:procore.com/casestudies/haskell | drawn | L2 | 2026-12-28 | feec82e00327 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:fion.ac/jellyfish.pdf | drawn | L2 | 2026-12-29 | eba43a10b423 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2609.23270 | drawn | L2 | 2026-12-29 | ba6456f2161e |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.06202 | drawn | L2 | 2026-12-29 | 32a940b6b86f |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2602.12670 | drawn | L2 | 2026-12-29 | 427283d91bfc |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2607.08938 | drawn | L2 | 2026-12-29 | 52b07654767b |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:engineering.fb.com/2026/09/02/ml-applications/organizational-second-brain-ai-learns-from-experts | drawn | L2 | 2026-12-28 | 92486a254512 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.3390/fi18090465 | drawn | L2 | 2026-12-29 | 43d458078b59 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.07307 | drawn | L2 | 2026-12-29 | 946707233ad7 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2601.12307 | drawn | L2 | 2026-12-28 | 584a7c449607 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2610.07534 | drawn | L2 | 2026-12-28 | b16c69ffc9b7 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2504.12516 | drawn | L2 | 2026-12-29 | fc35a73e65ac |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1007/s11390-025-6000-0 | drawn | L2 | 2026-12-29 | a8b6f8bb8c3e |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2607.23624 | drawn | L2 | 2026-12-29 | 43fe1cf1a63a |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.29338 | drawn | L2 | 2026-12-29 | cf63ee567757 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1038/s41586-025-08661-4 | drawn | L2 | 2026-12-29 | 1f51ec4d6462 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2610.07289 | drawn | L2 | 2026-12-29 | 9cbecdc94631 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html | drawn | L2 | 2026-12-28 | e0317d420232 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2609.03028 | drawn | L2 | 2026-12-29 | 257be42140fd |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.36092 | drawn | L2 | 2026-12-29 | 5e9878915094 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.30753 | drawn | L2 | 2026-12-29 | d6fb67ce6972 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2206.10498 | drawn | L2 | 2026-12-29 | daa246c5d842 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.06014 | drawn | L2 | 2026-12-29 | a59dd42a0a23 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:aws.amazon.com/lambda/pricing | drawn | L2 | 2026-12-28 | d631ae48dea7 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2404.07972 | drawn | L2 | 2026-12-29 | d4b586ded005 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:engineering.fb.com/2026/10/15/ml-applications/how-meta-built-forum-ai-native-engineering | drawn | L2 | 2026-12-28 | 366956a8b27e |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2608.24314 | drawn | L2 | 2026-12-29 | ac1a8238495f |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2606.28235 | drawn | L2 | 2026-12-29 | f9bb0838352e |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.22175 | drawn | L2 | 2026-12-29 | 51b81aaacca8 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2502.18864 | drawn | L2 | 2026-12-28 | 74f943507362 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.05271 | drawn | L2 | 2026-12-29 | 4059c8d3672d |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2501.06972 | drawn | L2 | 2026-12-29 | f76dceb22ba1 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.19555 | drawn | L2 | 2026-12-29 | 23facdb4b835 |  |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1001/jama.2024.21700 | wording |  |  |  | Methods, 'Dimension of Evaluation' and Results: the 4.6% are studies that looked at deployment considerations, meaning hardware needs and cost, not use in practice. The 44.5% are studies of medical knowledge, of which exam questions are the example. 5%, 519 and 15.8% are right |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1038/s41591-026-04503-6 | right |  |  |  | Table 2, Results and Discussion match. The note leaves out that the trial could not detect rare harm (Discussion) and that OpenAI gave credits and advice to the clinic group (Competing interests) |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:alibabacloud.com/help/en/oss/user-guide/overview-53 | right |  |  |  | Page headings Standard to Deep Cold Archive: five classes, zone-redundant storage marked as recommended |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | web:doi.org/10.1093/jla/laae003 | misleading |  |  |  | The note says models did better on newer cases. Section 5.1.5 and Figure 6: the link with age is not linear, errors are most common for the oldest and the newest Supreme Court cases and least for 1953 to 1969. 58% and 88% are right (Figure 1), but are an average over groups from 0% to 100% (Tables 3 and 4) |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2409.04109 | right |  |  |  | Tables 7 to 9 and sections 6.1, 7.1 and 7.2 match. The note gives no size: novelty 5.64 against 4.84 of 10, overall score no different (Table 7) |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2510.18355 | misleading |  |  |  | The note reads as a trial with farmers by telephone. Section III-F: the test was a set of questions written by the team, and agricultural experts rated the answers, not the makers. The number of questions is not stated; 72.7%, 9.1% and 18.2% (IV-A) fit 11 questions, and the comparison in Table V rests on 3. No farmer's call was measured |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2609.38108 | misleading |  |  |  | 0.48 to 0.92 and 0.36 to 0.44 (Table 5) are not the agent's own plan enforced by code, but the best of four kinds of plan, picked afterwards for each test; for the game that one also tries up to four plans per task (Table 17). With the agent's own plan enforced it is 0.72 and 0.415, and in the two web tests there is little or no gain for this model (Table 5, Routing@1). Bug fixing was run with three seeds, not once (section 4) |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.06106 | right |  |  |  | Results, Table 1 and Table 3 match: 11 and 12 of 22 tasks, 57% and 67% of 75 parts. The note leaves out that each model had one attempt per task (Evaluation) |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2612.20708 | right |  |  |  | Tables 4 to 7 and section 5.1 match: 8.6 to 17 times fewer tokens in the shop, 41 to 123 in the kitchen, 21 to 33 in the web tests. The note does not name the comparison, which is a model that is asked at every step |
+| 2026-12-30 | 2026-12-30-0100-snapshot-reading-e2a1 | arxiv:2611.26480 | wording |  |  |  | The 5 to 40 milliseconds of computing are an estimate and not a measurement: the deployed data cannot give them (section 4.4, Table 4). The few per cent of cost are calculated from list prices (section 5). The other numbers match sections 6 and 7 |
