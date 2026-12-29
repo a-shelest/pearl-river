@@ -3,7 +3,7 @@ id: web:procore.com/casestudies/haskell
 url: https://www.procore.com/casestudies/haskell
 published: "2026-12-28"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [industry-construction,retrieval-and-rag]
 ---

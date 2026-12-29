@@ -3,7 +3,7 @@ id: web:engineering.fb.com/2026/04/16/developer-tools/capacity-efficiency-at-met
 url: https://engineering.fb.com/2026/04/16/developer-tools/capacity-efficiency-at-meta-how-unified-ai-agents-optimize-performance-at-hyperscale/
 published: "2026-04-16"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [operations-and-cost, tools-and-protocols]
 ---

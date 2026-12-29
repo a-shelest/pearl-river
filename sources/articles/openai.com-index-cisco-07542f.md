@@ -3,7 +3,7 @@ id: web:openai.com/index/cisco
 url: https://openai.com/index/cisco
 published: "2026-05-27"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [agentic-software-development,practice-coding,companies]
 ---

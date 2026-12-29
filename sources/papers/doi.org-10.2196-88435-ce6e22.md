@@ -3,7 +3,7 @@ id: web:doi.org/10.2196/88435
 url: https://doi.org/10.2196/88435
 published: "2026-06-11"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-health,safety-and-security]
 ---

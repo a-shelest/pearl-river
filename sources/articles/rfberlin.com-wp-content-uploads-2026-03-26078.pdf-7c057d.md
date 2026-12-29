@@ -3,7 +3,7 @@ id: web:rfberlin.com/wp-content/uploads/2026/03/26078.pdf
 url: https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf
 published: "2026-03-01"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [effects-on-jobs]
 ---

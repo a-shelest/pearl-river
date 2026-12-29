@@ -3,7 +3,7 @@ id: github:anthropics/claude-code
 url: https://github.com/anthropics/claude-code
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [coding-agents]
 ---

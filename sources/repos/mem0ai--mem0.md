@@ -3,7 +3,7 @@ id: github:mem0ai/mem0
 url: https://github.com/mem0ai/mem0
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [memory-documents-and-retrieval,memory]
 ---

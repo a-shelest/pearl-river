@@ -3,7 +3,7 @@ id: web:opencode.ai/docs/permissions
 url: https://opencode.ai/docs/permissions/
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [safety-and-security, agentic-software-development]
 ---

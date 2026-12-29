@@ -3,7 +3,7 @@ id: web:cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-
 url: https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026
 published: "2026-10-08"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [companies,industry-finance,industry-manufacturing]
 ---

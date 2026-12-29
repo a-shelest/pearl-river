@@ -3,7 +3,7 @@ id: web:langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-a
 url: https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group
 published: "2026-12-11"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [evaluation,operations-and-cost,industry-travel]
 ---

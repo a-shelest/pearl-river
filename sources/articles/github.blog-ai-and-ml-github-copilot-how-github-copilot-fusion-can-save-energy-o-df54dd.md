@@ -3,7 +3,7 @@ id: web:github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-
 url: https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
 published: "2026-12-15"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [models-for-agents,operations-and-cost]
 ---

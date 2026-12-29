@@ -3,7 +3,7 @@ id: web:openai.com/index/how-agents-are-transforming-work
 url: https://openai.com/index/how-agents-are-transforming-work
 published: "2026-06-25"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [agentic-software-development,companies]
 ---

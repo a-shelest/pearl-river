@@ -3,7 +3,7 @@ id: github:langchain-ai/langchain
 url: https://github.com/langchain-ai/langchain
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [agent-frameworks]
 ---

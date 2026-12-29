@@ -3,7 +3,8 @@ id: web:doi.org/10.1145/3793302.3793585
 url: https://doi.org/10.1145/3793302.3793585
 published: "2026-04-13"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [practice, agentic-software-development]
 ---

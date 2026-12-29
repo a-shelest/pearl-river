@@ -25,7 +25,7 @@ The values at the top are read by `scripts/run.py`. Runs do not change this file
 
 ## Run times
 
-Times are Brisbane time. The daily schedule is the one in the approved snapshot plan in `docs/superpowers/plans/`, about 390 minutes a week. It starts on 2026-12-31, once the gate on `main` is switched on. The learning review can propose changes after a real week.
+Times are Brisbane time. The daily schedule is the one in the approved snapshot plan in `docs/superpowers/plans/`, about 400 minutes a week. It starts on 2026-12-31, once the gate on `main` is switched on. The learning review can propose changes after a real week.
 
 | Task | When | Minutes |
 |---|---|---|
@@ -33,11 +33,13 @@ Times are Brisbane time. The daily schedule is the one in the approved snapshot 
 | `gap-research` and `software-practice`, in turn | Monday, Wednesday and Friday evening | 60 |
 | `sample-check` | The same evenings, after the research | 5, or 15 if something relevant changed |
 | `trends` | Sunday | 35 |
-| `learning-review` | Sunday, after `trends` | 20 |
+| `learning-review` | Sunday, after `trends` | 30 |
 | `factory-check` | Sunday, after `learning-review` | 20 |
 | `source-check` | First Saturday of the month | 60 |
 | `learning-loop`, `snapshot-burst` | Done on 2026-12-28 | |
 | `snapshot-reading` | 29 and 30 December at 1:00, 2:10 and 3:20 am | 3 x 60 |
+
+How long a run may be depends on the work, so these numbers are a start and not a rule. A run cannot see how much of the usage allowance is left. So every run saves early and often, keeps its closing time free, and loses at most a few minutes if it is cut off. Three hours of reading filled one five-hour allowance on 2026-12-28 and on 2026-12-29.
 
 ## Runtime
 

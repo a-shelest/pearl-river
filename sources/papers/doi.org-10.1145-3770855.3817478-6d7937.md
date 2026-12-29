@@ -3,7 +3,7 @@ id: web:doi.org/10.1145/3770855.3817478
 url: https://doi.org/10.1145/3770855.3817478
 published: "2026-08-08"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [tools-and-protocols,evaluation]
 ---

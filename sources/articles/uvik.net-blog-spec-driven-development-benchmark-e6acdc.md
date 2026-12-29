@@ -3,7 +3,7 @@ id: web:uvik.net/blog/spec-driven-development-benchmark
 url: https://uvik.net/blog/spec-driven-development-benchmark
 published: "2026-12-13"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [agentic-software-development]
 ---

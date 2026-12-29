@@ -3,7 +3,7 @@ id: github:mame/ai-coding-lang-bench
 url: https://github.com/mame/ai-coding-lang-bench
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: B
 topics: [languages,agentic-software-development]
 ---

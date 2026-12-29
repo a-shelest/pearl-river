@@ -3,7 +3,7 @@ id: web:engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vul
 url: https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/
 published: "2026-12-14"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [safety-and-security, practice]
 ---

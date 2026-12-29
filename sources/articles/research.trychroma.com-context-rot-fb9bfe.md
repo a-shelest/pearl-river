@@ -3,7 +3,7 @@ id: web:research.trychroma.com/context-rot
 url: https://research.trychroma.com/context-rot
 published: "2025-07-14"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [context,retrieval-and-rag]
 ---

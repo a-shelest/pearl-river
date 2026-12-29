@@ -3,7 +3,7 @@ id: web:cbsnews.com/colorado/news/ai-act-colorado-bill-algorithmic-discriminatio
 url: https://www.cbsnews.com/colorado/news/ai-act-colorado-bill-algorithmic-discrimination
 published: "2026-05-13"
 read: "2026-12-29"
-depth: full
+depth: L2
 grade: C
 topics: [law]
 ---

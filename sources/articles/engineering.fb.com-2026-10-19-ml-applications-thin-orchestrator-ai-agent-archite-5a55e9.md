@@ -3,7 +3,7 @@ id: web:engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent
 url: https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/
 published: "2026-10-19"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [multi-agent-systems, workflows-and-orchestration]
 ---

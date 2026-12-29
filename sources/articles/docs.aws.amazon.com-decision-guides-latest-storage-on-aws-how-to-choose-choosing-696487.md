@@ -3,7 +3,7 @@ id: web:docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/
 url: https://docs.aws.amazon.com/decision-guides/latest/storage-on-aws-how-to-choose/choosing-aws-storage-service.html
 published: "2026-11-24"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

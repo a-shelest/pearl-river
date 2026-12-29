@@ -1,8 +1,10 @@
+import json
 import unittest
 from http.client import IncompleteRead
 from pathlib import Path
 
-from scripts.pearl.sources import FetchFailed, arxiv_search, github_search
+from scripts.pearl.sources import (FetchFailed, arxiv_search, arxiv_state, github_search, openalex_search,
+                                   openalex_state)
 
 DATA = Path(__file__).parent / "data"
 OK = (DATA / "arxiv-ok.xml").read_bytes()
@@ -95,3 +97,67 @@ class Sources(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+WORKS = {"meta": {"count": 3}, "results": [
+    {"doi": "https://doi.org/10.1145/1.2", "title": "Agents at work", "publication_date": "2026-03-01",
+     "cited_by_count": 12, "is_retracted": True, "locations": [
+         {"is_oa": True, "landing_page_url": "http://arxiv.org/abs/2601.00001", "pdf_url": "https://arxiv.org/pdf/2601.00001"},
+         {"is_oa": False, "landing_page_url": "https://doi.org/10.1145/1.2", "pdf_url": None}]},
+    {"doi": "https://doi.org/10.1000/x", "title": "Only in a journal", "publication_date": "2026-02-01",
+     "cited_by_count": 3, "is_retracted": False, "locations": []},
+    {"doi": None, "title": "No address", "publication_date": "2025-01-01", "cited_by_count": 1, "is_retracted": False,
+     "locations": []}]}
+
+
+class Databases(unittest.TestCase):
+    def test_openalex_gives_a_paper_its_arxiv_name(self):
+        replies = Replies((200, json.dumps(WORKS).encode()))
+        found = openalex_search("agent, memory", 5, "cited", "2026-01-01", get=replies, sleep=lambda wait: None)
+        self.assertEqual([(item["id"], item["kind"]) for item in found],
+                         [("arxiv:2601.00001", "papers"), ("web:doi.org/10.1000/x", "papers")])
+        self.assertIn("12 citations", found[0]["summary"])
+        self.assertIn("cited_by_count%3Adesc", replies.urls[0])
+        self.assertIn("from_publication_date%3A2026-01-01", replies.urls[0])
+        self.assertIn("agent++memory", replies.urls[0], "a comma would end the filter")
+
+    def test_openalex_failure_is_not_nothing_new(self):
+        for body in (b"{}", b"", b'{"error": "limit"}'):
+            with self.assertRaises(FetchFailed):
+                openalex_search("agent", 5, get=Replies((200, body)), sleep=lambda wait: None)
+
+    def test_retracted_papers_and_free_copies(self):
+        state = openalex_state(["10.1145/1.2", "10.1000/X"], get=Replies((200, json.dumps(WORKS).encode())),
+                               sleep=lambda wait: None)
+        self.assertTrue(state["10.1145/1.2"]["withdrawn"])
+        self.assertEqual(state["10.1145/1.2"]["free"], ["https://arxiv.org/pdf/2601.00001"])
+        self.assertFalse(state["10.1000/x"]["withdrawn"])
+
+    def test_versions_and_withdrawn_papers_on_arxiv(self):
+        feed = b"""<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom"
+          xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/"><opensearch:totalResults>3</opensearch:totalResults>
+          <entry><id>http://arxiv.org/abs/2601.00001v3</id><title>One</title><published>2026-01-01T00:00:00Z</published>
+            <updated>2026-06-01T00:00:00Z</updated><summary>Text.</summary></entry>
+          <entry><id>http://arxiv.org/abs/2601.00002v2</id><title>Two</title><published>2026-01-01T00:00:00Z</published>
+            <updated>2026-02-01T00:00:00Z</updated><summary>This paper has been withdrawn by its authors.</summary></entry>
+          <entry><id>http://arxiv.org/abs/2601.00003v1</id><title>Three</title><published>2026-01-01T00:00:00Z</published>
+            <updated>2026-01-01T00:00:00Z</updated><summary>Text.</summary>
+            <arxiv:comment>Withdrawn: error in table 2</arxiv:comment></entry>
+          <entry><id>http://arxiv.org/abs/2601.00004v1</id><title>Four</title><published>2026-01-01T00:00:00Z</published>
+            <updated>2026-01-01T00:00:00Z</updated><summary>Text.</summary>
+            <arxiv:comment>An earlier copy was posted by mistake (arXiv:2601.99999, now withdrawn)</arxiv:comment></entry></feed>"""
+        waits, replies = [], Replies((200, feed))
+        state = arxiv_state([f"2601.{number:05d}" for number in range(1, 104)], get=replies, sleep=waits.append)
+        self.assertEqual((len(replies.urls), waits), (2, [3, 3]))
+        self.assertEqual(state["2601.00001"], {"title": "One", "date": "2026-01-01", "version": 3,
+                                               "updated": "2026-06-01", "withdrawn": False})
+        self.assertTrue(state["2601.00002"]["withdrawn"] and state["2601.00003"]["withdrawn"])
+        self.assertFalse(state["2601.00004"]["withdrawn"], "another submission was withdrawn, not this one")
+
+    def test_openalex_dates_an_arxiv_paper_by_its_number(self):
+        """OpenAlex gives the date of the journal version, so old papers look new."""
+        work = {**WORKS["results"][0], "publication_date": "2026-11-04",
+                "locations": [{"is_oa": True, "landing_page_url": "https://arxiv.org/abs/2405.04760", "pdf_url": None}]}
+        get = Replies((200, json.dumps({"results": [work]}).encode()))
+        self.assertEqual(openalex_search("agents", 5, get=get, sleep=lambda wait: None)[0]["date"], "2024-05-01")
+        self.assertEqual(openalex_search("agents", 5, "cited", "2026-01-01", get=get, sleep=lambda wait: None), [])

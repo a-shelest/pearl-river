@@ -3,7 +3,7 @@ id: web:doi.org/10.1109/sp63933.2026.00154
 url: https://doi.org/10.1109/sp63933.2026.00154
 published: "2026-05-18"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [safety-and-security,tools-and-protocols]
 ---

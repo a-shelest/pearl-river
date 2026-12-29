@@ -3,7 +3,7 @@ id: web:doi.org/10.1038/s41591-026-04503-6
 url: https://doi.org/10.1038/s41591-026-04503-6
 published: "2026-06-26"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [human-oversight]
 ---

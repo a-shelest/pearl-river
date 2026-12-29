@@ -3,7 +3,7 @@ id: github:foundationagents/metagpt
 url: https://github.com/FoundationAgents/MetaGPT
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [agent-frameworks,multi-agent-systems]
 ---

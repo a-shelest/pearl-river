@@ -3,7 +3,7 @@ id: github:vishalmysore/modulithbench
 url: https://github.com/vishalmysore/ModulithBench
 published: "2026-05-15"
 read: "2026-12-29"
-depth: summary
+depth: L1
 grade: D
 topics: [agentic-software-development]
 ---

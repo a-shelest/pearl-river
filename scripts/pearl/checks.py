@@ -12,7 +12,13 @@ NOTE_FOLDERS = [f"sources/{kind}" for kind in ("papers", "repos", "articles", "c
 PAGE_FOLDERS = ["topics", "practice", "projects", "companies", "industries"]
 INDEXED = [*PAGE_FOLDERS, "hypotheses", *NOTE_FOLDERS, str(FOLDER)]
 NOTE_FIELDS = ["id", "url", "published", "read", "depth", "grade", "topics"]
-DEPTHS = ["summary", "main", "full"]
+DEPTHS = ["L1", "L2", "L3", "L4"]  # what each level means is in AGENTS.md
+CRITICAL = ("L3", "L4")
+CLAIM_CHECK = ["Measured", "Compared with", "Size of the effect", "Typical or best", "Sample and chance", "Costs", "End result",
+               "Holds for", "Cause or link", "Version"]
+LESSONS = Path("ledger/lessons.md")
+LESSON_FIELDS = ["Observation", "Change", "Expected benefit", "Baseline", "Validation", "Success criterion", "Status"]
+LESSON_STATUSES = ["Proposed", "Approved", "Testing", "Validated", "Rejected"]
 NOTE_SECTIONS = ["What the source says", "What we conclude", "Limits"]
 TOPIC_FIELDS = ["status", "confidence", "applies_to", "tested", "reviewed", "next_review", "independent_sources",
                 "disagreement"]
@@ -50,9 +56,19 @@ def _headings(path):
     return {re.sub(r"[^\w\- ]", "", _LINK.sub(r"\1", line).lower()).replace(" ", "-") for line in lines}
 
 
-def _notes_linked(root, path, text):
+def note_links(root, path, text):
     folders = [(root / folder).resolve() for folder in NOTE_FOLDERS]
     return {file for _, file, _ in _links(path, text) if file.parent in folders and file.name != "index.md"}
+
+
+def links_to_pages(path, text):
+    return {file for _, file, _ in _links(path, text) if file.suffix == ".md"}
+
+
+def _answer(text, name):
+    """What stands behind a label such as `- **Costs:** none given`."""
+    found = re.search(rf"^- \*\*{re.escape(name)}:\*\*(.*(?:\n[ \t]+\S.*)*)", text, re.MULTILINE)
+    return " ".join(found.group(1).split()) if found else ""
 
 
 def _claims(text):
@@ -100,6 +116,14 @@ def _check_note(root, path, meta, sections, catalogue):
     if meta.get("url") and not re.match(r"https?://\S+$", str(meta["url"])):
         problems.append("url must be a full web address")
     item = meta.get("id")
+    if meta.get("depth") in CRITICAL:
+        check = sections.get("Claim check", "")
+        problems += ([f"{meta['depth']} needs an answer under 'Claim check' for {name}" for name in CLAIM_CHECK
+                      if not _answer(check, name)] if check else [f"{meta['depth']} needs the section 'Claim check'"])
+    if meta.get("depth") == "L4":
+        others = meta.get("confirmed_by") if isinstance(meta.get("confirmed_by"), list) else []
+        if not others or not all(other != item and other in catalogue for other in others):
+            problems.append("L4 needs confirmed_by at the top, with the ids of independent sources in the catalogue")
     if item and item not in catalogue:
         problems.append(f"{item} is not in the catalogue")
     if item and re.match(r"(arxiv|github|web):", item) and path.name != note_path(item).name:
@@ -116,20 +140,23 @@ def _check_topic(root, path, meta, sections, catalogue):
     problems += _dates(meta, "reviewed", "next_review")
     known, look = sections.get("What is known", ""), sections.get("Where to look next", "")
     for claim in _claims(known):
-        if not _notes_linked(root, path, claim):
+        if not note_links(root, path, claim):
             problems.append(f"a claim has no link to a note: {claim[:80]}")
-    notes = _notes_linked(root, path, "\n".join(sections.values()))
+    notes = note_links(root, path, "\n".join(sections.values()))
     independent = meta.get("independent_sources", 0)
     if not isinstance(independent, int) or independent > len(notes):
         problems.append(f"independent_sources is {independent}, but the page links to {len(notes)} notes")
     elif status == "Answered" and independent < 3:
         problems.append("Answered needs at least three independent sources")
     elif status == "Answered":
-        read = [meta for meta in map(_meta, notes) if meta.get("depth") in ("main", "full")]
+        read = [meta for meta in map(_meta, notes) if meta.get("depth") in DEPTHS[1:]]
         if len(read) < 3:
             problems.append(f"Answered needs at least three sources read beyond the summary, not {len(read)}")
         elif not any(meta.get("grade") in ("A", "B") for meta in read):
             problems.append("Answered needs at least one strong source, graded A or B and read beyond the summary")
+    if meta.get("confidence") == "high" and not any(
+            note.get("depth") in CRITICAL and note.get("grade") in ("A", "B") for note in map(_meta, notes)):
+        problems.append("high confidence needs a source graded A or B that was reviewed critically (L3)")
     if status == "Pointers only":
         pointers = [claim for claim in _claims(look) if _LINK.search(claim)]
         if not pointers:
@@ -151,8 +178,8 @@ def _check_hypothesis(root, path, meta, sections, catalogue):
     problems = _basics(meta, sections, HYPOTHESIS_FIELDS, HYPOTHESIS_SECTIONS)
     problems += _one_of(meta, "status", ["open", "supported", "rejected"])
     problems += _dates(meta, "opened") + _dates(meta, "result_expires", other=("none",))
-    origin = _notes_linked(root, path, sections.get("Evidence it came from", ""))
-    proof = _notes_linked(root, path, sections.get("Evidence for", ""))
+    origin = note_links(root, path, sections.get("Evidence it came from", ""))
+    proof = note_links(root, path, sections.get("Evidence for", ""))
     for note in sorted(origin & proof):
         problems.append(f"{note.name} suggested the hypothesis, so it cannot also be evidence for it")
     if meta.get("status") == "supported":
@@ -163,8 +190,22 @@ def _check_hypothesis(root, path, meta, sections, catalogue):
     return problems
 
 
+def _check_lessons(root, path, meta, sections, catalogue):
+    problems = []
+    for name, text in re.findall(r"^### (L-\d{3})[^\n]*\n(.*?)(?=^##|\Z)", path.read_text("utf-8"), re.MULTILINE | re.DOTALL):
+        problems += [f"{name} needs {field}" for field in LESSON_FIELDS if not _answer(text, field)]
+        status = re.match(r"\w*", _answer(text, "Status")).group()
+        if status and status not in LESSON_STATUSES:
+            problems.append(f"{name}: its status must start with one of {', '.join(LESSON_STATUSES)}")
+        if status in ("Validated", "Rejected") and not _answer(text, "Result"):
+            problems.append(f"{name} needs Result, because it is {status.lower()}")
+    return problems
+
+
 def _rules_for(path):
     folder = path.as_posix()
+    if path == LESSONS:
+        return _check_lessons
     if path.suffix != ".md" or path.name == "index.md":
         return None
     if any(folder.startswith(f"{name}/") for name in NOTE_FOLDERS):
@@ -296,6 +337,10 @@ def _folder_index(root, folder):
     write_text(folder / "index.md", "\n".join(parts))
 
 
+def _critical(root, path):
+    return sum(_meta(note).get("depth") in CRITICAL for note in note_links(root, path, path.read_text("utf-8")))
+
+
 def _coverage(root):
     rows, counts = [], dict.fromkeys(STATUSES, 0)
     for name in PAGE_FOLDERS:
@@ -307,11 +352,14 @@ def _coverage(root):
             counts[status] = counts.get(status, 0) + 1
             rows.append({"page": _cell_link(title, path.relative_to(root).as_posix()), "status": status,
                          "confidence": meta.get("confidence", ""), "sources": meta.get("independent_sources", ""),
+                         "reviewed critically": _critical(root, path),
                          "reviewed": meta.get("reviewed", ""), "next review": meta.get("next_review", "")})
     totals = table(["Status", "Pages"], [{"Status": name, "Pages": count} for name, count in counts.items() if name])
-    listing = table(["page", "status", "confidence", "sources", "reviewed", "next review"], rows)
-    write_text(root / "coverage.md", "# Coverage\n\nEvery page and how complete it is. Built by `scripts/run.py`. Do not "
-               f"edit.\n\n{totals}\n{listing}")
+    listing = table(["page", "status", "confidence", "sources", "reviewed critically", "reviewed", "next review"],
+                    rows)
+    write_text(root / "coverage.md", "# Coverage\n\nEvery page and how complete it is. \"Reviewed critically\" counts "
+               "its sources at level L3 or L4. Built by `scripts/run.py`. Do not edit."
+               f"\n\n{totals}\n{listing}")
 
 
 def _ledger_index(root):

@@ -3,7 +3,7 @@ id: web:platform.claude.com/docs/en/release-notes/overview
 url: https://platform.claude.com/docs/en/release-notes/overview
 published: "2026-12-22"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [models-for-agents,frameworks-and-platforms,tools-and-protocols]
 ---

@@ -3,7 +3,7 @@ id: web:doi.org/10.1073/pnas.2501660122
 url: https://doi.org/10.1073/pnas.2501660122
 published: "2025-06-13"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-scientific-research,evaluation]
 ---

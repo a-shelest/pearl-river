@@ -3,7 +3,7 @@ id: web:doi.org/10.1371/journal.pone.0342182
 url: https://doi.org/10.1371/journal.pone.0342182
 published: "2026-02-10"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-health]
 ---

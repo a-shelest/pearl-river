@@ -3,7 +3,7 @@ id: web:nber.org/papers/w35275
 url: https://www.nber.org/papers/w35275
 published: "2026-06-01"
 read: "2026-12-29"
-depth: summary
+depth: L1
 grade: B
 topics: [agentic-software-development]
 ---

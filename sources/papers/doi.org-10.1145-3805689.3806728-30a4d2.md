@@ -3,7 +3,7 @@ id: web:doi.org/10.1145/3805689.3806728
 url: https://doi.org/10.1145/3805689.3806728
 published: "2026-06-25"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [foundations,safety-and-security,frameworks-and-platforms]
 ---

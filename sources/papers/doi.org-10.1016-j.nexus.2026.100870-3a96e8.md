@@ -3,7 +3,8 @@ id: web:doi.org/10.1016/j.nexus.2026.100870
 url: https://doi.org/10.1016/j.nexus.2026.100870
 published: "2026-10-05"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [industry-energy]
 ---

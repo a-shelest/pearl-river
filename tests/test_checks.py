@@ -1,3 +1,4 @@
+import re
 import shutil
 import tempfile
 import unittest
@@ -56,7 +57,7 @@ class Checks(unittest.TestCase):
         links = "\n".join(f"- [Paper](../../{path}), grade {grade}" for path, grade in zip(NOTES, grades))
         self.swap(TOPIC, "- [Title of the source](../../sources/papers/2601.00001.md), grade B", links)
         for path, grade in zip(NOTES, grades):
-            self.meta(path, grade=grade, depth="main")
+            self.meta(path, grade=grade, depth="L2")
         self.meta(TOPIC, status="Answered", independent_sources=len(grades))
 
     def test_the_templates_are_valid(self):
@@ -71,8 +72,57 @@ class Checks(unittest.TestCase):
     def test_note_says_how_far_the_source_was_read(self):
         self.meta(NOTES[0], depth=None)
         self.one_problem(NOTES[0], "depth")
-        self.meta(NOTES[0], depth="skimmed")
+        self.meta(NOTES[0], depth="main")
         self.one_problem(NOTES[0], "depth")
+
+    def reviewed(self, path, **meta):
+        self.meta(path, depth="L3", **meta)
+        (self.root / path).write_text((self.root / path).read_text("utf-8")
+                                      + "\n" + (REPO / "templates/claim-check.md").read_text("utf-8").partition("---\n")[2], "utf-8")
+
+    def test_a_critical_review_needs_every_answer_of_the_claim_check(self):
+        self.meta(NOTES[0], depth="L3")
+        self.one_problem(NOTES[0], "Claim check")
+        self.reviewed(NOTES[0])
+        self.assertEqual(self.problems(), [])
+        self.swap(NOTES[0], "- **Costs:**", "- **Price:**")
+        self.one_problem(NOTES[0], "Costs")
+
+    def test_an_answer_of_the_claim_check_cannot_be_empty(self):
+        self.reviewed(NOTES[0])
+        text = (self.root / NOTES[0]).read_text("utf-8")
+        (self.root / NOTES[0]).write_text(re.sub(r"(\*\*Costs:\*\*).*", r"\1", text), "utf-8")
+        self.one_problem(NOTES[0], "Costs")
+
+    def test_a_confirmed_note_names_other_notes(self):
+        self.reviewed(NOTES[0])
+        self.meta(NOTES[0], depth="L4")
+        self.one_problem(NOTES[0], "confirmed_by")
+        self.meta(NOTES[0], confirmed_by=["arxiv:2601.00001"])
+        self.one_problem(NOTES[0], "confirmed_by")
+        self.meta(NOTES[0], confirmed_by=["arxiv:2601.99999"])
+        self.one_problem(NOTES[0], "confirmed_by")
+        self.meta(NOTES[0], confirmed_by=["arxiv:2601.00002"])
+        self.assertEqual(self.problems(), [])
+
+    def test_high_confidence_needs_a_critical_review(self):
+        self.answered("BCC")
+        self.meta(TOPIC, confidence="high")
+        self.one_problem(TOPIC, "high confidence")
+        self.reviewed(NOTES[1])
+        self.one_problem(TOPIC, "high confidence")
+        self.reviewed(NOTES[0])
+        self.assertEqual(self.problems(), [])
+
+    def test_a_lesson_needs_its_record(self):
+        lessons = Path("ledger/lessons.md")
+        self.copy("lesson.md", lessons)
+        self.assertEqual(self.problems(lessons), [])
+        self.swap(lessons, "- **Baseline:**", "- **Before:**")
+        self.one_problem(lessons.as_posix(), "L-001 needs Baseline", lessons)
+        self.swap(lessons, "- **Before:**", "- **Baseline:**")
+        self.swap(lessons, "- **Status:** Proposed", "- **Status:** Great")
+        self.one_problem(lessons.as_posix(), "L-001", lessons)
 
     def test_note_needs_its_sections(self):
         self.swap(NOTES[0], "## Limits", "## Other")
@@ -96,14 +146,14 @@ class Checks(unittest.TestCase):
 
     def test_answered_with_sources_read_only_as_a_summary(self):
         self.answered("ABBC")
-        self.meta(NOTES[0], depth="summary")
+        self.meta(NOTES[0], depth="L1")
         self.assertEqual(self.problems(), [])
-        self.meta(NOTES[1], depth="summary")
+        self.meta(NOTES[1], depth="L1")
         self.one_problem(TOPIC, "read beyond the summary, not 2")
 
     def test_answered_needs_a_strong_source_that_was_read(self):
         self.answered("ACCC")
-        self.meta(NOTES[0], depth="summary")
+        self.meta(NOTES[0], depth="L1")
         self.one_problem(TOPIC, "strong")
 
     def test_answered_with_two_sources(self):

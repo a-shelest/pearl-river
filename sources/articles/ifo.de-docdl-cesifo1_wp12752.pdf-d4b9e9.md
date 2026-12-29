@@ -3,7 +3,7 @@ id: web:ifo.de/DocDL/cesifo1_wp12752.pdf
 url: https://www.ifo.de/DocDL/cesifo1_wp12752.pdf
 published: "2026-06-05"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [effects-on-jobs]
 ---

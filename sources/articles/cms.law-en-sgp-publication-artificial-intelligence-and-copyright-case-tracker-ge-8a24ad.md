@@ -3,7 +3,7 @@ id: web:cms.law/en/sgp/publication/artificial-intelligence-and-copyright-case-tr
 url: https://cms.law/en/sgp/publication/artificial-intelligence-and-copyright-case-tracker/germany-verbraucherzentrale-nordrhein-westfalen-e.v.v.-aesthetify-gmbh-12-may-2026
 published: "2026-05-12"
 read: "2026-12-29"
-depth: full
+depth: L2
 grade: C
 topics: [law]
 ---

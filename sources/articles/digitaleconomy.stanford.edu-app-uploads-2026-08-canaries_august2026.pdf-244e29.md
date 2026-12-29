@@ -3,7 +3,7 @@ id: web:digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
 url: https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
 published: "2026-08-01"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [effects-on-jobs]
 ---

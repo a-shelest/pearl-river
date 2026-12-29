@@ -3,7 +3,7 @@ id: web:doi.org/10.3390/fi18090465
 url: https://doi.org/10.3390/fi18090465
 published: "2026-08-29"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-finance,workflows-and-orchestration]
 ---

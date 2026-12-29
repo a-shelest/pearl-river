@@ -3,7 +3,7 @@ id: web:engadget.com/2230471/perplexity-has-successfully-overturned-amazon-injun
 url: https://www.engadget.com/2230471/perplexity-has-successfully-overturned-amazon-injunction-on-its-ai-shopping-bot
 published: "2026-08-04"
 read: "2026-12-29"
-depth: full
+depth: L2
 grade: C
 topics: [law]
 ---

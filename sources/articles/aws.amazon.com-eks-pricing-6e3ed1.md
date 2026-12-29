@@ -3,7 +3,7 @@ id: web:aws.amazon.com/eks/pricing
 url: https://aws.amazon.com/eks/pricing/
 published: "2026-12-28"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice,operations-and-cost]
 ---

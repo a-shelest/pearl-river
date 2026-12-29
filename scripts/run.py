@@ -3,6 +3,7 @@ import argparse
 import datetime
 import json
 import math
+import random
 import re
 import sys
 import time
@@ -12,15 +13,18 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
-from scripts.pearl.catalogue import KINDS, add_items, item_id, load_catalogue, note_path, update_item  # noqa: E402
-from scripts.pearl.checks import build_indexes, final_checks, pages  # noqa: E402
+from scripts.pearl.catalogue import (KINDS, add_items, item_id, load_catalogue, note_path, same_title,  # noqa: E402
+                                     update_item)
+from scripts.pearl.checks import DEPTHS, NOTE_FOLDERS, build_indexes, final_checks, pages  # noqa: E402
 from scripts.pearl.files import load_config, read_page, write_text  # noqa: E402
 from scripts.pearl.ledger import (FINAL, close_dead_runs, cut_off, drop, finish_run, log_item,  # noqa: E402
                                   local_date, new_run_id, note_gap, plan_more, put, remember_rescue, replay_run,
                                   rescued, run_file, start_run, take)
 from scripts.pearl.lock import LockBusy, acquire, fetch, holder  # noqa: E402
+from scripts.pearl.reading import draw, overlaps, record, to_read  # noqa: E402
 from scripts.pearl.safety import run_git  # noqa: E402
-from scripts.pearl.sources import FetchFailed, arxiv_search, github_search  # noqa: E402
+from scripts.pearl.sources import (OPENALEX_ORDERS, ORDERS, FetchFailed, arxiv_search, arxiv_state, facts,  # noqa: E402
+                                   github_search, openalex_search, openalex_state)
 from scripts.pearl.sync import (RESCUE, LostLock, Rescued, Unsafe, bring_in, delete_branch, push_batch,  # noqa: E402
                                 rescue_branches)
 
@@ -202,9 +206,15 @@ class Runner:
         if args.source == "github" and rest:
             print("For GitHub, --start must be a multiple of --count.")
             return USAGE
+        orders = {"arxiv": ORDERS, "openalex": OPENALEX_ORDERS, "github": {"newest"}}[args.source]
+        if args.sort not in orders or (args.since and args.source != "openalex") or (args.start and args.source == "openalex"):
+            print("--sort cited and --since work for openalex only, and --start does not. GitHub is always sorted by stars.")
+            return USAGE
         try:
             if args.source == "arxiv":
                 items = arxiv_search(args.query, args.start, args.count, args.sort)
+            elif args.source == "openalex":
+                items = openalex_search(args.query, args.count, args.sort, args.since)
             else:
                 items = github_search(args.query, args.count, page + 1)
         except FetchFailed as error:
@@ -219,9 +229,39 @@ class Runner:
                     print(f"  {item['summary']}\n")
         return OK
 
+    def look(self, args):
+        try:
+            found = facts(args.url)
+        except FetchFailed as error:
+            print(f"The source failed, so this says nothing about the paper. {error}")
+            return SOURCE_FAILED
+        if not found:
+            print("The databases do not know this address. They cover papers with an arXiv number or a DOI.")
+            return NEW
+        version = f", version {found['version']} of {found['updated']}" if "version" in found else ""
+        print(f"{found['title']} ({found['date']}{version})\n"
+              + ("WITHDRAWN or retracted. Open its page, and do not rest a claim on it.\n" if found["withdrawn"] else "")
+              + ("Free copies:\n" + "\n".join(f"- {copy}" for copy in found["free"])
+                 if found["free"] else "No free copy found. Set `blocked` in the note to today's date."))
+        return OK
+
     def add(self, args):
         item = item_id(args.url)
-        kind = args.kind or KINDS[item.partition(":")[0]]
+        paper = item.startswith("web:doi.org/")
+        if not args.title:
+            try:
+                found = facts(args.url) or {}
+            except FetchFailed as error:
+                print(f"The source failed. Give the title with --title. {error}")
+                return SOURCE_FAILED
+            if not found.get("title"):
+                raise BadLines("The databases do not know this address. Give the title with --title, and the date with --date.")
+            args.title, args.date = found["title"], args.date or found["date"]
+        kind = args.kind or ("papers" if paper else KINDS[item.partition(":")[0]])
+        twin = same_title(self.root, args.title)
+        if twin and twin != item and not args.another:
+            print(f"Not added: {item} has the same title as {twin}. Use that one, or add this with --another.")
+            return OK
         new, _ = add_items(self.root, [{"id": item, "title": args.title, "date": args.date or "", "url": args.url,
                                         "topics": [], "importance": "", "status": "catalogued", "kind": kind}])
         print(f"{item} is {'added' if new else 'already known'}. Note: {note_path(item, kind).as_posix()}")
@@ -262,6 +302,59 @@ class Runner:
             remember_rescue(self.root, branch, rescue_branches(self.root).get(branch, "gone"), self.clock())
             self.remember(**{**state, "merged": [*state["merged"], branch]})
 
+    def pick(self, args):
+        today = datetime.date.fromisoformat(local_date(self.clock()))
+        offered = to_read(self.root, args.count, today, random.Random())
+        print("\n".join(f"- {item} ({why}): {path}" for item, path, why in offered) or "No note waits for a critical review.")
+        return OK
+
+    def audit(self, args):
+        run_id = self.state["run"]
+        if args.file:
+            lines = [(fields + ["", ""])[:3] for _, fields in lines_of(args.file, 2)]
+            try:
+                record(self.root, run_id, lines)
+            except ValueError as error:
+                raise BadLines(f"Nothing was changed. {error}") from None
+            print(f"{len(lines)} recorded in ledger/audits.md.")
+            return OK
+        today = datetime.date.fromisoformat(local_date(self.clock()))
+        items = draw(self.root, args.count, run_id, today, args.level and [args.level])
+        print("Read each source first, then compare the note with it:")
+        print("\n".join(f"- {item}" for item in items) or "No note can be drawn.")
+        return OK
+
+    def versions(self, args):
+        """Ask the databases about every paper with a note, and queue what changed."""
+        state, read = self.state, {}
+        for folder in NOTE_FOLDERS:
+            for path in (self.root / folder).glob("*.md"):
+                meta = read_page(path)[0]
+                if re.match(r"arxiv:|web:doi\.org/", str(meta.get("id", ""))) and not meta.get("withdrawn"):
+                    read[meta["id"]] = str(meta.get("read", ""))
+        papers = [item.removeprefix("arxiv:") for item in read if item.startswith("arxiv:")]
+        dois = [item.removeprefix("web:doi.org/").lower() for item in read if item.startswith("web:")]
+        try:
+            found = {f"arxiv:{number}": about for number, about in arxiv_state(sorted(papers)).items()}
+            found |= {f"web:doi.org/{doi}": about for doi, about in openalex_state(sorted(dois)).items()}
+        except FetchFailed as error:
+            print(f"The source failed, so this does not mean that nothing changed. {error}")
+            return SOURCE_FAILED
+        names = {item.lower(): item for item in read}
+        known = {names[item]: about for item, about in found.items() if item in names}
+        withdrawn = sorted(item for item, about in known.items() if about["withdrawn"])
+        changed = sorted(item for item, about in known.items()
+                         if about.get("updated", "") > read[item] and item not in withdrawn)
+        if withdrawn:
+            note_gap(self.root, state["run"], 1, "Withdrawn or retracted, check each and take it off the pages that rest on it: "
+                     + ", ".join(withdrawn), self.clock(), "gap:withdrawn")
+        if changed:
+            note_gap(self.root, state["run"], 3, "A newer version appeared after these were read. Compare the numbers: "
+                     + ", ".join(changed), self.clock(), "read:new-versions")
+        print(f"{len(known)} papers checked. {len(withdrawn)} withdrawn, {len(changed)} changed since they were read, "
+              f"{len(read) - len(known)} not in the databases.")
+        return OK
+
     def gap(self, args):
         note_gap(self.root, self.state["run"], args.reason, args.what, self.clock(), args.id)
         return OK
@@ -297,6 +390,8 @@ class Runner:
     def check(self, args):
         _, problems = self.review()
         print("\n".join(problems) or "All checks passed.")
+        for page, other, shared, notes in overlaps(self.root):
+            print(f"Only a warning: {page} and {other} share {shared} of {notes} notes. Do they repeat each other?")
         return CHECKS_FAILED if problems else OK
 
     def finish(self, args):
@@ -323,8 +418,8 @@ class Runner:
 
 
 def gap_name(text):
-    if not re.fullmatch(r"gap:[a-z0-9-]{3,60}", text):
-        raise argparse.ArgumentTypeError("use gap: and then lower case letters, digits and dashes")
+    if not re.fullmatch(r"(gap|read):[a-z0-9-]{3,60}", text):
+        raise argparse.ArgumentTypeError("use gap: or read: and then lower case letters, digits and dashes")
     return text
 
 
@@ -346,17 +441,30 @@ def read_arguments(argv):
                             help="only these kinds of items, such as topic,question. Reason 1 always comes through")
     command("known", "Is this address in the catalogue? Exit code 0: known. 1: new.").add_argument("url")
     fetch = command("fetch", "Search a source and catalogue what is new. Exit code 4: the source failed.")
-    fetch.add_argument("source", choices=["arxiv", "github"])
+    fetch.add_argument("source", choices=["arxiv", "openalex", "github"])
     fetch.add_argument("query")
     fetch.add_argument("--count", type=int, default=20)
     fetch.add_argument("--start", type=int, default=0)
-    fetch.add_argument("--sort", choices=["newest", "relevance"], default="newest", help="arXiv only")
+    fetch.add_argument("--sort", choices=["newest", "relevance", "cited"], default="newest",
+                       help="cited is for openalex only. It favours older work, so search once more with --since")
+    fetch.add_argument("--since", type=lambda text: datetime.date.fromisoformat(text).isoformat(), help="openalex only")
     fetch.add_argument("--summaries", action="store_true", help="also print the summary of each new item")
     add = command("add", "Catalogue one page, paper or project.")
     add.add_argument("url")
-    add.add_argument("--title", required=True)
+    add.add_argument("--title", help="not needed for a paper with an arXiv number or a DOI")
+    add.add_argument("--another", action="store_true", help="add it although another item has the same title")
     add.add_argument("--date", type=lambda text: datetime.date.fromisoformat(text).isoformat())
     add.add_argument("--kind", choices=["papers", "repos", "articles", "courses"])
+    command("look", "What the databases say about a paper: title, latest version, withdrawal and free copies."
+            ).add_argument("url")
+    command("versions", "Look for withdrawn papers and newer versions of every paper with a note, and queue them.")
+    pick = command("pick", "Notes to review critically next. Those behind default choices come first, every fifth by chance.")
+    pick.add_argument("--count", type=int, default=5)
+    audit = command("audit", "Draw notes by chance to compare with their source, or record the results.")
+    audit.add_argument("--count", type=int, default=10)
+    audit.add_argument("--level", choices=DEPTHS, help="only notes at this level. Without it, all from L2 up")
+    audit.add_argument("--file", help="a file outside this folder with lines such as: item | misleading | what was wrong. "
+                                      "Results: right, wording, misleading, closed")
     tag = command("tag", "Set the topics, importance or status of catalogued items.")
     tag.add_argument("items", nargs="*", metavar="item")
     tag.add_argument("--file", help="a file outside this folder with lines such as: item | topics | importance | status")

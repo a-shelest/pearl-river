@@ -3,7 +3,7 @@ id: web:doi.org/10.1145/3793302.3793349
 url: https://doi.org/10.1145/3793302.3793349
 published: "2026-04-13"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: A
 topics: [agentic-software-development,practice]
 ---

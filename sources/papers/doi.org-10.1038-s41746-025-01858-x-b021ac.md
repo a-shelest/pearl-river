@@ -3,7 +3,7 @@ id: web:doi.org/10.1038/s41746-025-01858-x
 url: https://doi.org/10.1038/s41746-025-01858-x
 published: "2025-07-21"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-health]
 ---

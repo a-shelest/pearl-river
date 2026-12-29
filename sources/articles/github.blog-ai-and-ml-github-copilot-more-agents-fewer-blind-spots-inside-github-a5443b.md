@@ -3,7 +3,7 @@ id: web:github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-insid
 url: https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
 published: "2026-11-30"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [agentic-software-development,multi-agent-systems]
 ---

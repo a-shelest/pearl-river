@@ -3,7 +3,7 @@ id: web:fion.ac/jellyfish.pdf
 url: https://fion.ac/jellyfish.pdf
 published: "2026-12-16"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [agentic-software-development]
 ---

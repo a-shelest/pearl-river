@@ -3,7 +3,7 @@ id: web:huggingface.co/blog/state-of-open-models-summer-2026
 url: https://huggingface.co/blog/state-of-open-models-summer-2026
 published: "2026-08-14"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [companies,models-for-agents]
 ---

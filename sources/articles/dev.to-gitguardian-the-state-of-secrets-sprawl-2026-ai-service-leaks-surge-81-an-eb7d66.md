@@ -3,7 +3,7 @@ id: web:dev.to/gitguardian/the-state-of-secrets-sprawl-2026-ai-service-leaks-sur
 url: https://dev.to/gitguardian/the-state-of-secrets-sprawl-2026-ai-service-leaks-surge-81-and-29m-secrets-hit-public-github-2bgj
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [safety-and-security,practice]
 ---

@@ -3,7 +3,7 @@ id: web:docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-
 url: https://docs.aws.amazon.com/decision-guides/latest/fargate-or-lambda/fargate-or-lambda.html
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

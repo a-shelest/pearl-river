@@ -3,7 +3,7 @@ id: github:comet-ml/opik
 url: https://github.com/comet-ml/opik
 published: "2023-05-10"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [operations-and-cost, evaluation]
 ---

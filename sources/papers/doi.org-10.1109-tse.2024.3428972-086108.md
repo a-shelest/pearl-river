@@ -3,7 +3,7 @@ id: web:doi.org/10.1109/tse.2024.3428972
 url: https://doi.org/10.1109/tse.2024.3428972
 published: "2024-07-22"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [practice-testing,practice-requirements]
 ---

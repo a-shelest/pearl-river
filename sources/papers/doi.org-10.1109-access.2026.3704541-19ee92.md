@@ -3,7 +3,7 @@ id: web:doi.org/10.1109/access.2026.3704541
 url: https://doi.org/10.1109/access.2026.3704541
 published: "2026-01-01"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [multi-agent-systems,safety-and-security]
 ---

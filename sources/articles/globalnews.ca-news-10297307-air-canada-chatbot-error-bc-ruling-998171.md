@@ -3,7 +3,7 @@ id: web:globalnews.ca/news/10297307/air-canada-chatbot-error-bc-ruling
 url: https://globalnews.ca/news/10297307/air-canada-chatbot-error-bc-ruling
 published: "2024-02-15"
 read: "2026-12-29"
-depth: full
+depth: L2
 grade: C
 topics: [law]
 ---

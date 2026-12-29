@@ -13,7 +13,7 @@ The independent and new sets have no questions yet.
 
 ### 2026-12-29, fixed set
 
-This run used only the .md files, had not written any of the pages, and scored all five questions before it read the earlier scores. `main` means that a run read the parts of a source that decide, `summary` that it read only the summary. "Answered" does not mean faultless: faults that do not change an answer are named here and are in the queue.
+This run used only the .md files, had not written any of the pages, and scored all five questions before it read the earlier scores. `main` means that a run read the parts of a source that decide, `summary` that it read only the summary. The reading levels L1 to L4 replaced these words later that day: `summary` became L1, and `main` became L2. "Answered" does not mean faultless: faults that do not change an answer are named here and are in the queue.
 
 | Question | Score | Why |
 |---|---|---|

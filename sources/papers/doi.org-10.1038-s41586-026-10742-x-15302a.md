@@ -3,7 +3,8 @@ id: web:doi.org/10.1038/s41586-026-10742-x
 url: https://doi.org/10.1038/s41586-026-10742-x
 published: "2026-07-08"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [simulating-people,evaluation]
 ---

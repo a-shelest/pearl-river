@@ -3,7 +3,7 @@ id: web:doi.org/10.1609/aaaiss.v7i1.36899
 url: https://doi.org/10.1609/aaaiss.v7i1.36899
 published: "2025-11-23"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [safety-and-security]
 ---

@@ -3,7 +3,7 @@ id: web:docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-
 url: https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html
 published: "2026-11-11"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

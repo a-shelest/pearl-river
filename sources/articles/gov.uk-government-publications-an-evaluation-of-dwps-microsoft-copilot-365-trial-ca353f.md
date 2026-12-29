@@ -3,7 +3,7 @@ id: web:gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-3
 url: https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial
 published: "2026-01-29"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: B
 topics: [industry-public-sector]
 ---

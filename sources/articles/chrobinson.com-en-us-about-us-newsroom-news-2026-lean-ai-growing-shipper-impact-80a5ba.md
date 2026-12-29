@@ -3,7 +3,7 @@ id: web:chrobinson.com/en-us/about-us/newsroom/news/2026/lean-ai-growing-shipper
 url: https://www.chrobinson.com/en-us/about-us/newsroom/news/2026/lean-ai-growing-shipper-impact/
 published: "2026-03-01"
 read: "2026-12-28"
-depth: full
+depth: L2
 grade: C
 topics: [industry-logistics]
 ---

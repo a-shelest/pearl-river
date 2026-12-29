@@ -3,7 +3,7 @@ id: web:strandsagents.com
 url: https://strandsagents.com/
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [frameworks-and-platforms]
 ---

@@ -3,7 +3,7 @@ id: web:doi.org/10.18653/2026.emnlp-main.1872
 url: https://doi.org/10.18653/2026.emnlp-main.1872
 published: "2026-01-01"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [retrieval-and-rag,evaluation]
 ---

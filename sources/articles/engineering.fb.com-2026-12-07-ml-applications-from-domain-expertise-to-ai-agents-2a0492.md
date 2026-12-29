@@ -3,7 +3,7 @@ id: web:engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-a
 url: https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/
 published: "2026-12-07"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [operations-and-cost,multi-agent-systems,practice]
 ---

@@ -3,7 +3,7 @@ id: web:learn.microsoft.com/en-us/azure/azure-functions/functions-scale
 url: https://learn.microsoft.com/en-us/azure/azure-functions/functions-scale
 published: "2026-11-17"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---
