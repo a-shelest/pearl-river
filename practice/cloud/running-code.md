@@ -26,7 +26,7 @@ Confidence is low, because the comparison rests on the suppliers' own guides. Pr
 - Lambda can also run a workflow for up to a year by saving its progress between steps. ([Fargate or Lambda](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-fargate-or-lambda-fargate-or-lambda.h-646ed9.md))
 - New Azure Functions belong on the Flex Consumption plan. The old Consumption plan is a legacy, and on Linux it ends on 30 September 2028. Flex Consumption runs on Linux only and has no deployment slots. On every plan an answer to a web request must come within 230 seconds, so let longer agent work run in the background. ([Azure Functions](../../sources/articles/learn.microsoft.com-en-us-azure-azure-functions-functions-scale-e7a3dd.md))
 - On Azure, App Service hosts websites, Functions run on events, and Container Apps run containers. ([Azure compute](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-compute-de-47cbeb.md))
-- Cloud Run covers services, jobs and workers in one product, and services can drop to zero. ([Cloud Run](../../sources/articles/docs.cloud.google.com-run-docs-overview-what-is-cloud-run-5ad0cf.md))
+- Cloud Run covers services, jobs and workers in one product. Services can drop to zero, and workers can not: at least one must run. A fourth kind for long-running agents is a preview without full support. ([Cloud Run](../../sources/articles/docs.cloud.google.com-run-docs-overview-what-is-cloud-run-5ad0cf.md))
 - Function Compute is Alibaba Cloud's service for functions, and also offers GPUs. ([Function Compute](../../sources/articles/alibabacloud.com-help-en-functioncompute-fc-product-overview-what-is-function-co-785975.md))
 
 ## Approaches compared

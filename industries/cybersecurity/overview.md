@@ -21,7 +21,7 @@ Agents help security teams most by putting the dangerous items first and giving 
 ### Alarms and reports
 
 - Analysts who sorted reported emails with Microsoft's agent found 3.1 to 6.5 times as many real attacks for each minute, mostly because they did not see the emails that the agent called harmless. They checked its warnings. But when it called an attack harmless they missed 46% of these, against 17% without the agent. ([trial with phishing reports](../../sources/papers/2511.13860.md))
-- Models that closed alarms alone removed 90% of the false ones and 31 to 44% of the real attacks. With fixed rules that decide first what the model may close, it hid none of 25 and 4 of 23 attacks in two tests. ([alarms closed without a person](../../sources/papers/2611.33470.md))
+- Models that closed alarms alone removed 90% of the false ones and 31 to 44% of the real attacks. With fixed rules that decide first what the model may close, it hid none of 25 and 4 of 23 attacks in two tests. All of this was in a simulated company, and 39% of the attacks never came through at all, mostly new kinds. ([alarms closed without a person](../../sources/papers/2611.33470.md))
 - With one hard rule against missed attacks and corrections by analysts, a system missed nothing in three of four settings. In the fourth it missed about a fifth. ([closing alarms without missing attacks](../../sources/papers/2609.32516.md))
 - More computing does not help. A second look by the same agent mostly replaced a right decision. The best way of working for one model was the worst for another. ([sorting security alarms](../../sources/papers/2612.08243.md))
 

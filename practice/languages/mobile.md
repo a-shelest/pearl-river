@@ -27,7 +27,7 @@ The choice of language is our own judgement, because no study compared the langu
 - Kotlin is no obstacle any more. Late in 2026 the best of 13 setups solved 75.3% of 100 Kotlin tasks for 0.84 dollars each, and a cheap one 67.7% for 0.08. ([the Kotlin Benchmark](../../sources/articles/kotlinlang.org-benchmark-7fd3be.md))
 - In another test the best models solved 69.2% in Swift, 81.0% in Dart, the language of Flutter, and 77.8% in Kotlin, with 12 to 14 problems for each. ([repairs in 13 less common languages](../../sources/papers/2611.10304.md))
 - Whole applications are harder. Four models of 2025 solved at most 5.69% of 407 problems in Android, React Native and Flutter, because a repair touches 12.9 files on average. ([problems in 19 phone applications](../../sources/papers/2603.24946.md))
-- When the repaired Android application had to run and pass, five models of 2026 solved between 22.0 and 90.5% of 200 tasks. ([repairs that run on the phone](../../sources/papers/2608.18588.md))
+- When the repaired Android application had to run and pass, five models of 2026 solved between 22.0 and 90.5% of 200 tasks. These were small mistakes, most of them planted, with two changed lines in the usual repair. ([repairs that run on the phone](../../sources/papers/2608.18588.md))
 - Models move code from Java to Kotlin in over 80% of tasks. Some leave files behind while all tests pass. ([from Java to Kotlin](../../sources/papers/2612.00798.md))
 - In open projects 71% of agents' changes to Android applications were accepted and 63% for iPhone. Changes to structure and build did worst. ([agents in phone applications](../../sources/papers/2602.12144.md))
 - Tasks that touch one or two files succeeded in 18% of cases, and those with seven or more in 2%. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
@@ -79,5 +79,5 @@ Nothing yet.
 - [The Kotlin Benchmark](../../sources/articles/kotlinlang.org-benchmark-7fd3be.md), grade C
 - [Longtail-SWE: High-Quality SWE Tasks for Underrepresented Languages](../../sources/papers/2611.10304.md), grade B
 - [MobileDev-Bench: A Benchmark for Issue Resolution in Mobile Application Development](../../sources/papers/2603.24946.md), grade B
-- [AppEval: A Unified Benchmark for LLM-Based Mobile Application Repair in ArkTS, Swift, and Kotlin](../../sources/papers/2608.18588.md), grade B
+- [AppEval: A Unified Benchmark for LLM-Based Mobile Application Repair in ArkTS, Swift, and Kotlin](../../sources/papers/2608.18588.md), grade C
 - [J2KMigBench: Evaluating LLMs on Java-to-Kotlin Migration in Real-World Repositories](../../sources/papers/2612.00798.md), grade B
