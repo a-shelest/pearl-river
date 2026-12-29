@@ -14,7 +14,7 @@ What to write a phone application in.
 
 ## Short answer
 
-Use each phone's own language, Swift for iPhone and Kotlin for Android, when the application depends on the phone. Use one shared code base in Flutter or React Native when two small teams would cost too much. Agents write single repairs in Kotlin, Swift and Dart well by now, and the best solve about 70 to 80%. Changes to a whole large application are another matter: there the best setup found finished 12%, with older models. So keep tasks small and run each result on a device.
+Use each phone's own language, Swift for iPhone and Kotlin for Android, when the application depends on the phone. Use one shared code base in Flutter or React Native when two small teams would cost too much. Agents write single repairs in Kotlin, Swift and Dart well by now, and the best solve about 70 to 80%. Changes to a whole large application are another matter: there the best setup passed the checks in 12% of the tasks, with older models, and those checks never started the application. So keep tasks small and run each result on a device.
 
 Changed on 2026-12-28: this page first said to expect little from agents on phones. Tests from the end of 2026 show that this holds for whole applications and no longer for single repairs.
 
