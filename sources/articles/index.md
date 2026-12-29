@@ -26,7 +26,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Muse Glimmer: Benchmarks and Analysis](artificialanalysis.ai-articles-muse-glimmer-a640b2.md) | 2026-08-10 | B | companies, models-for-agents |
 | [EU AI Act, Article 14: Human oversight](artificialintelligenceact.eu-article-14-67257f.md) | unknown | C | human-oversight |
 | [Amazon Bedrock AgentCore pricing](aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md) | unknown | C | cloud-models-and-agent-hosting, operations-and-cost |
-| [Zuora closes the agent optimization loop](aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md) | 2026-12-28 | C | models-for-agents, evaluation |
+| [Zuora closes the agent optimization loop](aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md) | 2026-12-22 | C | models-for-agents, evaluation |
 | [Amazon CloudWatch Pricing](aws.amazon.com-cloudwatch-pricing-6be871.md) | unknown | C | practice, cloud |
 | [Amazon EKS pricing](aws.amazon.com-eks-pricing-6e3ed1.md) | 2026-12-28 | C | practice, operations-and-cost |
 | [AWS Fargate pricing](aws.amazon.com-fargate-pricing-bffc83.md) | unknown | C | practice |

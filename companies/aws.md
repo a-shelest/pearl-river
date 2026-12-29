@@ -25,7 +25,7 @@ AgentCore is the most open of the large platforms: bring any library and any mod
 - Amazon lets agents write rules for its networks, which people approve. ([Amazon network rules](../sources/papers/2612.20439.md))
 - Strands is an open library for Python, TypeScript and Rust. ([Strands](../sources/articles/strandsagents.com-457960.md))
 - New in December 2026: cost for each agent and session (preview), one view of all agents, and a warning before a change deletes data in use. ([re:Invent 2026 summary](../sources/articles/ranthebuilder.cloud-blog-aws-re-invent-2026-top-announcements-and-takeaways-8ebb14.md))
-- A customer replaced a large model by a small trained one for sorting alarms, with 93% agreement on serious cases. ([Zuora trains a small model](../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md))
+- A customer tried a small trained model beside its large one for sorting alarms. It flagged 93% of the serious cases that the large one found. False alarms were not reported. ([Zuora trains a small model](../sources/articles/aws.amazon.com-blogs-machine-learning-zuora-closes-the-agent-optimization-loop-t-124099.md))
 
 ## Approaches compared
 
