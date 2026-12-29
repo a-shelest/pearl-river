@@ -229,7 +229,7 @@ Built by `scripts/run.py`. Do not edit.
 | [BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation for Large Language Models via Lens of Dynamic Interactions](2510.05318.md) | 2025-10-06 | B | evaluation, retrieval-and-rag |
 | [Profit Mirage: Revisiting Information Leakage in LLM-based Financial Agents](2510.07920.md) | 2025-10-09 | B | industry-finance, evaluation |
 | [VoiceAgentBench: Are Voice Assistants ready for agentic tasks?](2510.07978.md) | 2025-10-09 | B | voice-agents, evaluation |
-| [The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections](2510.09023.md) | 2025-10-10 | B | safety-and-security, evaluation |
+| [The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections](2510.09023.md) | 2025-10-10 | A | safety-and-security, evaluation |
 | [Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols](2510.09462.md) | 2025-10-10 | A | safety-and-security, human-oversight |
 | [Scaling Long-Horizon LLM Agent via Context-Folding](2510.11967.md) | 2025-10-13 | A | memory, reasoning-and-planning |
 | [Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation](2510.11977.md) | 2025-10-13 | A | evaluation, operations-and-cost |
@@ -653,7 +653,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance](2611.02383.md) | 2026-11-02 | B | agentic-software-development |
 | [CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents](2611.02566.md) | 2026-11-02 | B | evaluation, agentic-software-development, practice |
 | [Disposable Implementations: What Is Software Engineering For?](2611.04383.md) | 2026-11-03 | D | practice, agentic-software-development |
-| [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](2611.05094.md) | 2026-11-03 | B | agentic-software-development, human-oversight, practice |
+| [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](2611.05094.md) | 2026-11-03 | C | agentic-software-development, human-oversight, practice |
 | [Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg](2611.05457.md) | 2026-11-03 | C | practice-coding, practice-ci-cd, workflows-and-orchestration |
 | [Longtail-SWE: High-Quality SWE Tasks for Underrepresented Languages](2611.10304.md) | 2026-11-06 | B | practice-languages, models-for-agents, evaluation |
 | [When Coding Agents Get Arms: Safety Risks Across the Digital-Physical Boundary](2611.11438.md) | 2026-11-08 | B | robots, safety-and-security |

@@ -24,7 +24,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 ### Defences that were tested and broken
 
-- Attackers who knew the defence beat 12 published ones, most of them more than 90% of the time. They covered careful prompts, special training, filters and secret checks. ([the attacker moves second](../../sources/papers/2510.09023.md))
+- Attackers who knew the defence beat 12 published ones, most of them more than 90% of the time. They covered careful prompts, special training, filters and secret checks. An automated attack that worked usually cost about 2 dollars. ([the attacker moves second](../../sources/papers/2510.09023.md))
 - An earlier study broke eight defences in more than half of the attempts. ([adaptive attacks](../../sources/papers/2503.00061.md))
 - A third study found the same for defences up to 2025, and adds that a defence must also leave the model useful. ([defences tested properly](../../sources/papers/2505.18333.md))
 - Tests over 400 tools and 13 older models agree: 11 defences helped little. ([attacks and defences side by side](../../sources/papers/2410.02644.md))
@@ -182,7 +182,7 @@ Confidence is medium that defences inside the model are not enough, where severa
 
 ## Sources
 
-- [The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections](../../sources/papers/2510.09023.md), grade B
+- [The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections](../../sources/papers/2510.09023.md), grade A
 - [Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents](../../sources/papers/2503.00061.md), grade B
 - [AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents](../../sources/papers/2606.15057.md), grade B
 - [Evaluation of Prompt Injection Defenses in Large Language Models](../../sources/papers/2604.23887.md), grade C

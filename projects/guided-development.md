@@ -30,7 +30,7 @@ Changed on 2026-12-29: this page said that nobody had measured the finished soft
 - Specifications go out of date. In projects with OpenSpec, three models found that about 10% of the examples whose test was edited later no longer agreed with that test. By hand 61% of these reports were right. ([specifications that go stale](../sources/papers/2612.40537.md))
 - The claim that written specifications lead to fewer bugs did not hold in 88,052 changes of 119 public projects. None of them used one of the tools on this page. ([do specifications prevent bugs](../sources/papers/doi.org-10.2139-ssrn.6515898-5c5fb6.md))
 - Short exact rules did help: breaches of the named rules fell from 148 to 23 in 250 small programs by five models. Whether the programs worked was not tested. ([a short frame of rules before the task](../sources/papers/2609.23270.md))
-- In a strict process the agent mostly stayed within its files, but the agent that led the work judged its own checks too kindly, and once added work to an approved plan. More than half of the nine pieces of work were texts and not software. ([gated process on nine features](../sources/papers/2611.05094.md))
+- In a strict process the agent mostly stayed within its files, but the agent that led the work judged its own checks too kindly, and once added work to an approved plan. More than half of the nine pieces of work were texts and not software. There was no comparison, so it does not show that the process helps. ([gated process on nine features](../sources/papers/2611.05094.md))
 - Projects with the best specifications spent 11.8% of commits on bug fixes, and those with the worst 20.4%. The better ones also had four times as many contributors, and a code checker found about as many bugs in both, so this does not prove a cause. ([what good specifications contain](../sources/papers/2610.07534.md))
 - Naming the requirement beside each piece of code let a program find most invented parts. Spec Kit and OpenSpec have no such check. ([marking code with requirements](../sources/papers/2606.30689.md))
 - Security rules written for the application lowered failed tests of a server from 50 to 36 of 221. ([security in specifications](../sources/papers/2606.00167.md))
@@ -81,7 +81,7 @@ With any of them, do three things that the tools leave to you: name an owner for
 - [Spec-Driven Development as Prescribed and as Practiced](../sources/papers/2608.25202.md), grade B
 - [From Prompt to Process: a Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents](../sources/papers/2606.04967.md), grade C
 - [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../sources/papers/2612.40537.md), grade B
-- [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](../sources/papers/2611.05094.md), grade B
+- [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](../sources/papers/2611.05094.md), grade C
 - [The EPIC Framework for Spec-Driven Development](../sources/papers/2610.07534.md), grade B
 - [Citation Discipline in Spec-Driven Development](../sources/papers/2606.30689.md), grade B
 - [Specification-Driven Development Benchmark: Security Knowledge Transition](../sources/papers/2606.00167.md), grade B
