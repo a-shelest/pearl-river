@@ -14,7 +14,7 @@ How agents store, find, update and forget what they learned.
 
 ## Short answer
 
-Keep the raw history and search it. That plain setup beat all 11 memory systems on one well-known test and most of them on two others. While the history still fits in the prompt, just keep it there. Add more only for a job that needs it: a few short lessons for agents that act, or a graph for hard questions over long histories if you can accept longer waiting. No tested product deletes or corrects facts reliably, so do that with ordinary code.
+Keep the raw history and search it, with a second round when the first finds too little. That plain setup beat all 11 memory systems on one well-known test and most of them on two others. While the history still fits in the prompt, just keep it there. Add more only for a job that needs it: a few short lessons for agents that act, or a graph for hard questions over long histories if you can accept longer waiting. No tested product deletes or corrects facts reliably, so do that with ordinary code.
 
 ## What is known
 

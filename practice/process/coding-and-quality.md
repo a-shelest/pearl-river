@@ -79,7 +79,7 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 ## Sources
 
 - [Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild](../../sources/papers/2603.28592.md), grade B
-- [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](../../sources/papers/2601.13597.md), grade B
+- [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](../../sources/papers/2601.13597.md), grade A
 - [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade B
 - [Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering](../../sources/papers/2607.01087.md), grade C
 - [An Empirical Study of Harness Design for Coding Agents](../../sources/papers/2609.20804.md), grade B

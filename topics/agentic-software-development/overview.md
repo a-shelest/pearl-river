@@ -181,7 +181,7 @@ Only the abstracts of these papers were read.
 - [Automating Low-Risk Code Review at Meta](../../sources/papers/2605.30208.md), grade C
 - [Scaling Engineering Judgment at Roblox](../../sources/papers/2612.17494.md), grade C
 - [We are Changing our Developer Productivity Experiment Design](../../sources/articles/metr.org-blog-2026-02-24-uplift-update-73ea08.md), grade B
-- [AI IDEs or Autonomous Agents?](../../sources/papers/2601.13597.md), grade B
+- [AI IDEs or Autonomous Agents?](../../sources/papers/2601.13597.md), grade A
 - [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](../../sources/papers/2507.09089.md), grade B
 - [The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation](../../sources/papers/2612.31933.md), grade B
 - [Specification-first convergence with an AI coding agent: a case study of dismantling a core architectural invariant across 189 files in a 717k-line codebase with no test oracle and no human code review](../../sources/papers/2608.12440.md), grade C

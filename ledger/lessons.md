@@ -75,7 +75,17 @@ All were approved on 2026-12-29. "Works" means that a real run used it and nothi
 
 ## Proposed changes
 
-None is waiting. Use [the lesson template](../templates/lesson.md) and the next free number.
+Use [the lesson template](../templates/lesson.md) and the next free number.
+
+### L-027 Keep the outcome of an audit out of the pages
+
+- **Observation:** The audit of 2026-12-30 corrected pages at once, with a dated line. A later run that reviews the note reads those pages, so the line can tell it that the note was found wrong. The comparison before and after is then less fair.
+- **Change:** In [AGENTS.md](../AGENTS.md), let the dated line say what changed on the page, and not that an audit or a note was the reason.
+- **Expected benefit:** The later review is not steered by the first outcome.
+- **Baseline:** Not needed, because this is a simple check.
+- **Validation:** The next audit looks at the dated lines that it wrote.
+- **Success criterion:** None of them names an audit or the outcome of a note.
+- **Status:** Proposed, 2026-12-30
 
 ## Earlier changes, and whether they worked
 
