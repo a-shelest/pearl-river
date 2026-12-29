@@ -10,5 +10,5 @@ Built by `scripts/run.py`. Do not edit.
 | [Language for infrastructure](infrastructure.md) | Partial | medium | 2026-12-29 |
 | [Language for mobile applications](mobile.md) | Partial | low | 2026-12-29 |
 | [Language for systems software](systems.md) | Partial | medium | 2026-12-29 |
-| [Language for a web API written by agents](web-apis.md) | Partial | low | 2026-12-28 |
+| [Language for a web API written by agents](web-apis.md) | Partial | low | 2026-12-29 |
 | [Language for web front ends](web-front-ends.md) | Partial | low | 2026-12-29 |

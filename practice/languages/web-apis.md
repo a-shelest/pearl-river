@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Web services that agents mostly write. The evidence comes from small exercises and one kind of program, not from maintained web services"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 14
 disagreement: "none found"
 ---
@@ -41,7 +41,7 @@ Changed on 2026-12-28: before, TypeScript came first by judgement alone. Then te
 | TypeScript | Types catch mismatched data before it runs, and one language for server and browser. Close to Python with newer agents | Few projects in the tests |
 | Java | Types, mature tools for services, results close to the others | About a third more tokens in small exercises |
 | Go | Simple and quick to compile. Every run of one small new program passed | Lowest results in two tests, perhaps because of harder projects |
-| C# | Types, mature tools for services | Not measured in the studies read |
+| C# | Types, mature tools for services. Leading models got nearly all small tasks right | Agents solved 40% of real repairs, against 70% of a known Python set. The tasks may differ in difficulty |
 | Rust | Strictest checks, fast | About 7 to 57% more tokens, and fewer people who can review it |
 
 The token figures and test results are measured. The rest is general knowledge of the languages.
@@ -53,7 +53,7 @@ The token figures and test results are measured. The rest is general knowledge o
 | No special need | Python with a type checker in the build |
 | One language for server and browser | TypeScript with strict types |
 | People who can review the code | The language they read best. Review is the tight spot, see [agentic software development](../../topics/agentic-software-development/overview.md) |
-| Low running cost and speed under load | Rust or Java first, since agents were weaker in Go and C#. Measure your own service first |
+| Low running cost and speed under load | Rust or Java, before Go and C#, because agents did worse in those two on repairs of real projects. None of the studies measured how fast or cheap the services run, so measure your own first |
 
 Confidence is low. This choice should be tested in a sample, with the same service in two or three languages.
 
@@ -65,7 +65,7 @@ Nothing yet.
 
 - Does strict typing reduce faults in services written by agents?
 - How do languages compare on maintenance after months of changes by agents?
-- What is the evidence for C#?
+- How does C# compare with other languages on tasks of the same difficulty? The one study of real projects set it only against a different set of Python tasks.
 - Is Go really harder for agents, or are the projects in the tests harder?
 
 ## Where to look next

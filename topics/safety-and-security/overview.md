@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Agents that read content from outside and can use tools. Mostly about hidden instructions, with first evidence on agents that go too far by themselves"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2026-12-29"
+next_review: "2027-03-29"
 independent_sources: 93
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
@@ -39,18 +39,14 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 - Fixing the steps from the trusted request, and checking where data may go, was the most effective of ten defences. It also cost the most normal usefulness. ([CaMeL](../../sources/papers/2503.18813.md), [AutoDojo](../../sources/papers/2606.15057.md))
 - Rules made for each task, which may shrink freely and grow only with approval, lowered attacks from 39.9 to 1.0% in one test. Only 6% of the changes to the rules needed a yes. ([rules for each task](../../sources/papers/2504.11703.md)) Marks on data that code follows give a guarantee against forbidden actions, but not against a false answer. ([labels that follow the data](../../sources/papers/2505.23643.md))
-- Checking each tool call against rules stopped every attack in a test on a live machine, on one model. ([LivePI](../../sources/papers/2605.17986.md))
+- Checking each tool call against rules, together with a filter, stopped every attack in a test on a live machine. This is weak evidence: it was one model, the rules were partly written after seeing the attacks, and no attacker knew the defence. ([LivePI](../../sources/papers/2605.17986.md))
 - A shell that records which outside data influenced a step needed 6 to 23 times fewer approvals than checking every open step, and still caught every attack in its makers' tests. With nobody there to approve, it finished only 59% of office tasks instead of 94%. ([a shell that follows the data](../../sources/papers/2611.41839.md))
-- Rules outside the model cut successful attacks from 25.8 to 4.2% in a small independent repeat, at about 15 times the model calls. An attack aimed at it did not do better, but only one was tried. ([repeat of Progent](../../sources/papers/2606.26479.md))
+- Rules outside the model cut successful attacks from 25.8 to 4.2% in a small independent repeat. The price was high: two of three groups of tasks lost more than 40% of their completed tasks, and each task took about 15 times the model calls. In the makers' own test the agent finished about as much as before ([rules for each task](../../sources/papers/2504.11703.md)). An attack aimed at the rules did not do better, but only one was tried. ([repeat of Progent](../../sources/papers/2606.26479.md))
 - A second agent that writes the rules as code, which then checks each action, judged 98% right in a hospital test and 83% on websites. Simply asking a model to judge came close, with 92 to 98% in the hospital test. ([rules turned into code](../../sources/papers/2406.09187.md))
 - A layer that follows the flow of information also stops one agent from gaining rights through another. ([limits on rights by attributes](../../sources/papers/2601.11893.md))
-- The strongest models of spring 2026 built working attacks for 157 and 120 of 898 known weaknesses, in one try of two hours each. With the usual protections on, 45 and 21 were left. ([ExploitGym](../../sources/papers/2605.11086.md))
-- False examples of success, placed in an agent's long memory, are copied in later sessions. ([poisoned experience](../../sources/papers/2512.16962.md))
 - Splitting a reading agent from an acting agent cut 649 known attacks to 2. Nobody attacked the split design itself. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - A fixed check in code on what leaves the system leaked nothing in 15,000 attempts. ([nine defences](../../sources/papers/2604.23887.md))
 - Two filters around the tools stopped nearly every attack in four public tests. Their authors blame weak tests for this. With harder attacks 30% got past the filter that rewrites what tools return, 75.5% past a defence that looks for attacks, and 94.5% without any. ([two filters around the tools](../../sources/papers/2510.05244.md))
-- Harmless tools can be joined for harm: one reads private data and one sends it out. Of 1,360 MCP servers 27% had a tool that fits such a chain. ([harmless tools joined for harm](../../sources/papers/doi.org-10.1109-sp63933.2026.00154-20766f.md))
-- Researchers showed in 2025 that a single e-mail could make Microsoft 365 Copilot send out company data, past several filters. Microsoft closed the hole and saw no real attack. ([EchoLeak](../../sources/papers/doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md))
 - Company rules can be turned into logic that blocks a step before it happens, also when the rule is about the order of steps. ([rules checked by a solver](../../sources/papers/2603.20449.md), [the right order of steps](../../sources/papers/2512.23738.md))
 
 ### Recommended, but not measured
@@ -69,6 +65,10 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Fraud gets cheaper. Middle-sized open models can run a romance scam for less than a tenth of the cost of human labour, while leading commercial models refused. ([what a romance scam costs](../../sources/papers/2612.06014.md))
 - Vague requests are riskier. When the user leaves the action open, filters let through about half of the attacks. ([AutoDojo](../../sources/papers/2606.15057.md))
 - Running a research agent yourself does not hide your questions. Somebody who sees only the visited addresses can rebuild most of them. ([what the network sees](../../sources/papers/2508.20282.md))
+- The strongest models of spring 2026 built working attacks for 157 and 120 of 898 known weaknesses, in one try of two hours each. With the usual protections on, 45 and 21 were left. ([ExploitGym](../../sources/papers/2605.11086.md))
+- False examples of success, placed in an agent's long memory, are copied in later sessions. ([poisoned experience](../../sources/papers/2512.16962.md))
+- Harmless tools can be joined for harm: one reads private data and one sends it out. Of 1,360 MCP servers 27% had a tool that fits such a chain. ([harmless tools joined for harm](../../sources/papers/doi.org-10.1109-sp63933.2026.00154-20766f.md))
+- Researchers showed in 2025 that a single e-mail could make Microsoft 365 Copilot send out company data, past several filters. Microsoft closed the hole and saw no real attack. ([EchoLeak](../../sources/papers/doi.org-10.1609-aaaiss.v7i1.36899-7c6333.md))
 
 ### How to read claims about defences
 
@@ -142,7 +142,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 | Warnings and markers in the prompt | Yes | Broken | Almost none |
 | Special training of the model | Yes | Broken, but raises the effort | Can drop text from the task |
 | Filters that look for attacks | Yes | Broken, still stops simple attacks | Can block normal work |
-| Rules checked before each tool call | In small tests only | Held | Rules to write, and some lost tasks |
+| Rules checked before each tool call | Only by one hand-written attack, in a small test | Held there. A perfect result elsewhere also used a filter | Rules to write. From almost no lost tasks in the makers' test to more than 40% in parts of an independent one |
 | Steps fixed from the trusted request | Yes, by an automated attacker | Best of ten | The largest loss of usefulness |
 | Reader and actor kept apart | No | Held against known attacks | A second agent to run |
 | A person approves risky actions | Not covered by these sources | People refuse very little. See [human oversight](../human-oversight/overview.md) | Human time |

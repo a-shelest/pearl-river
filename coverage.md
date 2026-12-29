@@ -31,7 +31,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 2026-12-29 | 2027-03-29 |
 | [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 2026-12-29 | 2027-03-29 |
 | [Robots](topics/robots/overview.md) | Partial | low | 10 | 2026-12-29 | 2027-03-29 |
-| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 2026-12-28 | 2027-03-28 |
+| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 2026-12-29 | 2027-03-29 |
 | [Simulating people](topics/simulating-people/overview.md) | Partial | medium | 13 | 2026-12-29 | 2027-03-29 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 2026-12-28 | 2027-03-28 |
 | [Training agents](topics/training-agents/overview.md) | Answered | medium | 17 | 2026-12-29 | 2027-03-29 |
@@ -54,7 +54,7 @@ Every page and how complete it is. Built by `scripts/run.py`. Do not edit.
 | [Language for infrastructure](practice/languages/infrastructure.md) | Partial | medium | 13 | 2026-12-29 | 2027-03-29 |
 | [Language for mobile applications](practice/languages/mobile.md) | Partial | low | 10 | 2026-12-29 | 2027-03-29 |
 | [Language for systems software](practice/languages/systems.md) | Partial | medium | 8 | 2026-12-29 | 2027-03-29 |
-| [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 14 | 2026-12-28 | 2027-03-28 |
+| [Language for a web API written by agents](practice/languages/web-apis.md) | Partial | low | 14 | 2026-12-29 | 2027-03-29 |
 | [Language for web front ends](practice/languages/web-front-ends.md) | Partial | low | 12 | 2026-12-29 | 2027-03-29 |
 | [Architecture](practice/process/architecture.md) | Partial | medium | 14 | 2026-12-29 | 2027-03-29 |
 | [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 22 | 2026-12-29 | 2027-03-29 |
