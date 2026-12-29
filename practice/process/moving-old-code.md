@@ -43,8 +43,8 @@ When many teams are involved, the slow part is not writing the changes. It is ge
 ### What goes wrong
 
 - 849 tests agreed between the old and the new program. They still caught only 47.6% of 450 planted mistakes, and none in rounding or precision. ([what the tests of a COBOL move miss](../../sources/papers/2610.27272.md))
-- At Bloomberg only 34.2% of the changes in one move and 10.5% in another were merged. Most of the rest got no answer. The first kind had been compiled and tested before a person saw it. ([two large moves at Bloomberg](../../sources/papers/2611.05457.md))
-- The source code does not show everything. Records of what really runs showed which parts and versions were in use. ([two large moves at Bloomberg](../../sources/papers/2611.05457.md))
+- At Bloomberg only 34.2% of the changes in one move and 10.5% in another were merged. Most of the rest got no answer. The first kind had been compiled and tested before a person saw it, but its projects were also more alike, so the cause is not proven. ([two large moves at Bloomberg](../../sources/papers/2611.05457.md))
+- The source code does not show everything. Records of what really runs showed which parts and versions were in use. The team calls them essential and did not measure the gain. ([two large moves at Bloomberg](../../sources/papers/2611.05457.md))
 
 ## Approaches compared
 
@@ -100,4 +100,4 @@ When many teams are involved, the slow part is not writing the changes. It is ge
 - [LLM Agents for Automated Dependency Upgrades](../../sources/papers/doi.org-10.1109-asew67777.2025.00016-f49572.md), grade B
 - [Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations](../../sources/papers/2612.06202.md), grade C
 - [Certifying Repeatable Entry-Replay Witnesses for COBOL-to-Java Migration](../../sources/papers/2610.27272.md), grade B
-- [Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg](../../sources/papers/2611.05457.md), grade B
+- [Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg](../../sources/papers/2611.05457.md), grade C

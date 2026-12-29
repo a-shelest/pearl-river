@@ -24,7 +24,7 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Law and liability](topics/law/overview.md) | Partial | medium | 9 | 1 | 2026-12-29 | 2027-03-29 |
 | [Memory](topics/memory/overview.md) | Answered | medium | 38 | 6 | 2026-12-28 | 2027-03-28 |
 | [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 3 | 2026-12-28 | 2027-03-28 |
-| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 45 | 3 | 2026-12-29 | 2027-03-29 |
+| [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 45 | 4 | 2026-12-29 | 2027-03-29 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 40 | 6 | 2026-12-29 | 2027-03-29 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 3 | 2026-12-29 | 2027-03-29 |
 | [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 3 | 2026-12-29 | 2027-03-29 |
@@ -44,9 +44,9 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Messaging and events](practice/cloud/messaging.md) | Partial | low | 6 | 1 | 2026-12-28 | 2027-03-28 |
 | [AI models and agent hosting](practice/cloud/models-and-agent-hosting.md) | Partial | low | 7 | 3 | 2026-12-28 | 2027-03-28 |
 | [Monitoring](practice/cloud/monitoring.md) | Partial | low | 5 | 2 | 2026-12-28 | 2027-03-28 |
-| [Networking](practice/cloud/networking.md) | Partial | low | 5 | 1 | 2026-12-28 | 2027-03-28 |
+| [Networking](practice/cloud/networking.md) | Partial | low | 5 | 2 | 2026-12-28 | 2027-03-28 |
 | [What a small system costs](practice/cloud/prices.md) | Partial | medium | 4 | 2 | 2026-12-28 | 2027-03-28 |
-| [Running code](practice/cloud/running-code.md) | Partial | low | 7 | 2 | 2026-12-28 | 2027-03-28 |
+| [Running code](practice/cloud/running-code.md) | Partial | low | 7 | 3 | 2026-12-28 | 2027-03-28 |
 | [File and object storage](practice/cloud/storage.md) | Partial | low | 6 | 3 | 2026-12-28 | 2027-03-28 |
 | [Language for building agents](practice/languages/building-agents.md) | Partial | low | 8 | 0 | 2026-12-29 | 2027-03-29 |
 | [Language for command-line tools](practice/languages/command-line-tools.md) | Partial | low | 5 | 1 | 2026-12-29 | 2027-03-29 |
@@ -62,7 +62,7 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Documents for people and agents](practice/process/documents.md) | Partial | medium | 10 | 3 | 2026-12-29 | 2027-03-29 |
 | [Introducing agents](practice/process/introducing-agents.md) | Partial | low | 10 | 4 | 2026-12-29 | 2027-03-29 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 18 | 3 | 2026-12-29 | 2027-03-29 |
-| [Moving old code](practice/process/moving-old-code.md) | Partial | medium | 13 | 4 | 2026-12-29 | 2027-03-29 |
+| [Moving old code](practice/process/moving-old-code.md) | Partial | medium | 13 | 6 | 2026-12-29 | 2027-03-29 |
 | [Project management](practice/process/project-management.md) | Partial | low | 10 | 3 | 2026-12-28 | 2027-03-28 |
 | [Requirements, planning and dividing work](practice/process/requirements-and-planning.md) | Answered | medium | 33 | 12 | 2026-12-29 | 2027-03-29 |
 | [Security in the development process](practice/process/security.md) | Answered | medium | 21 | 5 | 2026-12-29 | 2027-03-29 |
@@ -90,8 +90,8 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Cybersecurity](industries/cybersecurity/overview.md) | Partial | medium | 14 | 1 | 2026-12-29 | 2027-03-29 |
 | [Education](industries/education/overview.md) | Answered | medium | 15 | 3 | 2026-12-29 | 2027-03-29 |
 | [Energy](industries/energy/overview.md) | Partial | low | 10 | 0 | 2026-12-29 | 2027-03-29 |
-| [Finance](industries/finance/overview.md) | Partial | low | 25 | 4 | 2026-12-29 | 2027-03-29 |
-| [Health and life sciences](industries/health-and-life-sciences/overview.md) | Answered | medium | 44 | 3 | 2026-12-29 | 2027-03-29 |
+| [Finance](industries/finance/overview.md) | Partial | low | 25 | 6 | 2026-12-29 | 2027-03-29 |
+| [Health and life sciences](industries/health-and-life-sciences/overview.md) | Answered | medium | 44 | 4 | 2026-12-29 | 2027-03-29 |
 | [Hiring and human resources](industries/human-resources/overview.md) | Partial | medium | 5 | 1 | 2026-12-29 | 2027-03-29 |
 | [Legal](industries/legal/overview.md) | Answered | medium | 10 | 2 | 2026-12-29 | 2027-03-29 |
 | [Logistics and supply chains](industries/logistics/overview.md) | Partial | medium | 10 | 0 | 2026-12-29 | 2027-03-29 |
@@ -99,7 +99,7 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Media and marketing](industries/media-and-marketing/overview.md) | Partial | medium | 6 | 2 | 2026-12-29 | 2027-03-29 |
 | [Office work](industries/office-work/overview.md) | Answered | medium | 16 | 2 | 2026-12-29 | 2027-03-29 |
 | [Public sector](industries/public-sector/overview.md) | Answered | medium | 10 | 2 | 2026-12-29 | 2027-03-29 |
-| [Retail](industries/retail/overview.md) | Partial | medium | 14 | 4 | 2026-12-29 | 2027-03-29 |
+| [Retail](industries/retail/overview.md) | Partial | medium | 14 | 5 | 2026-12-29 | 2027-03-29 |
 | [Scientific research](industries/scientific-research/overview.md) | Answered | medium | 35 | 4 | 2026-12-29 | 2027-03-29 |
 | [Software and IT](industries/software/overview.md) | Partial | medium | 12 | 4 | 2026-12-28 | 2027-03-28 |
 | [Telecoms](industries/telecoms/overview.md) | Partial | low | 8 | 2 | 2026-12-29 | 2027-03-29 |

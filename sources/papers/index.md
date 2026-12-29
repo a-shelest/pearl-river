@@ -654,7 +654,7 @@ Built by `scripts/run.py`. Do not edit.
 | [CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents](2611.02566.md) | 2026-11-02 | B | evaluation, agentic-software-development, practice |
 | [Disposable Implementations: What Is Software Engineering For?](2611.04383.md) | 2026-11-03 | D | practice, agentic-software-development |
 | [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](2611.05094.md) | 2026-11-03 | B | agentic-software-development, human-oversight, practice |
-| [Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg](2611.05457.md) | 2026-11-03 | B | practice-coding, practice-ci-cd, workflows-and-orchestration |
+| [Hybrid LLM-Deterministic Pipelines for Enterprise-Scale Code Migration at Bloomberg](2611.05457.md) | 2026-11-03 | C | practice-coding, practice-ci-cd, workflows-and-orchestration |
 | [Longtail-SWE: High-Quality SWE Tasks for Underrepresented Languages](2611.10304.md) | 2026-11-06 | B | practice-languages, models-for-agents, evaluation |
 | [When Coding Agents Get Arms: Safety Risks Across the Digital-Physical Boundary](2611.11438.md) | 2026-11-08 | B | robots, safety-and-security |
 | [System Optimizations for Cost-Efficient Agent Harnesses](2611.12122.md) | 2026-11-09 | B | operations-and-cost, frameworks-and-platforms |
