@@ -1,5 +1,6 @@
 """One run writes at a time. The lock is a file on main, and Git decides who was first."""
 import datetime
+import itertools
 import time
 from pathlib import Path
 
@@ -37,19 +38,31 @@ def _push_main(root):
         raise
 
 
+def _show_to_gate(root):
+    """Push HEAD to a branch that the gate looks at.
+
+    A cloud run may not delete branches, so saves use the same one again. Once a branch holds a commit that never
+    reached main, only force could reuse it. Then the next number takes over.
+    """
+    if run_git(root, "rev-parse", "--is-shallow-repository").strip() == "true":  # too little history to compare
+        run_git(root, "fetch", "-q", "--unshallow", "origin", "+refs/heads/main:refs/remotes/origin/main")
+    listed = run_git(root, "ls-remote", "--heads", "origin", f"refs/heads/{SAVE}*")
+    tips = {name.removeprefix("refs/heads/"): commit for commit, name in map(str.split, listed.splitlines())}
+    known = set(run_git(root, "rev-list", "HEAD").split())
+    branch = next(name for name in (f"{SAVE}{number}" for number in itertools.count(1))
+                  if name not in tips or tips[name] in known)
+    run_git(root, "push", "-q", "origin", f"HEAD:refs/heads/{branch}")
+
+
 def publish(root, sleep=time.sleep):
     """Push HEAD to main. If main has the rule that asks for the gate, show the commit to the gate first."""
     if _push_main(root):
         return
-    branch = f"{SAVE}{run_git(root, 'rev-parse', 'HEAD').strip()[:12]}"
-    run_git(root, "push", "-q", "origin", f"HEAD:refs/heads/{branch}")
-    try:
-        for wait in GATE_WAITS:
-            sleep(wait)
-            if _push_main(root):
-                return
-    finally:
-        run_git(root, "push", "-q", "origin", "--delete", branch, check=False)
+    _show_to_gate(root)
+    for wait in GATE_WAITS:
+        sleep(wait)
+        if _push_main(root):
+            return
     raise NotPassed("The check on GitHub did not pass this work.")
 
 

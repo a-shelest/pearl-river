@@ -251,7 +251,32 @@ class RuleOnMain(TwoRuns):
         pushed = push_batch(self.a, "run-a", "Add MCP", later(9), self.gate)
         self.assertEqual(pushed, self.main())
         self.assertEqual(self.on_main("topics/mcp.md"), "x")
-        self.assertEqual(self.branches(), ["main"])
+        self.assertEqual(self.branches(), ["claude/save-1", "main"])
+
+    def test_many_saves_and_runs_share_one_branch(self):
+        """A cloud run may not delete branches on GitHub, so every save would leave one behind."""
+        for run, root in (("run-a", self.a), ("run-b", self.b)):
+            acquire(root, run, NOW, 0, self.gate)
+            for page in ("one", "two"):
+                self.write(root, f"topics/{run}-{page}.md", "x\n")
+                push_batch(root, run, page, later(9), self.gate, release=page == "two")
+        self.assertEqual(self.on_main("topics/run-b-two.md"), "x")
+        self.assertEqual(self.branches(), ["claude/save-1", "main"])
+
+    def test_a_shallow_folder_finds_the_shared_branch_too(self):
+        acquire(self.a, "run-a", NOW, 0, self.gate)
+        push_batch(self.a, "run-a", "done", later(1), self.gate, release=True)
+        for page in ("one", "two"):
+            moved = commit(self.owner_now(), f"tasks/{page}.md", "x\n")
+            self.passed.write_text(self.passed.read_text() + moved + "\n")
+            git(self.owner, "push", "-q")
+        shallow = clone(self.remote, "--depth", "1")
+        acquire(shallow, "run-b", later(2), 0, self.gate)
+        self.assertEqual(self.branches(), ["claude/save-1", "main"])
+
+    def owner_now(self):
+        git(self.owner, "pull", "-q")
+        return self.owner
 
     def test_main_moves_while_the_gate_looks(self):
         acquire(self.a, "run-a", NOW, 0, self.gate)
@@ -269,7 +294,10 @@ class RuleOnMain(TwoRuns):
         push_batch(self.a, "run-a", "Add MCP", later(9), sleep)
         self.assertEqual(self.on_main("topics/mcp.md"), "x")
         self.assertEqual(self.on_main("AGENTS.md"), "new rule")
-        self.assertEqual(self.branches(), ["main"])
+        # The first branch holds a commit that never reached main. Nothing is forced, so the second one takes over.
+        self.write(self.a, "topics/more.md", "x\n")
+        push_batch(self.a, "run-a", "Add more", later(10), self.gate)
+        self.assertEqual(self.branches(), ["claude/save-1", "claude/save-2", "main"])
 
     def test_work_is_kept_when_the_gate_never_passes_it(self):
         acquire(self.a, "run-a", NOW, 0, self.gate)
@@ -278,7 +306,7 @@ class RuleOnMain(TwoRuns):
         with self.assertRaisesRegex(Rescued, "did not pass"):
             push_batch(self.a, "run-a", "Add MCP", later(9), waits.append)
         self.assertEqual(self.main(), before)
-        self.assertEqual(sorted(self.branches()), ["claude/rescue-run-a", "main"])
+        self.assertEqual(sorted(self.branches()), ["claude/rescue-run-a", "claude/save-1", "main"])
         self.assertLess(sum(waits), 8 * 60)
 
     def test_start_leaves_a_clean_folder_when_the_gate_never_passes_it(self):
@@ -286,7 +314,6 @@ class RuleOnMain(TwoRuns):
         with self.assertRaises(RuntimeError):
             acquire(self.a, "run-a", NOW, 0, nosleep)
         self.assertEqual(self.main(), before)
-        self.assertEqual(self.branches(), ["main"])
         self.assertEqual(git(self.a, "rev-parse", "HEAD"), before)
 
 
