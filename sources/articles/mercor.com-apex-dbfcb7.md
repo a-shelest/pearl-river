@@ -5,6 +5,7 @@ published: "unknown"
 read: "2026-12-28"
 depth: L2
 grade: B
+blocked: "2026-12-30"
 topics: [evaluation,industry-legal,industry-finance,industry-construction]
 ---
 # APEX Benchmarks: AI Productivity Index Leaderboards
@@ -23,3 +24,4 @@ topics: [evaluation,industry-legal,industry-finance,industry-construction]
 ## Limits
 
 - Mercor sells data and experts to makers of models. Independent reviewers verified only the first of these tests. The page changes often. It was read in December 2026.
+- On 2026-12-30 the site refused the download, so the numbers could not be checked again.

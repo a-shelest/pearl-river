@@ -22,7 +22,7 @@ These assistants are useful and risky at the same time, because they read messag
 - OpenClaw can be steered from many more places than the chat, and its protection covers them unevenly. ([ways into an assistant](../sources/papers/2612.23098.md))
 - A study sorted 470 security reports about OpenClaw. Three faults together let an outsider run code on the computer. ([470 security reports](../sources/papers/2603.27517.md))
 - OpenClaw runs tools directly on your computer unless you set up isolation. ([openclaw](../sources/repos/openclaw--openclaw.md))
-- Each of these products guards a different place: OpenClaw controls who can reach it, and Hermes shows approvals in many channels. ([inside Claude Code](../sources/papers/2604.14228.md))
+- Each of these products guards a different place: OpenClaw controls who can reach it, and Hermes asks before single actions, in every channel. ([inside Claude Code](../sources/papers/2604.14228.md))
 - Hermes writes its own skills. In one benchmark, skills written by the model did not help. ([hermes-agent](../sources/repos/nousresearch--hermes-agent.md), [skills survey](../sources/papers/2602.20867.md))
 - Screenpipe finds repeated work by recording the screen, and lets people correct it before an agent takes over. ([screenpipe](../sources/repos/screenpipe--screenpipe.md))
 

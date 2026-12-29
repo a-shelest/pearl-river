@@ -23,14 +23,14 @@ For private documents on one computer, start with AnythingLLM. For a team chat w
 - LlamaIndex's makers have moved their main effort to reading documents. ([llama_index](../sources/repos/run-llama--llama_index.md))
 - No tool for reading documents is best at everything. None of 14 was good at tables, charts, exact text and layout at once, says a seller whose own product led. ([ParseBench](../sources/papers/2604.08538.md))
 - On photographs and prints 58 models lost 11.6 points on average against clean pages, and another one led for each kind. ([reading clean and photographed pages](../sources/papers/2605.07492.md))
-- AnythingLLM runs models itself and works for one or many users. ([anything-llm](../sources/repos/mintplex-labs--anything-llm.md))
+- AnythingLLM runs models itself. Several users need its version for Docker. It reports usage to its makers, without the content, until you switch that off. ([anything-llm](../sources/repos/mintplex-labs--anything-llm.md))
 - Open WebUI can run without the internet. Its licence restricts use of its name and logo. ([open-webui](../sources/repos/open-webui--open-webui.md))
 
 ## Approaches compared
 
 | Project | Best for | Licence | Watch out for |
 |---|---|---|---|
-| [anything-llm](../sources/repos/mintplex-labs--anything-llm.md) | One person's private documents | MIT | A ready application, less a base for code |
+| [anything-llm](../sources/repos/mintplex-labs--anything-llm.md) | One person's private documents | MIT | Switch off usage reports, and choose a local model. Less a base for code |
 | [open-webui](../sources/repos/open-webui--open-webui.md) | Team chat with local models | Its own | Conditions on name and logo |
 | [llama_index](../sources/repos/run-llama--llama_index.md) | Scans, tables and document search in Python | MIT | The best reader is a paid service |
 | [mem0](../sources/repos/mem0ai--mem0.md) | Memory shared across applications | Apache 2.0 | Scores are for the paid service |

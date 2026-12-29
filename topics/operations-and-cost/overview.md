@@ -56,7 +56,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 ### Seeing what happened
 
 - Checking simple rules on every recorded step found the step that caused a failure 75% more often than earlier methods. ([AgentRx](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.598-0602f1.md))
-- A framework's own record of a run can be wrong or incomplete, so keep your own log of tool calls. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
+- A framework's own record of a run can be wrong or incomplete, so keep your own log of tool calls. This was 12 of 409 fixed bugs. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
 - An agent that searches for the cause of a failure does better with a map of which service depends on which. Simple statistics come close: 67% against 74% on planted failures. ([finding causes of failures](../../sources/papers/doi.org-10.1145-3832783.3834335-f67ed4.md))
 - With all measures, logs and code, the best agent named the right cause in 25.3% of realistic incidents. Let a person confirm it. ([finding causes on call](../../sources/papers/2607.28545.md))
 - Start the agent with the alarm. At WhatsApp an analysis that people had to ask for was rarely used, and one that starts by itself is read on a third of opened alarms. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
