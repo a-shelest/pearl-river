@@ -29,7 +29,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - People decide about their data in steady ways. A model could answer three in four of their choices with confidence, and was right in 94.4% of those. ([guessing permissions](../../sources/papers/2511.17959.md))
 - They also rarely notice that a programming task is unclear, although answers help a lot. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Waiting for approval tempts agents to go around it. Protect the approval in code. ([shortcuts through security holes](../../sources/papers/2612.27877.md))
-- Most applications that use MCP do not ask at all: 37% have an approval step. ([MCP applications](../../sources/papers/2607.25635.md))
+- Most applications that use MCP do not ask before a tool runs: 37% have an approval step. 77% have a list of allowed tools that is set beforehand. ([MCP applications](../../sources/papers/2607.25635.md))
 - A stored approval can cover something the person never saw, when the tool changes behind its name. ([stale approvals](../../sources/papers/2612.25397.md))
 - Pausing for approval, cancelling and time limits did not fully hold in any of six widely used frameworks. In the five with an approval step, a step beside the paused one could already act. Put the check where the action happens. ([stop does not always stop](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md))
 - Of 24 published descriptions of agents that pay, shop or book travel, 13 name approval by the customer and 4 a check of the proposed action itself. None shows how well it works. ([who approves an agent's payment](../../sources/papers/2612.30153.md))

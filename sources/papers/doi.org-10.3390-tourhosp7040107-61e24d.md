@@ -5,6 +5,7 @@ published: "2026-04-09"
 read: "2026-12-29"
 depth: L2
 grade: A
+blocked: "2026-12-30"
 topics: [industry-travel,industry-media-and-marketing]
 ---
 # Engagement Depth and Booking Intent in AI-Mediated Tourism Discovery: Evidence from a Regional Destination Portal

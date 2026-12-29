@@ -19,11 +19,11 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Foundations](topics/foundations/overview.md) | Answered | medium | 25 | 6 | 2026-12-29 | 2027-03-29 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 16 | 8 | 2026-12-28 | 2027-03-28 |
 | [Agents in languages other than English](topics/human-languages/overview.md) | Partial | medium | 4 | 3 | 2026-12-29 | 2027-03-29 |
-| [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 48 | 10 | 2026-12-28 | 2027-03-28 |
+| [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 48 | 11 | 2026-12-28 | 2027-03-28 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 11 | 1 | 2026-12-29 | 2027-03-29 |
 | [Law and liability](topics/law/overview.md) | Partial | medium | 9 | 2 | 2026-12-29 | 2027-03-29 |
 | [Memory](topics/memory/overview.md) | Answered | medium | 38 | 8 | 2026-12-28 | 2027-03-28 |
-| [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 10 | 2026-12-28 | 2027-03-28 |
+| [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 11 | 2026-12-28 | 2027-03-28 |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 45 | 6 | 2026-12-29 | 2027-03-29 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 40 | 14 | 2026-12-29 | 2027-03-29 |
 | [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 4 | 2026-12-29 | 2027-03-29 |
@@ -31,10 +31,10 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 4 | 2026-12-29 | 2027-03-29 |
 | [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 3 | 2026-12-29 | 2027-03-29 |
 | [Robots](topics/robots/overview.md) | Partial | low | 10 | 2 | 2026-12-29 | 2027-03-29 |
-| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 15 | 2026-12-29 | 2027-03-29 |
+| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 93 | 16 | 2026-12-29 | 2027-03-29 |
 | [Simulating people](topics/simulating-people/overview.md) | Partial | medium | 13 | 1 | 2026-12-29 | 2027-03-29 |
-| [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 9 | 2026-12-28 | 2027-03-28 |
-| [Training agents](topics/training-agents/overview.md) | Answered | medium | 17 | 5 | 2026-12-29 | 2027-03-29 |
+| [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 10 | 2026-12-28 | 2027-03-28 |
+| [Training agents](topics/training-agents/overview.md) | Answered | medium | 17 | 6 | 2026-12-29 | 2027-03-29 |
 | [Voice agents](topics/voice-agents/overview.md) | Partial | medium | 15 | 7 | 2026-12-29 | 2027-03-29 |
 | [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 24 | 9 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 1 | 2026-12-28 | 2027-03-28 |
@@ -101,6 +101,6 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Public sector](industries/public-sector/overview.md) | Answered | medium | 10 | 3 | 2026-12-29 | 2027-03-29 |
 | [Retail](industries/retail/overview.md) | Partial | medium | 14 | 5 | 2026-12-29 | 2027-03-29 |
 | [Scientific research](industries/scientific-research/overview.md) | Answered | medium | 35 | 4 | 2026-12-29 | 2027-03-29 |
-| [Software and IT](industries/software/overview.md) | Partial | medium | 12 | 9 | 2026-12-28 | 2027-03-28 |
+| [Software and IT](industries/software/overview.md) | Partial | medium | 12 | 10 | 2026-12-28 | 2027-03-28 |
 | [Telecoms](industries/telecoms/overview.md) | Partial | low | 8 | 3 | 2026-12-29 | 2027-03-29 |
 | [Travel](industries/travel/overview.md) | Partial | low | 7 | 2 | 2026-12-29 | 2027-03-29 |

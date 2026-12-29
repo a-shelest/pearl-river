@@ -5,6 +5,7 @@ published: "2026-12-01"
 read: "2026-12-29"
 depth: L2
 grade: A
+blocked: "2026-12-30"
 topics: [industry-manufacturing,evaluation]
 ---
 # LLM-Based Agentic AI in Manufacturing: A Scoping Review of Applications, System Designs and Evaluation Practices
