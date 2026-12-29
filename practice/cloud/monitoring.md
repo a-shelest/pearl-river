@@ -24,7 +24,7 @@ Confidence is low, because the comparison rests on the suppliers' own guides. A 
 - Both clouds accept OpenTelemetry. AWS has its own build of it. ([AWS monitoring](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-monitoring-on-aws-how-to-choose-monit-10c76d.md), [Azure Monitor](../../sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md))
 - Logs cost 0.50 dollars for each gigabyte on AWS and Google Cloud after a free part. Full logs on Azure cost 2.30 and basic ones 0.50. ([CloudWatch prices](../../sources/articles/aws.amazon.com-cloudwatch-pricing-6be871.md))
 - Azure Monitor has views for agents, with tokens, delay, errors and quality. ([Azure Monitor](../../sources/articles/learn.microsoft.com-en-us-azure-azure-monitor-fundamentals-overview-34d650.md))
-- An agent at WhatsApp looks into each alarm as it fires. It named the exact cause for 41%, was roughly right for 65% and misled for 4%. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
+- An agent at WhatsApp looks into each alarm as it fires. Among alarms whose cause was clear, it named the exact cause for 41%, pointed in the right direction for another 24% and misled for 4%. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
 - Records can count tokens almost three times, when several layers report the same call. Compare them with the bill. ([auditing test platforms](../../sources/papers/2612.29465.md))
 - In a supplier's survey, only 12% were very confident that they would quickly notice an agent getting worse. ([LangChain survey](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
 

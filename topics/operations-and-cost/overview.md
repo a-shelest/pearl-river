@@ -20,13 +20,13 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 
 ### Where the money goes
 
-- For the same model and nearly the same success, one coding harness cost up to 2.1 times as much as another. ([HarnessTax](../../sources/papers/2612.05657.md))
+- For the same model and similar success, the dearer coding harness cost 1.33 times as much as the other at the median, and 5.1 times at most. Corrected on 2026-12-30: this line said up to 2.1 times. ([HarnessTax](../../sources/papers/2612.05657.md))
 - Most of the cost of coding agents is text that they read. Two runs of the same task can differ by twice the cost, and paying more did not bring better results. Turning away tasks that an estimate called too dear avoided about 31% of the cost, but those tasks were not done. The study found failed runs no longer than good ones, and so advises against a fixed limit on tokens. ([how agents spend tokens](../../sources/papers/2604.22750.md))
 - Over seven models the dearest harness cost from under 10% to 3 or 4 times more than the cheapest, and which one was cheapest changed with the model. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - A third study agrees: the harness hardly changes success, but can change the cost 2.6 times. Added savings cut up to 35% more, with a small loss of success. ([savings in the program around the model](../../sources/papers/2611.12122.md))
 - Shorter skills do not lower the cost, because skills are a small and cached part of the text. ([shorter skills save nothing](../../sources/papers/2607.03048.md))
 - Switching models inside a task loses the cache. One planned handoff from the strong to the cheap model saved about 42% with nearly the same success, in a test of mostly routine tasks. On complex ones it lost up to 8 points. ([strong model first, then one handoff](../../sources/papers/2612.10269.md))
-- Subagents tripled the cost of one harness on one test without better results. ([HarnessTax](../../sources/papers/2612.05657.md))
+- Subagents made one harness 3 times as dear on one test and 14 times on another, without better results that could be shown. ([HarnessTax](../../sources/papers/2612.05657.md))
 - In a team of agents that builds software, the rounds of review used 59.4% of the tokens. ([where the tokens go](../../sources/papers/2601.14470.md))
 - One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
@@ -69,7 +69,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 
 | Way to save | Effect found | Watch out for | Evidence |
 |---|---|---|---|
-| Cap the length of tool output | Lower cost, no measurable loss | Very low caps may hide facts | [HarnessTax](../../sources/papers/2612.05657.md) |
+| Cap the length of tool output | 14 to 26% lower cost, no loss that could be shown | Very low caps may hide facts | [HarnessTax](../../sources/papers/2612.05657.md) |
 | Only add to the end of the prompt | Most text at 10 to 50 times lower price | Tools listed in changing order break it | [lost cache](../../sources/papers/2612.11419.md), [MCP changes](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) |
 | Clear old results rarely | Close to the best possible | Depends on the cache price | [clearing context](../../sources/papers/2612.28038.md) |
 | Turn repeated jobs into workflows | 98 times cheaper on simple tasks | Only for jobs that repeat | [compiled workflows](../../sources/papers/2611.36322.md) |

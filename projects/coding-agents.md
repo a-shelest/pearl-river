@@ -18,7 +18,7 @@ Choose by model and cost, not by fame. Two independent studies agree that, with 
 
 ## What is known
 
-- With the same model, success differed by 1.8 points between Claude Code, Codex and Pi. In one test Claude Code cost 2.1 times as much as Pi. ([HarnessTax](../sources/papers/2612.05657.md))
+- With the same model, success usually differed by 1.8 points between Claude Code, Codex and Pi. Where success was similar, the dearer one cost 1.33 times as much at the median and 5.1 times at most. The supplier's own harness never solved more beyond chance, and cost more than Pi in 17 of 21 comparisons. Corrected on 2026-12-30: this line gave 2.1 times from a single example. ([HarnessTax](../sources/papers/2612.05657.md))
 - Over seven models, Claude Code, OpenCode and mini-SWE-agent did equally well on average. Changing the harness changed 13% of hard tasks, and so did simply running it again. Cost differed by up to 3 or 4 times, and the cheapest one depends on the model. ([three harnesses against a rerun](../sources/papers/2610.04433.md))
 - With one small open model, OpenCode solved about half of a long task on which Claude Code and Codex got nothing. With Claude Opus 5.5 the harness hardly mattered. ([tax case across old systems](../sources/papers/2610.36405.md))
 - The loop inside Claude Code is simple. Most of its code is about permissions, context and recovery. ([inside Claude Code](../sources/papers/2604.14228.md))
