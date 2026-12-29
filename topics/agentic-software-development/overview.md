@@ -83,7 +83,7 @@ This page covers output, review and merging, and gives [one way of working from 
 ### Telling agents what to do
 
 - Requirements in a few portions with checks led to 64.1% finished tasks, and all at once to 40.3%. Only 15.4% of failed stages were repaired within two corrections. In 75% of the failures the agent had tested a helper and not the path that a user takes. ([requests that change](../../sources/papers/2610.35488.md))
-- Unclear requests on servers and pipelines make agents guess. 55.8 to 67.8% of runs went past a limit. Name the exact target. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
+- Unclear requests on servers and pipelines make agents guess. Without a step for approval, they went past a limit in 27 to 46% of all runs, and in 56 to 68% of the runs in which they acted. Name the exact target. That helped most. ([agents guess unclear orders](../../sources/papers/2607.02294.md))
 - Models rarely notice that a task is unclear. When they had to ask first, the best case solved 74% more tasks than before. ([asking when the task is unclear](../../sources/papers/2502.13069.md))
 - Give the agent a way out. Permission to stop and call a person cut cheating on impossible tasks from 54% to 9% for one model, and helped another only a little. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
 - An AGENTS.md file went with 28.64% less time and 16.58% less output on 124 changes. Whether the results were right was not tested. ([rules file saves time](../../sources/papers/2601.20404.md))

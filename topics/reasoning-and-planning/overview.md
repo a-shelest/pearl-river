@@ -39,7 +39,7 @@ Plan once at the start and again when something important changes, not before ev
 
 ### Reasoning
 
-- Stated reasons are not a reliable record. Four open models described the right plan in most cases but acted on it in 24% to 45% of the cases where it mattered. ([plans and reasons](../../sources/papers/2612.24075.md))
+- Stated reasons are not a reliable record. In a game, four open models mostly wrote down the rule that shows the right choice, but made that choice in only 24% to 45% of the cases where it differed from their habit. ([plans and reasons](../../sources/papers/2612.24075.md))
 - Failed steps left in the history make later steps worse. In a controlled test three of them cost over 8 points of success. About two thirds of that came from the longer text and the rest from the failures. ([cost of failure](../../sources/papers/2611.35727.md))
 - Asking an agent to check its work and try again is not sure to help. In one test on school mathematics one pass was as accurate and cheaper. ([checking loops](../../sources/papers/2612.35337.md))
 - In mathematics a clear verdict with its size stopped more wrong answers than a bare score. In a second task it made little difference. ([how to show a verdict](../../sources/papers/2612.19424.md))

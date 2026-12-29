@@ -80,7 +80,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 
 - Without a program interface, an agent can operate the screen. In copies of six old business applications, closed models finished 78.5% of tasks on average and open ones 43.9%. ([old business software](../../sources/papers/2612.33378.md))
 - Finding the right place to click was the hard part from the start. The picture together with the structure of the page worked best. ([SeeAct](../../sources/papers/2401.01614.md))
-- Tasks that need many different screens failed about twice as often. ([old business software](../../sources/papers/2612.33378.md))
+- Tasks with one to three more screens failed about twice as often as tasks of the same length, 45.8% against 22.9%. That rests on only 27 tasks. ([old business software](../../sources/papers/2612.33378.md))
 - Agents that see old screens click where a button used to be. Send only the current screen for the click. ([clicking on the past](../../sources/papers/2612.33907.md))
 - Typed commands beat the screen where they exist. On phones the best agent rose from 7.4 to 55.7% with them. ([commands on the phone](../../sources/papers/2612.37049.md))
 - On long tasks across 20 phone applications the best system finished 51.7%. ([tasks on a phone](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.278-1e233c.md))
