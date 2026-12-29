@@ -22,7 +22,7 @@ Confidence is low. The parts come from good studies, but no study compares whole
 
 ### Where to begin
 
-- In seven trials at a shopping site the gain was largest where customers had no help before, and near zero where the site was good already. ([trials in online shopping](../../sources/papers/2510.12049.md))
+- In seven trials at a shopping site the gain was largest where customers had no help before (16.3% more sales). Search and descriptions gained 2 to 3%, and two uses had no clear effect on sales. Corrected on 2026-12-30: this line said that the gain was near zero where the site was good already, which the trials do not show. ([trials in online shopping](../../sources/papers/2510.12049.md))
 - An agent that sold worse than people still helped where contacts would have been lost. If people could call back within a day, it did harm. ([sales calls by AI](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md))
 - People can't see where a model stops being good. On a task beyond the model, consultants with it were 19% less often right. ([consultants](../../sources/papers/doi.org-10.1287-orsc.2025.21838-8aadab.md))
 
@@ -36,7 +36,7 @@ Confidence is low. The parts come from good studies, but no study compares whole
 
 ### What to expect
 
-- A personal assistant saved two hours of mail each week and changed nothing else in the work. ([assistant in 66 firms](../../sources/papers/2504.11436.md))
+- A personal assistant saved those who used it two hours of mail each week, and the number of mails, meetings and documents stayed the same. ([assistant in 66 firms](../../sources/papers/2504.11436.md))
 - Of the 500 largest American firms 11% had AI built deeply into their work in 2025. Outside technology, firms earned less in the middle of the change and more after it. That is no proof of a cause. ([large American firms](../../sources/papers/2607.08920.md))
 - Teams with agents in real use keep them short and controlled: 68% stop for a person after at most ten steps. Only 38.7% had compared the agent with a way of working without one. ([agents in real use](../../sources/papers/2512.04123.md))
 - A simulation puts a bought platform ahead of own services in 74% of cases, but it still needs 44% of the staff days. ([build or buy](../../sources/papers/2612.31632.md))

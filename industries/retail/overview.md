@@ -19,7 +19,7 @@ Use AI where shoppers get little help today, such as questions before buying, an
 ## What is known
 
 - Seven uses were tested on millions of people at one large shopping site. Effects on sales went from none to 16.3%, through more buyers and not larger baskets. Returns and ratings did not suffer. ([AI in online retail](../../sources/papers/2510.12049.md))
-- New customers gained most. ([AI in online retail](../../sources/papers/2510.12049.md))
+- Customers who had bought little before gained most. ([AI in online retail](../../sources/papers/2510.12049.md))
 - Simulated shoppers foretold in under an hour whether a change to a shop would help. They were right for about 73% of shops, by their makers' account. ([simulated shoppers for tests of a shop](../../sources/papers/2602.01443.md))
 - In a test of marketing work, 13 systems delivered a file in 99.4% of attempts but scored 0.13 to 0.23 for their decisions, against 0.99 for an expert. ([judgement in marketing](../../sources/papers/2612.22656.md))
 - An agent on a shopping site can shorten support chats while ratings fall. ([Alibaba experiment](../../sources/papers/2605.14830.md))
