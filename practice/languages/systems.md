@@ -20,7 +20,7 @@ Rust for new work, when the team can review it. Its compiler finds whole classes
 
 - Checking with the compiler and handing back its messages cut the average rate of Rust code that did not compile from 65.9% to 20.7%. ([compiler feedback](../../sources/papers/2607.13921.md))
 - Agents solved up to 21.2% of real tasks in 34 Rust projects, and 28.6% with help to repeat each fault. An old model was used. ([Rust tasks](../../sources/papers/doi.org-10.1145-3744916.3773108-2de739.md))
-- Small problems in Rust cost 7 to 57% more tokens than in Python, depending on the model. ([languages and tokens](../../sources/papers/2607.22807.md))
+- Small problems in Rust took 7 to 57% more written tokens than in Python, depending on the model, and about as many were solved. ([languages and tokens](../../sources/papers/2607.22807.md))
 - On real problems Rust was not behind. By our own sums of thirteen models it had the highest average, 70.8%, and Go the lowest, 52.9%, with a margin of about ten points. ([success by language](../../sources/articles/swebench.com-multilingual.html-f7605f.md))
 - Agents can move whole programs from C to Rust. In one study all 24 compiled and 91.7% passed their tests, with a build after each part. ([whole C programs to Rust](../../sources/papers/2604.12048.md))
 - Passing the known tests is not enough. Six moved programs passed all of those, but only 62 to 92% of new ones. ([interpreters from C to safe Rust](../../sources/papers/2606.27122.md))

@@ -18,8 +18,8 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 
 ## What is known
 
-- Code checkers found at least one new problem in 7.5 to 14.8% of commits by five AI tools. 89% of the problems were about style and structure, and the tools added about 1.5 times as many security problems as they fixed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
-- About a quarter of those problems were never removed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
+- Code checkers found at least one new problem in 7.5 to 14.8% of commits by five AI tools. 89% of the problems were about style and structure, and the tools removed as many of these as they added. They added about 1.5 times as many security problems as they fixed. There was no comparison with people. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
+- 22.7% of those problems were still in the latest version. Corrected on 2026-12-30: this line said that they were never removed, but about half of all problems were less than three months old. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - After agents arrived, warnings rose by about 18% and complexity by about 39%, also in projects where the extra speed soon faded. ([impact of coding agents](../../sources/papers/2601.13597.md))
 - A second comparison of projects finds the same: warnings up by about 30%, complexity by about 41%, and this slowed the projects later. ([Cursor and speed over time](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md))
 - Asking for quality at the start does not stop decay. The structure of programs that agents extended step by step got worse in 77% of runs. ([code that gets worse](../../sources/papers/2603.24755.md))

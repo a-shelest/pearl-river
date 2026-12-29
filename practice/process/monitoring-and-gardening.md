@@ -27,7 +27,7 @@ Give the upkeep to agents as many small, named tasks, and never as an open reque
 - An agent that could not see locks and live data guessed the cause wrongly in all five database failures that came from things happening at the same time. ([wrong guesses about a live database](../../sources/papers/2611.17304.md))
 - When an update of a package breaks something without notice, the best agent repaired 49.3% of 203 cases. ([updates that break without a word](../../sources/papers/2608.30300.md))
 - Much of the tidying by agents is on the surface, such as names. The gain in structure is small but real. ([refactoring by agents](../../sources/papers/2511.04824.md))
-- About a quarter of the problems that AI tools added to code were never removed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
+- 22.7% of the problems that AI tools added to code were still in the latest version. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - Packages added by agents nearly always exist. More common faults are versions left open and a forgotten lockfile. ([packages by agents](../../sources/papers/doi.org-10.1109-access.2026.3764482-b6230e.md))
 - Tidier code makes later reviews by agents cheaper. ([cost of unhealthy code](../../sources/papers/2610.21914.md))
 

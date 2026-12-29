@@ -34,7 +34,7 @@ This is the field where agents are used most, and where most is measured. Agents
 
 ### What went wrong
 
-- AI tools added problems to 7.5 to 14.8% of commits, and about a quarter of these were never removed. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
+- AI tools added problems to 7.5 to 14.8% of commits, and 22.7% of these problems were still in the latest version. ([debt behind the AI boom](../../sources/papers/2603.28592.md))
 - An agent without approval stopped the work of others at a computing centre. ([unapproved agent](../../sources/papers/2612.13458.md))
 - Users of coding agents often notice a wrong action only after the damage. ([control that failed](../../sources/papers/2611.40089.md))
 - In projects that began to use Cursor, the gain in speed was gone after two months, while warnings and complexity stayed higher. ([Cursor and speed over time](../../sources/papers/doi.org-10.1145-3793302.3793349-fd4ef4.md))
