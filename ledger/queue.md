@@ -18,6 +18,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:modules-or-services-for-agents | 3 | No study tests whether agents work better on one program with modules or on many services | 2026-12-28 |
 | gap:blocked-papers | 3 | Three papers behind default choices could not be opened by a run: agents in CI (10.1145/3793302.3793585), dependencies by agents (10.1109/access.2026.3764482), AI-powered lawyering (10.1177/2755323x261427048) | 2026-12-29 |
 | gap:review-against-release | 3 | Hypothesis human-review-limits-delivery: time for review compared with the release step, in teams where agents write most changes | 2026-12-29 |
+| gap:apex-paper | 3 | The Mercor page on the APEX test refuses programs. Its paper, arXiv 2509.25721, is not in the base yet and could replace it | 2026-12-30 |
 | gap:chrobinson-article | 3 | The article of C.H. Robinson behind a default choice in logistics refused programs on 30 December 2026, so its note could not be reviewed critically | 2026-12-30 |
 | gap:mdpi-papers | 3 | Two papers at MDPI refuse programs, so only passages could be checked: ClaimPilot (10.3390/fi18090465), behind a default choice, and 10.3390/make8120414 | 2026-12-30 |
 | gap:industry-independent-measurement | 4 | Energy, legal, telecoms, manufacturing and public services still have no independent measurement of an agent in real use | 2026-12-28 |

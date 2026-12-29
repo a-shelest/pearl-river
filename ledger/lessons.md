@@ -88,6 +88,26 @@ Use [the lesson template](../templates/lesson.md) and the next free number.
 - **Success criterion:** None of them names an audit or the outcome of a note.
 - **Status:** Proposed, 2026-12-30
 
+### L-028 Say what a percentage is a share of, also in the short summary
+
+- **Observation:** In the run 2026-12-30-0320 the most common fault behind a misleading note was a right number with the wrong base or without its comparison. Examples: 55.8 to 67.8% was a share of the runs in which an agent acted, not of all runs (`arxiv:2607.02294`, where the paper's own summary leaves it out). "More than 85%" was a share of the text from models, not of the staff's work (OpenAI on its own use). 11.5 points counted passages found, not right answers (`arxiv:2606.15971`).
+- **Change:** In [AGENTS.md](../AGENTS.md), under "Work", add for notes at level L1 and L2: look up the table or sentence in the main text for each percentage, and write what it is a share of and what it was compared with. The summary of a paper is not enough for this.
+- **Expected benefit:** Fewer misleading notes before their review.
+- **Baseline:** About 21 of 114 notes were misleading before their review in this run, by the judgement of the run itself. This is not the random audit, so use the share in [the results](audit-results.md) for the comparison.
+- **Validation:** The next random audit of notes written after the change.
+- **Success criterion:** A smaller share of misleading notes than in the first audit, and none for a wrong base.
+- **Status:** Proposed, 2026-12-30
+
+### L-029 Say how a site was opened that refuses programs
+
+- **Observation:** On 2026-12-30 mdpi.com refused a plain download (HTTP 403) and answered only when the request presented itself as a browser. The run noticed this after two downloads, threw them away unread and marked both notes as `blocked`. The text of the review of `doi.org/10.3390/fi18090465` came from the same site earlier in the run, and it was not recorded how the request presented itself.
+- **Change:** In [AGENTS.md](../AGENTS.md), under "Work", say that a download never presents itself as a browser to get past a refusal, and that such a source is `blocked` unless `look` finds a free copy elsewhere.
+- **Expected benefit:** Runs respect the choice of a site, and the reader knows which sources a run could open.
+- **Baseline:** Not needed, because this is a simple check.
+- **Validation:** The next reading run lists the sites that refused.
+- **Success criterion:** Every refused source is marked as `blocked` or was read from a free copy.
+- **Status:** Proposed, 2026-12-30
+
 ## Earlier changes, and whether they worked
 
 All four came with pull request 2 on 2026-12-28.
