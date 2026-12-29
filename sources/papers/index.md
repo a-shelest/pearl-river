@@ -289,7 +289,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework](2601.11893.md) | 2026-01-17 | B | safety-and-security, multi-agent-systems |
 | [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2601.12307.md) | 2026-01-18 | B | multi-agent-systems, operations-and-cost |
 | [CooperBench: Why Coding Agents Cannot be Your Teammates Yet](2601.13295.md) | 2026-01-19 | B | multi-agent-systems, agentic-software-development |
-| [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](2601.13597.md) | 2026-01-20 | B | agentic-software-development, evaluation |
+| [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](2601.13597.md) | 2026-01-20 | A | agentic-software-development, evaluation |
 | [Unpacking Security Scanners for GitHub Actions Workflows](2601.14455.md) | 2026-01-20 | B | practice, safety-and-security |
 | [Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering](2601.14470.md) | 2026-01-20 | B | operations-and-cost, multi-agent-systems, agentic-software-development |
 | [Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub](2601.15195.md) | 2026-01-21 | B | agentic-software-development |
