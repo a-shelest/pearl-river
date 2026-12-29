@@ -59,7 +59,7 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Architecture](practice/process/architecture.md) | Partial | medium | 14 | 4 | 2026-12-29 | 2027-03-29 |
 | [Build, test and release](practice/process/ci-cd-and-release.md) | Partial | medium | 22 | 4 | 2026-12-29 | 2027-03-29 |
 | [Coding and code quality](practice/process/coding-and-quality.md) | Answered | medium | 27 | 4 | 2026-12-28 | 2027-03-28 |
-| [Documents for people and agents](practice/process/documents.md) | Partial | medium | 10 | 2 | 2026-12-29 | 2027-03-29 |
+| [Documents for people and agents](practice/process/documents.md) | Partial | medium | 10 | 3 | 2026-12-29 | 2027-03-29 |
 | [Introducing agents](practice/process/introducing-agents.md) | Partial | low | 10 | 4 | 2026-12-29 | 2027-03-29 |
 | [Monitoring and gardening](practice/process/monitoring-and-gardening.md) | Partial | low | 18 | 3 | 2026-12-29 | 2027-03-29 |
 | [Moving old code](practice/process/moving-old-code.md) | Partial | medium | 13 | 4 | 2026-12-29 | 2027-03-29 |
@@ -95,10 +95,10 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Hiring and human resources](industries/human-resources/overview.md) | Partial | medium | 5 | 1 | 2026-12-29 | 2027-03-29 |
 | [Legal](industries/legal/overview.md) | Answered | medium | 10 | 2 | 2026-12-29 | 2027-03-29 |
 | [Logistics and supply chains](industries/logistics/overview.md) | Partial | medium | 10 | 0 | 2026-12-29 | 2027-03-29 |
-| [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 10 | 2 | 2026-12-28 | 2027-03-28 |
+| [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 10 | 3 | 2026-12-28 | 2027-03-28 |
 | [Media and marketing](industries/media-and-marketing/overview.md) | Partial | medium | 6 | 2 | 2026-12-29 | 2027-03-29 |
 | [Office work](industries/office-work/overview.md) | Answered | medium | 16 | 2 | 2026-12-29 | 2027-03-29 |
-| [Public sector](industries/public-sector/overview.md) | Answered | medium | 10 | 1 | 2026-12-29 | 2027-03-29 |
+| [Public sector](industries/public-sector/overview.md) | Answered | medium | 10 | 2 | 2026-12-29 | 2027-03-29 |
 | [Retail](industries/retail/overview.md) | Partial | medium | 14 | 4 | 2026-12-29 | 2027-03-29 |
 | [Scientific research](industries/scientific-research/overview.md) | Answered | medium | 35 | 4 | 2026-12-29 | 2027-03-29 |
 | [Software and IT](industries/software/overview.md) | Partial | medium | 12 | 4 | 2026-12-28 | 2027-03-28 |

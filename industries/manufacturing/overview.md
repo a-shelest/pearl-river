@@ -19,7 +19,7 @@ An agent can answer maintenance questions from an existing monitoring system, if
 ## What is known
 
 - Models with a reasoning mode answered 99% of the questions about a welding line correctly, and two older ones without it 53%. ([manufacturing decision support](../../sources/papers/2611.41691.md))
-- Of 88 published systems with agents in industry, 9.1% showed signs of real use. 75% were prototypes or early trials. ([how far agents in industry are](../../sources/papers/2605.02592.md))
+- Of 88 systems with agents in industry published until September 2025, 9.1% showed signs of real use. 75% were prototypes or early trials. ([how far agents in industry are](../../sources/papers/2605.02592.md))
 - A second review found the same in 164 studies: two took place in a real plant, and only 35% checked whether a result could be carried out. ([164 studies on factories](../../sources/papers/doi.org-10.3390-make8120414-063ec3.md))
 - IBM's maintenance helper ran on about 1,500 machines at 14 sites. Turning raw sensor data into facts with ordinary code cut unsupported claims from 21.4 to 0.3%. It only advises. ([IBM's maintenance helper](../../sources/papers/aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md))
 - All failures came from how the agent used its tools, such as leaving out some of the data. ([manufacturing decision support](../../sources/papers/2611.41691.md))

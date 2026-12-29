@@ -12,7 +12,7 @@ topics: [industry-manufacturing,multi-agent-systems]
 ## What the source says
 
 - A team of agents writes control programs for machines, checks them against formal rules and repairs them.
-- With the best model, GPT-4o, 68% of the 16 easy programs could be checked and 50% passed. On the 7 harder ones it was far less. An older tool reached at most 12.5% on the easy ones.
+- With the best model, GPT-4o, 68% of the 16 easy programs could be checked and 50% passed. On the 7 harder ones it was 43 and 29%. An older tool reached at most 12.5% on the easy ones.
 - Nearly all programs could be compiled, so compiling says little about being right.
 
 ## What we conclude

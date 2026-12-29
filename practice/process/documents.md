@@ -36,7 +36,7 @@ Changed on 2026-12-29: this page said that a warning does not stop agents from b
 
 ### What helps
 
-- One sentence that puts existing code before the text raised choices that follow the code from 4.2 to 91.4%. ([outdated instruction files](../../sources/papers/2610.30571.md))
+- One sentence that puts existing code before the text raised choices that follow the code from 4.2 to 91.4%. The file was always the outdated side in this test, so leave the sentence out where a new rule should change old code. ([outdated instruction files](../../sources/papers/2610.30571.md))
 - An instruction file did not make two agents solve more of 17 real tasks. An effect above 10 to 15 points can be ruled out. Use it for rules and habits. ([do instruction files help](../../sources/papers/2607.27250.md))
 - A rule that runs as a check stopped the failure every time in one small test. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
 - Instruction files help when a person writes them and keeps them short. See [requirements and planning](requirements-and-planning.md). ([a few pages of Markdown](../../sources/papers/2608.25241.md))
