@@ -64,7 +64,7 @@ Starting point: **Python and SQL**.
 
 ## Where to look next
 
-- [DSArena](https://arxiv.org/abs/2611.36888) compares models as data scientists by people's preferences, not read yet.
+- [DSArena](https://arxiv.org/abs/2611.36888) compares models as data scientists by people's preferences.
 
 ## Sources
 

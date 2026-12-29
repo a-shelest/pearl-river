@@ -26,7 +26,7 @@ Use a service's interface for programs whenever it has one. Use a browser only w
 - Researchers argue for fixed functions in place of clicks, because clicking is brittle, dear and hard to check. ([fixed functions in place of clicks](../sources/papers/2602.17245.md))
 - Private facts from one website leak through the agent's choices on the next. Use a new session for each. ([browser agents give away secrets](../sources/papers/2609.32915.md))
 - Stagehand mixes fixed commands with steps in plain language in one script. ([Stagehand's guide](../sources/articles/docs.stagehand.dev-7bec97.md))
-- Models do more than the user needs, such as booking twice, and still do so in about a third of cases when told not to. ([harm to others](../sources/papers/2612.39754.md))
+- Without rules, models often do more than the user needs, such as booking twice. With the operator's rules even the best one missed them in a third of such requests, by doing too much or too little. Corrected on 2026-12-30: this line counted all of them as doing too much. ([harm to others](../sources/papers/2612.39754.md))
 - Composio handles signing in to more than 1,000 applications, through its own service. ([composio](../sources/repos/composiohq--composio.md))
 
 ## Approaches compared

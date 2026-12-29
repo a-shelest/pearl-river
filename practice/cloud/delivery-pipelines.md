@@ -24,7 +24,7 @@ Confidence is low for the choice of tool, because no test of one tool against an
 - GitHub's own rules ask for the least access and for actions fixed to an exact commit. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md))
 - Being ready to release at any time goes with better stability, in surveys by Google's research group. It does not need every change to be released at once. ([DORA](../../sources/articles/dora.dev-capabilities-continuous-delivery-6a600d.md))
 - A minute on GitHub's machines costs $0.006 on Linux, $0.010 on Windows and $0.062 on a Mac. ([GitHub Actions prices](../../sources/articles/docs.github.com-en-billing-reference-actions-runner-pricing-977932.md))
-- Azure DevOps gives 1,800 minutes a month free, and sells each further job at a time for $40 a month. ([Azure DevOps prices](../../sources/articles/azure.microsoft.com-en-us-pricing-details-devops-azure-devops-services-d08990.md))
+- Azure DevOps gives 1,800 minutes a month free. The first $40 a month take away that limit, and each further job at the same time costs $40 more. ([Azure DevOps prices](../../sources/articles/azure.microsoft.com-en-us-pricing-details-devops-azure-devops-services-d08990.md))
 - The free plan of GitLab.com has 400 minutes a month. ([GitLab minutes](../../sources/articles/docs.gitlab.com-ci-pipelines-compute_minutes-a36255.md))
 - Of nine scanners for GitHub workflows, none finds everything. The authors advise actionlint with poutine as a base. ([scanners for workflows](../../sources/papers/2601.14455.md))
 - Of 13,392 workflows with agents, 496 could be taken over by strangers, mostly through the text of an issue. ([strangers' text in agent workflows](../../sources/papers/2605.07135.md))
@@ -45,7 +45,7 @@ The table is partly our reading.
 | Price in December 2026 | GitHub Actions | Azure DevOps | GitLab.com |
 |---|---|---|---|
 | Free | Public repositories, and some minutes in each plan | 1,800 minutes a month, one job at a time | 400 minutes a month |
-| More | $0.006 a minute on Linux | $40 a month for each extra job at a time | Minutes can be bought, price not read |
+| More | $0.006 a minute on Linux | $40 a month for each job at a time, without a limit on minutes | Minutes can be bought, price not read |
 
 At these prices, Azure DevOps is cheaper from about 6,700 minutes a month for one job at a time. The sum is ours.
 

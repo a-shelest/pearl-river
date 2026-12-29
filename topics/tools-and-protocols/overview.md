@@ -87,7 +87,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - On desktop computers, with at most 15 steps, tools raised one weak model from 8.3 to 20.4% of tasks and a stronger one from 30.2 to 35.3%. Another weak model gained only 4.4 points. Showing one model all 158 tools, and not only those for the open program, lowered it from 20.5 to 15.5%. Corrected on 2026-12-30: the line compared runs of 15 and of 50 steps. ([tools beside the screen](../../sources/papers/2510.24563.md))
 - Trying a task several times and choosing the best run reached the level of people on one older test, at a higher cost. ([try several times and choose](../../sources/papers/2510.02250.md))
 - On a computer in use, the best agent did what the user meant in 59.9% of tasks. Stating what is open or unsaved helped far more than rules for choosing between commands and clicks. ([shell or screen](../../sources/papers/2612.04217.md))
-- Agents that act on websites do more than people need, and even the best model broke the operator's rules in about one of three difficult requests. ([too much help](../../sources/papers/2612.39754.md))
+- Agents that act on websites often do more than people need. With the operator's rules in the instructions, even the best of ten models missed them in one of three difficult requests, by doing too much or too little. ([too much help](../../sources/papers/2612.39754.md))
 - A safer design lets the model propose, while a program outside it decides and keeps the passwords. ([safe computer use](../../sources/papers/2612.29645.md))
 
 ## Approaches compared
