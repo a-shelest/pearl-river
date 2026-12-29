@@ -27,7 +27,7 @@ Confidence is low. It rests on which libraries exist and on one agent that was m
 - By the end of 2026 the best model solved 81.5% of 202 problems in 13 less common languages. Erlang, Haskell and R did best on average, and Clojure, F# and Elixir worst. ([repairs in 13 less common languages](../../sources/papers/2611.10304.md))
 - An earlier test found more mistakes in Haskell and OCaml than in Java, and a style borrowed from other languages. ([functional languages](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.710-025ed2.md))
 - A copy of the agent Codex in Python did about as well as the original in Rust on two public tests, with far less code. An agent mostly waits for the model, so a fast language brings little. ([an agent moved from Rust to Python](../../sources/papers/2604.11518.md))
-- Models pick Python mostly from habit. In one test they used it in 35.3% of projects where it fits badly, and recommended it in 10.7%. So name the language yourself. ([language habits](../../sources/papers/2608.06041.md))
+- Models pick Python partly from habit. In projects where it fits badly, strong models of 2026 mostly used it in 10 to 25% of answers and small open ones in up to 67%, far more often than they recommend it. Name the language yourself, or ask for a recommendation first: that cut Python to 1.2% in nine models. Corrected on 2026-12-30: the line gave only the average of 35.3%. ([language habits](../../sources/papers/2608.06041.md))
 
 ## Approaches compared
 
@@ -71,7 +71,7 @@ Starting point: **Python**.
 - [microsoft/agent-framework](../../sources/repos/microsoft--agent-framework.md), grade C
 - [Strands Agents](../../sources/articles/strandsagents.com-457960.md), grade C
 - [An Empirical Comparison of Agentic AI Frameworks Across Six Language Models](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md), grade B
-- [LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs](../../sources/papers/2608.06041.md), grade B
+- [LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs](../../sources/papers/2608.06041.md), grade A
 - [From Translation to Superset: Benchmark-Driven Evolution of a Production AI Agent from Rust to Python](../../sources/papers/2604.11518.md), grade B
 - [Longtail-SWE: High-Quality SWE Tasks for Underrepresented Languages](../../sources/papers/2611.10304.md), grade B
 - [Perish or Flourish? A Holistic Evaluation of Large Language Models for Code Generation in Functional Programming](../../sources/papers/doi.org-10.18653-2026.findings-emnlp.710-025ed2.md), grade A

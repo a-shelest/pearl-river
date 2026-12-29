@@ -42,7 +42,7 @@ When many teams are involved, the slow part is not writing the changes. It is ge
 
 ### What goes wrong
 
-- 849 tests agreed between the old and the new program. They still caught only 47.6% of 450 planted mistakes, and none in rounding or precision. ([what the tests of a COBOL move miss](../../sources/papers/2610.27272.md))
+- 849 tests agreed between the old and the new program. They still caught only 47.6% of 450 planted mistakes: all deleted steps in code that they ran, about half of the changed comparisons, and none in rounding or precision. ([what the tests of a COBOL move miss](../../sources/papers/2610.27272.md))
 - At Bloomberg only 34.2% of the changes in one move and 10.5% in another were merged. Most of the rest got no answer. The first kind had been compiled and tested before a person saw it, but its projects were also more alike, so the cause is not proven. ([two large moves at Bloomberg](../../sources/papers/2611.05457.md))
 - The source code does not show everything. Records of what really runs showed which parts and versions were in use. The team calls them essential and did not measure the gain. ([two large moves at Bloomberg](../../sources/papers/2611.05457.md))
 

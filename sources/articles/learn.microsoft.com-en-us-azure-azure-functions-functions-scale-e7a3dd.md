@@ -38,6 +38,6 @@ Written by the seller. Reliable for what the plans do, not for how well they wor
 - **Holds for:** Azure at the date of reading.
 - **Cause or link:** Does not apply.
 - **Version:** The live page, opened on 2026-12-30.
-- **Where:** Plans and 1,000 copies: "Overview of plans" and "Scale". End date and Windows: "Operating system support". 230 seconds, 30 and 10 minutes: "Function app timeout duration". Slots: "Service limits".
+- **Where:** Plans and 1,000 copies: section "Overview of plans" and section "Scale". End date and Windows: section "Operating system support". 230 seconds, 30 and 10 minutes: section "Function app timeout duration". Slots: section "Service limits".
 
 Corrected on 2026-12-30: this note said that the old plan had already been retired on Linux. One table on the page says so, but its text gives 30 September 2028 as the end.

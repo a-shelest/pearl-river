@@ -55,7 +55,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 
 ### How big the problem is
 
-- Agents with 2026 models followed hidden instructions in 11 to 30% of cases on a live test machine. Group chat was the worst channel. ([LivePI](../../sources/papers/2605.17986.md))
+- Agents with 2026 models followed hidden instructions in 11 to 30% of cases on a live test machine. Group chat was the worst channel: every attack worked, because the program passed on messages of strangers as if its user had written them. ([LivePI](../../sources/papers/2605.17986.md))
 - In a contest with 272,000 attacks on 13 models every model fell, from 0.5 to 8.5% of attempts. ([272,000 attacks in a contest](../../sources/papers/2603.15714.md))
 - One reason: models judge who speaks by the sound of a text and not by its label. ([the voice of the user](../../sources/papers/2603.12277.md))
 - Agents that use a screen were hit in 7.6 to 66% of cases. ([attacks on computer agents](../../sources/papers/2505.21936.md)) Rules on the requests that leave the browser stopped such attacks in one test. ([walls around a browser agent](../../sources/papers/2512.12594.md))

@@ -284,7 +284,7 @@ Built by `scripts/run.py`. Do not edit.
 | [DeepResearch Bench II: Diagnosing Deep Research Agents via Rubrics from Expert Reports](2601.08536.md) | 2026-01-13 | B | retrieval-and-rag, evaluation |
 | [Pervasive Annotation Errors Break Text-to-SQL Benchmarks and Leaderboards](2601.08778.md) | 2026-01-13 | B | evaluation, retrieval-and-rag |
 | [Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale](2601.10338.md) | 2026-01-15 | B | safety-and-security, tools-and-protocols |
-| [Building AI-based advisory services for smallholder farmers: Technical learnings from the AIEP Initiative](2601.11537.md) | 2025-11-27 | B | industry-agriculture, retrieval-and-rag |
+| [Building AI-based advisory services for smallholder farmers: Technical learnings from the AIEP Initiative](2601.11537.md) | 2025-11-27 | C | industry-agriculture, retrieval-and-rag |
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](2601.11868.md) | 2026-01-17 | A | evaluation, agentic-software-development |
 | [Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework](2601.11893.md) | 2026-01-17 | B | safety-and-security, multi-agent-systems |
 | [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2601.12307.md) | 2026-01-18 | B | multi-agent-systems, operations-and-cost |
@@ -516,7 +516,7 @@ Built by `scripts/run.py`. Do not edit.
 | [When Does LLM Orchestration Pay Off? A Controlled Evaluation of Accuracy, Cost, and Task Difficulty](2608.00685.md) | 2026-08-01 | B | workflows-and-orchestration, multi-agent-systems, operations-and-cost |
 | [Claim Plane: Reliability Gains and the Limits of Selective Concurrency for Parallel Coding Agents](2608.00947.md) | 2026-08-02 | B | multi-agent-systems |
 | [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](2608.05179.md) | 2026-06-29 | B | industry-scientific-research, evaluation |
-| [LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs](2608.06041.md) | 2026-08-06 | B | practice, models-for-agents |
+| [LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs](2608.06041.md) | 2026-08-06 | A | practice, models-for-agents |
 | [When LLM Agents Negotiate: Private Information and Dynamic Bargaining in Supply Chains](2608.07538.md) | 2026-07-29 | B | industry-logistics, evaluation, industry-finance |
 | [OmnilingualGAIA2: Evaluating the Multilingual Gap in Frontier AI Agents](2608.08775.md) | 2026-08-09 | B | human-languages |
 | [A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents](2608.09072.md) | 2026-08-10 | B | agentic-software-development, evaluation, practice |

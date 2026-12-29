@@ -21,7 +21,7 @@ A service that answers farmers by voice in their own language, from checked text
 ### Advice to farmers
 
 - Among 977 households in China only about 42 used AI. They ran larger farms and harvested about 8 to 15% more from each field, but were not more productive for all their work and money. The number of users was added on 2026-12-30, and it makes this weak evidence. ([peanut farmers in China](../../sources/papers/doi.org-10.21203-rs.3.rs-10522514-v1-26600f.md))
-- Five services in Kenya and India were liked by most of 800 farmers. A third found the answers not easy to understand. Speech, small languages and correct texts were the hard parts. ([five advice services for farmers](../../sources/papers/2601.11537.md))
+- Five services in Kenya and India were liked by over 800 farmers, more than other digital services there, as their builders report. Half of those who did not follow the advice lacked money or supplies. A third found the answers not easy to understand. Speech, small languages and correct texts were the hard parts. ([five advice services for farmers](../../sources/papers/2601.11537.md))
 - A prototype for Bangladesh answers by voice in Bengali with a small open model. Experts rated 72.7% of its answers as high quality, on a very small set of questions written by its makers. The shares fit 8 of 11 questions, by our own calculation. It was not measured with farmers. Corrected on 2026-12-30: the line read as if farmers had called it. ([farm advice by telephone](../../sources/papers/2510.18355.md))
 - An assistant for cotton farmers joins guides with soil sensors and the weather forecast to advise on watering. Its makers give no result with farmers in their summary. ([CottonBot](../../sources/papers/doi.org-10.1016-j.atech.2025.101640-757a18.md))
 - A trial that divides 600 villages in Kenya by chance runs until March 2027. ([trial in 600 villages](../../sources/articles/socialscienceregistry.org-trials-17035-6483ef.md))
@@ -72,7 +72,7 @@ Confidence is low, because the strongest trial has no results yet.
 ## Sources
 
 - [Generative AI and Agricultural Productivity: Evidence from Peanut Farmers in China](../../sources/papers/doi.org-10.21203-rs.3.rs-10522514-v1-26600f.md), grade B
-- [Building AI-based advisory services for smallholder farmers: Technical learnings from the AIEP Initiative](../../sources/papers/2601.11537.md), grade B
+- [Building AI-based advisory services for smallholder farmers: Technical learnings from the AIEP Initiative](../../sources/papers/2601.11537.md), grade C
 - [KrishokBondhu: A Retrieval-Augmented Voice-Based Agricultural Advisory Call Center for Bengali Farmers](../../sources/papers/2510.18355.md), grade B
 - [Improving smallholder agriculture with generative AI: The impact of Farmer.Chat in Kenya](../../sources/articles/socialscienceregistry.org-trials-17035-6483ef.md), grade C
 - [Agri-SCHOLAR: Simulation-Grounded In-Season Rolling Advisories for Agricultural Crops Using LLM-Bounded Optimization](../../sources/papers/2610.31003.md), grade B

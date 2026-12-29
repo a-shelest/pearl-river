@@ -31,7 +31,7 @@ Write down what you want to decide with the report, and let the agent ask one or
 ### Sources
 
 - Only 39 to 77% of claims were supported by the source beside them, although over 94% of links worked. ([links that do not support the claim](../../sources/papers/2605.06635.md))
-- Another test found 3 to 13% of links that had probably never existed. Of two research agents one was the worst of all and one among the better ones. A tool that tests links brought broken ones below 1%. ([links that never existed](../../sources/papers/2604.03173.md))
+- Another test found 3 to 13% of links that had probably never existed. Of two research agents one was the worst of all and one among the better ones. A tool that tests links while the agent writes left 0.5 to 2.4% dead or probably invented, and 10 to 20% that no program could judge. A weak model ignored the warnings, so let code remove bad links. Corrected on 2026-12-30: the line said below 1%, which holds for two of three models. ([links that never existed](../../sources/papers/2604.03173.md))
 - With 150 uses of tools in place of 2, support by the sources fell by 22 points for one model and 62 for another. ([links that do not support the claim](../../sources/papers/2605.06635.md))
 - Agents often put a guessed number in the question, and the search returns pages that agree, for 99% of right and 92% of wrong numbers. How many pages agree says more: a number on over half of them was right in 88% of cases, and one on a quarter or fewer in 51%. ([the answer in the question](../../sources/papers/2612.40000.md))
 - On debated questions the answers were one-sided. ([one-sided answers with sources](../../sources/papers/2509.04499.md))
