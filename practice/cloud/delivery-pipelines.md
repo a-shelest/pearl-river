@@ -28,7 +28,7 @@ Confidence is low for the choice of tool, because no test of one tool against an
 - The free plan of GitLab.com has 400 minutes a month. ([GitLab minutes](../../sources/articles/docs.gitlab.com-ci-pipelines-compute_minutes-a36255.md))
 - Of nine scanners for GitHub workflows, none finds everything. The authors advise actionlint with poutine as a base. ([scanners for workflows](../../sources/papers/2601.14455.md))
 - Of 13,392 workflows with agents, 496 could be taken over by strangers, mostly through the text of an issue. ([strangers' text in agent workflows](../../sources/papers/2605.07135.md))
-- Cheap models found about 80% of known weaknesses in workflows, and most repairs were clean. They were not tested by running them. ([repairing weak workflows](../../sources/papers/2611.14963.md))
+- Cheap models found about 80% of known weaknesses in workflows, and removed 72 to 76% cleanly from start to end. Some changed parts where nothing was wrong. The repairs were not tested by running them. ([repairing weak workflows](../../sources/papers/2611.14963.md))
 - Agents and people write weak spots for upkeep into Terraform files equally often: 10.4% and 10.3% of matched changes for AWS. Security was not measured. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
 
 ## Approaches compared

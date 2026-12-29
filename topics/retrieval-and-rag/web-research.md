@@ -22,7 +22,7 @@ Write down what you want to decide with the report, and let the agent ask one or
 
 ### How good the reports are
 
-- On tasks from real users the best of twelve agents reached 63.4% of the points that experts had set. ([research for daily life and work](../../sources/papers/2610.18092.md))
+- On everyday and work questions written by hired people, the best of twelve agents reached 63.4% of the points that experts had set, weighted by importance. The second reached 56.1%, and the others stayed below 50%. ([research for daily life and work](../../sources/papers/2610.18092.md))
 - Against articles by experts, the strongest agents met fewer than half of 9,430 points. ([reports against expert articles](../../sources/papers/2601.08536.md))
 - Leading agents met under 68% of the points of another test. About half of the losses came from wishes that nobody had spelled out and from facts that were not joined. ([what experts expect in a report](../../sources/papers/2511.07685.md))
 - Long lists are much harder. The best system reached 0.363 of 1 when it had to collect many records with a source for each. ([collecting long lists from the web](../../sources/papers/2608.14747.md))
