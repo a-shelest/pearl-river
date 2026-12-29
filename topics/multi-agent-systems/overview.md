@@ -20,7 +20,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 
 ## What is known
 
-- Over 260 combinations of design, model and task, teams did 0.3% worse than one agent on average. The range was very wide: up to 80.8% better on financial analysis that splits well, and up to 70% worse on planning where each step needs the last. ([scaling agent systems](../../sources/papers/2512.08296.md))
+- Over 260 combinations of design, model and task, teams did 0.3% worse than one agent on average. The range was very wide: up to 80.8% better on financial analysis that splits well, and up to 70% worse on planning where each step needs the last. One agent and team had the same budget in all. ([scaling agent systems](../../sources/papers/2512.08296.md))
 - With the newest models one agent matched or beat every team in one large comparison, for as little as a third of the cost. In one of its tests a team first won by 8.8 points, until one agent followed the same steps. Teams kept a lead only with older or weaker models, in open searches. ([tuned single agent](../../sources/papers/2612.28759.md))
 - An earlier study saw the advantage of teams shrink as models got better. ([one agent or many as models improve](../../sources/papers/2505.18286.md))
 - On five software tasks teams used 6.36 times the energy of one plain call for little gain. ([energy use of agent teams](../../sources/papers/2610.03010.md))

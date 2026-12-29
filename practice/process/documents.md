@@ -23,7 +23,7 @@ Changed on 2026-12-29: this page said that a warning does not stop agents from b
 
 ### What agents read
 
-- Agents mostly use instruction files and notes. Manuals were 10.6% of all uses, and descriptions of interfaces 1.3%. ([what agents read](../../sources/papers/2608.20195.md))
+- Agents mostly read and write instruction files and notes. Manuals were 10.6% of all uses, and descriptions of interfaces 1.3%. ([what agents read](../../sources/papers/2608.20195.md))
 - 97% of websites with a file llms.txt got no recorded request for it in one month, and 15 tools never asked for it. ([who reads llms.txt](../../sources/papers/2610.38361.md))
 
 ### What goes wrong
