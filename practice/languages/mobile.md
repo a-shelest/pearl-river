@@ -22,8 +22,8 @@ The choice of language is our own judgement, because no study compared the langu
 
 ## What is known
 
-- On tasks from a real iPhone application in Swift and Objective-C, the best of 22 setups finished 12%. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
-- The same model did up to six times better in one agent than in another. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
+- On 50 tasks from a real iPhone application in Swift and Objective-C, the best of 22 setups passed all checks in 12%. The checks read the text of the change and never started the application. Corrected on 2026-12-30: this line said "finished". ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
+- The same model did up to six times better in one agent than in another, which is six of 50 tasks against one. ([iPhone tasks](../../sources/papers/doi.org-10.1145-3770855.3818488-5edaa9.md))
 - Kotlin is no obstacle any more. Late in 2026 the best of 13 setups solved 75.3% of 100 Kotlin tasks for 0.84 dollars each, and a cheap one 67.7% for 0.08. ([the Kotlin Benchmark](../../sources/articles/kotlinlang.org-benchmark-7fd3be.md))
 - In another test the best models solved 69.2% in Swift, 81.0% in Dart, the language of Flutter, and 77.8% in Kotlin, with 12 to 14 problems for each. ([repairs in 13 less common languages](../../sources/papers/2611.10304.md))
 - Whole applications are harder. Four models of 2025 solved at most 5.69% of 407 problems in Android, React Native and Flutter, because a repair touches 12.9 files on average. ([problems in 19 phone applications](../../sources/papers/2603.24946.md))

@@ -77,7 +77,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 
 ### What the law asks for
 
-- For high-risk uses the EU asks that people can understand the system's limits, resist relying on it too much, decide not to use it, and stop it. ([AI Act on oversight](../../sources/articles/artificialintelligenceact.eu-article-14-67257f.md))
+- For high-risk uses the EU asks that people can understand the system's limits, resist relying on it too much, decide not to use it, and stop it. This applies from 2 December 2027 for the uses in Annex III. ([AI Act on oversight](../../sources/articles/artificialintelligenceact.eu-article-14-67257f.md))
 - These rules apply from 2 December 2027 for uses such as hiring and education, and from 2 August 2028 for AI inside regulated products. ([dates of the AI Act](../../sources/articles/digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md))
 
 ## Approaches compared
