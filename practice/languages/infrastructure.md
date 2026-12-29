@@ -18,8 +18,8 @@ Terraform, or its open twin OpenTofu, because it works for every cloud, agents w
 
 ## What is known
 
-- In 2,645 matched pairs, Terraform by agents and by people had weaknesses in upkeep equally often, 10.4% against 10.3%. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
-- Changes by agents were about four times larger. Those that named the agent were 8.4 points less likely to be merged. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
+- In 2,645 matched pairs, Terraform for AWS by agents and by people had weaknesses in upkeep equally often, 10.4% against 10.3%. Security was not measured. New setup code had one in about 39% of cases for both. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
+- Changes by agents were about four times larger. Those that the agent opened itself were 8.4 points less likely to be merged, and those sent in by a developer 2.1 points. ([infrastructure pull requests](../../sources/papers/2610.34613.md))
 - With detailed instructions on security, the best model passed the scanner Trivy in 92.5% of cases and the stricter Checkov in only 23.1%. Without them it passed 3% and none. Nothing passed Checkov and failed Trivy. ([Terraform security](../../sources/papers/doi.org-10.5753-sbseg.2026.29299-7fac5e.md))
 - Older models got only 20.8 to 30.2% of setups to deploy at the first try. Feeding back the messages of a real trial run raised this to 54.6 to 91.6%, but only 8.4% met the rules on security. ([settings that really deploy](../../sources/papers/doi.org-10.1145-3797142-3f4299.md))
 - Repairs by models looked valid every time, and only 32 to 50% passed a full check at the first try. With the results of the check given back it was 68 to 92%. ([repairs of cloud setup code](../../sources/papers/2609.28488.md))
