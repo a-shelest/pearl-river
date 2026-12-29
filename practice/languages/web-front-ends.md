@@ -27,11 +27,11 @@ Confidence is low. One comparison of frameworks was found, with models of early 
 - From a design to a working web application the best of 14 agents scored 0.553. Dead buttons were found in 90.1% of results, and 44.5% of runs never opened the pictures. ([from design to working app](../../sources/papers/2605.26144.md))
 - From user stories and designs, agents built React applications with 54% of the functions complete. A fixed order of steps gave nearly the same quality for 21 to 65% fewer tokens. ([from design to web page](../../sources/papers/doi.org-10.1145-3793302.3793371-a72d15.md))
 - Rebuilding a whole finished application within eight hours, the best setup reached 69.1 of 100. Agents misjudged when they were done. ([rebuilding whole programs](../../sources/papers/2612.33947.md))
-- Four models did the same 180 tasks in three ways. Plain HTML was best for making and changing a page, React for repairing one, and Vue was worst in most cases. The look of the page stayed the weakest point. ([web work in seven kinds of task](../../sources/papers/2604.18224.md))
+- Four models did the same 180 tasks in three ways. Plain HTML was best for making and changing a page with every model. React did better than Vue in 10 of 12 comparisons. The look of the page stayed the weakest point. Corrected on 2026-12-30: this line said that React was best for repairing a page, but that holds for one of the four models only. ([web work in seven kinds of task](../../sources/papers/2604.18224.md))
 - None of 90 websites made by agents was fully usable for people with disabilities. Skills for this helped but did not remove all faults. ([websites not for everyone](../../sources/papers/2611.29822.md))
 - With Next.js, the best model finished 44% of whole tasks at the first try in December 2026, at 6.60 dollars each. Another came close with 42% for 2.84. Checks ran in a real browser. ([tests by Next.js](../../sources/articles/nextjs.org-evals-a350c7.md))
 - From unclear wishes, with feedback after each round, the best of eight models finished 52% of 50 web projects after three rounds. ([building a website over three rounds](../../sources/papers/2606.05920.md))
-- Browser extensions by nine models had a weakness in 18 to 50% of cases, mostly in signing in and in cookies. ([extensions for Chrome by models](../../sources/papers/doi.org-10.1145-3744916.3773142-fdf566.md))
+- Browser extensions by nine models had a weakness in 18 to 50% of cases, mostly in signing in and in cookies. The requests came from extensions known to be weak. ([extensions for Chrome by models](../../sources/papers/doi.org-10.1145-3744916.3773142-fdf566.md))
 
 ## Approaches compared
 

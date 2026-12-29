@@ -2,8 +2,8 @@
 id: web:aws.amazon.com/lambda/pricing
 url: https://aws.amazon.com/lambda/pricing/
 published: "unknown"
-read: "2026-12-28"
-depth: L2
+read: "2026-12-30"
+depth: L3
 grade: C
 topics: [practice,cloud]
 ---
@@ -11,7 +11,8 @@ topics: [practice,cloud]
 
 ## What the source says
 
-- A function costs 0.0000166667 dollars for each gigabyte-second and 0.20 dollars for a million calls. The first 400,000 gigabyte-seconds a month are free.
+- A function costs 0.0000166667 dollars for each gigabyte-second and 0.20 dollars for a million calls. On Arm processors a gigabyte-second costs 0.0000133334, a fifth less.
+- The first 400,000 gigabyte-seconds and one million calls a month are free.
 
 ## What we conclude
 
@@ -20,4 +21,19 @@ topics: [practice,cloud]
 
 ## Limits
 
-- List prices for US East, partly from the worked examples, read on 28 December 2026. Load balancer and network cost extra.
+- List prices for US East, partly from the worked examples. Load balancer and network cost extra.
+- The sums use the usual processors for both. The price of calls was left out, because it is small for calls that last seconds.
+
+## Claim check
+
+- Measured: does not apply. A price list.
+- Compared with: a container on Fargate, by our own sums.
+- Size of the effect: 43 against 18 dollars a month at full use.
+- Typical or best: list prices without a contract.
+- Sample and chance: does not apply.
+- Costs: 2,592,000 seconds in 30 days times the price is 43.20 dollars. 18 of 43.20 is 41%.
+- End result: does not apply.
+- Holds for: US East, a small program with a steady load.
+- Cause or link: does not apply.
+- Version: page as read on 30 December 2026.
+- Where: x86 price and free amount: worked example with 1,536 MB. Arm price: worked example with durable functions. Calls: "Request charges".
