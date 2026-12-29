@@ -3,7 +3,7 @@ id: web:swe-rebench.com
 url: https://swe-rebench.com
 published: "2026-12-15"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: B
 topics: [models-for-agents,evaluation]
 ---

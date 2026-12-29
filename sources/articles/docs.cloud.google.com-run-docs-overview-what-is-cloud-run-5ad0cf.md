@@ -3,7 +3,7 @@ id: web:docs.cloud.google.com/run/docs/overview/what-is-cloud-run
 url: https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

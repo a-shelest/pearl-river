@@ -73,6 +73,16 @@ def load_catalogue(root):
     return found
 
 
+def same_title(root, title):
+    """The id of a catalogued item with this title. One paper can have an arXiv number and a DOI."""
+    def plain(text):
+        return re.sub(r"\W+", "", text.lower())
+
+    if len(plain(title)) < 15:  # titles such as "Pricing" say nothing
+        return None
+    return next((item for item, found in load_catalogue(root).items() if plain(found["title"]) == plain(title)), None)
+
+
 def add_items(root, items):
     root, seen, new, known, files = Path(root), set(load_catalogue(root)), [], [], {}
     for item in items:

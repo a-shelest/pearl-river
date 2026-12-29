@@ -3,7 +3,7 @@ id: web:doi.org/10.1093/jamia/ocag018
 url: https://doi.org/10.1093/jamia/ocag018
 published: "2026-02-23"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: A
 topics: [industry-health]
 ---

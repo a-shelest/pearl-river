@@ -3,7 +3,7 @@ id: web:blog.redwoodresearch.org/p/brief-independent-investigation-of
 url: https://blog.redwoodresearch.org/p/brief-independent-investigation-of
 published: "2026-08-27"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [safety-and-security, multi-agent-systems]
 ---

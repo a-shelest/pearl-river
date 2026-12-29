@@ -3,7 +3,7 @@ id: web:doi.org/10.1038/s41586-026-11044-y
 url: https://doi.org/10.1038/s41586-026-11044-y
 published: "2026-09-16"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-science,tools-and-protocols]
 ---

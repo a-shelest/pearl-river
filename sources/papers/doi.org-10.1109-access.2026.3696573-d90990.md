@@ -3,7 +3,8 @@ id: web:doi.org/10.1109/access.2026.3696573
 url: https://doi.org/10.1109/access.2026.3696573
 published: "2026-01-01"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [agentic-software-development,practice-requirements]
 ---

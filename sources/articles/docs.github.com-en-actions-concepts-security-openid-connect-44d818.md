@@ -3,7 +3,7 @@ id: web:docs.github.com/en/actions/concepts/security/openid-connect
 url: https://docs.github.com/en/actions/concepts/security/openid-connect
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

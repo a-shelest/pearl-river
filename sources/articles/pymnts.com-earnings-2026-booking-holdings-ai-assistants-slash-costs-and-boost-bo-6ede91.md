@@ -3,7 +3,7 @@ id: web:pymnts.com/earnings/2026/booking-holdings-ai-assistants-slash-costs-and-
 url: https://www.pymnts.com/earnings/2026/booking-holdings-ai-assistants-slash-costs-and-boost-bookings/
 published: "2026-04-28"
 read: "2026-12-28"
-depth: full
+depth: L2
 grade: C
 topics: [industry-travel,industry-customer-service]
 ---

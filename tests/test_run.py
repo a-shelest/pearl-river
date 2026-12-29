@@ -419,6 +419,101 @@ class Run(unittest.TestCase):
             self.assertEqual(search.call_args.args, ("ti:agent", 0, 7, "relevance"))
         self.assertIn("About agents.", self.output)
 
+    PAPER = {"id": "arxiv:2612.00001", "title": "Agents that remember", "date": "2026-12-20", "summary": "",
+             "url": "https://arxiv.org/abs/2612.00001", "topics": [], "importance": "", "status": "catalogued"}
+
+    def test_openalex_sorts_by_citations(self):
+        self.start(self.one)
+        with mock.patch.object(run, "openalex_search", return_value=[{**self.PAPER, "kind": "papers"}]) as search:
+            self.assertEqual(self.call(self.one, "fetch", "openalex", "agent memory", "--sort", "cited",
+                                       "--since", "2026-01-01"), 0)
+            self.assertEqual(search.call_args.args, ("agent memory", 20, "cited", "2026-01-01"))
+        self.assertIn("1 new", self.output)
+        for wrong in (["arxiv", "x", "--sort", "cited"], ["github", "x", "--since", "2026-01-01"]):
+            self.assertEqual(self.call(self.one, "fetch", *wrong), 2)
+
+    def test_add_finds_title_and_date_and_the_same_paper_under_another_name(self):
+        self.start(self.one)
+        facts = {"title": "Agents that remember", "date": "2026-12-20", "version": 2, "updated": "2026-12-24",
+                 "withdrawn": False, "free": []}
+        with mock.patch.object(run, "facts", return_value=facts):
+            self.assertEqual(self.call(self.one, "add", self.PAPER["url"]), 0)
+            self.assertEqual(load_catalogue(self.one)["arxiv:2612.00001"]["title"], "Agents that remember")
+            self.assertEqual(self.call(self.one, "add", "https://doi.org/10.1145/9.9"), 0)
+            self.assertIn("has the same title as arxiv:2612.00001", self.output)
+            self.assertNotIn("web:doi.org/10.1145/9.9", load_catalogue(self.one))
+            self.call(self.one, "add", "https://doi.org/10.1145/9.9", "--another")
+            self.assertEqual(load_catalogue(self.one)["web:doi.org/10.1145/9.9"]["kind"], "papers")
+        with mock.patch.object(run, "facts", return_value=None):
+            self.assertEqual(self.call(self.one, "add", "https://example.org/x"), 2)
+        self.assertIn("--title", self.output)
+
+    def test_look_shows_version_withdrawal_and_free_copies(self):
+        facts = {"title": "Agents", "date": "2026-12-20", "version": 3, "updated": "2026-12-24", "withdrawn": True,
+                 "free": ["https://arxiv.org/pdf/2612.00001"]}
+        with mock.patch.object(run, "facts", return_value=facts):
+            self.assertEqual(self.call(self.one, "look", self.PAPER["url"]), 0)
+        for text in ("version 3", "2026-12-24", "WITHDRAWN", "https://arxiv.org/pdf/2612.00001"):
+            self.assertIn(text, self.output)
+        with mock.patch.object(run, "facts", side_effect=FetchFailed("answered 503")):
+            self.assertEqual(self.call(self.one, "look", self.PAPER["url"]), 4)
+
+    def note(self, number, **more):
+        head = {"id": f"arxiv:2612.{number:05d}", "depth": "L2", "read": "2026-12-20", **more}
+        text = "".join(f"{name}: {json.dumps(value)}\n" for name, value in head.items())
+        self.page(self.one, f"sources/papers/2612.{number:05d}.md", f"---\n{text}---\n# Paper\n")
+
+    def test_versions_queues_withdrawn_papers_first(self):
+        self.start(self.one)
+        for number in range(1, 5):
+            self.note(number)
+        self.note(5, id="web:doi.org/10.1145/9.9")
+        self.note(6, withdrawn="2026-12-20")
+        state = {f"2612.{number:05d}": {"version": 1, "updated": "2026-12-01", "withdrawn": False} for number in range(1, 5)}
+        state["2612.00006"] = {**state["2612.00001"], "withdrawn": True}
+        state["2612.00002"]["withdrawn"] = True
+        state["2612.00003"].update(version=2, updated="2026-12-22")
+        with (mock.patch.object(run, "arxiv_state", return_value=state),
+              mock.patch.object(run, "openalex_state", return_value={"10.1145/9.9": {"withdrawn": True}})):
+            self.assertEqual(self.call(self.one, "versions"), 0)
+        queue = {row["id"]: row for row in take(self.one, 99)}
+        self.assertEqual(queue["gap:withdrawn"]["reason"], 1)
+        self.assertIn("arxiv:2612.00002, web:doi.org/10.1145/9.9", queue["gap:withdrawn"]["what"])
+        self.assertIn("arxiv:2612.00003", queue["read:new-versions"]["what"])
+        self.assertIn("5 papers checked. 2 withdrawn, 1 changed since they were read", self.output)
+
+    def test_pick_and_audit(self):
+        self.start(self.one)
+        for number in range(1, 9):
+            self.note(number)
+        self.assertEqual(self.call(self.one, "pick", "--count", "3"), 0)
+        self.assertEqual(self.output.count("- arxiv:"), 3)
+
+    def test_a_timed_audit_shows_one_note_at_a_time(self):
+        self.start(self.one)
+        for number in range(1, 9):
+            self.note(number)
+        self.assertEqual(self.call(self.one, "audit", "--result", "right"), 2)
+        self.assertEqual(self.call(self.one, "audit", "--minutes", "10", "--level", "L2"), 0)
+        self.assertEqual(self.output.count("arxiv:"), 1)
+        first = re.search(r"arxiv:\d+\.\d+", self.output).group()
+        self.assertEqual(self.call(self.one, "audit", "--result", "misleading"), 2)
+        self.assertEqual(self.call(self.one, "audit", "--result", "misleading", "--what", "Table 2: 42 points, not 42%"), 0)
+        self.assertNotIn(first, self.output)
+        self.assertEqual(self.output.count("arxiv:"), 1)
+        self.later(11)
+        self.call(self.one, "audit", "--result", "right")
+        self.assertIn("Time is up", self.output)
+        self.assertNotIn("arxiv:", self.output)
+        self.assertEqual(self.call(self.one, "audit", "--after", first, "--result", "corrected", "--what", "Points now"), 0)
+        self.assertEqual(self.call(self.one, "audit", "--minutes", "10", "--level", "L2"), 2)
+
+    def test_gaps_can_ask_for_reading(self):
+        self.start(self.one)
+        self.assertEqual(self.call(self.one, "gap", "--reason", "4", "--id", "read:memory", "--what", "Read four"), 0)
+        self.call(self.one, "next", "--only", "read")
+        self.assertIn("read:memory", self.output)
+
     def test_the_date_for_pages_is_the_owners(self):
         self.start(self.one)
         self.assertIn("Today is 2026-12-28 for dates on pages.", self.output)

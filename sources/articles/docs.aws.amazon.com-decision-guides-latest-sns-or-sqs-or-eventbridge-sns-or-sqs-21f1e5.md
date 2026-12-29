@@ -3,7 +3,7 @@ id: web:docs.aws.amazon.com/decision-guides/latest/sns-or-sqs-or-eventbridge/sns
 url: https://docs.aws.amazon.com/decision-guides/latest/sns-or-sqs-or-eventbridge/sns-or-sqs-or-eventbridge.html
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

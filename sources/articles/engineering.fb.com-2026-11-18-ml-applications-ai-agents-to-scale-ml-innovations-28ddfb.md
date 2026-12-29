@@ -3,7 +3,7 @@ id: web:engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-inno
 url: https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/
 published: "2026-11-18"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [multi-agent-systems,operations-and-cost]
 ---

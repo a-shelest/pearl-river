@@ -3,7 +3,7 @@ id: web:metr.org/blog/2026-02-24-uplift-update
 url: https://metr.org/blog/2026-02-24-uplift-update/
 published: "2026-02-24"
 read: "2026-12-28"
-depth: full
+depth: L2
 grade: B
 topics: [agentic-software-development, evaluation]
 ---

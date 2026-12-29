@@ -1,3 +1,4 @@
+import re
 import shutil
 import tempfile
 import unittest
@@ -44,7 +45,7 @@ class Checks(unittest.TestCase):
         (self.root / path).write_text(text.replace(old, new), "utf-8")
 
     def problems(self, *paths):
-        return final_checks(self.root, [Path(path) for path in paths or (*NOTES, TOPIC, HYPOTHESIS)])
+        return final_checks(self.root, [Path(path) for path in paths or (*NOTES, TOPIC, HYPOTHESIS, "best-fit.md")])
 
     def one_problem(self, path, about, *paths):
         found = self.problems(*paths)
@@ -56,7 +57,7 @@ class Checks(unittest.TestCase):
         links = "\n".join(f"- [Paper](../../{path}), grade {grade}" for path, grade in zip(NOTES, grades))
         self.swap(TOPIC, "- [Title of the source](../../sources/papers/2601.00001.md), grade B", links)
         for path, grade in zip(NOTES, grades):
-            self.meta(path, grade=grade, depth="main")
+            self.meta(path, grade=grade, depth="L2")
         self.meta(TOPIC, status="Answered", independent_sources=len(grades))
 
     def test_the_templates_are_valid(self):
@@ -71,8 +72,159 @@ class Checks(unittest.TestCase):
     def test_note_says_how_far_the_source_was_read(self):
         self.meta(NOTES[0], depth=None)
         self.one_problem(NOTES[0], "depth")
-        self.meta(NOTES[0], depth="skimmed")
+        self.meta(NOTES[0], depth="main")
         self.one_problem(NOTES[0], "depth")
+
+    def reviewed(self, path, **meta):
+        self.meta(path, depth="L3", **meta)
+        (self.root / path).write_text((self.root / path).read_text("utf-8")
+                                      + "\n" + (REPO / "templates/claim-check.md").read_text("utf-8").partition("---\n")[2], "utf-8")
+
+    def test_a_critical_review_needs_every_answer_of_the_claim_check(self):
+        self.meta(NOTES[0], depth="L3")
+        self.one_problem(NOTES[0], "Claim check")
+        self.reviewed(NOTES[0])
+        self.assertEqual(self.problems(), [])
+        self.swap(NOTES[0], "- **Costs:**", "- **Price:**")
+        self.one_problem(NOTES[0], "Costs")
+
+    def test_an_answer_of_the_claim_check_cannot_be_empty(self):
+        self.reviewed(NOTES[0])
+        text = (self.root / NOTES[0]).read_text("utf-8")
+        (self.root / NOTES[0]).write_text(re.sub(r"(\*\*Costs:\*\*).*", r"\1", text), "utf-8")
+        self.one_problem(NOTES[0], "Costs")
+
+    def test_a_number_needs_its_place_in_the_source(self):
+        self.reviewed(NOTES[0])
+        text = (self.root / NOTES[0]).read_text("utf-8")
+        for where, fine in (("In the paper.", False), ("28.7%: Table 2, p. 5", True), ("Does not apply, no numbers", True)):
+            (self.root / NOTES[0]).write_text(re.sub(r"(\*\*Where:\*\*).*", rf"\1 {where}", text), "utf-8")
+            if fine:
+                self.assertEqual(self.problems(), [])
+            else:
+                self.one_problem(NOTES[0], "Where")
+
+    def confirmed(self, by="2601.00002.md", where="Table 1, p. 4", why="Other authors, other data"):
+        self.copy("note.md", NOTES[0])
+        self.meta(NOTES[0], id="arxiv:2601.00001", url="https://arxiv.org/abs/2601.00001")
+        self.reviewed(NOTES[0])
+        self.meta(NOTES[0], depth="L4")
+        with (self.root / NOTES[0]).open("a", encoding="utf-8") as out:
+            out.write("\n## Confirmed findings\n\n| Finding | Confirmed by | Where | Why independent |\n|---|---|---|---|\n"
+                      f"| Memory helps | [Two]({by}) | {where} | {why} |\n")
+
+    def test_a_confirmed_note_needs_reviewed_notes_that_found_the_same(self):
+        self.reviewed(NOTES[0])
+        self.meta(NOTES[0], depth="L4", confirmed_by=["arxiv:2601.00002"])
+        self.one_problem(NOTES[0], "Confirmed findings")
+        self.confirmed()
+        self.one_problem(NOTES[0], "2601.00002.md is not reviewed critically")  # catalogued, with a note, but only at L1
+        self.meta(NOTES[1], depth="L2")
+        self.one_problem(NOTES[0], "not reviewed critically")
+        self.reviewed(NOTES[1])
+        self.assertEqual(self.problems(), [])
+
+    def test_a_note_cannot_confirm_itself_or_leave_out_why(self):
+        self.reviewed(NOTES[1])
+        self.confirmed(by="2601.00001.md")
+        self.one_problem(NOTES[0], "itself")
+        self.confirmed(why="")
+        self.one_problem(NOTES[0], "Why independent")
+        self.confirmed(where="somewhere")
+        self.one_problem(NOTES[0], "Where")
+
+    HIGH = ("## Why confidence is high\n\n| Recommendation | Reviewed source | What it shows | Holds for |\n|---|---|---|---|\n"
+            "| {} | [Paper](../../{}) | {} | Chat agents |\n\n## Open questions")
+
+    def high(self, recommendation="Short answer", note=NOTES[0], shows="Search beat all stores"):
+        self.copy("topic.md", TOPIC)
+        self.meta(TOPIC, confidence="high")
+        self.swap(TOPIC, "## Open questions", self.HIGH.format(recommendation, note, shows))
+
+    def test_high_confidence_names_the_reviewed_evidence_for_its_recommendation(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.meta(TOPIC, confidence="high")
+        self.one_problem(TOPIC, "Why confidence is high")  # a strong L3 source on the page is not enough
+        self.high()
+        self.assertEqual(self.problems(), [])
+        self.high(shows="")
+        self.one_problem(TOPIC, "What it shows")
+        self.high(recommendation="Another job")
+        self.assertEqual(len(self.problems()), 2)  # the short answer has no row, and the row has no recommendation
+        self.reviewed(NOTES[1], grade="B")
+        self.high(note=NOTES[1])
+        self.one_problem(TOPIC, "What is known")
+
+    def test_high_confidence_needs_strong_evidence_that_was_reviewed(self):
+        self.high()
+        self.one_problem(TOPIC, "reviewed critically")
+        self.reviewed(NOTES[0], grade="C")
+        self.one_problem(TOPIC, "graded A or B")
+
+    BEST = ("## Best choice for each type of job\n\n| Job | Default | Confidence |\n|---|---|---|\n"
+            "| Remembering | Search. High confidence | |\n| Forgetting | Delete by date | High |\n| Sharing | One store | Low |\n\n"
+            "**Moving.** Default: copy all. Confidence is high.\n\n## Before examples\n\nText.\n")
+
+    def high_rows(self, *jobs):
+        self.copy("topic.md", TOPIC)
+        self.swap(TOPIC, "## Best choice for each type of job\n\nNothing yet.\n", self.BEST)
+        rows = "".join(f"| {job} | [Paper](../../{NOTES[0]}) | Search beat all stores | Chat agents |\n" for job in jobs)
+        self.swap(TOPIC, "## Open questions", "## Why confidence is high\n\n| Recommendation | Reviewed source | What it shows | "
+                  f"Holds for |\n|---|---|---|---|\n{rows}\n## Open questions")
+
+    def test_every_recommendation_with_high_confidence_needs_its_own_row(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.high_rows("Remembering")
+        found = self.problems()
+        self.assertEqual(len(found), 2, found)  # three claim high confidence, and only one is justified
+        self.assertTrue(any("Forgetting" in problem for problem in found) and any("Moving" in problem for problem in found), found)
+        self.high_rows("Remembering", "Forgetting", "Moving")
+        self.assertEqual(self.problems(), [])
+
+    def test_a_row_must_belong_to_a_recommendation_that_claims_high_confidence(self):
+        self.reviewed(NOTES[0], grade="B")
+        for other in ("Sharing", "Short answer"):
+            self.high_rows("Remembering", "Forgetting", "Moving", other)
+            self.one_problem(TOPIC, other)
+
+    def test_high_confidence_must_say_for_what(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.high_rows("Remembering", "Forgetting", "Moving")
+        self.swap(TOPIC, "## Before examples", "Confidence is high for the first row.\n\n## Before examples")
+        self.one_problem(TOPIC, "does not say for which")
+
+    def test_high_confidence_of_the_whole_page_does_not_cover_its_jobs(self):
+        self.reviewed(NOTES[0], grade="B")
+        self.high_rows("Short answer")
+        self.meta(TOPIC, confidence="high")
+        self.assertEqual(len(self.problems()), 3)
+
+    def test_high_confidence_in_a_sentence_counts_too(self):
+        self.swap(TOPIC, "Two or three sentences", "High confidence. Two or three sentences")
+        self.one_problem(TOPIC, "Why confidence is high")
+
+    def test_high_confidence_in_the_list_of_best_choices(self):
+        row = (f"# Best\n\n| Job | Default choice | Choose something else when | Evidence | Reviewed |\n|---|---|---|---|---|\n"
+               f"| [Remembering]({TOPIC}#best) | Search. High confidence | Never | [Paper]({{}}) | 2026-12-30 |\n")
+        (self.root / "best-fit.md").write_text(row.format(NOTES[0]), "utf-8")
+        self.reviewed(NOTES[0], grade="B")
+        self.swap(TOPIC, "## Best choice for each type of job", "## Best choice for each type of job\n\n| Job | Default |\n|---|---|\n| Remembering | Search |\n\n## Other")
+        self.swap(TOPIC, "## Practical examples", "## Best\n\nText.\n\n## Practical examples")
+        self.assertEqual([problem.split(":")[0] for problem in self.problems()], ["best-fit.md", TOPIC])  # the page must justify it
+        self.swap(TOPIC, "## Open questions", self.HIGH.format("Remembering", NOTES[0], "Search beat all stores"))
+        self.assertEqual(self.problems(), [])
+        (self.root / "best-fit.md").write_text(row.format(NOTES[1]), "utf-8")
+        self.one_problem("best-fit.md", "Remembering")
+
+    def test_a_lesson_needs_its_record(self):
+        lessons = Path("ledger/lessons.md")
+        self.copy("lesson.md", lessons)
+        self.assertEqual(self.problems(lessons), [])
+        self.swap(lessons, "- **Baseline:**", "- **Before:**")
+        self.one_problem(lessons.as_posix(), "L-001 needs Baseline", lessons)
+        self.swap(lessons, "- **Before:**", "- **Baseline:**")
+        self.swap(lessons, "- **Status:** Proposed", "- **Status:** Great")
+        self.one_problem(lessons.as_posix(), "L-001", lessons)
 
     def test_note_needs_its_sections(self):
         self.swap(NOTES[0], "## Limits", "## Other")
@@ -96,14 +248,14 @@ class Checks(unittest.TestCase):
 
     def test_answered_with_sources_read_only_as_a_summary(self):
         self.answered("ABBC")
-        self.meta(NOTES[0], depth="summary")
+        self.meta(NOTES[0], depth="L1")
         self.assertEqual(self.problems(), [])
-        self.meta(NOTES[1], depth="summary")
+        self.meta(NOTES[1], depth="L1")
         self.one_problem(TOPIC, "read beyond the summary, not 2")
 
     def test_answered_needs_a_strong_source_that_was_read(self):
         self.answered("ACCC")
-        self.meta(NOTES[0], depth="summary")
+        self.meta(NOTES[0], depth="L1")
         self.one_problem(TOPIC, "strong")
 
     def test_answered_with_two_sources(self):

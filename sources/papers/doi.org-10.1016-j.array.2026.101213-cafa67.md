@@ -3,7 +3,8 @@ id: web:doi.org/10.1016/j.array.2026.101213
 url: https://doi.org/10.1016/j.array.2026.101213
 published: "2026-09-01"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [industry-logistics,multi-agent-systems]
 ---

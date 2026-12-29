@@ -3,7 +3,7 @@ id: web:addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-a
 url: https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-ai-act-ai-omnibus-formally-adopted
 published: "2026-07-01"
 read: "2026-12-29"
-depth: full
+depth: L2
 grade: C
 topics: [law]
 ---

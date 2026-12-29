@@ -3,7 +3,7 @@ id: web:rits.shanghai.nyu.edu/ai/meta-hasnt-given-up-on-open-source-muse-spark-l
 url: https://rits.shanghai.nyu.edu/ai/meta-hasnt-given-up-on-open-source-muse-spark-launches-as-open-weight-plans-continue
 published: "2026-04-09"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: D
 topics: [models-for-agents]
 ---

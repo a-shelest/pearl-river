@@ -3,7 +3,7 @@ id: web:openai.com/index/bbva
 url: https://openai.com/index/bbva
 published: "2026-06-11"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [industry-finance]
 ---

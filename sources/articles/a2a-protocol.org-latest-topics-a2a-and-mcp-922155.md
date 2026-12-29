@@ -3,7 +3,7 @@ id: web:a2a-protocol.org/latest/topics/a2a-and-mcp
 url: https://a2a-protocol.org/latest/topics/a2a-and-mcp/
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [tools-and-protocols,multi-agent-systems]
 ---

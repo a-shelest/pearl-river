@@ -3,7 +3,7 @@ id: web:huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 url: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [companies,models-for-agents,operations-and-cost]
 ---

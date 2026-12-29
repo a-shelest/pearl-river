@@ -3,7 +3,7 @@ id: web:doi.org/10.1145/3832783.3834335
 url: https://doi.org/10.1145/3832783.3834335
 published: "2026-10-07"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [practice, operations-and-cost]
 ---

@@ -1,6 +1,6 @@
 ---
 status: Answered
-confidence: high
+confidence: medium
 applies_to: "Tutors built on language models, for school and university students. Mostly chat tutors and not agents that act"
 tested: no
 reviewed: "2026-12-29"
@@ -17,6 +17,8 @@ Which uses of agents and tutors help people learn, measured in real courses.
 Use a tutor that guides and does not answer, give it the right solutions to the exercises, tie it to the lesson, and plan when students use it. Good designs match human tutors on the topic at hand. On a broad standard test the gain is small: a two-year trial in 18 schools found about as much as from the same exercises without AI. Simply adding a tutor to a course did harm in one large trial, and most students seldom use it. Always test students without the tool.
 
 *Changed on 2026-12-28: more careful than before, because two large trials from October 2026 found no gain on broad tests and grades. A two-year trial from August 2026 found a small one.*
+
+*Changed on 2026-12-29: confidence lowered from high to medium. High now needs a strong source that was reviewed critically, and none of these has been yet.*
 
 ## What is known
 

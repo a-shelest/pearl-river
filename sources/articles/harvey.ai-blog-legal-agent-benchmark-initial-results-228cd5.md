@@ -3,7 +3,7 @@ id: web:harvey.ai/blog/legal-agent-benchmark-initial-results
 url: https://www.harvey.ai/blog/legal-agent-benchmark-initial-results
 published: "2026-05-26"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [industry-legal, evaluation]
 ---

@@ -3,7 +3,7 @@ id: web:bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content
 url: https://www.bbc.co.uk/mediacentre/2025/new-ebu-research-ai-assistants-news-content
 published: "2025-10-22"
 read: "2026-12-28"
-depth: full
+depth: L2
 grade: B
 topics: [industry-media-and-marketing,evaluation]
 ---

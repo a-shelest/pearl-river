@@ -3,7 +3,7 @@ id: web:gibsondunn.com/wp-content/uploads/2026/03/eu-product-liability-directive
 url: https://www.gibsondunn.com/wp-content/uploads/2026/03/eu-product-liability-directive-responding-to-software-ai-and-complex-supply-chains.pdf
 published: "2026-03-01"
 read: "2026-12-29"
-depth: full
+depth: L2
 grade: C
 topics: [law]
 ---

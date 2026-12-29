@@ -3,7 +3,7 @@ id: web:epoch.ai/benchmarks/reviews
 url: https://epoch.ai/benchmarks/reviews
 published: "2026-12-24"
 read: "2026-12-28"
-depth: full
+depth: L2
 grade: B
 topics: [evaluation,models-for-agents]
 ---

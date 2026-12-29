@@ -6,6 +6,7 @@ from pathlib import Path
 from scripts.pearl.files import name_problem, parse_page
 
 ATTACHMENTS = "sources/attachments/"
+AUDITS = "ledger/audits.md"  # what an audit found stays as it was written, also when the note is corrected later
 OPEN_LICENCES = ("cc0", "cc by", "cc-by", "public domain", "mit", "apache", "bsd")
 SECRETS = {
     "an AWS key": r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b",
@@ -75,6 +76,14 @@ def _licence_problem(root, path, head):
     return None
 
 
+def _history_problem(root, commit):
+    """The record of audits only grows. Every commit is checked, so putting a line back later does not hide a change."""
+    before = run_git(root, "show", f"{commit}^:{AUDITS}", check=False)
+    if before and not run_git(root, "show", f"{commit}:{AUDITS}", check=False).startswith(before):
+        return f"{AUDITS} (commit {commit[:7]}): changes an earlier audit. Only add lines at the end"
+    return None
+
+
 def check_outgoing(root, base="origin/main", head="HEAD"):
     root = Path(root)
     settings = parse_page(run_git(root, "show", f"{base}:config.md"))[0]
@@ -96,6 +105,8 @@ def check_outgoing(root, base="origin/main", head="HEAD"):
             if suspicious:
                 found = _findings(_added(root, commit, path))
                 problems += [f"{shown} ({where}): contains {what}" for what in found]
+            if path == AUDITS:
+                problems.append(_history_problem(root, commit))
             if path.startswith(ATTACHMENTS):
                 attachments.add(path.removesuffix(".md"))
     for path in sorted(attachments):

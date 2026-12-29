@@ -3,7 +3,7 @@ id: web:cloud.google.com/products/observability/pricing
 url: https://cloud.google.com/products/observability/pricing
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice,cloud]
 ---

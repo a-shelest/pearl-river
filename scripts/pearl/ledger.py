@@ -172,6 +172,11 @@ def finish_run(root, run_id, status, next_items, now, changed=None, problems=Non
     meta, _ = read_page(run_file(root, run_id))
     queued = _read_queue(root)
     left = [item for item in meta["planned"] if item not in meta["done"] and item in queued]
+    if status != "interrupted":  # it had its turn, so items of the same reason that waited longer go first
+        for item in left:
+            if queued[item]["reason"] != 1:
+                queued[item]["added"] = max(queued[item]["added"], local_date(now))
+        _write_queue(root, queued)
     parts = []
     if changed is not None:
         parts.append(_section("Pages changed", changed, "None."))

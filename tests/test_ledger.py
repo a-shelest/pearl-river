@@ -170,6 +170,14 @@ class Ledger(unittest.TestCase):
         log_item(self.root, "r1", "x", "note written")
         self.assertEqual(self.queue(), [])
 
+    def test_an_item_that_stays_open_lets_others_go_first(self):
+        put(self.root, item("a", 4))
+        put(self.root, item("b", 4))
+        put(self.root, item("urgent", 1))
+        self.start("r1", ["a", "urgent"])
+        finish_run(self.root, "r1", "finished", [], NOW + datetime.timedelta(days=1))
+        self.assertEqual(self.queue(), ["urgent", "b", "a"])
+
     def test_unfinished_item_keeps_its_place_in_the_queue(self):
         put(self.root, item("x", 4))
         self.start("r1", ["x"])

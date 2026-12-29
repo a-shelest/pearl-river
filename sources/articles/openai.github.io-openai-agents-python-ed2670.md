@@ -3,7 +3,7 @@ id: web:openai.github.io/openai-agents-python
 url: https://openai.github.io/openai-agents-python/
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [frameworks-and-platforms]
 ---

@@ -3,7 +3,7 @@ id: web:openai.com/business/customer-stories/qodo
 url: https://openai.com/business/customer-stories/qodo
 published: "2026-12-18"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [agentic-software-development,models-for-agents]
 ---

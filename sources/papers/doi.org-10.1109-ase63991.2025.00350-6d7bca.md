@@ -3,7 +3,7 @@ id: web:doi.org/10.1109/ase63991.2025.00350
 url: https://doi.org/10.1109/ase63991.2025.00350
 published: "2025-11-16"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [practice]
 ---

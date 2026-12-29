@@ -3,7 +3,8 @@ id: web:doi.org/10.1109/access.2026.3764482
 url: https://doi.org/10.1109/access.2026.3764482
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [practice, safety-and-security]
 ---

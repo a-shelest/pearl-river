@@ -3,7 +3,8 @@ id: web:doi.org/10.1287/msom.2024.1459
 url: https://doi.org/10.1287/msom.2024.1459
 published: "2026-05-07"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [industry-finance,industry-service]
 ---

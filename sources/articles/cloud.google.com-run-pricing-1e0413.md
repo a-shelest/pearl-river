@@ -3,7 +3,7 @@ id: web:cloud.google.com/run/pricing
 url: https://cloud.google.com/run/pricing
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

@@ -3,7 +3,7 @@ id: github:fission-ai/openspec
 url: https://github.com/Fission-AI/OpenSpec
 published: "2025-08-05"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [agentic-software-development,frameworks-and-platforms]
 ---

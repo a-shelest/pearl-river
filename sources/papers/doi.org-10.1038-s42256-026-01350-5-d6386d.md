@@ -3,7 +3,7 @@ id: web:doi.org/10.1038/s42256-026-01350-5
 url: https://doi.org/10.1038/s42256-026-01350-5
 published: "2026-12-16"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-science,tools-and-protocols,memory]
 ---

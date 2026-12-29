@@ -3,7 +3,7 @@ id: github:openclaw/openclaw
 url: https://github.com/openclaw/openclaw
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [personal-assistants,safety-and-security]
 ---

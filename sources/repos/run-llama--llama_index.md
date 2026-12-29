@@ -3,7 +3,7 @@ id: github:run-llama/llama_index
 url: https://github.com/run-llama/llama_index
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [memory-documents-and-retrieval,retrieval-and-rag]
 ---

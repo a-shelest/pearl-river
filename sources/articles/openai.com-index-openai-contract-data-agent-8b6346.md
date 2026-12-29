@@ -3,7 +3,7 @@ id: web:openai.com/index/openai-contract-data-agent
 url: https://openai.com/index/openai-contract-data-agent
 published: "2025-09-29"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [industry-finance,practice-documents]
 ---

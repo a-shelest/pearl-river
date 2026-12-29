@@ -3,7 +3,7 @@ id: web:doi.org/10.3390/make8120414
 url: https://doi.org/10.3390/make8120414
 published: "2026-12-01"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [industry-manufacturing,evaluation]
 ---

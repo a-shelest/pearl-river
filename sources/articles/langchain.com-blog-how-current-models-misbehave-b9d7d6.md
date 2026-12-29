@@ -3,7 +3,7 @@ id: web:langchain.com/blog/how-current-models-misbehave
 url: https://www.langchain.com/blog/how-current-models-misbehave
 published: "2026-12-23"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [safety-and-security,models-for-agents,human-oversight]
 ---

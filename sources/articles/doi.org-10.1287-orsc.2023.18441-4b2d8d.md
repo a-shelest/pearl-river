@@ -3,7 +3,7 @@ id: web:doi.org/10.1287/orsc.2023.18441
 url: https://doi.org/10.1287/orsc.2023.18441
 published: "2024-09-24"
 read: "2026-12-29"
-depth: summary
+depth: L1
 grade: A
 topics: [effects-on-jobs]
 ---

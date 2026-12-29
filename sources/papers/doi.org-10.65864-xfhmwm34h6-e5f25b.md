@@ -3,7 +3,7 @@ id: web:doi.org/10.65864/xfhmwm34h6
 url: https://doi.org/10.65864/xfhmwm34h6
 published: "2026-03-25"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: B
 topics: [industry-human-resources]
 ---

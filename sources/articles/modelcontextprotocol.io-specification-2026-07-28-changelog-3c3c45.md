@@ -3,7 +3,7 @@ id: web:modelcontextprotocol.io/specification/2026-07-28/changelog
 url: https://modelcontextprotocol.io/specification/2026-07-28/changelog
 published: "2026-07-28"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [tools-and-protocols]
 ---

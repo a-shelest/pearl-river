@@ -3,7 +3,7 @@ id: github:openhands/openhands
 url: https://github.com/OpenHands/OpenHands
 published: "unknown"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [coding-agents,human-oversight]
 ---

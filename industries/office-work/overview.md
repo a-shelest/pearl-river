@@ -53,7 +53,7 @@ Do not let an agent finish office jobs alone yet. In tests it completed only a p
 
 ## Best choice for each type of job
 
-**Helping staff with email, meetings and texts.** Default: an assistant inside the office programs, with training for each role. High confidence that it saves some time, low that a department produces more.
+**Helping staff with email, meetings and texts.** Default: an assistant inside the office programs, with training for each role. Medium confidence that it saves some time, low that a department produces more. *Changed on 2026-12-29: the first was high, which now needs reviewed evidence for this very choice.*
 
 | If this matters most | Change the default like this |
 |---|---|

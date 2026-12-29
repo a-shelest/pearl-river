@@ -3,7 +3,7 @@ id: web:telekom.com/en/newsroom/latest-updates/media-information/2026/2/mindr-ai
 url: https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/mindr-ai-agents-in-telekom-network
 published: "2026-02-25"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [industry-telecoms, human-oversight]
 ---

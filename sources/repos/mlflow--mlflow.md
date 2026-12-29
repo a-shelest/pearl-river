@@ -3,7 +3,7 @@ id: github:mlflow/mlflow
 url: https://github.com/mlflow/mlflow
 published: "2018-06-05"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [operations-and-cost, evaluation]
 ---

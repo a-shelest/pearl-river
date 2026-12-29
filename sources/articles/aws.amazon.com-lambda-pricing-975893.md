@@ -3,7 +3,7 @@ id: web:aws.amazon.com/lambda/pricing
 url: https://aws.amazon.com/lambda/pricing/
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice,cloud]
 ---

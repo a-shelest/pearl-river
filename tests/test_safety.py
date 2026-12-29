@@ -28,6 +28,22 @@ class Safety(unittest.TestCase):
     def test_normal_note_is_safe(self):
         self.assertEqual(self.problems("sources/papers/2607.22807.md", "The key finding is that sk-learn helps.\n"), [])
 
+    def test_audit_records_only_grow(self):
+        log = "ledger/audits.md"
+        self.assertEqual(self.problems(log, "head\n| one |\n"), [])
+        self.assertEqual(self.problems(log, "head\n| one |\n| two |\n"), [])
+        git(self.repo, "push", "-q")
+        for number, changed in enumerate(("head\n| ONE |\n| two |\n", "head\n| two |\n", "head\n| new |\n| one |\n| two |\n")):
+            with self.subTest(number):
+                found = self.problems(log, changed)
+                self.assertEqual(len(found), 1, found)
+                self.assertIn("audit", found[0])
+                commit(self.repo, log, "head\n| one |\n| two |\n")
+                self.assertTrue(check_outgoing(self.repo), "putting it back later does not hide it")
+                git(self.repo, "reset", "-q", "--hard", "origin/main")
+        git(self.repo, "rm", "-q", log), git(self.repo, "commit", "-q", "-m", "remove")
+        self.assertEqual(len(check_outgoing(self.repo)), 1)
+
     def test_nothing_to_push_is_safe(self):
         self.assertEqual(check_outgoing(self.repo), [])
 

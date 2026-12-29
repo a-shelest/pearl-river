@@ -3,7 +3,7 @@ id: web:learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/da
 url: https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/data-store-decision-tree
 published: "2026-12-01"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

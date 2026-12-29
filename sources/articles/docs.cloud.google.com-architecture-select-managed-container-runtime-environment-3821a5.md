@@ -3,7 +3,7 @@ id: web:docs.cloud.google.com/architecture/select-managed-container-runtime-envi
 url: https://docs.cloud.google.com/architecture/select-managed-container-runtime-environment
 published: "2026-12-28"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [practice]
 ---

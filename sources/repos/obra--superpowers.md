@@ -3,7 +3,7 @@ id: github:obra/superpowers
 url: https://github.com/obra/superpowers
 published: "2025-10-09"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: C
 topics: [agentic-software-development,frameworks-and-platforms]
 ---

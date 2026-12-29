@@ -3,7 +3,7 @@ id: web:anthropic.com/engineering/claude-code-auto-mode
 url: https://www.anthropic.com/engineering/claude-code-auto-mode
 published: "2026-03-25"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [human-oversight,safety-and-security]
 ---

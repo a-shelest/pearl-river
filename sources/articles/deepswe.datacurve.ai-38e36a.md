@@ -3,7 +3,7 @@ id: web:deepswe.datacurve.ai
 url: https://deepswe.datacurve.ai
 published: "2026-09-22"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: B
 topics: [models-for-agents,operations-and-cost,evaluation]
 ---

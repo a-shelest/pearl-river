@@ -3,7 +3,7 @@ id: web:docs.iza.org/dp18989.pdf
 url: https://docs.iza.org/dp18989.pdf
 published: "unknown"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: B
 topics: [industry-education]
 ---

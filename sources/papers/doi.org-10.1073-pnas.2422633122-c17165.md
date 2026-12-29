@@ -3,7 +3,7 @@ id: web:doi.org/10.1073/pnas.2422633122
 url: https://doi.org/10.1073/pnas.2422633122
 published: "2025-06-25"
 read: "2026-12-29"
-depth: main
+depth: L2
 grade: A
 topics: [human-oversight]
 ---

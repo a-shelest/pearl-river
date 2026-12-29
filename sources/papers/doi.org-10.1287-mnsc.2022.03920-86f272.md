@@ -3,7 +3,7 @@ id: web:doi.org/10.1287/mnsc.2022.03920
 url: https://doi.org/10.1287/mnsc.2022.03920
 published: "2025-10-01"
 read: "2026-12-28"
-depth: summary
+depth: L1
 grade: A
 topics: [industry-customer-service]
 ---

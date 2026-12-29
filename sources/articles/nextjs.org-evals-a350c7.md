@@ -3,7 +3,7 @@ id: web:nextjs.org/evals
 url: https://nextjs.org/evals
 published: "2026-12-28"
 read: "2026-12-28"
-depth: full
+depth: L2
 grade: C
 topics: [practice-languages,models-for-agents,evaluation]
 ---

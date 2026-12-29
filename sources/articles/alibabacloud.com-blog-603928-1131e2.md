@@ -3,7 +3,7 @@ id: web:alibabacloud.com/blog/603928
 url: https://www.alibabacloud.com/blog/603928
 published: "2026-12-23"
 read: "2026-12-28"
-depth: main
+depth: L2
 grade: C
 topics: [companies,workflows-and-orchestration]
 ---

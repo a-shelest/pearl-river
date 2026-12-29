@@ -3,7 +3,7 @@ id: web:doi.org/10.1038/s41586-025-09442-9
 url: https://doi.org/10.1038/s41586-025-09442-9
 published: "2025-07-29"
 read: "2026-12-29"
-depth: summary
+depth: L1
 grade: A
 topics: [industry-science,industry-health,multi-agent-systems]
 ---

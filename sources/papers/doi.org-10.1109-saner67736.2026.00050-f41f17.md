@@ -3,7 +3,8 @@ id: web:doi.org/10.1109/saner67736.2026.00050
 url: https://doi.org/10.1109/saner67736.2026.00050
 published: "2026-03-01"
 read: "2026-12-28"
-depth: summary
+depth: L1
+blocked: "2026-12-29"
 grade: A
 topics: [practice-coding,practice-languages]
 ---
