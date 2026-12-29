@@ -23,7 +23,7 @@ Outside China, use it for its models, not for its agent builder, which is closed
 - A separate service for customers around the world, Qwen Cloud, opened in May 2026. Ready skills let an agent operate more than 60 of the company's cloud products. ([Qwen Cloud and skills](../sources/articles/alibabacloud.com-blog-603186-3f597c.md))
 - Its service for running agents is called AgentCore, the same name as a service of AWS. The company advises two identities: one that may create agents and one that the new agent uses. ([Alibaba's AgentCore](../sources/articles/alibabacloud.com-blog-603932-a9f6cd.md))
 - AgentScope Durable, an open tool, saves the steps of long work so that it can go on after a failure. ([agents that outlive their process](../sources/articles/alibabacloud.com-blog-603928-1131e2.md))
-- At Alibaba's shop Taobao, chats handled with an agent were 16.8% shorter, and ratings fell. ([Alibaba experiment](../sources/papers/2605.14830.md))
+- At Alibaba's shop Taobao, chats that suited an agent were 16.8% shorter with it, and their ratings fell. ([Alibaba experiment](../sources/papers/2605.14830.md))
 - An assistant that suggests answers made Alibaba's support staff faster and better rated, most of all the weakest. ([assistant for support staff](../sources/papers/2603.29888.md))
 
 ## Approaches compared

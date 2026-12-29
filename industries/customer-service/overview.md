@@ -18,8 +18,8 @@ Agents make support faster, and customers can like it less. In the best study re
 
 ## What is known
 
-- In a randomised experiment at Alibaba's Taobao, chats of a suitable kind became 16.8% shorter on average. Ratings fell by 0.41 points. ([Alibaba experiment](../../sources/papers/2605.14830.md))
-- People repaired technical failures of the agent well, but not conversations with customers who were already angry. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+- In a randomised experiment at Alibaba's Taobao, chats of a suitable kind became 16.8% shorter on average, and all chats together 3.2%. Ratings of the suitable chats fell by 0.41 points of five, and by 0.86 where the agent finished alone. ([Alibaba experiment](../../sources/papers/2605.14830.md))
+- People repaired technical failures of the agent well, but not conversations with customers who were already angry. Where workers stepped in by themselves, which was earlier, the loss was smaller, but ratings still fell by 0.52 points. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - Workers gave more attention to the other chats, which became better. ([Alibaba experiment](../../sources/papers/2605.14830.md))
 - At a Norwegian insurance company a language model gave more fitting answers than a chatbot with fixed answers, 83 against 62%. It passed on 19% of customers, against 42%. ([fixed or free answers in service](../../sources/papers/doi.org-10.1080-10447318.2026.2774635-958865.md))
 - At a large bank, five agents pleased customers more than their older versions did, and still less than expert people: by 1.1 points for cards and 23.6 for debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))

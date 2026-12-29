@@ -28,7 +28,7 @@ Second edition, 2026-12-28. It replaces the first edition of the same day, which
 ## Industry
 
 - Large trials now exist. A selling agent raised income by 10% for each visitor on 100 sites, by its maker's own trial. ([selling agent on 100 websites](sources/papers/2610.25461.md))
-- In support, chats became 16.8% shorter while ratings fell. ([Alibaba experiment](sources/papers/2605.14830.md))
+- In support, chats that suited an agent became 16.8% shorter while their ratings fell. All chats together became 3.2% shorter. ([Alibaba experiment](sources/papers/2605.14830.md))
 - Voice agents that interviewed 70,000 applicants led to 12% more offers, with people deciding. ([interviews by voice agents](sources/papers/2607.28222.md))
 - Office assistants save about one to two hours a week for those who use them. No trial read here shows that a whole department produces more. ([office work](industries/office-work/overview.md))
 - By voice, agents finish far fewer tasks than in text: at most 51% against 85% in one test. ([voice agents](topics/voice-agents/overview.md))
