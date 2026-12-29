@@ -64,7 +64,7 @@ From least to most freedom. Move down only when the line above fails your test.
 | One call to a model | The answer needs no actions | [Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md) |
 | Fixed workflow with model steps | You can list the steps | [workflows](../workflows-and-orchestration/overview.md) |
 | One agent with tools | The steps differ from case to case | [tools](../tools-and-protocols/overview.md), [oversight](../human-oversight/overview.md) |
-| Several agents | The work splits into independent parts | [multi-agent systems](../multi-agent-systems/overview.md) |
+| Several agents | The work splits into independent parts, and waiting time comes first or one tuned agent falls short | [multi-agent systems](../multi-agent-systems/overview.md) |
 
 ## Best choice for each type of job
 

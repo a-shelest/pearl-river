@@ -46,7 +46,7 @@ Fix the steps in code wherever you know them, and let the model decide only wher
 | One model call with good context | Single questions, sorting, rewriting | No actions, no checking | [Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md) |
 | Fixed workflow with model steps | Known processes, high volume | Breaks on cases nobody foresaw | [agents in production](../../sources/papers/2512.04123.md), [compiled workflows](../../sources/papers/2611.36322.md) |
 | Agent inside limits | Varied tasks whose steps you cannot list | Costs more and is harder to test | [IKEA](../../sources/papers/2612.30628.md), [fixed or agentic RAG](../../sources/papers/2601.07711.md) |
-| Several agents | Independent parts | See [multi-agent systems](../multi-agent-systems/overview.md) | [agents in production](../../sources/papers/2512.04123.md) |
+| Several agents | Independent parts, when waiting time comes first or one tuned agent falls short | See [multi-agent systems](../multi-agent-systems/overview.md) | [agents in production](../../sources/papers/2512.04123.md) |
 
 ## Best choice for each type of job
 

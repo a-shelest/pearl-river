@@ -14,7 +14,9 @@ When several agents beat one, how they divide work, and how they fail.
 
 ## Short answer
 
-Start with one agent. Averaged over many tasks, teams do no better than one agent and cost more, and with the newest models one well-tuned agent matched or beat every team tested. Add agents when three things are true: the work splits into parts that do not depend on each other, one agent is not good enough yet, and something checks the combined result. Keeping permissions apart for safety is another good reason. Do not use debate by default.
+Start with one agent. Averaged over many tasks, teams do no better than one agent and cost more, and with the newest models one well-tuned agent matched or beat every team tested. That also holds for work that splits into independent parts: let one agent do them in turn, and first give it the steps that a team would follow. Use a lead agent that hands out such parts and checks the combined result in two cases: waiting time comes first, or a fair test shows that the tuned agent still falls short. The second case was seen mostly with older or weaker models that give up early in long searches. Keeping permissions apart for safety is another good reason. Do not use debate by default.
+
+*Changed on 2026-12-29: splitting work is no longer enough reason to try a team when one agent falls short. Tune the one agent first, because a comparison with equal tuning found that the steps of a team help and the separate agents mostly do not.*
 
 ## What is known
 
@@ -87,7 +89,7 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 | Job | Default | Choose something else when |
 |---|---|---|
 | Most work | One agent with good tools and a check at the end | See the next rows |
-| Work that splits into independent parts | One agent that does the parts in turn | Waiting time comes first, or your model gives up early in long searches: one lead agent hands out parts and checks the result |
+| Work that splits into independent parts | One agent that does the parts in turn | Waiting time comes first, or the tuned agent still falls short in a fair test, for example because the model gives up early in long searches: one lead agent hands out parts and checks the result |
 | Long research in documents | One agent that drafts, checks for unproven points and searches again | The model is weak or old: fresh agents for parts of the search |
 | Steps that depend on each other | One agent | Nothing in the evidence so far |
 | Higher accuracy on questions with a checkable answer | Ask twice, and ask more only when the answers differ | One try is already good: the gain is small |

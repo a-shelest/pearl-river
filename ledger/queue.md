@@ -12,7 +12,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
-| gap:test-f2 | 1 | best-fit.md and the multi-agent page differ on work that splits into independent parts. The page (2026-12-29) starts with one agent and adds a lead agent only for waiting time or a model that gives up early. The best-fit row (2026-12-28) and the short answer add it when one agent is not good enough. Decide and align | 2026-12-29 |
 | gap:test-f3 | 1 | Safety page credits LivePI's perfect result to rule checks alone. Its note says a filter was used too, rules were partly written after seeing the attacks, and no attacker knew the defence. The page also leaves out that the repeat of Progent lost more than 40% of completed tasks in two of three groups. The part on defences that held also lists findings that are not defences | 2026-12-29 |
 | gap:test-f5 | 1 | Web API language page contradicts itself on C#: the table says not measured, but two C# studies are cited, and an open question asks for evidence. For low running cost the page says Rust or Java before Go and C#, while best-fit.md lists all four. | 2026-12-29 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
