@@ -20,7 +20,7 @@ Use a steady flow of small, checkable tasks, limit how many wait for review, and
 
 ### Sprints and estimates
 
-- A team that built an insurance platform with agents dropped sprints and estimates for a steady flow of work, and finished early by its own count. ([insurance platform](../../sources/papers/2612.15607.md))
+- A team that built an insurance platform with agents dropped sprints and estimates for a steady flow of work, and finished early by its own count. It kept a monthly look back and rough sizes for budget talks. Its team, tools and support changed at the same time, so the early finish can't be credited to the missing sprints. ([insurance platform](../../sources/papers/2612.15607.md))
 - One person with eight agents reports that weekly sprints with firm rules worked. ([one person and eight agents](../../sources/articles/scrum.org-node-110627-8a9bca.md))
 
 ### Who plans
