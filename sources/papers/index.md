@@ -842,7 +842,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](2612.28038.md) | 2026-12-17 | B | operations-and-cost, memory |
 | ["Fix This, Please": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent](2612.28460.md) | 2026-12-17 | B | operations-and-cost, agentic-software-development |
 | [What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems](2612.28759.md) | 2026-12-17 | B | multi-agent-systems, workflows-and-orchestration |
-| [SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](2612.29124.md) | 2026-12-17 | B | operations-and-cost, agentic-software-development, practice |
+| [SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents](2612.29124.md) | 2026-12-17 | A | operations-and-cost, agentic-software-development, practice |
 | [The BESSER method: a Low-Code Workflow for Reliable Agentic Development](2612.29338.md) | 2026-12-17 | C | agentic-software-development, workflows-and-orchestration |
 | [VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control](2612.29465.md) | 2026-10-29 | C | evaluation, operations-and-cost |
 | [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](2612.29645.md) | 2026-12-17 | C | safety-and-security, tools-and-protocols |

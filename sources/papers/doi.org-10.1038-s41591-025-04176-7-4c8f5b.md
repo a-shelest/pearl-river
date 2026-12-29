@@ -15,7 +15,7 @@ topics: [human-oversight, industry-health-and-life-sciences]
 
 Patients spent about 3.5 minutes with the chatbot. Physicians read its report for about 15 seconds. The time that patients waited did not change.
 
-Where the physician's notes could be compared, the report mostly agreed with them. It disagreed in 3 to 6% of cases. For about a quarter of the cases there was no note to compare with.
+Where the physician's notes could be compared, the report mostly agreed with them. It disagreed in 3 to 6% of cases. For a quarter to almost a third there was no note to compare with.
 
 ## What we conclude
 

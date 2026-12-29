@@ -56,7 +56,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - Models found less than 55% of the faults placed in the work of research agents. ([research judges](../../sources/papers/2605.19196.md))
 - For voice conversations, models judged directness much as people did, but not safety. In telecoms people found 99% of risky steps confirmed, and the models about 19%. ([voice judges](../../sources/papers/2608.24314.md))
 - People are not a perfect measure either. Maintainers accepted only 68% of human changes that had really been merged, so include human work as a baseline. ([METR](../../sources/articles/metr.org-notes-2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-ma-8d8218.md))
-- In real use 74% of teams rely mainly on people, and 75% have no formal benchmark. ([agents in production](../../sources/papers/2512.04123.md))
+- In real use, people are the most common judges: 23 of 31 teams that answered use them, and 16 also let a model judge. Of 20 interviewed teams 15 have no benchmark. Corrected on 2026-12-30: this line said that 74% rely mainly on people. ([agents in production](../../sources/papers/2512.04123.md))
 - This is changing. In a supplier's survey from the end of 2026, 70% use a model as judge, but only 12% are very confident that they would quickly notice an agent getting worse. ([LangChain survey](../../sources/articles/langchain.com-state-of-agent-engineering-7c5d29.md))
 
 ### How many runs

@@ -18,7 +18,7 @@ Try plain code first. If you need a library, take LangGraph for Python or TypeSc
 
 ## What is known
 
-- On the same model, four libraries nearly always solved the same simple tasks. CrewAI used 10 to 20 times the tokens of AutoGen. ([framework test](../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- On the same model, four libraries nearly always solved the same three tiny tasks. CrewAI used 11 to 18 times the tokens of AutoGen. ([framework test](../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - LangGraph scored best of ten on 14 good practices, closely followed by LangChain and CrewAI. Projects built on LangGraph were most often kept up to date. Nobody measured whether such points make better agents. ([framework practices](../sources/papers/2612.36371.md))
 - The bugs of five libraries look alike, and most are in the part that connects to models. ([framework bugs](../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
 - For answers in a fixed form PydanticAI, LangGraph and DSPy did best in 5,400 runs. CrewAI, Agno and the plain library of the model's maker did much worse in the versions used. This was one small model, and the connecting code may explain part of it. ([six ways to get structured answers](../sources/papers/2611.27106.md))

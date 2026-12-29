@@ -14,12 +14,12 @@ What to build an agent with: plain code, a library, or a ready-made [harness](..
 
 ## Short answer
 
-Write the first version as plain code that calls the model directly. The core is a short loop, and most teams with agents in real use work this way. Take a framework when you need what is hard to build: progress that survives failures, waiting for people, or a record of each run. Among open ones LangGraph has the best evidence so far, and Microsoft Agent Framework fits teams that use C#. In a test with simple tasks no framework gave better answers than another.
+Write the first version as plain code that calls the model directly. The core is a short loop, and 17 of 20 interviewed teams with agents in real use work this way. In a wider survey 61% do use a framework. Take a framework when you need what is hard to build: progress that survives failures, waiting for people, or a record of each run. Among open ones LangGraph has the best evidence so far, and Microsoft Agent Framework fits teams that use C#. In a test with simple tasks no framework gave better answers than another.
 
 ## What is known
 
-- Success depends on the model, not the framework. In 450 runs on simple tasks, four frameworks nearly always reached the same rate. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
-- Cost differs a lot: CrewAI used 10 to 20 times the tokens of AutoGen for the same tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- In 450 runs on three tiny tasks, four frameworks nearly always solved the same ones. Harder tasks were not tried. Corrected on 2026-12-30: this line said that success depends on the model and not the framework, but most models scored the same too. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- Cost differs a lot: CrewAI used 11 to 18 times the tokens of AutoGen for the same tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - 17 of 20 interviewed teams with agents in real use built their own code, and two had moved away from a framework. In the wider survey 61% use one, most often LangChain or LangGraph. ([agents in production](../../sources/papers/2512.04123.md))
 - Suppliers give the same advice: begin with direct calls, because a framework can hide what the model receives. ([Anthropic on agents](../../sources/articles/anthropic.com-engineering-building-effective-agents-090bba.md))
 - LangGraph scored best of ten frameworks on 14 good practices, and projects built on it were most often kept up to date. ([framework practices](../../sources/papers/2612.36371.md))

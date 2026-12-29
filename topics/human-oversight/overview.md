@@ -44,7 +44,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 
 ### Checking results
 
-- 74% of teams with agents in real use rely mainly on people to judge results. ([agents in production](../../sources/papers/2512.04123.md))
+- People are the most common judges of agents in real use: 23 of 31 teams that answered use them, often beside other ways. Corrected on 2026-12-30: this line said that 74% rely mainly on people. ([agents in production](../../sources/papers/2512.04123.md))
 - Developers check at four moments: limits before the start, planning together, watching, and review at the end. ([how developers oversee agents](../../sources/papers/2606.05391.md))
 - Show a suggestion to the person who has to act. At Meta reviewers took over 5% longer when they saw suggested repairs, and showing them only to the author removed that. ([repairs for review comments at Meta](../../sources/papers/2507.13499.md))
 - Training alone does not protect people. Physicians with 20 hours of training on AI still followed wrong advice. ([wrong advice sticks](../../sources/papers/doi.org-10.1056-aioa2501001-fbe280.md)) A view that shows where person and model differ helped. ([first think, then compare](../../sources/papers/doi.org-10.1038-s41746-026-02545-1-8b9d25.md))

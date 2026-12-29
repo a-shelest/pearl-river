@@ -28,7 +28,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - Switching models inside a task loses the cache. One planned handoff from the strong to the cheap model saved about 42% with nearly the same success, in a test of mostly routine tasks. On complex ones it lost up to 8 points. ([strong model first, then one handoff](../../sources/papers/2612.10269.md))
 - Subagents made one harness 3 times as dear on one test and 14 times on another, without better results that could be shown. ([HarnessTax](../../sources/papers/2612.05657.md))
 - In a team of agents that builds software, the rounds of review used 59.4% of the tokens. ([where the tokens go](../../sources/papers/2601.14470.md))
-- One framework used 10 to 20 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
+- One framework used 11 to 18 times the tokens of another for the same simple tasks. ([framework benchmark](../../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Correction rounds produce 57% of the output of a handed-over coding task when the developer has to steer. ([Copilot cost](../../sources/papers/2612.28460.md))
 - In a simulation a bought platform was cheaper than 12 agents built inside in 74% of the draws, but still needed 44% of the staff days. ([build, buy or share](../../sources/papers/2612.31632.md))
 - A lower price per token can mean a higher price per task, because weaker setups need more steps. ([energy per task](../../sources/papers/2610.32417.md))
