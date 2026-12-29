@@ -25,9 +25,9 @@ Expect more code, more complex code and more warnings. Run a code checker on eve
 - Asking for quality at the start does not stop decay. The structure of programs that agents extended step by step got worse in 77% of runs. ([code that gets worse](../../sources/papers/2603.24755.md))
 - Agents solved up to 13.1% fewer follow-up tasks on top of code by an agent than on top of code by a person, though both had passed the same tests. Length and complexity did not explain it. Changed checks of input and changed handling of errors did. ([building on agents' code](../../sources/papers/2606.21804.md))
 - Of 403 changes by agents that should make code easier to read, 56.1% made the measure for easy maintenance worse. ([changes for readability](../../sources/papers/2603.13723.md))
-- Projects with written rules for their AI tools saw about half the growth in complexity. ([a few pages of Markdown](../../sources/papers/2608.25241.md))
+- Projects with written rules for their AI tools saw about half the growth in complexity. The rules may not be the reason, because most were added with the agent or later. ([a few pages of Markdown](../../sources/papers/2608.25241.md))
 - One expert kept a very large build under control by turning each repeated failure into a permanent check. The checks and tests became larger than the product. ([cheap code, costly judgment](../../sources/papers/2607.01087.md))
-- With strong models, simple software around the model is enough: a command line, a plan and simple rules for dropping old output. ([harness design](../../sources/papers/2609.20804.md))
+- With strong models, keep the software around the model simple: a plan and simple rules for dropping old output. The largest of four models also did better with only a command line, but another strong one then solved 23 of 100 fewer repairs. ([harness design](../../sources/papers/2609.20804.md))
 - Agents do not stop by themselves when asked to improve code, and may rewrite it many times over. Name one problem and a point to stop. ([endless tidying](../../sources/papers/2610.36346.md))
 - Agents rarely say that nothing needs to change. They changed code in 35 to 65% of cases where the problem had already been fixed. ([agents that act when nothing is needed](../../sources/papers/2605.07769.md))
 - They also believe what they are told. Codex and a DeepSeek harness acted on 96 to 100% of false claims about the code, though the proof was mostly on their screen. One instruction to check the claim first repaired this. ([agents that believe false claims](../../sources/papers/2612.01056.md))
@@ -80,7 +80,7 @@ The first row rests on [debt behind the AI boom](../../sources/papers/2603.28592
 
 - [Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild](../../sources/papers/2603.28592.md), grade B
 - [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](../../sources/papers/2601.13597.md), grade A
-- [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade B
+- [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade A
 - [Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering](../../sources/papers/2607.01087.md), grade C
 - [An Empirical Study of Harness Design for Coding Agents](../../sources/papers/2609.20804.md), grade B
 - [Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](../../sources/papers/2612.15607.md), grade C

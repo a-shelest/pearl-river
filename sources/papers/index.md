@@ -540,7 +540,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight](2608.24314.md) | 2026-08-25 | C | evaluation, industry-customer-service |
 | [When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs](2608.24569.md) | 2026-08-25 | B | multi-agent-systems, safety-and-security, workflows-and-orchestration |
 | [Spec-Driven Development as Prescribed and as Practiced](2608.25202.md) | 2026-08-25 | B | agentic-software-development |
-| [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](2608.25241.md) | 2026-08-26 | B | agentic-software-development |
+| [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](2608.25241.md) | 2026-08-26 | A | agentic-software-development |
 | [Can your AI agent be cheaper? Investigating the effects of task specifications on token spend in agentic coding tasks](2608.25399.md) | 2026-08-26 | B | practice, operations-and-cost |
 | [Naive Prompt Optimization: Rethinking the Need for Complex Prompt Search](2608.27266.md) | 2026-08-27 | B | training-agents, operations-and-cost |
 | [Legacy System Modernization with Coding Agents: A Case Study](2608.28972.md) | 2026-08-29 | B | practice-coding, practice-languages |

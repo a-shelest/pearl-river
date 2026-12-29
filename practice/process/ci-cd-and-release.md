@@ -25,7 +25,7 @@ Keep changes small and always be ready to release. Every change goes through the
 - Changes of about ten files had the lowest risk of later bugs in 330,343 changes. Each further file lowered the chance of any comment by 8.7%. ([order and size of a change](../../sources/papers/2609.22610.md))
 - The release step can be the longest one of all: 16 to 106 hours in teams of the second best group, by a supplier's records. ([LinearB on delivery times](../../sources/articles/linearb.io-library-software-delivery-c81e2f.md))
 - A large clean-up by an agent flooded the build machines and reviewers with small changes. Grouping them by folder helped. ([cleaning up with an agent](../../sources/papers/2609.29172.md))
-- A large company uses agents to repair failing tests in its pipeline. ([repair of failing tests](../../sources/papers/2612.14604.md))
+- A company uses agents to repair failing tests in its pipeline. ([repair of failing tests](../../sources/papers/2612.14604.md))
 - Microsoft changed 350 repositories with agents. 285 passed at the first try, and people reviewed 11 groups in place of 4,036 single edits. ([changes across 350 repositories](../../sources/papers/2612.06202.md))
 - Occasional contributors more often merge agent changes without running the checks. So let the system require them. ([who checks agent changes](../../sources/papers/2601.20106.md))
 - Few projects have replaced pull requests. Most add tools or limit who may send them. ([what replaces pull requests](../../sources/papers/2610.34933.md))

@@ -105,7 +105,7 @@ Changed on 2026-12-28: this page said that nobody had measured whether specifica
 - [Spec-Driven Development Benchmark 2026](../../sources/articles/uvik.net-blog-spec-driven-development-benchmark-e6acdc.md), grade B
 - [Spec-Driven Development as Prescribed and as Practiced](../../sources/papers/2608.25202.md), grade B
 - [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](../../sources/papers/2602.11988.md), grade B
-- [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade B
+- [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade A
 - [Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance](../../sources/papers/2611.02383.md), grade B
 - [Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](../../sources/papers/2612.15607.md), grade C
 - [One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise](../../sources/papers/2605.18461.md), grade C

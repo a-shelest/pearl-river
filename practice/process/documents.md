@@ -39,7 +39,7 @@ Changed on 2026-12-29: this page said that a warning does not stop agents from b
 - One sentence that puts existing code before the text raised choices that follow the code from 4.2 to 91.4%. The file was always the outdated side in this test, so leave the sentence out where a new rule should change old code. ([outdated instruction files](../../sources/papers/2610.30571.md))
 - An instruction file did not make two agents solve more of 17 real tasks. An effect above 10 to 15 points can be ruled out. Use it for rules and habits. ([do instruction files help](../../sources/papers/2607.27250.md))
 - A rule that runs as a check stopped the failure every time in one small test. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
-- Instruction files help when a person writes them and keeps them short. See [requirements and planning](requirements-and-planning.md). ([a few pages of Markdown](../../sources/papers/2608.25241.md))
+- Projects with instruction files lost less code quality after agents arrived, but most files were added with the agent or later, so they may not be the reason. For what makes such files useful, see [requirements and planning](requirements-and-planning.md). ([a few pages of Markdown](../../sources/papers/2608.25241.md))
 - Scientists already mark which files are meant for people, each in their own way. One researcher advises agreeing on it. ([marks for human readers](../../sources/papers/2607.25975.md))
 
 ## Approaches compared
@@ -81,6 +81,6 @@ The first two rows are partly our judgement.
 - [Lessons Outlive Their Failures: A Case Study of Rules for AI Coding Agents](../../sources/papers/2610.32578.md), grade B
 - [Do LLMs and Coding Agents Know What to Ignore? An Empirical Study of Restricted and Outdated Information](../../sources/papers/2612.34047.md), grade B
 - [Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions](../../sources/papers/2612.40537.md), grade B
-- [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade B
+- [A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption](../../sources/papers/2608.25241.md), grade A
 - [Who is scientific code for? Maintaining human-readable landmarks in agent-written code](../../sources/papers/2607.25975.md), grade D
 - [OpenAI contract data agent](../../sources/articles/openai.com-index-openai-contract-data-agent-8b6346.md), grade C

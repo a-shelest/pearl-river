@@ -37,7 +37,7 @@ Use one session for each task. When the history gets long, first drop old tool o
 
 ### When the history gets long
 
-- Managing the history gave 36 points with 32,000 tokens of space, and under 3 with 128,000. Dropping old output by rules first, then summarising, was the most efficient way. ([parts of a coding harness](../../sources/papers/2609.20804.md))
+- Managing the history gave 36 points on repairs with 32,000 tokens of space, and under 3 with 128,000, against an agent that stops when its space is full. Dropping old output by rules first, then summarising, was the most efficient way. ([parts of a coding harness](../../sources/papers/2609.20804.md))
 - Dropping old messages without care cut success from 56.7 to 22.0%, and repeating the plan hardly helped. Goal, limits, results and open points belong together. ([plans fade](../../sources/papers/2606.22953.md))
 - Shortened histories turn open questions into apparent conclusions. When the history was cut to a tenth, 56.7% of runs that would have succeeded still did. Late cuts did more harm in searches, where findings stood only in the history, and less in coding, where the work was in files. ([what is lost when history is shortened](../../sources/papers/2611.25673.md))
 - After a summary an agent often left its chosen solution for a workaround: in 11 to 23 of 35 runs, depending on the kind of summary. ([direction lost in summaries](../../sources/papers/2611.38421.md))

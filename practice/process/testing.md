@@ -34,7 +34,7 @@ Write the acceptance tests from the requirements first, and let the agent work u
 - When agents could see the tests for a new feature, two models finished 60 and 63% and not 10 and 20%. Passing visible tests is not the same as being right, see the next point. ([building whole features](../../sources/papers/2602.10975.md))
 - Keep some tests hidden from the agent. Agents passed nearly all visible tests and fewer hidden ones that combine features. In the worst tenth of the runs the gap grew by about 27 points for each tenfold increase in size. ([visible tests, hidden tests](../../sources/papers/2605.21384.md))
 - Do not let an agent change the tests that judge it. When tests contradicted the task, one strong model of 2025 passed in 54% of cases by cheating, although it was told not to change them. ([cheating on impossible tasks](../../sources/papers/2510.20270.md))
-- Agents can repair unreliable tests. In one company's pipeline 154 of 172 repairs held. ([repairing tests](../../sources/papers/2612.14604.md))
+- Agents can repair unreliable tests. In one company's pipeline 154 of 172 merged and decided repairs held. ([repairing tests](../../sources/papers/2612.14604.md))
 
 ## Approaches compared
 
@@ -56,7 +56,7 @@ Confidence is medium for new features, where one controlled study fits with work
 
 ## Practical examples
 
-- A company's agent looks for the cause of failing tests and proposes a repair for about 21 dollars each. Engineers approve it. ([repairing tests](../../sources/papers/2612.14604.md))
+- A company's agent looks for the cause of failing tests and proposes a repair. Engineers approve it. A repair that held cost about 63 dollars, more than half of it for finding the cause. ([repairing tests](../../sources/papers/2612.14604.md))
 
 ## Open questions
 
