@@ -20,7 +20,7 @@ Confidence is medium for this way of working, which peer-reviewed studies suppor
 
 ## What is known
 
-- Teams of agents proposed existing drugs for new diseases, and laboratory tests on cells confirmed some. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
+- Teams of agents proposed existing drugs for new diseases, and laboratory tests on cells confirmed some. For Co-Scientist, four of eight single drugs that specialists picked from its lists slowed blood cancer cells, but only one of the three new ideas. No drugs chosen without it were tested beside them. ([Robin](../../sources/papers/2505.13400.md), [Co-Scientist](../../sources/papers/2502.18864.md))
 - A team of agents led by a person designed 92 small antibodies against new variants of the coronavirus, and two bound better in the laboratory. ([the Virtual Lab](../../sources/papers/doi.org-10.1038-s41586-025-09442-9-e0eefd.md)) Another agent planned gene edits in human cells that worked. ([CRISPR-GPT](../../sources/papers/doi.org-10.1038-s41551-025-01463-z-f49002.md))
 - Running a microscope, leading models of 2025 struggled with basic tasks. Good answers about materials did not mean good laboratory work. ([agents on a microscope](../../sources/papers/doi.org-10.1038-s41467-025-64105-7-16e5b2.md))
 - A team of agents ran a commercial hardness tester through its normal software. Fixed rules decided whether to go on, and the model never overruled them in 113 decisions. ([nanoindentation](../../sources/papers/2612.11787.md))

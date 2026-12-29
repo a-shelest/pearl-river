@@ -28,7 +28,7 @@ Agents make support faster, and customers can like it less. In the best study re
 - Suggestions also worked for chat staff at a company that delivers meals. They helped least with repeated complaints that came from faults in the company itself. ([suggestions for chat staff](../../sources/papers/doi.org-10.1287-mnsc.2022.03920-86f272.md))
 - A second trial, at Alibaba, found the same pattern: faster answers and better ratings, most for the weakest staff, and worse results for the best. ([assistant for support staff](../../sources/papers/2603.29888.md))
 - Voice agents that interviewed 70,000 applicants for jobs led to 12% more offers and longer stays, while people made each decision. ([interviews by voice agents](../../sources/papers/2607.28222.md))
-- At weekends and on holidays AI made sales calls for a Chinese seller of insurance, when no person was free. It closed about 65% as many sales as people, and 20.6% of its buyers wanted their money back, against 14.0%. By the authors' calculation income rose by up to 185% if nobody would have called back later, and fell by 19% if people could have called back within a day. ([sales calls on weekends](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md))
+- At weekends and on holidays AI made sales calls for a Chinese seller of insurance, when no person was free. It closed about 65% as many sales as people, and 20.6% of its buyers wanted their money back, against 14.0%. By the authors' calculation income rose by 185% if nobody would have called back later. It rose by 36 to 58% if people had called back after days, but that is not clear of chance. It fell by 19% if people could have called back within a day. ([sales calls on weekends](../../sources/papers/doi.org-10.1093-pnasnexus-pgag371-1b21b5.md))
 - At a Chinese seller of health insurance, a voice agent took the people with little interest, so that staff got better calls. On their first three calls of the day staff then won about 4.5 points fewer customers, probably because they gave up sooner. Late calls gained, so the average did not clearly change, but total sales fell with the number of calls. ([better calls, fewer sales](../../sources/papers/2610.25603.md))
 - In two trials AI that called about late payments collected 49 to 94% more than people when its tone fitted, and less when its script was wrong. The borrowers were not told that it was an AI. ([calls about late payments](../../sources/papers/doi.org-10.1287-msom.2024.1459-edc3fc.md))
 - In a test made from the logs of an Indonesian company, one design solved 73% and a simple loop 58%, for about half as much cost again. It sorts requests by kind, and also bundles tool calls, keeps a record of key facts and limits searches. Each run had to end after 8 steps, which stopped most runs of the simple loop. Corrected on 2026-12-30: this line gave sorting as the reason, which the test does not show. ([customer service routes](../../sources/papers/2612.30753.md))
@@ -46,9 +46,10 @@ Agents make support faster, and customers can like it less. In the best study re
 | Job | Default | Choose something else when |
 |---|---|---|
 | Consumer chat support | An agent for simple cases, with an early handover to a person | Customer satisfaction comes first: let the agent suggest and a person answer. Running cost comes first: accept lower ratings knowingly |
-| Calls and chats when no people are available | An agent, also when it is worse than people, if the contact would otherwise be lost or wait for days | People can call back within a day: let them do it |
+| Calls and chats when no people are available | An agent, also when it is worse than people, if the contact would otherwise be lost | People can call back within a day: let them do it |
 
 - 2026-12-29: the last row now has a condition. Reading the whole study showed that the gain in income was calculated, and that it turns into a loss when people can call back within a day.
+- 2026-12-30: that row no longer names contacts that would "wait for days". For those the calculated gain is not clear of chance (range from a loss of 19% to a gain of 91% after one to three days).
 
 ## Practical examples
 
