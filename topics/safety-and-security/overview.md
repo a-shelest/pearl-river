@@ -106,7 +106,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - Orders in the description of a tool work too, and stronger models were often easier to trick. ([poisoned tool descriptions](../../sources/papers/doi.org-10.1609-aaai.v40i42.40895-273af4.md))
 - Another test found attacks that work at every stage of using a tool, and again that better models fall more. ([attacks at each stage of MCP](../../sources/papers/2510.15994.md))
 - Permissions that a model may update grow beyond what the person allowed, with all eleven models tested. ([permissions that grow](../../sources/papers/2612.29904.md))
-- 16% of 2,639 public guard scripts let an action pass when the script itself fails. ([guards that fail open](../../sources/papers/2612.22175.md))
+- 16% of 2,639 public hook scripts hold code that may let an action pass when the script itself fails. Of 100 such scripts that got a broken input, 94 let it pass. Corrected on 2026-12-30: the 16% come from a search for risky patterns, and not from running the scripts. ([guards that fail open](../../sources/papers/2612.22175.md))
 - Ordinary work on poisoned files started the first step to full control of a research computer in 68 to 77% of sessions, without any hidden instruction. ([harmless agents, open doors](../../sources/papers/2612.21307.md))
 - In realistic projects made to provoke harm, even the best model did something harmful in more than 54% of cases, some of them without any attacker. ([harm in the project folder](../../sources/papers/doi.org-10.18653-2026.emnlp-main.211-d471fb.md))
 - Stopping an agent may not stop the action. A second worker sent a message anyway when the stop looked like a timeout. ([when stop is not stop](../../sources/papers/2612.20191.md))
