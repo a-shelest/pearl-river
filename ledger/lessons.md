@@ -13,10 +13,10 @@ The first 30 proposals were reviewed by the owner on 2026-12-29. Most were appro
 - **Observation:** Notes mostly have the right numbers with the wrong meaning. On 2026-12-29 a reading run compared about 330 notes with their papers and found 56 wrong or misleading, about one in six. Eight faults came up again and again: the best case given as usual, a share taken for points, odds taken for chance, the strongest alternative left out, costs left out, a first step given as the end result, records preferred over the experiment, and an average over groups that differ.
 - **Change:** Reading levels L0 to L4 replace `summary`, `main` and `full`. Level L3 needs every answer of the [claim check](../templates/claim-check.md), with the exact place of the numbers. L4 names the confirmed findings, the reviewed notes that confirm them and why they are independent. High confidence names the reviewed evidence for that very recommendation.
 - **Expected benefit:** Fewer misleading notes, above all behind default choices.
-- **Baseline:** The share of misleading notes at level L2, from an audit of about 45 minutes on 2026-12-30, in a random order that is fixed before the first note. Notes at L2 are audited first and reviewed afterwards, by another run that is not told the outcome. The "one in six" is no baseline, because that run chose its notes itself.
+- **Baseline:** The share of misleading notes at level L2, from an audit of about 45 minutes on 2026-12-30, in a random order that is fixed before the first note. Notes at L2 are audited first and reviewed afterwards, by another run that is not told the outcome. The "one in six" is no baseline, because that run chose its notes itself. **Result:** 9 of 60 misleading, 15%, with a 95% interval from 8 to 26%.
 - **Validation:** Each week another run audits notes for 15 minutes, at L3, or at L2 while fewer of those were compared. Every second reviewed note, where there is one, was compared before its review too. [The results](audit-results.md) keep three questions apart: what all audits found, how good recent work is, and what changed from before to after this lesson. That last part also shows the same notes twice. The first outcome counts, whatever is corrected later.
 - **Success criterion:** The share after is at most half the share before, and the 95% confidence interval of the difference does not include 0. Otherwise it is "not shown", which is not proof that the check is useless. It is judged once, when 60 reviewed notes have been compared or on 2027-03-31, whichever comes first. Looking every week and stopping at a good moment would find a difference by chance.
-- **Limits:** This compares two groups and is no experiment. Reviewed notes are chosen because they matter and are read a second time, so part of a difference can come from that. Small numbers show only large differences: for example 20% against 2% with 40 notes in each group.
+- **Limits:** This compares two groups and is no experiment. Reviewed notes are chosen because they matter and are read a second time, so part of a difference can come from that. Small numbers show only large differences: for example 20% against 2% with 40 notes in each group. In the comparison of the same notes, the reviewer had seen the outcome of two, `arxiv:2609.38108` and `doi.org/10.1093/pnasnexus/pgag371`, and lines on pages hinted at that of eleven more (L-027). Give the result with and without those two, and say so.
 - **Status:** Testing, since 2026-12-29
 
 ### L-002 Order of reading, with a part left to chance
@@ -86,7 +86,7 @@ Use [the lesson template](../templates/lesson.md) and the next free number.
 - **Baseline:** Not needed, because this is a simple check.
 - **Validation:** The next audit looks at the dated lines that it wrote.
 - **Success criterion:** None of them names an audit or the outcome of a note.
-- **Status:** Proposed, 2026-12-30
+- **Status:** Testing, since the pull request of 2026-12-30
 
 ### L-028 Say what a percentage is a share of, also in the short summary
 
@@ -96,17 +96,17 @@ Use [the lesson template](../templates/lesson.md) and the next free number.
 - **Baseline:** About 21 of 114 notes were misleading before their review in this run, by the judgement of the run itself. This is not the random audit, so use the share in [the results](audit-results.md) for the comparison.
 - **Validation:** The next random audit of notes written after the change.
 - **Success criterion:** A smaller share of misleading notes than in the first audit, and none for a wrong base.
-- **Status:** Proposed, 2026-12-30
+- **Status:** Proposed, 2026-12-30. It waits for the first result of L-001: two changes at once could not be told apart
 
 ### L-029 Say how a site was opened that refuses programs
 
-- **Observation:** On 2026-12-30 mdpi.com refused a plain download (HTTP 403) and answered only when the request presented itself as a browser. The run noticed this after two downloads, threw them away unread and marked both notes as `blocked`. The text of the review of `doi.org/10.3390/fi18090465` came from the same site earlier in the run, and it was not recorded how the request presented itself.
+- **Observation:** On 2026-12-30 mdpi.com refused a plain download (HTTP 403) and answered only when the request presented itself as a browser. The run noticed this after two downloads, threw them away unread and marked both notes as `blocked`. The text of the review of `doi.org/10.3390/fi18090465` came from the same site earlier in the run, and it was not recorded how the request presented itself. Checked the same morning: both article pages from that site that were reviewed at L3 open to a program that gives its own name, the rules of the site for programs allow them, and the main numbers in both notes match. So both reviews stay.
 - **Change:** In [AGENTS.md](../AGENTS.md), under "Work", say that a download never presents itself as a browser to get past a refusal, and that such a source is `blocked` unless `look` finds a free copy elsewhere.
 - **Expected benefit:** Runs respect the choice of a site, and the reader knows which sources a run could open.
 - **Baseline:** Not needed, because this is a simple check.
 - **Validation:** The next reading run lists the sites that refused.
 - **Success criterion:** Every refused source is marked as `blocked` or was read from a free copy.
-- **Status:** Proposed, 2026-12-30
+- **Status:** Testing, since the pull request of 2026-12-30
 
 ## Earlier changes, and whether they worked
 

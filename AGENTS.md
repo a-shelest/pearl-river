@@ -58,7 +58,7 @@ Take one item at a time:
 7. Save after each small batch, at least every ten minutes: `python3 scripts/run.py save -m "Add three notes on memory"`. A save can wait about a minute for the check on GitHub, so every five minutes is often enough.
 8. Look at the clock between items: `python3 scripts/run.py time`. When it says `close`, stop researching.
 
-If a paper does not open, `python3 scripts/run.py look https://doi.org/10.1145/3793302.3793585` lists free copies, and says if it was withdrawn. If none opens, set `blocked` in its note to today's date. If another source cannot be reached, record it with `gap`, move on, and add one to its failures in [the registry](sources/registry.md).
+If a paper does not open, `python3 scripts/run.py look https://doi.org/10.1145/3793302.3793585` lists free copies, and says if it was withdrawn. If none opens, set `blocked` in its note to today's date. A download never pretends to be a browser and never gets around a refusal in another way. If another source cannot be reached, record it with `gap`, move on, and add one to its failures in [the registry](sources/registry.md).
 A failed fetch never means "nothing new".
 
 An item that starts with `rescue:` is work from an interrupted run that clashed with newer changes. Compare its branch with `main`, for example with `git diff origin/main...origin/BRANCH`, write what is still useful into the pages, and record it as done. The next save removes the branch.
@@ -110,7 +110,7 @@ This says how well we know a source. The grade says how good the source is. A pa
 - Every number that matters in an L3 note has its exact place in the source under "Where", such as `28.7%: Table 2, p. 5`. A new note at L2 names the place beside the number if it can.
 - Write "does not apply" with the reason if a question of the claim check has no answer, as for the documentation of a product. Write "not stated" if the source leaves it out. That is a finding too.
 - `python3 scripts/run.py pick` offers the notes to review next.
-- [Audits](ledger/audit-results.md) compare notes with their sources, in a random order that is fixed beforehand, and for a fixed time. Read the source with care, and do not hurry to reach more notes. The outcome is written before the note is corrected. A note at L2 is not corrected by its auditor but reviewed by a later run, so that the same note can be compared before and after. If it misleads on a page, correct the page at once. [The record](ledger/audits.md) is never changed afterwards. Add what happened later with `audit --after`.
+- [Audits](ledger/audit-results.md) compare notes with their sources, in a random order that is fixed beforehand, and for a fixed time. Read the source with care, and do not hurry to reach more notes. The outcome is written before the note is corrected. A note at L2 is not corrected by its auditor but reviewed by a later run, so that the same note can be compared before and after. If it misleads on a page, correct the page at once. The dated line there says what changed and why, and names neither the audit nor its outcome, because the later reviewer reads that page. [The record](ledger/audits.md) is never changed afterwards. Add what happened later with `audit --after`.
 
 ### Hypotheses
 

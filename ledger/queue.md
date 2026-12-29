@@ -12,6 +12,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
+| read:best-fit-links | 3 | Twelve rows of best-fit.md describe their evidence in words and link no note, so `pick` cannot offer it. For each: link the notes that the choice rests on, review the deciding ones to L3, and check that the choice and its confidence still hold | 2026-12-30 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
 | gap:central-agents-against-people | 3 | Central hypothesis: evidence on both sides, people and agents, for the same kind of job. Look for cases where the best language, architecture, method or tool differs between them, and cases where it does not | 2026-12-28 |
