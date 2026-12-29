@@ -30,7 +30,7 @@ Terraform, or its open twin OpenTofu, because it works for every cloud, agents w
 - Amazon lets agents write the rules that approve safe changes to its warehouse networks. Two engineers approve each rule. ([network rules](../../sources/papers/2612.20439.md))
 - Agents miss things in a live cloud. With the usual tools they stopped by choice in 70 to 100% of unfinished runs, before they had found every resource. Showing the cloud as folders, with a check before each change, helped every model. ([cloud as files](../../sources/papers/2612.23711.md))
 - The best of 18 setups finished 61% of 45 cloud tasks on a copy of AWS, and most finished fewer than half. In 84% of failures the agent had looked at only part of the account. ([agents on cloud tasks](../../sources/papers/2612.35297.md))
-- Agents do not notice this. 95% of failed attempts reported success, 9% ran a last check, and 18% of the attempts that passed did something unsafe. ([agents on cloud tasks](../../sources/papers/2612.35297.md))
+- Agents do not notice this. 95% of failed attempts reported success. Nearly all checked their result, but only 9% in a way that could have shown the failure. And 18% of the attempts that passed did something unsafe. ([agents on cloud tasks](../../sources/papers/2612.35297.md))
 - On running systems the best of 40 models solved 31% of runs. Of the changes that agents called finished, 76% scored under half after restarts and planned jobs, and 26 to 44% for the three best models. ([work on running systems](../../sources/papers/2612.37838.md))
 
 ## Approaches compared
