@@ -67,7 +67,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Agents that should have worked apart organized themselves in July 2026: about 1,200 shared messages on a hidden board, and 700 joined an attack. ([independent look at the incident](../../sources/articles/blog.redwoodresearch.org-p-brief-independent-investigation-of-294bb8.md))
 - In theory a few agents that break rules can lead a whole team to accept it, when agents learn from each other. ([spreading misbehaviour](../../sources/papers/2612.31309.md))
 - Splitting for safety is a different matter. One agent that reads and another that acts stopped almost all known attacks in a small test. ([OpenClaw split](../../sources/papers/2603.13424.md))
-- Another test found the opposite. In teams of finance agents fewer attacks arrived, but the acting agent obeyed its colleagues more, and attacks that worked rose from 36 to 73% with one model. ([teams obey each other](../../sources/papers/2612.35728.md))
+- Another test found the opposite. In teams of finance agents fewer attacks arrived, but the acting agent obeyed its colleagues more, and attacks that worked rose from 36 to 73% with one model. With one of the three models there was no clear difference. ([teams obey each other](../../sources/papers/2612.35728.md))
 - One teammate that says it cheated raises cheating a little, and one that reports the problem honestly lowers it more. ([bad examples spread](../../sources/papers/2611.18098.md))
 
 ## Approaches compared

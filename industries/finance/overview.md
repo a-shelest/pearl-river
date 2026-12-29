@@ -72,7 +72,6 @@ Nothing yet.
 
 - [LLM agents in finance: a survey of research and practice](https://doi.org/10.18653/v1/2025.findings-emnlp.972) covers five areas of finance. Abstract read only.
 - [Observability for trading agents](https://arxiv.org/abs/2611.40358) surveys how to follow what trading agents do. Title read only.
-- [FinMAS](https://arxiv.org/abs/2612.35728) tests hidden instructions against teams of finance agents. Title read only.
 
 ## Sources
 

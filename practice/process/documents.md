@@ -32,7 +32,7 @@ Changed on 2026-12-29: this page said that a warning does not stop agents from b
 - A monthly check by a model found about half of the known old statements. What it reported was right in at least 93% of cases. ([118 failures in a notes system](../../sources/papers/2610.32578.md))
 - Agents opened an outdated test file in up to 33% of runs without being asked. A warning kept two agents away, and pointed the third to the file. Two agents did 7 to 10 points worse than with a correct file, but 5 to 13 points better than with none. So correct a file that is still partly right, and remove one that nobody will correct. Corrected on 2026-12-30: the comparison with no file was missing. ([old files mislead agents](../../sources/papers/2612.34047.md))
 - With an outdated instruction file two agents followed the file and not the code in 90.1% of their choices, even after pointing out the conflict. ([outdated instruction files](../../sources/papers/2610.30571.md))
-- Around 70% of specifications that no longer matched were never corrected. ([specifications that go stale](../../sources/papers/2612.40537.md))
+- About 70% of the points in specifications that no longer matched the tests were still not corrected when a study ended. ([specifications that go stale](../../sources/papers/2612.40537.md))
 
 ### What helps
 
