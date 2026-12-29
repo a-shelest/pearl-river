@@ -34,7 +34,7 @@ Second edition, 2026-12-28. It replaces the first edition of the same day, which
 - By voice, agents finish far fewer tasks than in text: at most 51% against 85% in one test. ([voice agents](topics/voice-agents/overview.md))
 - Moving old code is now slowed by review and not by writing. At Bloomberg 34.2% of the changes in one large move were merged. ([moving old code](practice/process/moving-old-code.md))
 - Detailed specifications did not lower the number of bugs in 119 public projects. ([requirements](practice/process/requirements-and-planning.md))
-- Agents make writing faster, and review eats most of the gain. In 655 firms code rose by 44.0%, and finished tasks by 13.7%, which could be chance. Review took 56.1% longer. ([655 firms](sources/articles/fion.ac-jellyfish.pdf-f70c9b.md))
+- Agents make writing faster, and review eats most of the gain. In 655 firms each worker opened 35.7% more pull requests. Finished tasks rose by 13.7%, which could be chance. Review took 56.1% longer. ([655 firms](sources/articles/fion.ac-jellyfish.pdf-f70c9b.md))
 - Software teams produce more and see more go wrong. In a supplier's records finished tasks rose 33.7% for each developer and incidents for each change more than tripled. ([Faros on teams with much AI](sources/articles/faros.ai-blog-ai-acceleration-whiplash-takeaways-b1b74b.md))
 - Most agents in real use are short and watched: 68% take at most ten steps before a person steps in. ([agents in production](sources/papers/2512.04123.md))
 - The EU's rules for high-risk uses now start on 2 December 2027, or on 2 August 2028 inside regulated products. ([dates of the AI Act](sources/articles/digital-strategy.ec.europa.eu-en-policies-regulatory-framework-ai-9ad236.md))

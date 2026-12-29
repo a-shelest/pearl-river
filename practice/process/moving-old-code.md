@@ -82,7 +82,7 @@ When many teams are involved, the slow part is not writing the changes. It is ge
 
 ## Where to look next
 
-- [How Google moves code](../../sources/papers/2501.06972.md) lists several kinds of moves.
+- [How Google moves code](../../sources/papers/2501.06972.md) describes four kinds of moves. Fixed tools find the places and check the result, the model writes, and review by people sets the pace.
 - [First write down what the old system does](../../sources/papers/2605.18684.md) describes a free tool for reading old systems.
 - For new Rust from old C or C++, see [languages for systems](../languages/systems.md).
 

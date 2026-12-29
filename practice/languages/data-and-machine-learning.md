@@ -21,7 +21,7 @@ The advice on libraries is general knowledge. No study was read that compares la
 ## What is known
 
 - Python costs the fewest tokens for small problems with most models. ([languages and tokens](../../sources/papers/2607.22807.md))
-- Programs by models reached at best about 62% of the speed of those by experts. They came closer in Python than in Java, C++ and Go. ([speed of written code by language](../../sources/papers/2505.13004.md))
+- On contest problems, right programs by strong models reached about 60 to 88% of the speed of the fastest expert solution, by our calculation. They came closer in Python than in Java, C++ and Go. Corrected on 2026-12-30: this line said at best 62%, but that score counts every wrong program as zero. ([speed of written code by language](../../sources/papers/2505.13004.md))
 - SQL is used by 58.4% and Python by 58.0% of people in a large survey. ([developer survey](../../sources/articles/survey.stackoverflow.co-2026-technology-179763.md))
 - Agents that wrote whole pieces of analysis made at least one silent mistake in method in 49.9% of them. The code ran, and the score looked good. ([silent failures](../../sources/papers/2610.14115.md))
 - A program that compares what the agent says it uses with what happened, and stops wrong steps, raised results from 0.532 to 0.723. ([an analysis that fails loudly](../../sources/papers/2609.32528.md))

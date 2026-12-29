@@ -14,7 +14,7 @@ How methods, languages, databases, architecture, quality gates, merging, CI/CD, 
 
 ## Short answer
 
-Write down what you want in full, let one agent build it in small changes with tests, and plan for review before you plan for more code. In a study of 655 firms code rose by 44% after agents arrived, finished tasks did not clearly rise, and changes took 56% longer to get through review. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
+Write down what you want in full, let one agent build it in small changes with tests, and plan for review before you plan for more code. In a study of 655 firms each worker opened 36% more pull requests after agents arrived, finished tasks did not clearly rise, and changes took 56% longer to get through review. In the one company studied in depth, output about doubled in ten months, the load on each reviewer doubled too, and the share of changes that no person reviewed rose from 11% to 32%. Treat passing tests as the first gate and not the last one. Then let an agent review every change, and have a person approve everything except small changes that would do little harm if wrong.
 
 This page covers output, review and merging, and gives [one way of working from start to release](#best-choice-for-each-type-of-job). Each part of it has its own page with the evidence.
 
@@ -41,7 +41,7 @@ This page covers output, review and merging, and gives [one way of working from 
 
 ### What limits a team: review
 
-- In 655 firms agents raised the lines written by 44.0%. Finished tasks rose by 13.7%, which could be chance. Changes waited 59.9% longer for a reviewer, and the review took 58.5% longer. AI review tools did not remove this. ([655 firms](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md))
+- In 655 firms agents raised the pull requests for each worker by 35.7%, and only about 63 of every 100 extra ones were merged. Finished tasks rose by 13.7%, which could be chance. Changes waited 59.9% longer for a reviewer, and the review took 58.5% longer. Corrected on 2026-12-30: this line said that AI review tools did not remove the delay. The study did not test that, and only 10.8% of changes got a comment from such a tool. ([655 firms](../../sources/articles/fion.ac-jellyfish.pdf-f70c9b.md))
 - Among 500,000 developers on GitHub agents raised saved changes by 240% and releases by only 30%. ([writing and shipping](../../sources/articles/nber.org-papers-w35275-36a18d.md))
 - Review became the tight spot. The load on each reviewer doubled, and changes with a written human comment fell from about 39% to 21%, while automated review rose to about 84%. ([enterprise study](../../sources/papers/2607.01904.md))
 - How long a change by an agent waits differs much between public projects: about two fifths of the variation lies between projects. In 280 projects these differences were larger for agents' changes than for people's. Corrected on 2026-12-30: this line said that the project decides more than the agent. The study did not compare the two, because most projects used one agent only. ([the project matters](../../sources/papers/2606.28235.md))

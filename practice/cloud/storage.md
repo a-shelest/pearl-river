@@ -29,7 +29,7 @@ Confidence is low, because the comparison rests on the suppliers' own guides and
 - Google's standard class costs about $0.020 for each GB a month, and sending data out $0.12 for each GB. ([Google storage prices](../../sources/articles/cloud.google.com-storage-pricing-e48160.md))
 - S3 costs $0.023 for each GB a month. The first 100 GB sent out each month are free, and after that each GB costs $0.09. Reading costs $0.0004 and writing $0.005 for each 1,000 requests. ([AWS storage prices](../../sources/articles/aws.amazon.com-s3-pricing-4b25ec.md))
 - Blob Storage costs $0.0208 for each GB a month, and sending data out $0.087 after 100 GB. ([Azure's price service](../../sources/articles/learn.microsoft.com-en-us-rest-api-cost-management-retail-prices-azure-retail-pr-a4ad7b.md))
-- Alibaba Cloud has the same kind of service with five classes, from Standard to Deep Cold Archive. ([Alibaba storage classes](../../sources/articles/alibabacloud.com-help-en-oss-user-guide-overview-53-b98bdd.md))
+- Alibaba Cloud has the same kind of service with five classes, from Standard to Deep Cold Archive. The two coldest keep their copies in one zone only, so do not put the only copy there. ([Alibaba storage classes](../../sources/articles/alibabacloud.com-help-en-oss-user-guide-overview-53-b98bdd.md))
 
 ## Approaches compared
 

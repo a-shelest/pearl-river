@@ -21,7 +21,7 @@ AgentCore is the most open of the large platforms: bring any library and any mod
 - AgentCore sells separate services for running agents, memory, tools, identity, browser, records, tests and rules. ([AgentCore](../sources/articles/docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md))
 - Each session has its own small virtual machine, and rules are checked in code before every tool call. ([AgentCore](../sources/articles/docs.aws.amazon.com-bedrock-agentcore-latest-devguide-what-is-bedrock-agentcore-2fac5b.md))
 - You pay by the second for processor and memory in use, with no minimum. Waiting for a model costs no processor time. ([AgentCore prices](../sources/articles/aws.amazon.com-bedrock-agentcore-pricing-e99b8d.md))
-- Outside its official work, an AWS engineer measured that agents on AgentCore wait nearly all the time, and that computing costs a few per cent of the model. ([cost of waiting on agent platforms](../sources/papers/2611.26480.md))
+- Outside its official work, an AWS engineer measured that agents on AgentCore wait nearly all the time. By list prices, computing costs a few per cent of the model. ([cost of waiting on agent platforms](../sources/papers/2611.26480.md))
 - Amazon lets agents write rules for its networks, which people approve. ([Amazon network rules](../sources/papers/2612.20439.md))
 - Strands is an open library for Python, TypeScript and Rust. ([Strands](../sources/articles/strandsagents.com-457960.md))
 - New in December 2026: cost for each agent and session, one view of all agents, and a warning before a change deletes data in use. ([re:Invent 2026 summary](../sources/articles/ranthebuilder.cloud-blog-aws-re-invent-2026-top-announcements-and-takeaways-8ebb14.md))
