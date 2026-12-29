@@ -47,7 +47,7 @@ Keep the raw history and search it, with a second round when the first finds too
 ### What harms
 
 - Dropping old messages is costly. Success fell from 56.7 to 22.0% in one simulated task, and saving only the plan did not repair it. ([plans fade fast](../../sources/papers/2606.22953.md))
-- A summary can lose the direction of the work. After one, a coding agent switched from its solution to a workaround. Write decisions into a file first. ([direction lost in summaries](../../sources/papers/2611.38421.md))
+- A summary can lose the direction of the work. In one case that was repeated many times, a coding agent kept its chosen solution in 13 of 35 runs after the usual summary, and in all 15 runs without one. Write decisions into a file first. ([direction lost in summaries](../../sources/papers/2611.38421.md))
 - A wrong record can cost more than no memory. Read first and with no test afterwards, it cut the number of solved functions by 44% and 78% for two small models. ([memory in the last place](../../sources/papers/2612.41406.md))
 - Agents repeat what they did in a stored case that looks similar, so mistakes spread. Results of later tasks show which records to delete. ([agents follow their memories](../../sources/papers/doi.org-10.18653-v1-2026.acl-long.27-2df1d2.md))
 - When a later event silently made a memory wrong, the best model handled 55.2% of the questions. ([memories that are out of date](../../sources/papers/2605.06527.md))

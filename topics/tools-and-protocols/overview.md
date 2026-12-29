@@ -30,7 +30,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 - With 527 tools, nearly half of all failures came from not finding the right one. ([finding the tool among 527](../../sources/papers/doi.org-10.1145-3770855.3817478-6d7937.md))
 - Small models repeat wrong calls or give up too soon. Put retries in code. ([small models after a failure](../../sources/papers/2612.08648.md))
 - Commands made for a model, to open, search and edit files, solved 10.7 points more problems in code than an ordinary command line, with the same model of 2024. ([SWE-agent](../../sources/papers/2405.15793.md))
-- An agent that writes a short program as its action can join several tools at once. It succeeded up to 20 points more often than with single calls. ([acting through code](../../sources/papers/2402.01030.md))
+- An agent that writes a short program as its action can join several tools at once. On 82 tasks of that kind it was the best form for 12 of 17 models of 2023, with 74.4% against 53.7% for the strongest. For a single call it brought little. ([acting through code](../../sources/papers/2402.01030.md))
 - With a search in the current documentation a small model kept up with changes in interfaces, and it invented fewer calls. ([Gorilla](../../sources/papers/2305.15334.md))
 
 ### MCP
@@ -42,7 +42,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 
 - Where the rules for numbers live in an approved interface, an agent that uses that interface answered 77% of 90 cases right, by its makers' report. ([questions to approved interfaces](../../sources/papers/2605.21027.md))
 - In a hospital, tools made for each question were nearly perfect on simple tasks. Dates and times were harder. ([hospital records through MCP](../../sources/papers/2509.15957.md))
-- Most public database servers for MCP ask for too many rights: 81.5% of 254. ([rights of database servers](../../sources/papers/2611.35948.md))
+- Most public database servers for MCP ask in their set-up guide for more rights than their code needs: 81.5% of 254. ([rights of database servers](../../sources/papers/2611.35948.md))
 - Typed commands are lighter for one person on one machine, and MCP suits many users with separate rights. This is an opinion and not a measurement. ([commands or MCP](../../sources/papers/2610.30157.md))
 - WhatsApp started with MCP servers for its operations agent and moved to the command-line tools that its engineers already use. One set of tools and safeguards then serves both. ([WhatsApp's operations agent](../../sources/papers/2612.21445.md))
 - The version of 28 July 2026 removed sessions, so any copy of a server can answer any request. ([MCP changes](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md))
