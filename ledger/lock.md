@@ -1,6 +1,6 @@
 ---
-run: none
-until: none
+run: "2026-12-30-0100-snapshot-reading-e2a1"
+until: "2026-12-29T15:30:45Z"
 ---
 # Writer lock
 
