@@ -1,9 +1,9 @@
 ---
 status: Partial
-confidence: medium
+confidence: low
 applies_to: "New services on AWS, Azure, Google Cloud or Alibaba Cloud. Based on the suppliers' own guides"
 tested: no
-reviewed: "2026-12-28"
+reviewed: "2026-12-30"
 next_review: "2027-03-28"
 independent_sources: 7
 disagreement: "None found"
@@ -16,7 +16,7 @@ Which managed database to use for a new application.
 
 Start with one PostgreSQL database that the cloud runs for you: Aurora PostgreSQL or RDS on AWS, Azure Database for PostgreSQL on Azure, Cloud SQL on Google Cloud. It covers normal data, documents in JSON and search by meaning through pgvector, and it is the same product on every cloud. Add a second kind of database only when you can name what PostgreSQL cannot do for you.
 
-Confidence is medium for one PostgreSQL that also holds the vectors, which two tests support, and low for the choice of service, which rests on the suppliers' own guides. Prices for a small system are on [their own page](prices.md).
+Confidence is low. The choice rests on the suppliers' own guides, and no test we read compared one PostgreSQL that holds the vectors with a separate vector database for the same small service. Prices for a small system are on [their own page](prices.md).
 
 ## What is known
 
@@ -24,7 +24,7 @@ Confidence is medium for one PostgreSQL that also holds the vectors, which two t
 - Aurora DSQL has nothing to manage and costs nothing for computing when idle, but it lacks extensions such as pgvector, and triggers. ([AWS databases](../../sources/articles/docs.aws.amazon.com-decision-guides-latest-databases-on-aws-how-to-choose-databa-07bd6b.md))
 - Microsoft names Azure Database for PostgreSQL for new applications on open source, and Cosmos DB for low delay across the world. ([Azure databases](../../sources/articles/learn.microsoft.com-en-us-azure-architecture-guide-technology-choices-data-store-3d575a.md))
 - Google runs MySQL, PostgreSQL and SQL Server for you under the name Cloud SQL. ([Google Cloud SQL](../../sources/articles/docs.cloud.google.com-sql-docs-introduction-ba3cb5.md))
-- For 50,000 documents one PostgreSQL with pgvector was 74 to 92% faster on filtered questions than a separate vector database beside it, and needed far less code. ([one database for documents and rights](../../sources/papers/2605.03275.md))
+- For 50,000 documents, vectors and facts in one PostgreSQL table answered filtered questions faster than in two tables joined by a program. The differences were under a hundredth of a second. Corrected on 2026-12-30: this line said that a separate vector database was slower, but none was tested. For that reason confidence in the default went from medium to low. ([one database for documents and rights](../../sources/papers/2605.03275.md))
 - PostgreSQL sometimes picks a rough search when an exact one is as fast. Milvus found the right items more evenly. Put an index on the fields you filter by. ([search with filters in three databases](../../sources/papers/2602.11443.md))
 - Of 254 public MCP servers for databases, 81.5% ask for more rights than they need and 18.1% contain a fixed password. ([rights of database servers](../../sources/papers/2611.35948.md))
 - When agents write to a database that others use too, put the last check in code directly before the change is stored. It stopped every unsafe write by a single agent, in under 10 milliseconds. The test had only seven known dangers. ([agents on a shared database](../../sources/papers/2612.01881.md))
