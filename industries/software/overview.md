@@ -22,7 +22,7 @@ This is the field where agents are used most, and where most is measured. Agents
 
 - Of 363,624 tasks given to GitHub's cloud agent, 77% of the finished pull requests were merged. ([Copilot cost](../../sources/papers/2612.28460.md))
 - An insurance platform rebuilt with agents was finished about twelve months before its first plan, by the team's own count. ([insurance platform](../../sources/papers/2612.15607.md))
-- One engineer with agents did a project planned for four in half the time. Knowledge of the company was the limit. ([one-person team](../../sources/papers/2605.18461.md))
+- One engineer with agents did a project planned for four people in half the planned time, in a single case that this engineer helped to report. The authors name knowledge of the company as the limit. ([one-person team](../../sources/papers/2605.18461.md))
 - A company repairs failing tests with agents in daily use. ([repair of failing tests](../../sources/papers/2612.14604.md))
 - One large build over nine months needed checks in the build to stop agents from breaking its design. ([nine-month build](../../sources/papers/doi.org-10.5281-zenodo.23134431-12cc38.md))
 
@@ -30,7 +30,7 @@ This is the field where agents are used most, and where most is measured. Agents
 
 - In a trial with chance assignment, administrators with an agent for access rules were 48% more accurate and 43% faster. The seller ran the trial. ([access rules trial](../../sources/papers/2511.13865.md))
 - In another trial, analysts with an agent found up to 6.5 times as many harmful emails per minute. The seller ran this one too. ([phishing trial](../../sources/papers/2511.13860.md))
-- Amazon's agents write the rules that approve safe changes to warehouse networks. Two engineers approve each rule. ([network rules](../../sources/papers/2612.20439.md))
+- Amazon's agents write the rules that approve safe changes to warehouse networks. Two engineers approve each rule. An agent could not replace them, and nobody counted wrong approvals. ([network rules](../../sources/papers/2612.20439.md))
 
 ### What went wrong
 

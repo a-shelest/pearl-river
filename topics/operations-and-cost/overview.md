@@ -87,7 +87,7 @@ Choose something else when:
 
 ## Practical examples
 
-- IKEA's agent cost less per turn than its fixed flow, but more per conversation, because conversations grew longer. ([IKEA](../../sources/papers/2612.30628.md))
+- IKEA's agent cost 40% less for a turn than a normal turn of its fixed flow, but about 1.8 times as much for a conversation, because it had 2.9 times as many turns. This is the model's cost only, from 12 replayed conversations. ([IKEA](../../sources/papers/2612.30628.md))
 
 ## Open questions
 

@@ -26,7 +26,7 @@ Use a steady flow of small, checkable tasks, limit how many wait for review, and
 ### Who plans
 
 - Planning by AI alone was fastest, missed more risks and caused more work to be done again. Both together missed the fewest and adapted best to a change, in one small job with one team for each way. Corrected on 2026-12-30: this line said that people alone adapted best. ([who should plan a sprint](../../sources/papers/2604.13814.md))
-- One engineer with agents did a project planned for four in half the time. Knowledge of the company was the limit. ([one-person team](../../sources/papers/2605.18461.md))
+- One engineer with agents did a project planned for four people in half the planned time, in a single case that this engineer helped to report. The authors name knowledge of the company as the limit. ([one-person team](../../sources/papers/2605.18461.md))
 - In a workshop, 40 people at a company for embedded systems expected roles and team structure to change. These are expectations and not results. ([workshop on AI-first work](../../sources/papers/2609.30863.md))
 
 ### Where the time goes

@@ -63,7 +63,7 @@ With any of them, do three things that the tools leave to you: name an owner for
 
 ## Practical examples
 
-- One engineer with four agents and written specifications delivered work planned for four people in half the time. It is a single case. ([one-person team](../sources/papers/2605.18461.md))
+- One engineer with four agents and written specifications delivered work planned for four people in half the time. It is a single case, and the engineer is one of the authors. ([one-person team](../sources/papers/2605.18461.md))
 
 ## Open questions
 

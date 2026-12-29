@@ -20,7 +20,7 @@ Confidence is low for the choice of tool, because no test of one tool against an
 
 ## What is known
 
-- GitHub can swap a token made for one job for short access to AWS, Azure or Google Cloud. ([GitHub sign-in to clouds](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md))
+- GitHub can swap a token made for one job for short access to AWS, Azure or Google Cloud. Repositories made after 15 July 2026 name themselves by numbers in it, so rules from older guides may not fit. ([GitHub sign-in to clouds](../../sources/articles/docs.github.com-en-actions-concepts-security-openid-connect-44d818.md))
 - GitHub's own rules ask for the least access and for actions fixed to an exact commit. ([GitHub Actions security](../../sources/articles/docs.github.com-en-actions-reference-security-secure-use-03b05e.md))
 - Being ready to release at any time goes with better stability, in surveys by Google's research group. It does not need every change to be released at once. ([DORA](../../sources/articles/dora.dev-capabilities-continuous-delivery-6a600d.md))
 - A minute on GitHub's machines costs $0.006 on Linux, $0.010 on Windows and $0.062 on a Mac. ([GitHub Actions prices](../../sources/articles/docs.github.com-en-billing-reference-actions-runner-pricing-977932.md))

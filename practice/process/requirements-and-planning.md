@@ -54,7 +54,7 @@ Before a larger new feature, write the whole specification down, and keep it sho
 ### Planning and dividing work
 
 - A team building an insurance platform dropped sprints and estimates for a steady flow of work. It finished about twelve months before its original plan. It measured this itself. ([insurance platform](../../sources/papers/2612.15607.md))
-- One engineer with agents did a project planned for four in half the time. Knowledge of the company was the limit. ([one-person team](../../sources/papers/2605.18461.md))
+- One engineer with agents did a project planned for four people in half the planned time, in a single case that this engineer helped to report. The authors name knowledge of the company as the limit. ([one-person team](../../sources/papers/2605.18461.md))
 - Small changes get accepted. Rejected changes by agents were larger and touched more files, or nobody had asked for them. ([failed pull requests](../../sources/papers/2601.15195.md))
 - Developers comment more on behaviour and on checks when the plan is an editable file with parts, and not text in a chat. ([plans that can be edited](../../sources/papers/2611.36197.md))
 - Developers spent a third of the observed time writing requests and checking answers. ([a day of developers with agents](../../sources/papers/2610.33588.md))
