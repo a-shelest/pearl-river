@@ -205,7 +205,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Reliable Weak-to-Strong Monitoring of LLM Agents](2508.19461.md) | 2025-08-26 | A | safety-and-security, human-oversight |
 | [Network-Level Prompt and Trait Leakage in Local Research Agents](2508.20282.md) | 2025-08-27 | A | safety-and-security, retrieval-and-rag |
 | [MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers](2508.20453.md) | 2025-08-28 | A | tools-and-protocols, evaluation |
-| [AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights](2509.00462.md) | 2025-08-30 | A | industry-human-resources, evaluation |
+| [AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights](2509.00462.md) | 2025-08-30 | B | industry-human-resources, evaluation |
 | [AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?](2509.03312.md) | 2025-09-03 | A | evaluation, multi-agent-systems |
 | [Learning When to Plan: Efficiently Allocating Test-Time Compute for LLM Agents](2509.03581.md) | 2025-09-03 | B | reasoning-and-planning |
 | [DeepTRACE: Auditing Deep Research AI Systems for Tracking Reliability Across Citations and Evidence](2509.04499.md) | 2025-09-02 | B | retrieval-and-rag, safety-and-security |

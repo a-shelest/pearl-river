@@ -89,12 +89,12 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Customer service](industries/customer-service/overview.md) | Answered | medium | 12 | 4 | 2026-12-29 | 2027-03-29 |
 | [Cybersecurity](industries/cybersecurity/overview.md) | Partial | medium | 14 | 2 | 2026-12-29 | 2027-03-29 |
 | [Education](industries/education/overview.md) | Answered | medium | 15 | 3 | 2026-12-29 | 2027-03-29 |
-| [Energy](industries/energy/overview.md) | Partial | low | 10 | 0 | 2026-12-29 | 2027-03-29 |
+| [Energy](industries/energy/overview.md) | Partial | low | 10 | 1 | 2026-12-29 | 2027-03-29 |
 | [Finance](industries/finance/overview.md) | Partial | low | 25 | 6 | 2026-12-29 | 2027-03-29 |
 | [Health and life sciences](industries/health-and-life-sciences/overview.md) | Answered | medium | 44 | 5 | 2026-12-29 | 2027-03-29 |
-| [Hiring and human resources](industries/human-resources/overview.md) | Partial | medium | 5 | 1 | 2026-12-29 | 2027-03-29 |
+| [Hiring and human resources](industries/human-resources/overview.md) | Partial | medium | 5 | 2 | 2026-12-29 | 2027-03-29 |
 | [Legal](industries/legal/overview.md) | Answered | medium | 10 | 2 | 2026-12-29 | 2027-03-29 |
-| [Logistics and supply chains](industries/logistics/overview.md) | Partial | medium | 10 | 1 | 2026-12-29 | 2027-03-29 |
+| [Logistics and supply chains](industries/logistics/overview.md) | Partial | medium | 10 | 2 | 2026-12-29 | 2027-03-29 |
 | [Manufacturing](industries/manufacturing/overview.md) | Partial | low | 10 | 3 | 2026-12-28 | 2027-03-28 |
 | [Media and marketing](industries/media-and-marketing/overview.md) | Partial | medium | 6 | 2 | 2026-12-29 | 2027-03-29 |
 | [Office work](industries/office-work/overview.md) | Answered | medium | 16 | 3 | 2026-12-29 | 2027-03-29 |

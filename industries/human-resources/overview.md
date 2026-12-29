@@ -14,7 +14,7 @@ Where agents help to choose and hire people, and what has been measured.
 
 ## Short answer
 
-Let a voice agent hold the first interview, in the same way for everyone, and let people decide. In a trial with 70,000 applicants this led to more offers and to people who stayed longer. Do not let a model rank written applications: it prefers texts by its own kind and reads origin and gender from small signs. In the EU hiring counts as a high-risk use, with duties from December 2027. See [human oversight](../../topics/human-oversight/overview.md).
+Let a voice agent hold the first interview, in the same way for everyone, and let people decide. In a trial with 70,000 applicants this led to more offers and to people who stayed longer. Do not let a model rank written applications: it prefers texts written by AI over those by people, and reads origin and gender from small signs. In the EU hiring counts as a high-risk use, with duties from December 2027. See [human oversight](../../topics/human-oversight/overview.md).
 
 ## What is known
 
@@ -26,7 +26,7 @@ Let a voice agent hold the first interview, in the same way for everyone, and le
 
 ### Written applications
 
-- Models prefer applications that they wrote themselves by 67 to 82 points, at equal quality. An instruction and a vote of three models cut this to 23 to 61 points, but did not remove it. ([models that prefer their own style](../../sources/papers/2509.00462.md))
+- Large models prefer a summary that they wrote over the one by the person, by 67 to 82 points at equal quality. Between texts by two models the gap is small, so applicants who write without AI lose. An instruction or a vote of three models cut the gap to 23 to 61 points, but did not remove it. Corrected on 2026-12-30: this line did not say that the comparison is with people. ([models that prefer their own style](../../sources/papers/2509.00462.md))
 - 18 models guessed origin and gender from hobbies and languages, although names were removed, and favoured some groups. ([hidden signs in applications](../../sources/papers/2603.05189.md))
 - With AI on the side of applicants, employers choose 4 to 9% less accurately. ([applications written with AI](../../sources/papers/doi.org-10.1287-mnsc.2024.07027-b21776.md))
 
@@ -67,6 +67,6 @@ Nothing yet beyond the trials above.
 
 - [Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews](../../sources/papers/2607.28222.md), grade B
 - [A Brave New World of Hiring: A Natural Field Experiment on How Asynchronous Interviews and AI Assessment Reshape Recruitment](../../sources/papers/doi.org-10.65864-xfhmwm34h6-e5f25b.md), grade B
-- [AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights](../../sources/papers/2509.00462.md), grade A
+- [AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights](../../sources/papers/2509.00462.md), grade B
 - [Small Changes, Big Impact: Demographic Bias in LLM-Based Hiring Through Subtle Sociocultural Markers in Anonymised Resumes](../../sources/papers/2603.05189.md), grade B
 - [Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring](../../sources/papers/doi.org-10.1287-mnsc.2024.07027-b21776.md), grade A

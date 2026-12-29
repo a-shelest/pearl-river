@@ -19,7 +19,7 @@ Let an agent read, check and prepare, and let approved tools and people act. One
 ## What is known
 
 - At the operator of California's grid, agents check more than 500 requests each night in under eight minutes, and operators decide. This is the supplier's claim, without a measure of quality. ([outage review in California](../../sources/articles/oati.com-p-2793-ad08c5.md))
-- On a digital copy of the Greek grid, rules outside the model held in all 1,416 runs. Without them the same model carried out all 45 actions that needed approval. ([rules for a control room](../../sources/papers/2609.22476.md))
+- On a digital copy of the Greek grid, rules outside the model held in all 1,416 runs. Without them the same model carried out all 45 actions that needed approval. With the same rules a normal program solved 77.4% of ordinary tasks and the model 92.5%. In about 3.5% the model read a wrong table, day or hour. ([rules for a control room](../../sources/papers/2609.22476.md))
 - In a simulated nuclear plant 24 and 38% of fresh attacks by messages made a team of agents lose a safety function, depending on the model. Of recorded attacks 9 to 12% worked. ([attacks on agents in a control room](../../sources/papers/2606.20408.md))
 - A review of 199 works finds that agents can run the usual calculations, and that no complete test in real operation exists. ([review of helpers for power grids](../../sources/papers/doi.org-10.1016-j.nexus.2026.100870-3a96e8.md))
 - For liquid cooling an agent did best when it started with little information and got all of it after failing its own check, 71.5 against 65.2% right. Little information alone gave no gain. For power grids everything from the start was best. ([giving agents less to see](../../sources/papers/2608.17433.md))

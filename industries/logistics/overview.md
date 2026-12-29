@@ -27,7 +27,7 @@ Use agents for the messages and papers between companies: orders, appointments, 
 
 ### Orders and stock
 
-- Agents that ran one company each made swings in demand larger, by 7 to 25 times at the shop and more further up. A textbook rule did it too, but less than most, and the chain as a whole scored better with simple rules in 5 of 6 cases. ([four agents and a fire](../../sources/papers/2611.23613.md))
+- Agents that ran one company each made swings in demand larger, by 7 to 25 times at the shop and more further up. A textbook rule did it too, but less than most, and simply ordering what was sold hardly did it at all. The chain as a whole scored better with simple rules in 5 of 6 cases. These were three small models in a game. ([four agents and a fire](../../sources/papers/2611.23613.md))
 - After a storm warning, agents ordered up to about four times as many extra units as needed, and costs rose, beyond chance for two of four models. The simple rule gained from the same warning. ([storm warnings and ordering agents](../../sources/papers/2611.39259.md))
 
 ### Disruptions and plans
