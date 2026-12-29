@@ -451,7 +451,7 @@ Built by `scripts/run.py`. Do not edit.
 | [The Illusion of Multi-Agent Advantage](2606.13003.md) | 2026-06-11 | B | multi-agent-systems |
 | [Do programming languages still matter to your AI coding agent teammate? Evidence at scale from chess engines](2606.13763.md) | 2026-06-11 | C | agentic-software-development |
 | [AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents](2606.15057.md) | 2026-06-13 | B | safety-and-security, evaluation |
-| [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](2606.15971.md) | 2026-06-14 | B | knowledge-graphs, retrieval-and-rag |
+| [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](2606.15971.md) | 2026-06-14 | C | knowledge-graphs, retrieval-and-rag |
 | [MyPCBench: A Benchmark for Personally Intelligent Computer-Use Agents](2606.16748.md) | 2026-06-15 | B | industry-office-work, projects-browser, evaluation |
 | [Consensus-based Agentic Large Language Model Framework for Harmonized Tariff Schedule Code Classification](2606.16987.md) | 2026-06-15 | B | industry-logistics, retrieval-and-rag |
 | [Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why](2606.19602.md) | 2026-06-17 | B | industry-health-and-life-sciences, retrieval-and-rag |

@@ -23,7 +23,7 @@ Do not start with a graph. Plain search with an agent that may search again answ
 - Graphs built by a model are incomplete. In two public test sets only about 65% of the items in the answers were in the graph. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - Maps of company data that people had checked raised right answers by 8.2 to 13.2 points. Maps made by models alone gave no clear gain and sometimes did harm. ([maps of company data](../../sources/papers/2612.10226.md))
 - When each fact carries an exact quote, a changed document reopens only the facts it touches. This was shown on made-up documents. ([quotes behind each fact](../../sources/papers/2612.09365.md))
-- A method that joins texts by the names in them at question time, in an ordinary database, beat graph methods on three public tests. ([graph at question time](../../sources/papers/2606.15971.md))
+- A method that joins texts by the names in them at question time, in an ordinary database, beat graph methods on three public tests, with answers 1 to 7 points better. Its makers tested it, and it is slower than the best graph methods. ([graph at question time](../../sources/papers/2606.15971.md))
 - Building costs more. The strongest graph method in one study used 1.5 to 2.75 times as many tokens for its index as a simpler entity index. ([UnWeaver](../../sources/papers/2603.29875.md))
 - The same study found the standard graph method worse than plain vector search from start to finish. ([UnWeaver](../../sources/papers/2603.29875.md))
 - With fairer questions and judging, the gains of three graph methods were much smaller than first reported. ([graph search with fair questions](../../sources/papers/2506.06331.md))
@@ -69,7 +69,7 @@ Nothing yet.
 - [UnWeaving the knots of GraphRAG -- turns out VectorRAG is almost enough](../../sources/papers/2603.29875.md), grade B
 - [OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data](../../sources/papers/2612.10226.md), grade B
 - [VerbaOnto: Quote-Pinned Review Decisions for LLM-Built Agent Ontologies](../../sources/papers/2612.09365.md), grade B
-- [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B
+- [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade C
 - [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](../../sources/papers/2404.16130.md), grade B
 - [How Significant Are the Real Performance Gains? An Unbiased Evaluation Framework for GraphRAG](../../sources/papers/2506.06331.md), grade B
 - [HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models](../../sources/papers/2405.14831.md), grade A

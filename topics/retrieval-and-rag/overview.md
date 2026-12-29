@@ -44,7 +44,7 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - A model trained to look things up only when needed was better at facts than one that always looks up. ([Self-RAG](../../sources/papers/2310.11511.md))
 - Rewarding each good search step, and not only the answer, made search agents better on new subjects. ([training the search and not the answer](../../sources/papers/doi.org-10.1038-s41467-026-78807-z-8505bb.md))
 - Checking rights only by instruction or filter leaks secret documents. The search must see only what everyone in the conversation may see. ([rights in shared search](../../sources/papers/2509.14608.md))
-- Names of things stored beside each text, in an ordinary database, helped most on questions with several steps. ([graph at question time](../../sources/papers/2606.15971.md))
+- Names of things stored beside each text, in an ordinary database, helped most on questions with several steps. Much of that gain came from a model that picks the passages. Shown by its makers. ([graph at question time](../../sources/papers/2606.15971.md))
 - The same holds for memory of conversations: search over the raw text, with a second round, is a strong default. See [memory](../memory/overview.md). ([memory tax](../../sources/papers/2610.34073.md)) Corrected on 2026-12-30: the source named here before does not show this.
 
 ## Approaches compared
@@ -98,7 +98,7 @@ The evidence is four comparisons on public question sets, all preprints, that po
 - [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](../../sources/papers/2612.14537.md), grade B
 - [A Good Hunch: Search Agents Write Part of the Answer Before They See a Result](../../sources/papers/2612.40000.md), grade B
 - [Enterprise AI Must Enforce Participant-Aware Access Control](../../sources/papers/2509.14608.md), grade D
-- [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade B
+- [SAG: SQL-Retrieval Augmented Generation with Query-Time Dynamic Hyperedges](../../sources/papers/2606.15971.md), grade C
 - [Lost in the Middle: How Language Models Use Long Contexts](../../sources/papers/2307.03172.md), grade A
 - [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](../../sources/papers/2310.11511.md), grade A
 - [Embeddings vs. Grep: Rethinking the Dense Advantage in Code Search](../../sources/papers/2611.20455.md), grade B

@@ -40,7 +40,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - Bradesco reports 5 minutes in place of an hour for reading a document, also through the seller. ([Google's customers in 2026](../../sources/articles/cloud.google.com-blog-products-ai-machine-learning-welcome-to-gemini-at-work-202-f695b4.md))
 - One seller of support agents for banks starts with simulated customers, then a small share of the real ones. ([support agents for banks](../../sources/articles/openai.com-index-gradient-labs-57e861.md))
 - For insurance claims a design where a model reads, fixed rules decide and a person signs was right in 90.0% of 150 invented claims in one run and 96.0% in the next. Nine claims came out differently, and four of these had got stuck between agents. Let code move each case forward, and repeat every test. Corrected on 2026-12-30: this line put the whole difference down to the stuck claims, which can explain at most 2.7 of the six points. ([insurance claims for animals](../../sources/papers/doi.org-10.3390-fi18090465-c67706.md))
-- In 24 described payment workflows the customer approves first in 13, and automatic checks of the action are rare. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
+- In 24 published descriptions of agents that pay, shop or book travel, the customer approves first in 13, and only 4 name a check of the action itself. What is not named may still exist. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 
 ## Approaches compared
 

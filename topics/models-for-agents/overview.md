@@ -39,7 +39,7 @@ Start with one of the strongest models available and get the job working. The mo
 - In December 2026 the gap at the top was small again, and the gap in price large: 82.7% for 3.93 dollars each, 72.7% for 0.51 and 55.0% for 0.15. ([last SWE-rebench table](../../sources/articles/swe-rebench.com-4c981d.md))
 - Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
 - A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
-- Storing a local model in fewer bits saves energy per token, but can use up to 3.5 times as much per finished task. ([energy per task](../../sources/papers/2610.32417.md))
+- Storing a local model in fewer bits saves 6 to 16% of the energy per token, but not always per finished task. On average it was 8% less to 17% more, and in the worst task 3.5 times as much. ([energy per task](../../sources/papers/2610.32417.md))
 
 ## Approaches compared
 

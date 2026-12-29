@@ -23,7 +23,7 @@ Its main agent product is Codex, whose command-line part is open source. For you
 - In an outside test on simple tasks, its library reached the same success as others on the same model. ([framework benchmark](../sources/papers/doi.org-10.5281-zenodo.21300359-23b27f.md))
 - Turning on subagents in Codex tripled the cost of one test without better results. ([HarnessTax](../sources/papers/2612.05657.md))
 - Since 2026-12-23 Codex lets a model review requests for approval by default when it may write in the project. ([Codex changelog](../sources/articles/learn.chatgpt.com-docs-changelog-701faa.md))
-- Its own staff now use agents for most work: more than 85% of the average worker's output comes through Codex, also in legal and finance. This shows use and not better results. ([OpenAI on its own use of agents](../sources/articles/openai.com-index-how-agents-are-transforming-work-939f17.md))
+- Its own staff now mostly use Codex and not ChatGPT, also in legal and finance: more than 85% of the text that models write for the average worker comes from it. This shows use and not better results. Corrected on 2026-12-30: this line read as if it were 85% of the staff's own work. ([OpenAI on its own use of agents](../sources/articles/openai.com-index-how-agents-are-transforming-work-939f17.md))
 - An agent there reads contracts overnight and marks unusual terms, and finance staff confirm them. ([contracts read overnight at OpenAI](../sources/articles/openai.com-index-openai-contract-data-agent-8b6346.md))
 - Cisco reports repairs of defects 10 to 15 times faster in large old code, without saying how it was measured. ([Cisco with Codex](../sources/articles/openai.com-index-cisco-07542f.md))
 
