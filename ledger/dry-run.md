@@ -111,3 +111,29 @@ Both conditions for the second burst are met, so it runs on 30 December. The rea
 ### Added later that day
 
 The words `summary`, `main` and `full` were replaced by the reading levels L1 to L4. All 1,184 notes marked `main` or `full` became L2, and none became L3, because no note recorded a critical review. The second burst therefore starts with an audit of 45 minutes, in a random order that is fixed beforehand, and then reviews the notes behind default choices. The [lessons](lessons.md) say how we will know whether that helps.
+
+## Second reading burst
+
+Three runs on 2026-12-30: [0100](runs/2026-12-30-0100-snapshot-reading-e2a1.md), [0210](runs/2026-12-30-0210-snapshot-reading-ef58.md) and [0320](runs/2026-12-30-0320-snapshot-reading-4e16.md). All three finished, and nothing was lost.
+
+| Measure | Result |
+|---|---|
+| Random audit of notes at level L2, the baseline of [L-001](lessons.md) | 9 of 60 misleading, 15%, with a 95% interval from 8 to 26%. 19 more had loose wording |
+| Notes reviewed critically (L3) | 277 of 1,268: 20 by the first run, 141 by the second and 116 by the third. All 60 audited notes are among them |
+| Misleading before their review, by the reviewers' own judgement | About 42 of 277, or 15% |
+| Default choices | None replaced. One lost confidence: PostgreSQL that also holds the vectors went from medium to low, because no test compared it with a separate vector database |
+| Defaults with a source at L3 | 54 of 66. The other 12 describe their evidence in words and link no note, so nobody can check it from there. That is the next reading item |
+| Five-hour window | 25% after the first run, 58% after the second, 99% after the third |
+| Weekly allowance | 49%, 53% and 58%, at half the normal rate |
+| Saving through the gate | All 74 commits went through the one branch `claude/save-1`. No other branch was added |
+
+### Is it any good?
+
+- **A new sample:** 15 notes at L3 were drawn at random and compared with their sources by a session that did not write them, ten papers and five web pages. None was misleading. One had loose wording and is corrected. With 15 notes, up to about one in five could still be misleading.
+- **The nine misleading notes:** a first look shows that the review repaired the fault in most of them, but not in all. The audits of the next weeks measure it properly.
+- **The comparison of the same notes is weaker than planned.** The audit corrected pages with a dated line, as the instructions said, and the reviewer then read those pages. Two outcomes were seen outright and eleven were hinted at. [L-027](lessons.md) closes that hole.
+- **The audit was faster than expected:** 60 notes in about 19 minutes and not in 45. The outcomes name the table or section in the source, so the sources were read, but a slower look may find more.
+
+### What follows
+
+The daily schedule in [the settings](../config.md) starts on 2026-12-31. The first weekly audit is on 2027-01-03.
