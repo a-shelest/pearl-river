@@ -1,6 +1,6 @@
 ---
-run: "2027-01-01-0556-news-51ba"
-until: "2026-12-31T20:30:07Z"
+run: none
+until: none
 ---
 # Writer lock
 
