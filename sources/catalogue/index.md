@@ -50,8 +50,8 @@ Built by `scripts/run.py`. Do not edit.
 | [articles-2026-w49](articles-2026-w49.md) | 4 |
 | [articles-2026-w50](articles-2026-w50.md) | 4 |
 | [articles-2026-w51](articles-2026-w51.md) | 10 |
-| [articles-2026-w52](articles-2026-w52.md) | 7 |
-| [articles-2026-w53](articles-2026-w53.md) | 7 |
+| [articles-2026-w52](articles-2026-w52.md) | 8 |
+| [articles-2026-w53](articles-2026-w53.md) | 13 |
 | [articles-undated](articles-undated.md) | 64 |
 | [papers-2001-w04](papers-2001-w04.md) | 1 |
 | [papers-2001-w14](papers-2001-w14.md) | 1 |
@@ -318,7 +318,8 @@ Built by `scripts/run.py`. Do not edit.
 | [papers-2026-w49](papers-2026-w49.md) | 624 |
 | [papers-2026-w50](papers-2026-w50.md) | 529 |
 | [papers-2026-w51](papers-2026-w51.md) | 598 |
-| [papers-2026-w52](papers-2026-w52.md) | 429 |
+| [papers-2026-w52](papers-2026-w52.md) | 549 |
+| [papers-2026-w53](papers-2026-w53.md) | 155 |
 | [papers-undated](papers-undated.md) | 6 |
 | [repos-2008-w11](repos-2008-w11.md) | 1 |
 | [repos-2009-w21](repos-2009-w21.md) | 1 |

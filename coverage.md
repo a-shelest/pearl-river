@@ -15,11 +15,11 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Context](topics/context/overview.md) | Answered | medium | 21 | 11 | 2026-12-29 | 2027-03-29 |
 | [Data analysis](topics/data-analysis/overview.md) | Partial | low | 6 | 4 | 2026-12-29 | 2027-03-29 |
 | [Effects on jobs](topics/effects-on-jobs/overview.md) | Partial | medium | 6 | 0 | 2026-12-29 | 2027-03-29 |
-| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 100 | 19 | 2026-12-28 | 2027-03-28 |
+| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 101 | 20 | 2026-12-31 | 2027-03-31 |
 | [Foundations](topics/foundations/overview.md) | Answered | medium | 25 | 6 | 2026-12-29 | 2027-03-29 |
-| [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 16 | 8 | 2026-12-28 | 2027-03-28 |
+| [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 18 | 9 | 2026-12-31 | 2027-03-31 |
 | [Agents in languages other than English](topics/human-languages/overview.md) | Partial | medium | 4 | 3 | 2026-12-29 | 2027-03-29 |
-| [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 48 | 11 | 2026-12-28 | 2027-03-28 |
+| [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 49 | 12 | 2026-12-31 | 2027-03-31 |
 | [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 11 | 1 | 2026-12-29 | 2027-03-29 |
 | [Law and liability](topics/law/overview.md) | Partial | medium | 9 | 2 | 2026-12-29 | 2027-03-29 |
 | [Memory](topics/memory/overview.md) | Answered | medium | 38 | 8 | 2026-12-28 | 2027-03-28 |

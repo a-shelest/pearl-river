@@ -3,9 +3,9 @@ status: Answered
 confidence: medium
 applies_to: "Judging whether an agent works, for code and other work. Testing of models on their own is not covered"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
-independent_sources: 100
+reviewed: "2026-12-31"
+next_review: "2027-03-31"
+independent_sources: 101
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -61,6 +61,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 
 ### How many runs
 
+- One run before and one after a change is not a test. When a change did nothing, 58 to 70% of such pairs still showed a gain or loss of 2 points or more, on 114 service tasks. Looking only at the total also hides a loss in one kind of task: in simulations ten runs missed it about 95% of the time, and checking each kind caught 96 to 100% of large losses in kinds with 24 tasks or more. This costs up to five times as many runs. ([one run is not a test](../../sources/papers/2612.45641.md))
+- The same change can help one model and hurt another: removing one rule gave 3.5 points more with one and 5.4 fewer with the other. ([one run is not a test](../../sources/papers/2612.45641.md))
 - For a rough score a sample can do. One method needed 61 of 500 tasks on average to land within about four points. ([fewer runs](../../sources/papers/2612.40453.md))
 - Formulas exist for the margin of error, for comparing two models on the same questions, and for how many questions you need. ([error bars for tests](../../sources/papers/2411.00640.md))
 - More different projects help more than more tasks from the same project. ([real progress](../../sources/papers/2612.36344.md))
@@ -140,6 +142,8 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 ## Best choice for each type of job
 
 Default for choosing or changing an agent: **your own past tasks from many projects, checked by code where possible, with people judging a sample blind**.
+
+To judge a change to your agent, run the unchanged agent about ten times once and keep the results. Then run the change up to five times and compare each kind of task as well as the total, with 20 to 30 tasks for each kind that matters. Added on 2026-12-31, from [one study of customer service](../../sources/papers/2612.45641.md), so work out the numbers again for your own tasks.
 
 Choose something else when:
 
@@ -272,3 +276,4 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [How to Create a Benchmark: Best Practices in the Agentic Era](../../sources/papers/2612.05127.md), grade D
 - [SWE-Clar: Can Coding Agents Clarify Incomplete Client Requirements and Deliver Greenfield Software?](../../sources/papers/2610.31854.md), grade B
 - [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](../../sources/papers/2612.20146.md), grade B
+- [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](../../sources/papers/2612.45641.md), grade B

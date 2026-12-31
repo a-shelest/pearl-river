@@ -8,4 +8,5 @@
 | web:langchain.com/blog/how-current-models-misbehave | How current models misbehave | 2026-12-23 | https://www.langchain.com/blog/how-current-models-misbehave | safety-and-security, models-for-agents, human-oversight | high | noted |
 | web:learn.chatgpt.com/docs/changelog | ChatGPT and Codex changelog | 2026-12-23 | https://learn.chatgpt.com/docs/changelog | agentic-software-development, human-oversight | high | noted |
 | web:alibabacloud.com/blog/603932 | Let an Agent Build Your Agent: It's That Simple with AgentCore | 2026-12-24 | https://www.alibabacloud.com/blog/603932 | companies, cloud | high | noted |
+| web:aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore | Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore | 2026-12-24 | https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/ | safety-and-security | low | catalogued |
 | web:epoch.ai/benchmarks/reviews | Benchmark Reviews \| Epoch AI | 2026-12-24 | https://epoch.ai/benchmarks/reviews | evaluation, models-for-agents | high | noted |

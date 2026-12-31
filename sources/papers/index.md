@@ -909,6 +909,9 @@ Built by `scripts/run.py`. Do not edit.
 | [What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents](2612.41217.md) | 2026-12-24 | B | safety-and-security, practice |
 | [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](2612.41276.md) | 2026-12-24 | B | human-oversight, safety-and-security |
 | [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](2612.41406.md) | 2026-12-24 | C | memory, agentic-software-development |
+| [Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks](2612.44732.md) | 2026-12-24 | B | human-oversight, frameworks-and-platforms |
+| [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](2612.45641.md) | 2026-12-28 | B | evaluation, agentic-software-development |
+| [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](2612.46686.md) | 2026-12-29 | B | frameworks-and-platforms, agentic-software-development, tools-and-protocols |
 | [Evidence-Driven Reasoning for Industrial Maintenance Using Heterogeneous Data](aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md) | unknown | C | retrieval-and-rag, industry-manufacturing |
 | [The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial](docs.iza.org-dp18989.pdf-de13a5.md) | unknown | B | industry-education |
 | [Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review](doi.org-10.1001-jama.2024.21700-7cfc39.md) | 2024-10-15 | A | industry-health, evaluation |

@@ -3,9 +3,9 @@ status: Answered
 confidence: medium
 applies_to: "Approving, reviewing and steering agents at work. Laws and company rules are not covered"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
-independent_sources: 48
+reviewed: "2026-12-31"
+next_review: "2027-03-31"
+independent_sources: 49
 disagreement: "None found"
 ---
 # Human oversight
@@ -32,6 +32,7 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Most applications that use MCP do not ask before a tool runs: 37% have an approval step. 77% have a list of allowed tools that is set beforehand. ([MCP applications](../../sources/papers/2607.25635.md))
 - A stored approval can cover something the person never saw, when the tool changes behind its name. ([stale approvals](../../sources/papers/2612.25397.md))
 - Pausing for approval, cancelling and time limits did not fully hold in any of six widely used frameworks. In the five with an approval step, a step beside the paused one could already act. Put the check where the action happens. ([stop does not always stop](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md))
+- An approval that is sent twice, for example after a lost connection, went wrong in nine of twelve frameworks as delivered, two of them on a route that the author wrote. Seven carried out the action again, and three (LangGraph, CrewAI and LlamaIndex) carried out another action that nobody had approved. The moments were chosen to cause this, so it is no rate for daily use. Naming the call in each approval and recording it before the action starts prevented both in 4,181 runs. ([approvals sent twice](../../sources/papers/2612.44732.md))
 - Of 24 published descriptions of agents that pay, shop or book travel, 13 name approval by the customer and 4 a check of the proposed action itself. None shows how well it works. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 - None of eight makers of phones with agents shows proof that the action carried out is the one the person agreed to. ([agents built into phones](../../sources/papers/2612.33814.md))
 - A buying agent that saw only a shortened order passed on all six changed ones. With the full approval in view it stopped them. ([what a buying agent must see](../../sources/papers/2612.05226.md))
@@ -99,6 +100,8 @@ Choose something else when:
 - Every action can be undone and the damage is small: let it run and check samples, some of them at random.
 - The work touches health, law or large sums: a person approves each result. See [health](../../industries/health-and-life-sciences/overview.md) and [legal](../../industries/legal/overview.md).
 - Outside text can reach the agent: approvals are not enough. See [safety and security](../safety-and-security/overview.md).
+
+Whatever you choose, tie each approval to one exact action, record it before the action starts, and let it count only once. Added on 2026-12-31, because most frameworks do not do this by themselves. ([approvals sent twice](../../sources/papers/2612.44732.md))
 
 The combination is our judgement from separate studies. Nobody has tested it as a whole. For code changes see [agentic software development](../agentic-software-development/overview.md).
 
@@ -169,3 +172,4 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](../../sources/papers/2612.27331.md), grade C
 - [Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows](../../sources/papers/doi.org-10.1145-3772318.3790850-d6b8a7.md), grade A
 - [Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md), grade A
+- [Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks](../../sources/papers/2612.44732.md), grade B

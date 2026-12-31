@@ -3,9 +3,9 @@ status: Answered
 confidence: medium
 applies_to: "Code libraries for building your own agent, in 2026. Visual builders and cloud platforms are not compared yet"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
-independent_sources: 16
+reviewed: "2026-12-31"
+next_review: "2027-03-31"
+independent_sources: 18
 disagreement: "Sources differ on whether to use a framework at all. See What is known"
 ---
 # Frameworks and platforms
@@ -28,6 +28,8 @@ Write the first version as plain code that calls the model directly. The core is
 - An answer in the right form can still be wrong. With one model three frameworks did better than the plain library at fixed forms, so test this part. ([six ways to get structured answers](../../sources/papers/2611.27106.md))
 - The part that connects to models has the most bugs, 25% of 409, closely followed by the coordination of steps with 20%. Signs and causes are alike in all five frameworks studied, but the weakest part differs. ([framework bugs](../../sources/papers/doi.org-10.1145-3832783.3834378-d9beca.md))
 - None of six widely used frameworks fully stops when it says so. While one step waits for approval, another can act. ([stop does not always stop](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md))
+- LangGraph's development server, as delivered, started an action that nobody had approved when an earlier approval arrived twice. So did CrewAI and LlamaIndex. Microsoft Agent Framework, Mastra and OpenAI's example did not, and the six others repeated the approved action. ([approvals sent twice](../../sources/papers/2612.44732.md))
+- After an interruption, coding harnesses often tell the model that a command failed while it is still running. Agents then repeated it in 203 of 315 test runs, and in 11 of 314 when the harness said that the outcome was unknown. ([interrupted commands](../../sources/papers/2612.46686.md))
 - In a finished product such as Claude Code the loop is simple. Most of the code handles permissions, context and recovery. Nobody measured how much these parts improve the results. ([inside Claude Code](../../sources/papers/2604.14228.md))
 - A general coding agent did as well as or better than agents built for one purpose on 17 of 20 tests outside coding, with the same model, and mostly at a lower cost. ([coding agent for other work](../../sources/papers/2612.33016.md))
 - For the strongest models a very small harness is enough: one shell, a history that the model may edit, and a meter for cost. It beat three makers' harnesses, but lost with cheaper models. ([Freehand](../../sources/papers/2612.02442.md))
@@ -50,11 +52,11 @@ Default for a new agent: **plain code with direct calls to the model**, in the l
 
 Choose something else when:
 
-- Work runs for hours, must survive failures or waits for people: LangGraph, or Microsoft Agent Framework for C#.
+- Work runs for hours, must survive failures or waits for people: LangGraph, or Microsoft Agent Framework for C#. In LangGraph, turn on the mode in which each call has its own question (`per_call`), and record approved calls so that each starts only once. Added on 2026-12-31. ([approvals sent twice](../../sources/papers/2612.44732.md))
 - The agent mainly edits files and runs commands: build on an existing harness.
 - You must be free to change model supplier: avoid a supplier's own library, or hide it behind a small interface of your own.
 
-Whatever you choose, fix its version, set your own limit on steps and cost, and log tool calls yourself.
+Whatever you choose, send one approval twice as a test, fix its version, set your own limit on steps and cost, and log tool calls yourself.
 
 ## Practical examples
 
@@ -90,3 +92,5 @@ Nothing yet. Notes on single projects will be linked from [projects](../../proje
 - [Freehand: The Bitter Lesson Comes to Agent Harnesses](../../sources/papers/2612.02442.md), grade B
 - [HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?](../../sources/papers/2609.01437.md), grade B
 - [Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md), grade A
+- [Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks](../../sources/papers/2612.44732.md), grade B
+- [Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls](../../sources/papers/2612.46686.md), grade B
