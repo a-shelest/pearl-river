@@ -5,7 +5,7 @@ applies_to: "Teams of agents built on language models, up to about five agents, 
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 45
+independent_sources: 46
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -37,6 +37,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Another exception: a program at Meta that only routes, with 14 specialised agents, beat one agent that knew the rules of every system and mixed them up. ([Meta's thin orchestrator](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md))
 - When all agents use the same model, one agent playing all the roles did about as well on short tasks, from 3.7 points lower to one point higher, and cost up to 63% less. The saving was partly calculated and not measured. ([strong single agent](../../sources/papers/2601.12307.md))
 - Debate beat simply asking several times and voting in only one setting. Agents tend to agree with each other, which removes the benefit of voting. ([debate or sampling](../../sources/papers/2612.04570.md))
+- The more one model reasons, the less a team of the same model adds. From medium effort on, no team reliably beat a vote with as many calls on mathematics or questions, and at high effort the vote added only 0.4 points over one call on mathematics and code. This was one small model without tools. ([teams or a vote](../../sources/papers/2612.47592.md))
 - Debate goes wrong for a reason: agents mislead to win, or agree too soon. Rules that reward honest help did better than one agent at the same cost, in the authors' own test. ([why debate fails](../../sources/papers/2510.20963.md))
 - The first study of debate found gains in mathematics and facts. Another found that one model with a strong prompt does almost as well. ([debate between models](../../sources/papers/2305.14325.md), [discussion against one good prompt](../../sources/papers/2402.18272.md))
 - Combining the answers of several open models beat one stronger model in a test of preferred answers, 65.1 against 57.5%. It multiplies the calls. ([mixture of agents](../../sources/papers/2406.04692.md))
@@ -159,3 +160,4 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate](../../sources/papers/2305.19118.md), grade A
 - [Scaling Large Language Model-based Multi-Agent Collaboration](../../sources/papers/2406.07155.md), grade A
 - [MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents](../../sources/papers/2503.01935.md), grade A
+- [Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting](../../sources/papers/2612.47592.md), grade B

@@ -12,6 +12,7 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
+| gap:refusal-wording | 1 | Safety page says to keep a refusal short. A new test (arxiv:2612.47713) found that a longer one, which bans the effect by any route and says when to stop, works better. Review it to L3 and compare it with arxiv:2611.37500 | 2027-01-01 |
 | gap:news-2026-12-31 | 2 | Critical reading of four new studies that bear on default choices: Solo or Spawn (2612.41716), security of subagents (2612.41615), planner and executor handoff (2612.44870), quality of merged agent code (2612.42292) | 2026-12-31 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |

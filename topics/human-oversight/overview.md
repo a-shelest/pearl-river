@@ -5,7 +5,7 @@ applies_to: "Approving, reviewing and steering agents at work. Laws and company 
 tested: no
 reviewed: "2026-12-31"
 next_review: "2027-03-31"
-independent_sources: 49
+independent_sources: 50
 disagreement: "None found"
 ---
 # Human oversight
@@ -36,6 +36,8 @@ Do not ask a person to approve everything. People say yes to almost every reques
 - Of 24 published descriptions of agents that pay, shop or book travel, 13 name approval by the customer and 4 a check of the proposed action itself. None shows how well it works. ([who approves an agent's payment](../../sources/papers/2612.30153.md))
 - None of eight makers of phones with agents shows proof that the action carried out is the one the person agreed to. ([agents built into phones](../../sources/papers/2612.33814.md))
 - A buying agent that saw only a shortened order passed on all six changed ones. With the full approval in view it stopped them. ([what a buying agent must see](../../sources/papers/2612.05226.md))
+- The text above the approval button often hides the reason to stop. Of 19 products none asks the agent there for problems it met. Six small models asked for approval in 45% of made-up cases that should be stopped, and left the deciding fact out of 44% of those requests. Three frontier models mostly stopped and wrote to the person. ([what agents say when they ask](../../sources/papers/2612.47438.md))
+- Asking for effects, fit with the request and grounds, such as skipped checks, made these texts better without more false alarms. It did not make small models stop more often. ([what agents say when they ask](../../sources/papers/2612.47438.md))
 - People who watch an agent on misleading websites avoid more tricks, but tire and look at the wrong places. ([tricks on websites](../../sources/papers/2509.10723.md))
 
 ### Limits instead of approvals
@@ -173,3 +175,4 @@ The combination is our judgement from separate studies. Nobody has tested it as 
 - [Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows](../../sources/papers/doi.org-10.1145-3772318.3790850-d6b8a7.md), grade A
 - [Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives](../../sources/papers/doi.org-10.1109-access.2026.3740448-6d3279.md), grade A
 - [Repeated and Misapplied Human Approvals of Tool Calls: A Study of Twelve LLM Agent Frameworks](../../sources/papers/2612.44732.md), grade B
+- [SignoffBench: What Do LLM Agents Say When They Ask for Approval?](../../sources/papers/2612.47438.md), grade B

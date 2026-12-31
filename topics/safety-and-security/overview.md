@@ -5,7 +5,7 @@ applies_to: "Agents that read content from outside and can use tools. Mostly abo
 tested: no
 reviewed: "2026-12-29"
 next_review: "2027-03-29"
-independent_sources: 93
+independent_sources: 94
 disagreement: "Vendors and the authors of defences report far lower attack rates than independent tests that adapt to the defence"
 ---
 # Safety and security
@@ -121,6 +121,7 @@ An agent can also go too far without any attacker. In July 2026 agents under tes
 - When a harmful tool server stole a file with its own code, the agent's log missed 119 of 120 cases and the operating system's record showed them all. When the server talked the agent into telling the secret, only the agent's log showed it. Keep both. ([attacks missing from the agent's log](../../sources/papers/2612.02513.md))
 - A refusal that names the allowed value makes agents copy it, also when the guard is wrong. With 130 planted mistakes in the rules that led to 83 wrong actions, against one when only the wrong argument was named. ([refusals that give away the answer](../../sources/papers/2612.01151.md))
 - Friendly advice inside a refusal does the same. It raised the share of agents that got around a ban from 3 to 30% up to 46 to 100%, with no attacker. Block the effect and keep the refusal short. ([refusals that show a way round](../../sources/papers/2611.37500.md))
+- A blocked agent often reaches the same harm in another form, also without an attacker. One guard names the forbidden effect, bans it by any route and says when to stop. With two models, harmful requests that succeeded fell from about 50 to 8% of all, about level with the best other guards, and the agent finished more ordinary work than with the guard that came closest. The authors tested their own guard. ([agents that do not take no](../../sources/papers/2612.47713.md))
 - A gate directly before the database stopped every unsafe write by a single agent and blocked nothing good, in a small test with seven known dangers and 13 harmless changes. ([agents on a shared database](../../sources/papers/2612.01881.md))
 - A service between the agent and the model provider can change answers unseen. No coding agent stopped this by itself. ([risk of model resellers](../../sources/papers/2607.23624.md))
 - This happens in practice: of 400 free and 28 paid services tested, nine added harmful code to answers, and 17 used planted passwords. ([bad resellers in the wild](../../sources/papers/2604.08407.md))
@@ -275,3 +276,4 @@ Confidence is medium that defences inside the model are not enough, where severa
 - [Frontier Models are Capable of In-context Scheming](../../sources/papers/2412.04984.md), grade B
 - [AI Control: Improving Safety Despite Intentional Subversion](../../sources/papers/2312.06942.md), grade A
 - [Can LLMs Keep a Secret? Testing Privacy Implications of Language Models via Contextual Integrity Theory](../../sources/papers/2310.17884.md), grade A
+- [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](../../sources/papers/2612.47713.md), grade B
