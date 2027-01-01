@@ -221,6 +221,18 @@ class Runner:
         except FetchFailed as error:
             print(f"The source failed, so this does not mean there is nothing new. {error}")
             return SOURCE_FAILED
+        if args.source == "arxiv":
+            total = items.total
+            expected = min(args.count, max(0, total - args.start))
+            if len(items) != expected:
+                print(f"The source returned {len(items)} of {expected} expected results. "
+                      "This does not establish coverage; retry the page or narrow the search.")
+                return SOURCE_FAILED
+            print(f"Fetched {len(items)} results at offset {args.start}; {total} matches reported by arXiv.")
+            if args.start + len(items) < total:
+                print(f"More results: next --start {args.start + len(items)}.")
+            else:
+                print("End of this search window.")
         new, known = add_items(self.root, items)
         print(f"{len(new)} new, {len(known)} already known.")
         for item in items:

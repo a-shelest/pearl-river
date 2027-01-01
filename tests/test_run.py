@@ -14,7 +14,7 @@ from scripts.pearl.catalogue import load_catalogue
 from scripts.pearl.files import read_page
 from scripts.pearl.ledger import put, take
 from scripts.pearl.lock import holder
-from scripts.pearl.sources import FetchFailed
+from scripts.pearl.sources import ArxivResults, FetchFailed
 from tests.helpers import REPO, clone, commit, git, make_repo
 
 PAGE = "---\nstatus: Not started\n---\n# {}\n"
@@ -388,7 +388,7 @@ class Run(unittest.TestCase):
         paper = {"id": "arxiv:2612.00001", "title": "Agents", "date": "2026-12-20", "summary": "About agents.",
                  "url": "https://arxiv.org/abs/2612.00001", "topics": [], "importance": "", "status": "catalogued"}
         self.assertEqual(self.call(self.one, "known", paper["url"]), 1)
-        with mock.patch.object(run, "arxiv_search", return_value=[paper]) as search:
+        with mock.patch.object(run, "arxiv_search", return_value=ArxivResults([paper], 1)) as search:
             self.assertEqual(self.call(self.one, "fetch", "arxiv", "ti:agent", "--count", "7"), 0)
             self.assertEqual(search.call_args.args, ("ti:agent", 0, 7, "newest"))
         self.assertIn("1 new, 0 already known", self.output)
@@ -410,11 +410,39 @@ class Run(unittest.TestCase):
         self.assertIn("sources/courses/", self.output)
         self.assertEqual(self.call(self.one, "known", "https://learn.example.org/agents/"), 0)
 
+    def test_arxiv_pagination_reports_matches_not_catalogue_insertions(self):
+        self.start(self.one)
+        paper = {**self.PAPER}
+        other = {**paper, "id": "arxiv:2612.00002", "url": "https://arxiv.org/abs/2612.00002"}
+        last = {**paper, "id": "arxiv:2612.00003", "url": "https://arxiv.org/abs/2612.00003"}
+        query = "(ti:agent OR ti:agentic) AND submittedDate:[202612240000 TO 202612310000]"
+        with mock.patch.object(run, "arxiv_search", return_value=ArxivResults([paper], 1)):
+            self.call(self.one, "fetch", "arxiv", query, "--count", "1")
+        with mock.patch.object(run, "arxiv_search", return_value=ArxivResults([paper, other], 3)) as search:
+            self.assertEqual(self.call(self.one, "fetch", "arxiv", query, "--count", "2"), 0)
+            self.assertEqual(search.call_args.args, (query, 0, 2, "newest"))
+            self.assertIn("1 new, 1 already known", self.output)
+            self.assertIn("More results: next --start 2.", self.output)
+        with mock.patch.object(run, "arxiv_search", return_value=ArxivResults([last], 3)):
+            self.assertEqual(self.call(self.one, "fetch", "arxiv", query, "--count", "1", "--start", "2"), 0)
+            self.assertIn("End of this search window.", self.output)
+        with mock.patch.object(run, "arxiv_search", return_value=ArxivResults([], 0)):
+            self.assertEqual(self.call(self.one, "fetch", "arxiv", query), 0)
+            self.assertIn("Fetched 0 results", self.output)
+            self.assertIn("End of this search window.", self.output)
+
+    def test_arxiv_incomplete_page_is_not_an_exhausted_window(self):
+        self.start(self.one)
+        with mock.patch.object(run, "arxiv_search", return_value=ArxivResults([self.PAPER], 3)):
+            self.assertEqual(self.call(self.one, "fetch", "arxiv", "ti:agent", "--count", "2"), 4)
+            self.assertNotIn("End of this search window", self.output)
+            self.assertNotIn(self.PAPER["id"], load_catalogue(self.one))
+
     def test_fetch_can_show_summaries_and_sort_by_relevance(self):
         self.start(self.one)
         paper = {"id": "arxiv:2612.00001", "title": "Agents", "date": "2026-12-20", "summary": "About agents.",
                  "url": "https://arxiv.org/abs/2612.00001", "topics": [], "importance": "", "status": "catalogued"}
-        with mock.patch.object(run, "arxiv_search", return_value=[paper]) as search:
+        with mock.patch.object(run, "arxiv_search", return_value=ArxivResults([paper], 1)) as search:
             self.call(self.one, "fetch", "arxiv", "ti:agent", "--count", "7", "--sort", "relevance", "--summaries")
             self.assertEqual(search.call_args.args, ("ti:agent", 0, 7, "relevance"))
         self.assertIn("About agents.", self.output)

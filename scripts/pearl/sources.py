@@ -72,13 +72,21 @@ def _arxiv_entries(body):
         yield address, entry
 
 
+class ArxivResults(list):
+    """The page entries and the source-reported size of the matching set."""
+
+    def __init__(self, items, total):
+        super().__init__(items)
+        self.total = total
+
+
 def _read_arxiv(body):
     items = []
     for address, entry in _arxiv_entries(body):
         paper = item_id(address).removeprefix("arxiv:")
         items.append(_item(f"https://arxiv.org/abs/{paper}", entry.findtext(f"{ATOM}title") or "",
                            entry.findtext(f"{ATOM}published") or "", entry.findtext(f"{ATOM}summary") or ""))
-    return items
+    return ArxivResults(items, int(ElementTree.fromstring(body).findtext(TOTAL)))
 
 
 def arxiv_search(query, start, count, order="newest", get=http_get, sleep=time.sleep):
