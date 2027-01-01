@@ -11,3 +11,4 @@ done: []
 
 ## What happened
 
+- **Gap found (reason 3, gap:sample-1-people):** Sample 1 needs a study of teams of people on whether requirements, a plan and small tasks work better than starting directly
