@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Giving an agent tools through code, MCP or skills, and links between agents. Browser and desktop control are not covered yet"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 57
 disagreement: "None found"
 ---
@@ -20,7 +20,7 @@ Give an agent a few tools, each shaped around a whole task, with every allowed v
 
 ### Designing tools
 
-- Limits that are only described in words fail without any sign. Services gave an honest error for 111 of 111 wrong calls when the limit was in the schema, and stayed silent in 44 of 61 when it was only described. Agents noticed in 12% of cases and repaired none. ([SilentProbe](../../sources/papers/2609.00035.md))
+- Limits that are only described in words often fail without any sign. Services gave an honest error for 111 of 111 wrong calls when the limit was in the schema, and stayed silent in 44 of 61 when it was only described. Agents tried again in 12% of cases and repaired none. Worst is a single example: all 88 calls failed, against 2 to 8% where the text listed every allowed value. ([SilentProbe](../../sources/papers/2609.00035.md))
 - More tools do not always help. A supplier advises a few tools around whole tasks, clear names and short results. ([Anthropic on tools](../../sources/articles/anthropic.com-engineering-writing-tools-for-agents-5f5724.md))
 - Unused tools cost money, because their descriptions are sent with every call. ([HarnessTax](../../sources/papers/2612.05657.md))
 - Having a tool is not the same as using it well. In 2025 the best model finished 44% of tasks with real MCP servers. ([MCP-Universe](../../sources/papers/2508.14704.md))

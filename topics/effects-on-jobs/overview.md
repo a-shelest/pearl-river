@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Effects of generative AI on jobs, pay and hiring in rich countries until late 2026. Few of the studies can tell agents from chatbots"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 6
 disagreement: "Beginners in the USA got fewer jobs in three studies. Studies in Denmark and Norway found no reliable effect"
 ---
@@ -20,14 +20,14 @@ Until late 2026 there is no sign of a broad loss of jobs. The work inside a job 
 
 ### All workers
 
-- In Denmark pay and hours did not change in the two years after ChatGPT. Effects above 2% can be ruled out. New tasks did appear, such as checking what AI wrote. ([Denmark](../../sources/articles/rfberlin.com-wp-content-uploads-2026-03-26078.pdf-7c057d.md))
+- In Denmark pay and hours of people who use chatbots moved no differently from those of others in the two years after ChatGPT. An average difference above 2% can be ruled out. An effect on everybody alike would not show in this study. Corrected on 2027-01-01: this line said that pay and hours did not change. New tasks did appear, such as checking what AI wrote. ([Denmark](../../sources/articles/rfberlin.com-wp-content-uploads-2026-03-26078.pdf-7c057d.md))
 - In the USA occupations that AI can change most did not lose employment until June 2026, and unemployment there did not rise. ([three steps of AI and jobs](../../sources/papers/2507.08244.md))
 - Pay records of millions of workers in the USA show no broad loss either. ([American pay records](../../sources/articles/digitaleconomy.stanford.edu-app-uploads-2026-08-canaries_august2026.pdf-244e29.md))
 - One earlier study in the USA found that pay rose in these occupations. ([pay and unemployment](../../sources/papers/2509.15510.md))
 
 ### Beginners
 
-- In the same pay records, employment of people aged 22 to 25 in these occupations is 19% below where it would be if it had kept pace with others. Most of it comes from fewer new hires. Where AI mostly helps people, there is no fall. ([American pay records](../../sources/articles/digitaleconomy.stanford.edu-app-uploads-2026-08-canaries_august2026.pdf-244e29.md))
+- In the same pay records, employment of people aged 22 to 25 in these occupations is 19% below where it would be if it had kept pace with others. Most of it comes from fewer new hires. Where AI mostly helps people, there is no fall. This is the plain number. With the education that a job needs taken into account, about half of the gap remains, and it could almost be chance. ([American pay records](../../sources/articles/digitaleconomy.stanford.edu-app-uploads-2026-08-canaries_august2026.pdf-244e29.md))
 - A public survey confirms the direction with 9.0%, and a range of chance from 3.2 to 14.4%. Compared with people aged 50 to 64 it could be chance. ([American household survey](../../sources/papers/2612.08082.md))
 - A third study finds about 8% fewer workers under 30. The fall is in office and customer service work and among people without a degree, not in technical work. ([three steps of AI and jobs](../../sources/papers/2507.08244.md))
 - In Norway no reliable effect on young people was found until March 2025. The same calculation with a false, earlier date gave larger numbers, so part of the fall probably began before AI. ([Norway](../../sources/articles/ifo.de-docdl-cesifo1_wp12752.pdf-d4b9e9.md))

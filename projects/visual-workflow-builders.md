@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Building agents and automation on a screen instead of in code, hosted by yourself"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 7
 disagreement: "None found"
 ---
@@ -23,7 +23,7 @@ Take n8n to join existing services with a few model steps, and Dify for an assis
 - Dify's licence forbids running it as a service for several customers. n8n's allows use only under its own terms. ([dify](../sources/repos/langgenius--dify.md), [n8n](../sources/repos/n8n-io--n8n.md))
 - Coze Studio is under Apache 2.0. Its last change was on 2026-07-29. ([coze-studio](../sources/repos/coze-dev--coze-studio.md))
 - Fixed workflows with a few model steps are what most teams in real use run, and that is the kind of work these tools suit. ([agents in production](../sources/papers/2512.04123.md))
-- In 6,003 public n8n workflows models mostly write text, pull out facts or sort. Only about 11% handle errors in the model's results, and approval by a person is rare. ([6,000 workflows in n8n](../sources/papers/2606.29116.md))
+- In 6,003 public n8n workflows models mostly write text, pull out facts or sort. Only about 11% handle errors in the model's results. In 27% the result reaches an outside service with nothing in between, and in 3% a person approves first. These are public templates, and nobody measured how often they fail. ([6,000 workflows in n8n](../sources/papers/2606.29116.md))
 - Agents can build Dify workflows from a description, with 75 to 96% success on 100 tasks in the makers' own test. ([agents that build Dify workflows](../sources/papers/2611.01563.md))
 - Text from strangers can take over an agent in a workflow. That worked on 4,174 GitHub workflows and eight n8n templates. ([comments that hijack workflows](../sources/papers/2605.11229.md))
 

@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "The cost and running of agents that call a model over the internet. Hosting your own models is only touched"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 40
 disagreement: "None found"
 ---
@@ -22,6 +22,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 
 - For the same model and similar success, the dearer coding harness cost 1.33 times as much as the other at the median, and 5.1 times at most. Corrected on 2026-12-30: this line said up to 2.1 times. ([HarnessTax](../../sources/papers/2612.05657.md))
 - Most of the cost of coding agents is text that they read. Two runs of the same task can differ by twice the cost, and paying more did not bring better results. Turning away tasks that an estimate called too dear avoided about 31% of the cost, but those tasks were not done. The study found failed runs no longer than good ones, and so advises against a fixed limit on tokens. ([how agents spend tokens](../../sources/papers/2604.22750.md))
+- A very small harness with one tool used 79% fewer tokens than a large one, with the same four models and as many solved repairs (91.3 against 90.1%). It made half as many calls. The harnesses differ in many ways, so the cause is not proven. ([how agents spend tokens](../../sources/papers/2604.22750.md))
 - Over seven models the dearest harness cost from under 10% more than the cheapest to 3 or 4 times as much, and which one was cheapest changed with the model. ([three harnesses against a rerun](../../sources/papers/2610.04433.md))
 - A third study agrees: the harness hardly changes success, but can change the cost 2.6 times. Added savings cut up to 35% more, with a small loss of success. ([savings in the program around the model](../../sources/papers/2611.12122.md))
 - Shorter skills do not lower the cost, because skills are a small and cached part of the text. ([shorter skills save nothing](../../sources/papers/2607.03048.md))
