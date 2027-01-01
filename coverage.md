@@ -15,7 +15,7 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Context](topics/context/overview.md) | Answered | medium | 21 | 11 | 2026-12-29 | 2027-03-29 |
 | [Data analysis](topics/data-analysis/overview.md) | Partial | low | 6 | 4 | 2026-12-29 | 2027-03-29 |
 | [Effects on jobs](topics/effects-on-jobs/overview.md) | Partial | medium | 6 | 3 | 2027-01-01 | 2027-04-01 |
-| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 101 | 20 | 2026-12-31 | 2027-03-31 |
+| [Evaluation](topics/evaluation/overview.md) | Answered | medium | 101 | 21 | 2027-01-01 | 2027-04-01 |
 | [Foundations](topics/foundations/overview.md) | Answered | medium | 25 | 6 | 2026-12-29 | 2027-03-29 |
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 18 | 9 | 2026-12-31 | 2027-03-31 |
 | [Agents in languages other than English](topics/human-languages/overview.md) | Partial | medium | 4 | 3 | 2026-12-29 | 2027-03-29 |
@@ -69,14 +69,14 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Testing](practice/process/testing.md) | Answered | medium | 15 | 5 | 2026-12-28 | 2027-03-28 |
 | [Agent frameworks compared](projects/agent-frameworks.md) | Partial | medium | 17 | 9 | 2026-12-29 | 2027-03-29 |
 | [Tools to monitor agents compared](projects/agent-monitoring.md) | Partial | medium | 10 | 4 | 2026-12-29 | 2027-03-29 |
-| [Browser and tool access compared](projects/browser-and-tool-access.md) | Partial | medium | 11 | 3 | 2027-01-01 | 2027-04-01 |
+| [Browser and tool access compared](projects/browser-and-tool-access.md) | Partial | medium | 11 | 4 | 2027-01-01 | 2027-04-01 |
 | [Coding agents compared](projects/coding-agents.md) | Answered | medium | 22 | 6 | 2026-12-29 | 2027-03-29 |
 | [Guided development processes compared](projects/guided-development.md) | Partial | medium | 12 | 8 | 2026-12-29 | 2027-03-29 |
 | [Memory and document tools compared](projects/memory-documents-and-retrieval.md) | Partial | medium | 7 | 4 | 2026-12-29 | 2027-03-29 |
 | [Personal assistants compared](projects/personal-assistants.md) | Partial | medium | 9 | 2 | 2026-12-29 | 2027-03-29 |
 | [Visual builders compared](projects/visual-workflow-builders.md) | Partial | low | 7 | 2 | 2027-01-01 | 2027-04-01 |
 | [Alibaba Cloud](companies/alibaba-cloud.md) | Partial | low | 6 | 3 | 2026-12-28 | 2027-03-28 |
-| [Anthropic](companies/anthropic.md) | Partial | low | 9 | 4 | 2026-12-28 | 2027-03-28 |
+| [Anthropic](companies/anthropic.md) | Partial | low | 9 | 5 | 2026-12-28 | 2027-03-28 |
 | [AWS](companies/aws.md) | Partial | low | 7 | 4 | 2026-12-28 | 2027-03-28 |
 | [Google](companies/google.md) | Partial | low | 8 | 6 | 2026-12-28 | 2027-03-28 |
 | [Hugging Face](companies/hugging-face.md) | Partial | low | 1 | 0 | 2026-12-28 | 2027-03-28 |

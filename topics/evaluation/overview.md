@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Judging whether an agent works, for code and other work. Testing of models on their own is not covered"
 tested: no
-reviewed: "2026-12-31"
-next_review: "2027-03-31"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 101
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
@@ -74,7 +74,7 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 
 ### Checking the test itself
 
-- Simple checks catch many faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. They missed graders that accept wrong numbers too easily. ([faulty graders](../../sources/papers/2610.16067.md))
+- Simple checks catch many faults: an agent that does nothing must fail, the known solution must pass, and scoring twice must change nothing. In one study such plain checks found 34 of 57 planted faults. Three more raised that to 54: score in another order, make the grader fail halfway, and give a right answer in another spelling. They missed graders that accept wrong numbers too easily or hide their own errors. ([faulty graders](../../sources/papers/2610.16067.md))
 - Test each test with one right and one plausible wrong answer before you use it. ([rebuilding an agent safely](../../sources/articles/langchain.com-blog-how-we-rebuilt-langsmith-chat-into-a-persistent-agent-079939.md))
 - When an agent changes files or data, check the end state with a script. The answer and the record of steps cannot prove it. Check the check first: an agent that does nothing must fail, and the model answer must pass. ([testing agents with Harbor](../../sources/articles/developers.googleblog.com-evaluating-sandbox-agents-with-harbor-on-gemini-platfo-50611e.md))
 - A simple model trained on scores you already have can show a faulty check. It found one that passed nearly all runs that ended in an error. ([learning from test scores](../../sources/articles/langchain.com-blog-machine-learning-eval-scores-d9c0ed.md))
