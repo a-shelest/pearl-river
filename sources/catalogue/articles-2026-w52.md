@@ -2,6 +2,8 @@
 
 | id | title | date | url | topics | importance | status |
 |---|---|---|---|---|---|---|
+| web:anthropic.com/claude-opus-5-6-and-sonnet-5-6 | Introducing Claude Opus 5.6 and Claude Sonnet 5.6 | 2026-12-21 | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 | models-for-agents | medium | catalogued |
+| web:claude.dev/blog/getting-the-most-out-of-opus-5-6 | Getting the most out of Opus 5.6 | 2026-12-21 | https://claude.dev/blog/getting-the-most-out-of-opus-5-6/ | prompting-and-context, models-for-agents | medium | catalogued |
 | web:langchain.com/blog/machine-learning-eval-scores | What classic machine learning finds in your eval scores | 2026-12-21 | https://www.langchain.com/blog/machine-learning-eval-scores | evaluation | high | noted |
 | web:platform.claude.com/docs/en/release-notes/overview | Claude Platform release notes | 2026-12-22 | https://platform.claude.com/docs/en/release-notes/overview | models-for-agents, frameworks-and-platforms, tools-and-protocols | high | noted |
 | web:alibabacloud.com/blog/603928 | How Does the Recently Open-Sourced Durable Harness Help with Always-On Agents? | 2026-12-23 | https://www.alibabacloud.com/blog/603928 | companies, workflows-and-orchestration | high | noted |

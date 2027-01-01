@@ -915,6 +915,9 @@ Built by `scripts/run.py`. Do not edit.
 | [SignoffBench: What Do LLM Agents Say When They Ask for Approval?](2612.47438.md) | 2026-12-29 | B | human-oversight, evaluation |
 | [Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting](2612.47592.md) | 2026-12-30 | B | multi-agent-systems, reasoning-and-planning |
 | [When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility](2612.47713.md) | 2026-12-30 | B | safety-and-security, tools-and-protocols |
+| [The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures](2612.49367.md) | 2026-12-30 | B | safety-and-security |
+| [Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents](2612.49975.md) | 2026-12-31 | B | multi-agent-systems, safety-and-security |
+| [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks](2612.50941.md) | 2026-12-31 | B | evaluation |
 | [Evidence-Driven Reasoning for Industrial Maintenance Using Heterogeneous Data](aclanthology.org-2026.acl-industry.50.pdf-0f1db4.md) | unknown | C | retrieval-and-rag, industry-manufacturing |
 | [The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial](docs.iza.org-dp18989.pdf-de13a5.md) | unknown | B | industry-education |
 | [Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review](doi.org-10.1001-jama.2024.21700-7cfc39.md) | 2024-10-15 | A | industry-health, evaluation |

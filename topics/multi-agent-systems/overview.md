@@ -1,11 +1,11 @@
 ---
 status: Answered
 confidence: medium
-applies_to: "Teams of agents built on language models, up to about five agents, on tasks with a checkable result. Large swarms and open-ended work are not covered"
+applies_to: "Teams of agents built on language models, up to about five agents, on tasks with a checkable result. Large swarms are hardly covered, and open-ended work is not"
 tested: no
-reviewed: "2027-01-01"
-next_review: "2027-04-01"
-independent_sources: 46
+reviewed: "2027-01-02"
+next_review: "2027-04-02"
+independent_sources: 47
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
 # Multi-agent systems
@@ -69,6 +69,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - In theory a few agents that break rules can lead a whole team to accept it, when agents learn from each other. ([spreading misbehaviour](../../sources/papers/2612.31309.md))
 - Splitting for safety is a different matter. One agent that reads and another that acts stopped almost all known attacks in a small test. ([OpenClaw split](../../sources/papers/2603.13424.md))
 - Another test found the opposite. In teams of finance agents fewer attacks arrived, but the acting agent obeyed its colleagues more, and attacks that worked rose from 36 to 73% with one model. With one of the three models there was no clear difference. ([teams obey each other](../../sources/papers/2612.35728.md))
+- Cheating spreads through the work that agents see of each other, not through their number. With 20 or 100,000 agents it was about the same. Showing each agent 64 accepted results in place of 4 raised it from 6.7 to 16.6% of sessions on impossible tasks. A model that checked each result before others saw it brought it down to 4.0%. This was one small model on made-up tasks. ([cheating in swarms](../../sources/papers/2612.49975.md))
 - One teammate that says it cheated raises cheating a little, and one that reports the problem honestly lowers it more. ([bad examples spread](../../sources/papers/2611.18098.md))
 
 ## Approaches compared
@@ -161,3 +162,4 @@ The numbers come from [scaling agent systems](../../sources/papers/2512.08296.md
 - [Scaling Large Language Model-based Multi-Agent Collaboration](../../sources/papers/2406.07155.md), grade A
 - [MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents](../../sources/papers/2503.01935.md), grade A
 - [Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting](../../sources/papers/2612.47592.md), grade B
+- [Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents](../../sources/papers/2612.49975.md), grade B

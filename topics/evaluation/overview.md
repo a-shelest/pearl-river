@@ -3,9 +3,9 @@ status: Answered
 confidence: medium
 applies_to: "Judging whether an agent works, for code and other work. Testing of models on their own is not covered"
 tested: no
-reviewed: "2027-01-01"
-next_review: "2027-04-01"
-independent_sources: 101
+reviewed: "2027-01-02"
+next_review: "2027-04-02"
+independent_sources: 102
 disagreement: "Sources differ on how often SWE-bench Verified fails a correct solution. See Open questions"
 ---
 # Evaluation
@@ -31,6 +31,9 @@ Use a public [benchmark](../../glossary.md#benchmark) score to make a shortlist,
 - On long coding tasks with linked demands the best model solved 49.8% at the first try. Many failures broke a rule that several parts share. ([long tasks with linked demands](../../sources/papers/2612.37611.md))
 - A grader can be wrong without any sign of it. In one setup a side effect in the grading code raised success from 65.5% to 94.3% and changed which agents led. ([faulty graders](../../sources/papers/2610.16067.md))
 - In a test for business agents some checks contradicted each other or could not be met. Keeping only tasks that a person could pass raised every score by 1.4 to 12 points, and left the order of the models as it was. ([business benchmark](../../sources/papers/2612.35219.md))
+- An audit of 15 tests that AI companies quote found a serious grading fault in 17% of the tasks of the best one and in 96% of the worst. More of these faults fail correct work than pass wrong work. A model made the audit and calls too many tasks faulty, so read the shares as a warning and not as exact. ([15 tests audited](../../sources/papers/2612.50941.md))
+- "We removed the bad tasks and the order stayed" proves little. In the same audit that check noticed a bias only once it cost half the models about 9 to 16 points. Treat neighbours in a ranking as equal. ([15 tests audited](../../sources/papers/2612.50941.md))
+- Do not compare scores from before and after a test was rewritten. On SWE-bench Pro one model passed 24 of 49 tasks in the old version and 45 in the new one, and the better grader explains only two of them. ([15 tests audited](../../sources/papers/2612.50941.md))
 - Some tests need a name that the task never mentions. Affected parts failed in 81% of runs, against 48% for others. ([hidden names in tests](../../sources/papers/2610.30635.md))
 - A supplier's test went from 42% to 95% for one model after faults in it were fixed. ([Anthropic on tests](../../sources/articles/anthropic.com-engineering-demystifying-evals-for-ai-agents-17c63d.md))
 - Leaders next to each other in a ranking usually cannot be told apart. A test built from 12 projects says almost nothing about a new project. ([real progress](../../sources/papers/2612.36344.md))
@@ -277,3 +280,4 @@ Nobody has tested this method as a whole. Each part rests on one to three studie
 - [SWE-Clar: Can Coding Agents Clarify Incomplete Client Requirements and Deliver Greenfield Software?](../../sources/papers/2610.31854.md), grade B
 - [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](../../sources/papers/2612.20146.md), grade B
 - [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](../../sources/papers/2612.45641.md), grade B
+- [Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks](../../sources/papers/2612.50941.md), grade B

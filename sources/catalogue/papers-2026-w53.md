@@ -257,7 +257,7 @@
 | arxiv:2612.49295 | Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns | 2026-12-30 | https://arxiv.org/abs/2612.49295 | industry-scientific-research, prompting-and-context | low | catalogued |
 | arxiv:2612.49302 | Capping Untrusted Evidence: Optimal Scoring When Some Agents Manipulate Freely | 2026-12-30 | https://arxiv.org/abs/2612.49302 | multi-agent-systems | low | catalogued |
 | arxiv:2612.49335 | Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices | 2026-12-30 | https://arxiv.org/abs/2612.49335 | operations-and-cost, tools-and-protocols | low | catalogued |
-| arxiv:2612.49367 | The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures | 2026-12-30 | https://arxiv.org/abs/2612.49367 | safety-and-security | high | catalogued |
+| arxiv:2612.49367 | The Limits of AI Agent Guardrails: An Empirical Study of Assumptions and Failures | 2026-12-30 | https://arxiv.org/abs/2612.49367 | safety-and-security | high | noted |
 | arxiv:2612.49404 | FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments | 2026-12-30 | https://arxiv.org/abs/2612.49404 | evaluation, computer-use | medium | catalogued |
 | arxiv:2612.49412 | Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems | 2026-12-30 | https://arxiv.org/abs/2612.49412 | human-oversight | low | catalogued |
 | arxiv:2612.49421 | SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility | 2026-12-30 | https://arxiv.org/abs/2612.49421 | industry-energy | low | catalogued |
@@ -289,7 +289,7 @@
 | arxiv:2612.49932 | InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent | 2026-12-31 | https://arxiv.org/abs/2612.49932 |  | low | skipped |
 | arxiv:2612.49956 | InterReason: Sharing and Shaping Situated Reasoning with AR Agents | 2026-12-31 | https://arxiv.org/abs/2612.49956 |  | low | skipped |
 | arxiv:2612.49958 | RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation | 2026-12-31 | https://arxiv.org/abs/2612.49958 |  | low | skipped |
-| arxiv:2612.49975 | Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents | 2026-12-31 | https://arxiv.org/abs/2612.49975 | multi-agent-systems, safety-and-security | high | catalogued |
+| arxiv:2612.49975 | Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents | 2026-12-31 | https://arxiv.org/abs/2612.49975 | multi-agent-systems, safety-and-security | high | noted |
 | arxiv:2612.50002 | SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents | 2026-12-31 | https://arxiv.org/abs/2612.50002 | reasoning-and-planning | low | catalogued |
 | arxiv:2612.50030 | ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce | 2026-12-31 | https://arxiv.org/abs/2612.50030 | industry-retail, safety-and-security | low | catalogued |
 | arxiv:2612.50057 | RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula | 2026-12-31 | https://arxiv.org/abs/2612.50057 |  | low | skipped |
@@ -326,7 +326,7 @@
 | arxiv:2612.50913 | Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents | 2026-12-31 | https://arxiv.org/abs/2612.50913 | reasoning-and-planning | low | catalogued |
 | arxiv:2612.50914 | When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use | 2026-12-31 | https://arxiv.org/abs/2612.50914 | safety-and-security, tools-and-protocols | medium | catalogued |
 | arxiv:2612.50918 | Capabilities and limits of AI agents in optical research | 2026-12-31 | https://arxiv.org/abs/2612.50918 | industry-scientific-research | low | catalogued |
-| arxiv:2612.50941 | Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks | 2026-12-31 | https://arxiv.org/abs/2612.50941 | evaluation | high | catalogued |
+| arxiv:2612.50941 | Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks | 2026-12-31 | https://arxiv.org/abs/2612.50941 | evaluation | high | noted |
 | arxiv:2612.50973 | Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents | 2026-12-31 | https://arxiv.org/abs/2612.50973 | training-agents | low | catalogued |
 | arxiv:2612.50992 | OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning | 2026-12-31 | https://arxiv.org/abs/2612.50992 | memory, training-agents | low | catalogued |
 | arxiv:2612.50993 | On-the-go Personalization in Low-Vision AR Headsets with AI Agents | 2026-12-31 | https://arxiv.org/abs/2612.50993 |  | low | skipped |
