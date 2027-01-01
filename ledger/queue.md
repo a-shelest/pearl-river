@@ -12,7 +12,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 
 | id | reason | what | added |
 |---|---|---|---|
-| gap:refusal-wording | 1 | Safety page says to keep a refusal short. A new test (arxiv:2612.47713) found that a longer one, which bans the effect by any route and says when to stop, works better. Review it to L3 and compare it with arxiv:2611.37500 | 2027-01-01 |
 | gap:news-2026-12-31 | 2 | Critical reading of four new studies that bear on default choices: Solo or Spawn (2612.41716), security of subagents (2612.41615), planner and executor handoff (2612.44870), quality of merged agent code (2612.42292) | 2026-12-31 |
 | gap:factory-web-api-azure | 3 | Web API on Azure needs a measured example, and answered pages on language, database, testing, release and security | 2026-12-27 |
 | gap:unreviewed-changes-evidence | 3 | Evidence for or against hypotheses/unreviewed-agent-changes-need-more-fixes.md: later bug fixes on similar agent changes with and without review, in the same projects | 2026-12-27 |
@@ -23,7 +22,6 @@ What to work on next. Runs take the lowest reason number first, then the oldest.
 | gap:apex-paper | 3 | The Mercor page on the APEX test refuses programs. Its paper, arXiv 2509.25721, is not in the base yet and could replace it | 2026-12-30 |
 | gap:chrobinson-article | 3 | The article of C.H. Robinson behind a default choice in logistics refused programs on 30 December 2026, so its note could not be reviewed critically | 2026-12-30 |
 | gap:mdpi-papers | 3 | Two papers at MDPI refuse programs, so only passages could be checked: ClaimPilot (10.3390/fi18090465), behind a default choice, and 10.3390/make8120414 | 2026-12-30 |
-| read:best-fit-links | 3 | Twelve rows of best-fit.md describe their evidence in words and link no note, so `pick` cannot offer it. For each: link the notes that the choice rests on, review the deciding ones to L3, and check that the choice and its confidence still hold | 2026-12-30 |
 | gap:industry-independent-measurement | 4 | Energy, legal, telecoms, manufacturing and public services still have no independent measurement of an agent in real use | 2026-12-28 |
 | gap:subjects-without-page | 4 | No page on agents for data science, proofs in mathematics, chip design, and languages other than English | 2026-12-28 |
 | gap:no-free-copy | 4 | Papers whose notes rest on the summary, because the publisher refuses programs and no free copy was found on arXiv, PubMed Central or through OpenAlex: 10.1038/s41586-026-10742-x, 10.1016/j.array.2026.101213, 10.1016/j.nexus.2026.100870, 10.1016/j.atech.2025.101640, 10.1287/msom.2024.1459, 10.1287/mnsc.2024.07027, 10.1287/orsc.2025.21838, 10.1109/saner67736.2026.00050, 10.1109/access.2026.3696573, 10.1145/3793302.3793371, 10.1080/10447318.2026.2774635. A person could open them in a browser. | 2026-12-29 |

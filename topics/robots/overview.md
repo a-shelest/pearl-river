@@ -4,8 +4,8 @@ confidence: low
 applies_to: "Agents that control robots, up to the end of 2026"
 disagreement: "Simulated tests look almost solved, while tests on real robots do not"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 10
 ---
 # Robots
@@ -23,12 +23,12 @@ Do not let an agent that reads web pages or emails move a robot near people.
 ### Two ways to use large models
 
 - One trained model turns pictures and words directly into movement. After more training such a model could fold laundry and clear a table, but got only a little more than half of the points on hard tasks. ([one model for many robots](../../sources/papers/doi.org-10.15607-rss.2025.xxi.010-360a54.md)) Google's learned new short tasks from about 100 examples, in its own report. ([Gemini for robots](../../sources/papers/2503.20020.md))
-- An agent writes programs that move the robot. This works well with ready-made building blocks and worse without them. The best set-up matched programs written by people on 4 of 7 simple tasks. ([robots steered by written code](../../sources/papers/2603.22435.md))
+- An agent writes programs that move the robot. This works well with ready-made building blocks and worse without them. With several tries the best set-up matched experts' programs, which had one try, on 4 of 7 simple simulated tasks. On 30 tasks with changed positions or orders it finished only 12 to 26%. Describing in words what changed helped it, while raw pictures did harm. ([robots steered by written code](../../sources/papers/2603.22435.md))
 
 ### How well it works
 
 - An open model on one workstation finished 30 of 45 new toy tasks, in 3.4 to 67.5 minutes. ([a local model drives a robot arm](../../sources/papers/2609.26499.md))
-- On a cheap real arm the best model finished 56% of the trials, from 10 to 95% depending on the task. Shaky movement was the main cause of failure. ([robot models on a cheap arm](../../sources/papers/2606.08881.md))
+- On a cheap real arm the best model finished 56% of the trials, from 10 to 95% depending on the task. A bad grip and repeating the same movement were each seen in more than 90% of the failed trials. Each task had 20 trials. ([robot models on a cheap arm](../../sources/papers/2606.08881.md))
 - Nearly 100% in a well-known simulated test says little, because that test always starts from a tidy scene. Starting after a mistake, two good models finished only 18 and 21% of the tasks. ([robots that recover from a mistake](../../sources/papers/2609.05178.md))
 - Agents that trained and tested by themselves on real robots reached 99% on a few hard tasks in a laboratory, with up to eight tries each. People had first built the safety limits and the automatic check. ([agents that train a robot](../../sources/papers/2606.19980.md))
 - Solutions by agents in a simulation became examples for a model that then took a lamp apart on a real robot, in 2 of 10 tries. Without them it never got past the first step. Corrected on 2026-12-30: this line left out the failed tries. ([examples made by agents](../../sources/papers/2609.27308.md))

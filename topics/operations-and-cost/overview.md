@@ -38,7 +38,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 - A small model that hides useless lines of code cut the tokens of coding agents by 23 to 38% on repairs, without lower success. ([skipping lines of code](../../sources/papers/2601.16746.md))
 - Another small model shortened prompts up to 20 times with little loss. ([LLMLingua](../../sources/papers/2310.05736.md))
 - Trying a cheaper model may save more than any trick. On one coding test ten times the price bought between 0 and 11 points. ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md))
-- A limit at the number of steps that three quarters of runs stay under cut the cost by 24 to 68%. Solved tasks changed from 75 to 71%, 62 to 57% and 63 to 65%, with one run each. Letting the agent ask for more saved another 12 to 24%. ([limits on steps](../../sources/papers/2510.16786.md))
+- A limit at the number of steps that three quarters of runs stay under cut the cost by 24 to 68%. Solved tasks changed from 75 to 71%, 62 to 57% and 63 to 65%, with one run each. Starting lower and letting the agent ask for more once saved another 12 to 24%. Tell the agent how many steps are left: without that, fewer tasks would have been finished. ([limits on steps](../../sources/papers/2510.16786.md))
 - A bare user story in place of a full description cost 29.7% more tokens in one test of five tasks. ([cost of short requests](../../sources/papers/2608.25399.md))
 
 ### Keeping the cache

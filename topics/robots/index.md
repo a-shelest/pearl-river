@@ -4,4 +4,4 @@ Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | reviewed |
 |---|---|---|---|
-| [Robots](overview.md) | Partial | low | 2026-12-29 |
+| [Robots](overview.md) | Partial | low | 2027-01-01 |

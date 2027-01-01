@@ -3,8 +3,8 @@ status: Partial
 confidence: medium
 applies_to: "Letting an agent use websites and other applications"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 11
 disagreement: "None found"
 ---
@@ -21,7 +21,7 @@ Use a service's interface for programs whenever it has one. Use a browser only w
 - Browser agents can work with old business programs. In copies of six of them, the commercial models tested finished 78.5% of tasks on average, and the open ones 43.9%. ([old business software](../sources/papers/2612.33378.md))
 - Tasks that need more screens seem to fail more often. That rests on 27 tasks. ([old business software](../sources/papers/2612.33378.md))
 - Giving the model only the visible or usable part of a page halved its size with no loss in a small test. Stagehand does something similar. ([page filtering](../sources/papers/2612.38033.md), [stagehand](../sources/repos/browserbase--stagehand.md))
-- Attackers who know the protection and may try often succeed about 92% of the time. Protection still helps against others. ([attacks on web agents](../sources/papers/2611.29268.md))
+- Of 11 published protections against harmful pop-ups, most stopped nothing, even when the attacker did not know them. The best let 16 to 24% of the attacks through, and about 80% once the attacker had adapted in up to ten tries. All were tested with agents on small open models. Corrected on 2027-01-01: this line said that protection still helps against attackers who do not know it. Only three of the 11 clearly did. ([attacks on web agents](../sources/papers/2611.29268.md))
 - Pages can change between looking and clicking. A quick check just before the action removed all 14 such cases in three frameworks. ([pages that change before the click](../sources/papers/2603.00476.md))
 - Researchers argue for fixed functions in place of clicks, because clicking is brittle, dear and hard to check. ([fixed functions in place of clicks](../sources/papers/2602.17245.md))
 - Private facts from one website leak through the agent's choices on the next. Use a new session for each. ([browser agents give away secrets](../sources/papers/2609.32915.md))

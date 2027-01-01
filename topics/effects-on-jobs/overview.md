@@ -21,7 +21,7 @@ Until late 2026 there is no sign of a broad loss of jobs. The work inside a job 
 ### All workers
 
 - In Denmark pay and hours of people who use chatbots moved no differently from those of others in the two years after ChatGPT. An average difference above 2% can be ruled out. An effect on everybody alike would not show in this study. Corrected on 2027-01-01: this line said that pay and hours did not change. New tasks did appear, such as checking what AI wrote. ([Denmark](../../sources/articles/rfberlin.com-wp-content-uploads-2026-03-26078.pdf-7c057d.md))
-- In the USA occupations that AI can change most did not lose employment until June 2026, and unemployment there did not rise. ([three steps of AI and jobs](../../sources/papers/2507.08244.md))
+- In the USA no loss of jobs until June 2026 could be shown in occupations that AI can change most, and unemployment there did not clearly rise. A modest loss may be too small for the survey to show. Corrected on 2027-01-01: this line said that these occupations did not lose employment. ([three steps of AI and jobs](../../sources/papers/2507.08244.md))
 - Pay records of millions of workers in the USA show no broad loss either. ([American pay records](../../sources/articles/digitaleconomy.stanford.edu-app-uploads-2026-08-canaries_august2026.pdf-244e29.md))
 - One earlier study in the USA found that pay rose in these occupations. ([pay and unemployment](../../sources/papers/2509.15510.md))
 
@@ -29,7 +29,7 @@ Until late 2026 there is no sign of a broad loss of jobs. The work inside a job 
 
 - In the same pay records, employment of people aged 22 to 25 in these occupations is 19% below where it would be if it had kept pace with others. Most of it comes from fewer new hires. Where AI mostly helps people, there is no fall. This is the plain number. With the education that a job needs taken into account, about half of the gap remains, and it could almost be chance. ([American pay records](../../sources/articles/digitaleconomy.stanford.edu-app-uploads-2026-08-canaries_august2026.pdf-244e29.md))
 - A public survey confirms the direction with 9.0%, and a range of chance from 3.2 to 14.4%. Compared with people aged 50 to 64 it could be chance. ([American household survey](../../sources/papers/2612.08082.md))
-- A third study finds about 8% fewer workers under 30. The fall is in office and customer service work and among people without a degree, not in technical work. ([three steps of AI and jobs](../../sources/papers/2507.08244.md))
+- A third study finds about 8% fewer workers under 30 for each step in how much AI can do there. The fall is in office and customer service work and among people without a degree, not in technical work. ([three steps of AI and jobs](../../sources/papers/2507.08244.md))
 - In Norway no reliable effect on young people was found until March 2025. The same calculation with a false, earlier date gave larger numbers, so part of the fall probably began before AI. ([Norway](../../sources/articles/ifo.de-docdl-cesifo1_wp12752.pdf-d4b9e9.md))
 
 ### Freelancers
