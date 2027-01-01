@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Graphs built from text to help an agent answer questions. Graph databases as products are not compared"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 11
 disagreement: "One study finds the standard graph method worse than plain search, others find graphs better on multi-step questions. See What is known"
 ---
@@ -14,18 +14,18 @@ When storing facts as linked items helps an agent, and when it does not.
 
 ## Short answer
 
-Do not start with a graph. Plain search with an agent that may search again answers most questions for much less work. A graph earns its place when questions join several facts, the collection is stable, and many questions share the cost of building it. Keep the original text searchable beside the graph, because graphs built by a model leave facts out. For company databases, a short map of what the data means, checked by an expert, helps more than any graph a model builds alone.
+Do not start with a graph. Plain search answers most questions for much less work, and an agent may search again. A graph earns its place when questions join several facts, the collection is stable, and many questions share the cost of building it. Keep the original text searchable beside the graph, because graphs built by a model leave facts out. For company databases, a short map of what the data means, checked by an expert, helps more than any graph a model builds alone.
 
 ## What is known
 
 - Graphs help most on questions that need several steps of reasoning, and least on questions about one detail. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
-- An agent that searches in rounds closes much of the gap between plain search and graphs. What remains is on multi-step questions, where graphs also give steadier results. ([RAGSearch](../../sources/papers/2604.09666.md))
+- How much they help is disputed. Two studies find a lead of 2 to 3 points of 100 on such questions. A third finds 27, with a small model and the best of five graphs for each test, and an agent that searched in rounds did not reduce it. Corrected on 2027-01-01: this line said that rounds close much of the gap. ([RAG or GraphRAG](../../sources/papers/2502.11371.md), [UnWeaver](../../sources/papers/2603.29875.md), [RAGSearch](../../sources/papers/2604.09666.md))
 - Graphs built by a model are incomplete. In two public test sets only about 65% of the items in the answers were in the graph. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
 - Maps of company data that people had checked raised right answers by 8.2 to 13.2 points. Maps made by models alone gave no clear gain and sometimes did harm. ([maps of company data](../../sources/papers/2612.10226.md))
 - When each fact carries an exact quote, a changed document reopens only the facts it touches. This was shown on made-up documents. ([quotes behind each fact](../../sources/papers/2612.09365.md))
 - A method that joins texts by the names in them at question time, in an ordinary database, beat graph methods on three public tests, with answers 1 to 7 points better. Its makers tested it, and it is slower than the best graph methods. ([graph at question time](../../sources/papers/2606.15971.md))
 - Building costs more. The strongest graph method in one study used 1.5 to 2.75 times as many tokens for its index as a simpler entity index. ([UnWeaver](../../sources/papers/2603.29875.md))
-- The same study found the standard graph method worse than plain vector search from start to finish. ([UnWeaver](../../sources/papers/2603.29875.md))
+- The same study found the best known graph method worse than plain vector search on all four tests, and the strongest one level with it. ([UnWeaver](../../sources/papers/2603.29875.md))
 - With fairer questions and judging, the gains of three graph methods were much smaller than first reported. ([graph search with fair questions](../../sources/papers/2506.06331.md))
 - The standard graph method was made for questions about a whole collection, such as its main themes. There its makers found fuller answers than with plain search, but only a small gain over summaries made without a graph. ([GraphRAG](../../sources/papers/2404.16130.md))
 - One graph built from names in the texts did in one search what others need several rounds for, 10 to 30 times cheaper. This leaves out the cost of building the graph. ([HippoRAG](../../sources/papers/2405.14831.md)) Another can take in new texts without being built again. ([LightRAG](../../sources/papers/2410.05779.md)) Both numbers and claims come from the makers.

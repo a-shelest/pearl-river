@@ -4,4 +4,4 @@ Built by `scripts/run.py`. Do not edit.
 
 | page | status | confidence | reviewed |
 |---|---|---|---|
-| [Reasoning and planning](overview.md) | Answered | medium | 2026-12-29 |
+| [Reasoning and planning](overview.md) | Answered | medium | 2027-01-01 |

@@ -20,23 +20,23 @@ Every page and how complete it is. "Reviewed critically" counts its sources at l
 | [Frameworks and platforms](topics/frameworks-and-platforms/overview.md) | Answered | medium | 18 | 9 | 2026-12-31 | 2027-03-31 |
 | [Agents in languages other than English](topics/human-languages/overview.md) | Partial | medium | 4 | 3 | 2026-12-29 | 2027-03-29 |
 | [Human oversight](topics/human-oversight/overview.md) | Answered | medium | 50 | 12 | 2026-12-31 | 2027-03-31 |
-| [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 11 | 1 | 2026-12-29 | 2027-03-29 |
+| [Knowledge graphs](topics/knowledge-graphs/overview.md) | Answered | medium | 11 | 4 | 2027-01-01 | 2027-04-01 |
 | [Law and liability](topics/law/overview.md) | Partial | medium | 9 | 2 | 2026-12-29 | 2027-03-29 |
 | [Memory](topics/memory/overview.md) | Answered | medium | 38 | 8 | 2026-12-28 | 2027-03-28 |
 | [Models for agents](topics/models-for-agents/overview.md) | Answered | medium | 23 | 11 | 2026-12-28 | 2027-03-28 |
 | [Multi-agent systems](topics/multi-agent-systems/overview.md) | Answered | medium | 46 | 6 | 2026-12-29 | 2027-03-29 |
 | [Operations and cost](topics/operations-and-cost/overview.md) | Answered | medium | 40 | 14 | 2026-12-29 | 2027-03-29 |
-| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 4 | 2026-12-29 | 2027-03-29 |
-| [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 5 | 2026-12-29 | 2027-03-29 |
+| [Reasoning and planning](topics/reasoning-and-planning/overview.md) | Answered | medium | 28 | 6 | 2027-01-01 | 2027-04-01 |
+| [Retrieval and RAG](topics/retrieval-and-rag/overview.md) | Answered | medium | 29 | 9 | 2027-01-01 | 2027-04-01 |
 | [Questions to databases](topics/retrieval-and-rag/questions-to-databases.md) | Answered | medium | 18 | 4 | 2026-12-29 | 2027-03-29 |
 | [Web research and reports](topics/retrieval-and-rag/web-research.md) | Answered | medium | 17 | 3 | 2026-12-29 | 2027-03-29 |
 | [Robots](topics/robots/overview.md) | Partial | low | 10 | 2 | 2026-12-29 | 2027-03-29 |
-| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 94 | 16 | 2026-12-29 | 2027-03-29 |
+| [Safety and security](topics/safety-and-security/overview.md) | Answered | medium | 94 | 18 | 2027-01-01 | 2027-04-01 |
 | [Simulating people](topics/simulating-people/overview.md) | Partial | medium | 13 | 1 | 2026-12-29 | 2027-03-29 |
 | [Tools and protocols](topics/tools-and-protocols/overview.md) | Answered | medium | 57 | 10 | 2026-12-28 | 2027-03-28 |
 | [Training agents](topics/training-agents/overview.md) | Answered | medium | 17 | 6 | 2026-12-29 | 2027-03-29 |
 | [Voice agents](topics/voice-agents/overview.md) | Partial | medium | 15 | 7 | 2026-12-29 | 2027-03-29 |
-| [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 24 | 9 | 2026-12-28 | 2027-03-28 |
+| [Workflows and orchestration](topics/workflows-and-orchestration/overview.md) | Answered | medium | 24 | 11 | 2026-12-28 | 2027-03-28 |
 | [Containers and Kubernetes](practice/cloud/containers-and-kubernetes.md) | Partial | low | 8 | 1 | 2026-12-28 | 2027-03-28 |
 | [Databases](practice/cloud/databases.md) | Partial | low | 7 | 3 | 2026-12-30 | 2027-03-28 |
 | [Delivery pipelines](practice/cloud/delivery-pipelines.md) | Partial | low | 10 | 5 | 2026-12-28 | 2027-03-28 |

@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Finding facts in your own documents to answer questions. Memory of past conversations has its own page"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 29
 disagreement: "Sources differ on how much graphs add. See What is known"
 ---
@@ -20,7 +20,7 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 
 ## What is known
 
-- An agent that controls the search is not always better than a fixed pipeline, and it costs more: 3.3 times the input tokens and 1.5 times the time on average. It was better at judging whether to search when questions could be of any kind, and much worse on a fact-checking test. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
+- An agent that controls the search is not always better than a fixed pipeline, and it costs more: 3.3 times the input tokens and 1.5 times the time on average. It wrote better search questions when these could be of any kind. It chose worse among the found texts than a fixed pipeline that sorts them again, and judged badly when to search on a fact-checking test. Final answers were not compared. Corrected on 2027-01-01: this line praised the agent for judging when to search. ([fixed or agentic RAG](../../sources/papers/2601.07711.md))
 - For checking claims, neither way won clearly. The agent was ahead with one model, sometimes with two and mostly behind with a fourth, and most of the differences could be chance. More pages did not help reliably. ([checking claims with search](../../sources/papers/2612.14537.md))
 - Search agents often guess the answer and then find pages that contain their guess. 92% of wrong numbers also came back in the first results. ([guessing before searching](../../sources/papers/2612.40000.md))
 - A small model that judges the found texts first, and searches again when they do not fit, improved several designs. ([checking what the search found](../../sources/papers/2401.15884.md))
@@ -33,11 +33,11 @@ Start with plain vector search over simply split text, inside a fixed pipeline: 
 - Three real systems failed in seven ways. They could only be judged in use. ([seven ways a search system fails](../../sources/papers/2401.05856.md))
 - Training a small model to search raised its results by 20 to 24% over the usual ways. ([Search-R1](../../sources/papers/2503.09516.md))
 - Links in reports by research agents mostly work, but only 39 to 77% of claims are supported by the page behind them. More searching made this worse. ([links that do not prove it](../../sources/papers/2605.06635.md))
-- Letting an agent search in several rounds lifts plain vector search a lot and narrows the gap to graphs. ([RAGSearch](../../sources/papers/2604.09666.md))
+- Letting an agent search in several rounds helps plain vector search only if the agent splits the question well. One did, on five of six sets, and another made three of six worse. With a small model the best graph kept its lead on questions that join facts, 27 points of 100 before and after. Corrected on 2027-01-01: this line said that rounds narrow the gap. ([RAGSearch](../../sources/papers/2604.09666.md))
 - More searches help only up to about three. Joining word search with search by meaning and sorting the hits again gained most: 9.3 points on average on one test, but only about 1 for the strongest model. ([search with a budget](../../sources/papers/doi.org-10.63317-3wfsiry9yjog-7fc908.md))
 - Give the agent three tools: word search, search by meaning, and reading a passage. That beat fixed designs in one study. Most of the gain came from letting the agent search again, even with one tool. ([three search tools for the agent](../../sources/papers/2602.03442.md))
-- Plain search does better on questions about one fact. Graphs do better on questions that need several steps. On one test set, each solved about one question in eight that the other missed. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
-- One study finds plain vector search better than the standard graph method and close to the best ones, at a fraction of the cost. ([UnWeaver](../../sources/papers/2603.29875.md))
+- Plain search does slightly better on questions about one fact, by about 2 points of 100, and the best graph method by about 3 on questions that need several steps. Building the graph took 41 times as long. On one test set, each solved about one question in eight that the other missed. ([RAG or GraphRAG](../../sources/papers/2502.11371.md))
+- With a strong open model plain vector search was level with the best graph method: ahead on two sets and behind on two, by about 2 points of 100 or less. It was far better than the best known graph method. ([UnWeaver](../../sources/papers/2603.29875.md))
 - Splitting text by meaning did not beat splitting it by size on long academic texts. ([chunking](../../sources/papers/2607.01852.md))
 - For finding files in code, plain word search matches search by meaning once a model adds likely names to the question. ([searching code by word or meaning](../../sources/papers/2611.20455.md))
 - Models of 2023 used facts at the start or end of a long text best and missed those in the middle. Send few passages, with the best ones first. ([lost in the middle](../../sources/papers/2307.03172.md))
@@ -66,7 +66,7 @@ Choose something else when:
 - Questions join many facts across a stable collection: add a graph beside the vector search, not in its place.
 - Everything fits in the model's [context window](../../glossary.md#context-window) and is used rarely: put the text in directly. This is our reasoning. No source read here measured it.
 
-The evidence is four comparisons on public question sets, all preprints, that point the same way. None of them used a company's own documents.
+The evidence is four comparisons on public question sets, one of them peer reviewed, and all reviewed critically on 2027-01-01. They agree for questions about single facts. They disagree on how much a graph brings when facts must be joined: 2 to 3 points of 100 in two studies, and 27 in a third with a small model and the best of five graphs. None of them used a company's own documents, and none compared the final answers of a fixed pipeline with those of an agent.
 
 ## Practical examples
 

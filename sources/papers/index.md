@@ -136,7 +136,7 @@ Built by `scripts/run.py`. Do not edit.
 | [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](2501.13956.md) | 2025-01-20 | C | memory, knowledge-graphs |
 | [MedAgentBench: A Realistic Virtual EHR Environment to Benchmark Medical LLM Agents](2501.14654.md) | 2025-01-24 | A | industry-health, evaluation |
 | [ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks](2502.05352.md) | 2025-02-07 | A | evaluation, practice, industry-software |
-| [RAG vs. GraphRAG: A Systematic Evaluation and Key Insights](2502.11371.md) | 2025-02-17 | B | retrieval-and-rag, knowledge-graphs |
+| [RAG vs. GraphRAG: A Systematic Evaluation and Key Insights](2502.11371.md) | 2025-02-17 | A | retrieval-and-rag, knowledge-graphs |
 | [A-MEM: Agentic Memory for LLM Agents](2502.12110.md) | 2025-02-17 | A | memory |
 | [SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?](2502.12115.md) | 2025-02-17 | B | evaluation, agentic-software-development |
 | [Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering](2502.13069.md) | 2025-02-18 | A | agentic-software-development, human-oversight |

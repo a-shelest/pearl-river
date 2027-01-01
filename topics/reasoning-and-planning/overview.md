@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "How agents plan and act over many steps. How models are trained to reason is not covered"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 28
 disagreement: "Enforcing a plan helped a lot in one study, while giving a plan rarely changed success in another. A new plan after every step was worse in one study and better on websites with a trained planner. See What is known"
 ---
@@ -20,9 +20,9 @@ Plan once at the start and again when something important changes, not before ev
 
 ### Planning
 
-- Planning before every step cost more and did worse on long tasks than planning when needed. Never planning was also worse. ([plan or act](../../sources/papers/2509.03581.md))
+- Planning before every step cost more and did worse in two games than planning every few steps. Never planning was also worse. An untrained model could not choose the moment itself, so let the program around it ask for a new plan. A single plan at the start was not tested. Corrected on 2027-01-01: this line said that planning when needed was best, which held only for a trained model. ([plan or act](../../sources/papers/2509.03581.md))
 - A live assistant that planned once and thought again only at surprises matched thinking at every step, in half the time. ([plan once, think at surprises](../../sources/papers/2612.06883.md))
-- After one problem, repairing the broken part keeps more of the agreed plan. After several at once, planning again works best. ([plan again or repair](../../sources/papers/2609.19654.md))
+- When something in an agreed trip was cancelled, a planning program that repaired only the broken part was about as good as planning everything again, and kept 93 against 65% of the plan. After several changes it reached 89%, and new plans 93, 86 and 84% with three models. A model that patched the plan by itself was weakest, 67 to 89%. Corrected on 2027-01-01: this line said that planning again works best after several changes, which was so with one model of three. ([plan again or repair](../../sources/papers/2609.19654.md))
 - Where the rules are mostly known, a normal planning program with the model only for surprises used about a ninth of the tokens or less in several made-up worlds. The planner knew the rules from the start and the model did not, so the gain is not from the planner alone. ([planner first, model for surprises](../../sources/papers/2612.20708.md))
 - Thinking briefly at every step hurts. A fixed medium length used 11 to 29% of the tokens of long thinking and lost 2 to 9 points in three tests, and won in a fourth. A small trained helper that chose the length for each step matched long thinking with 35 to 45% fewer tokens. It chose long thinking mostly after a wrong turn. ([thinking only when needed](../../sources/papers/2603.07915.md))
 - More thinking can help more than a larger model, if the amount follows the difficulty. On the hardest questions it helps little. The study left out the cost of finding out how hard a question is. ([thinking longer or a larger model](../../sources/papers/2408.03314.md))
@@ -62,17 +62,20 @@ Plan once at the start and again when something important changes, not before ev
 | Act step by step without a plan | Short tasks | Loses the thread on long ones | [plan or act](../../sources/papers/2509.03581.md) |
 | Plan before every step | Websites whose content is not known before, with a trained planner | Costly, and worse on long tasks in another study | [plan or act](../../sources/papers/2509.03581.md), [one plans and one acts](../../sources/papers/2503.09572.md) |
 | Plan at the start, then again on change | Long tasks | The agent may drift | [plan or act](../../sources/papers/2509.03581.md), [declared plans](../../sources/papers/2609.38108.md) |
-| Repair only the broken part | One change to an agreed plan | Falls behind when several things change | [plan again or repair](../../sources/papers/2609.19654.md) |
+| Repair only the broken part | An agreed plan whose rules a program can check | Weak when a model does it alone | [plan again or repair](../../sources/papers/2609.19654.md) |
 | Planning program, model for surprises | Tasks whose rules are mostly known | Somebody must write the rules | [planner first, model for surprises](../../sources/papers/2612.20708.md) |
 | Plan enforced by code | A known order of steps | Less flexible | [declared plans](../../sources/papers/2609.38108.md) |
 
 ## Best choice for each type of job
 
-Default for a long task: **one plan at the start that a person can read and change, and a repair of the broken part when one thing changes. Plan everything again when several things change at once**.
+Default for a long task: **one plan at the start that a person can read and change, and a new one when something important changes, asked for by the program and not left to the model**. Low confidence: no study tested a single plan at the start.
+
+Changed on 2027-01-01: the default told you to repair after one change and to plan again after several. The study behind it does not show that difference.
 
 Choose something else when:
 
 - The order of steps is a rule, for example for safety or law: put it in code. See [workflows](../workflows-and-orchestration/overview.md).
+- A program can check the rules of the plan, as with trips or timetables: let it repair only the broken part, so that what was agreed stays.
 - The task takes a few steps: skip the plan.
 - The agent has failed several times: start again from a short summary of what was learned, not from the full history.
 
