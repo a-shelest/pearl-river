@@ -3,8 +3,8 @@ status: Partial
 confidence: low
 applies_to: "Payments, research on companies, and support of bank customers"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 25
 disagreement: "none found"
 ---
@@ -24,7 +24,7 @@ Do not leave numbers to an agent alone. In a test with 537 questions by finance 
 - In a few weeks of live trading three of six models beat the index in the United States and none in China. None did well on all three markets. ([live trading test](../../sources/papers/2512.10971.md))
 - At the end of 2026 no model reached 40 of 100 on 28 long tasks by senior people once serious mistakes counted as a stop. A detailed description of the work added 12.2 to 23.8 points. ([finance work seen by seniors](../../sources/papers/2612.10511.md))
 - Shorter work goes better: the best model passed 72.9% of 100 accounting tasks, and 59.8% of support cases in a bank with 700 linked documents. ([professional work in December 2026](../../sources/articles/mercor.com-apex-dbfcb7.md))
-- With real, untidy spreadsheets from companies the best system finished 38.4% of the work. ([real spreadsheets](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md))
+- With real, untidy spreadsheets from companies the better of two systems finished 38.4% of the work, and only 23.5% of work with more than two steps. Many of the files are from the early 2000s, and the systems from late 2025. ([real spreadsheets](../../sources/papers/doi.org-10.18653-v1-2026.findings-acl.523-b86ac3.md))
 - A bank with over 100 million users tested five support agents on customers divided by chance. Satisfaction rose by 4.5 to 40 points against its older agents, and stayed 1.1 to 23.6 points below expert people, lowest with debts. ([five support agents at a bank](../../sources/papers/2606.08867.md))
 - A large British bank uses one agent to gather the facts of a complaint. Experts found it better than earlier work by people in 25% of 187 cases, as good in 66% and worse in the rest. The usual time fell from 30 minutes to 23 seconds, before the check by a person. ([complaints at a British bank](../../sources/papers/doi.org-10.18653-2026.emnlp-industry.227-3c02de.md))
 - Marks from simulated customers found the best and the worst of four versions at the same bank, but swapped the two in the middle. ([simulated customers before real ones](../../sources/papers/2609.30137.md))

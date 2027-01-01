@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Teams of agents built on language models, up to about five agents, on tasks with a checkable result. Large swarms and open-ended work are not covered"
 tested: no
-reviewed: "2026-12-29"
-next_review: "2027-03-29"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 46
 disagreement: "Studies report gains and losses. The kind of task explains most of the difference"
 ---
@@ -32,7 +32,7 @@ Start with one agent. Averaged over many tasks, teams do no better than one agen
 - Five of six team designs lost to one agent over ten tests of short tasks. The sixth gained 3 points for 1.27 times the tokens. On longer work with tools three of the six won, the best by 9 points with fewer tokens, but in one run only, and with a smaller model all six lost. Added on 2026-12-30: this line left out the result with tools. ([do more agents help](../../sources/papers/2606.05670.md))
 - Teams that a program designs did worse than asking one model several times, for up to ten times the cost. A team that experts designed for tasks that split well, with plain code to coordinate, reached 96.5 against 57.0% at about the same cost. The authors made both the tasks and the team. ([automatic teams fall short](../../sources/papers/2606.13003.md))
 - Many systems are simpler than they sound. Of 443 open projects 67.3% are fixed workflows or have one agent. ([really several agents?](../../sources/papers/2612.05071.md))
-- An exception: 128 agents on a small open model beat one strong agent on rebuilding a program that has tests, and 32 did on a second one. ([teams of small models](../../sources/papers/2612.31619.md))
+- An exception: 128 agents on a small open model beat one strong agent on rebuilding a program that has tests, and 32 did on a second one. Over seven tasks, 32 small agents were better on four and worse on three. Prices were not compared. ([teams of small models](../../sources/papers/2612.31619.md))
 - Searching in many places is a job for a team. A planner with specialists broke into unknown weaknesses twice as often as one agent in five tries, on only 14 cases with models of 2024. ([teams that find new holes](../../sources/papers/doi.org-10.18653-v1-2026.eacl-long.2-b99af0.md))
 - Another exception: a program at Meta that only routes, with 14 specialised agents, beat one agent that knew the rules of every system and mixed them up. ([Meta's thin orchestrator](../../sources/articles/engineering.fb.com-2026-10-19-ml-applications-thin-orchestrator-ai-agent-archite-5a55e9.md))
 - When all agents use the same model, one agent playing all the roles did about as well on short tasks, from 3.7 points lower to one point higher, and cost up to 63% less. The saving was partly calculated and not measured. ([strong single agent](../../sources/papers/2601.12307.md))

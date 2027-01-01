@@ -3,8 +3,8 @@ status: Answered
 confidence: medium
 applies_to: "Choosing a model for an agent. The page does not rank named models, because rankings change every few weeks"
 tested: no
-reviewed: "2026-12-28"
-next_review: "2027-03-28"
+reviewed: "2027-01-01"
+next_review: "2027-04-01"
 independent_sources: 23
 disagreement: "An independent test finds no gain from switching between models, and GitHub reports one for its own product. See What is known"
 ---
@@ -37,7 +37,7 @@ Start with one of the strongest models available and get the job working. The mo
 - Open models came close in coding by autumn 2026. On one test with the same harness GLM-5.3 solved 69% for 3.99 dollars a task, Claude Fable 5 70% for 13.41, and the best model 74%. In scientific work the distance stayed large, 13 against 63%. The numbers were collected by a company that lives from open models. ([open models in autumn 2026](../../sources/articles/huggingface.co-blog-huggingface-state-of-os-hf-fall-2026-721bf4.md))
 - Price says little about success in coding. In September 2026 four models shared the top of one test at 73 to 74%, for 2.36 to 11.84 dollars a task. A cheap one solved 67% for 0.61 dollars, and a small open one 63% for 0.24. ([price and success in DeepSWE](../../sources/articles/deepswe.datacurve.ai-38e36a.md))
 - In December 2026 the gap at the top was small again, and the gap in price large: 82.7% for 3.93 dollars each, 72.7% for 0.51 and 55.0% for 0.15. ([last SWE-rebench table](../../sources/articles/swe-rebench.com-4c981d.md))
-- Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
+- Many agents on a small open model beat one strong agent on rebuilding a known program, 53 against 35% of hidden tests. On three of seven tasks the strong agent stayed ahead. This needs a special harness. ([teams of small models](../../sources/papers/2612.31619.md))
 - A model that fits one consumer graphics card fixed 57% of bugs that needed a change in one place, when it had several attempts, and 18% of those that needed several. ([small coding models](../../sources/papers/2612.30224.md))
 - Storing a local model in fewer bits saves 6 to 16% of the energy per token, but not always per finished task. On average it was 8% less to 17% more, and in the worst task 3.5 times as much. ([energy per task](../../sources/papers/2610.32417.md))
 

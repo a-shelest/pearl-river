@@ -14,13 +14,13 @@ Three tools for building agents and workflows by drawing them.
 
 ## Short answer
 
-Take n8n to join existing services with a few model steps, and Dify for an assistant that answers from your documents. Add a check of the model's result and approval by a person yourself, because most public workflows lack both. Read the licence first: neither tool lets you freely sell it as a service. If you need a true open source licence, Coze Studio has one, but it has been quiet since July 2026.
+Take n8n to join existing services with a few model steps, and Dify for an assistant that answers from your documents. Add a check of the model's result and approval by a person yourself, because most public workflows lack both. Read the licence of the release you install first. n8n may not be sold as a service. Dify's releases up to 1.21.1 forbid it too, but its main branch has moved to a true open source licence. If you need one today, Coze Studio has it, but it has been quiet since July 2026.
 
 ## What is known
 
 - n8n connects to more than 1,500 services and lets you add your own code. ([n8n](../sources/repos/n8n-io--n8n.md))
 - Dify joins workflows, document search and agents in one editor. ([dify](../sources/repos/langgenius--dify.md))
-- Dify's licence forbids running it as a service for several customers. n8n's allows use only under its own terms. ([dify](../sources/repos/langgenius--dify.md), [n8n](../sources/repos/n8n-io--n8n.md))
+- Dify's releases up to 1.21.1 forbid running it as a service for several customers. Its main branch now carries the plain Apache 2.0 licence. n8n's licence allows use only inside your own business. Changed on 2027-01-01, because Dify changed its licence file. ([dify](../sources/repos/langgenius--dify.md), [n8n](../sources/repos/n8n-io--n8n.md))
 - Coze Studio is under Apache 2.0. Its last change was on 2026-07-29. ([coze-studio](../sources/repos/coze-dev--coze-studio.md))
 - Fixed workflows with a few model steps are what most teams in real use run, and that is the kind of work these tools suit. ([agents in production](../sources/papers/2512.04123.md))
 - In 6,003 public n8n workflows models mostly write text, pull out facts or sort. Only about 11% handle errors in the model's results. In 27% the result reaches an outside service with nothing in between, and in 3% a person approves first. These are public templates, and nobody measured how often they fail. ([6,000 workflows in n8n](../sources/papers/2606.29116.md))
@@ -32,7 +32,7 @@ Take n8n to join existing services with a few model steps, and Dify for an assis
 | Project | Best for | Licence | Watch out for |
 |---|---|---|---|
 | [n8n](../sources/repos/n8n-io--n8n.md) | Joining many services | Not open source, free for your own business | Paid parts in the same code |
-| [dify](../sources/repos/langgenius--dify.md) | Questions about documents, chat assistants | Apache 2.0 with extra conditions | No service for several customers |
+| [dify](../sources/repos/langgenius--dify.md) | Questions about documents, chat assistants | Extra conditions up to 1.21.1, then Apache 2.0 | Which licence your release has |
 | [coze-studio](../sources/repos/coze-dev--coze-studio.md) | Full rights to change and resell | Apache 2.0 | Quiet for five months |
 
 ## Best choice for each type of job
