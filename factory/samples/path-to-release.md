@@ -1,14 +1,16 @@
 ---
-status: waiting
+status: validated
 tests: "[The central hypothesis](../../hypotheses/central-hypothesis.md), through line 2 of [the research agenda](../../research-agenda.md)"
 designed: "2027-01-01"
-validated: none
+validated: "2027-01-02"
 ---
 # Does a guided process get an agent from requirements to a tested release more reliably than one direct request?
 
-This is sample 1 of [the first practical samples](../../docs/superpowers/specs/2026-12-27-first-samples.md). Nothing has been built. A person has to validate this design first.
+This is sample 1 of [the first practical samples](../../docs/superpowers/specs/2026-12-27-first-samples.md). The owner validated it on 2027-01-02 for the pilot. No build has started.
 
-**What a yes would allow:** writing the requirements and the hidden tests, and a pilot of six builds. The full experiment needs a second yes, because the pilot first has to show what it costs.
+**What this allows:** writing the requirements and the hidden tests, and a pilot of six builds. The full experiment needs a second yes, because the pilot first has to show what it costs.
+
+[The requirements](path-to-release/requirements.md) and [the set-up](path-to-release/set-up.md) hold the exact texts, settings and order of the builds, and the checksum of the hidden tests.
 
 Everything down to "What each result means" is written before the first run and not changed afterwards. If it has to change, it becomes a new experiment.
 
@@ -117,5 +119,3 @@ Nothing yet.
 - The requirements are complete and clear. Real requests often leave things out, and there a process may help more.
 - Three builds for each option give only a rough idea of the spread, so the number of builds may turn out too low or too high.
 - The code of a sample can't be saved by a research run, which saves pages only. It needs a pull request of its own.
-
-**Before a person validates this, look at:** the size of the pilot against the weekly allowance, OpenSpec as the guided process, builds without a person, and where the hidden tests are kept until the end.
