@@ -13,7 +13,7 @@ Checked 2026-12-28, and the rows below are from that day. No sample has been bui
 | Web API on Azure, built with agents | [Containers](../practice/cloud/containers-and-kubernetes.md) and [reviewing agent changes](../topics/agentic-software-development/overview.md), both "Partial" with low confidence | A measured example. Choices for language, database, testing, release and security | No |
 | Web API on AWS, built with agents | The same two pages | The same | No |
 
-**One sample design is waiting for the owner:** [path to release](samples/path-to-release.md), since 2027-01-01.
+No sample design is waiting for the owner. The pilot of [path to release](samples/path-to-release.md) was validated on 2027-01-02, and its builds have not started.
 
 ## Samples
 
@@ -21,7 +21,7 @@ The nine samples are defined in [first practical samples](../docs/superpowers/sp
 
 | # | Sample | Ready to experiment | Design |
 |---|---|---|---|
-| 1 | Path to release | **Yes**, 2027-01-01. [Why](#sample-1-path-to-release) | [Waiting for the owner](samples/path-to-release.md) |
+| 1 | Path to release | **Yes**, 2027-01-01. [Why](#sample-1-path-to-release) | [Validated for the pilot](samples/path-to-release.md), 2027-01-02 |
 | 2 | Language | Waits for sample 1, 2027-01-01. [What else is missing](#sample-2-language) | None |
 | 3 | Dividing the work | Waits for sample 1, 2027-01-01 | None |
 | 4 | Quality gates | Waits for sample 1, 2027-01-01. [What else is missing](#sample-4-quality-gates) | None |
