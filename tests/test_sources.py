@@ -39,6 +39,7 @@ class Sources(unittest.TestCase):
                                   "url": "https://arxiv.org/abs/2612.11111", "summary": "We study agents.",
                                   "topics": [], "importance": "", "status": "catalogued"})
         self.assertEqual(len(got), 2)
+        self.assertEqual(got.total, 2336)
 
     def test_order_of_results(self):
         for order, expected in (("newest", "sortBy=submittedDate"), ("relevance", "sortBy=relevance")):
