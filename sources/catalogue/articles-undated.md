@@ -44,6 +44,7 @@
 | web:docs.langchain.com/oss/python/langgraph/overview | LangGraph overview |  | https://docs.langchain.com/oss/python/langgraph/overview | frameworks-and-platforms, workflows-and-orchestration | high | noted |
 | web:docs.stagehand.dev | Introducing Stagehand |  | https://docs.stagehand.dev/ | tools-and-protocols | high | noted |
 | web:dora.dev/capabilities/continuous-delivery | Continuous delivery |  | https://dora.dev/capabilities/continuous-delivery/ | practice | high | noted |
+| web:educationendowmentfoundation.org.uk/projects-and-evaluation/projects/aila-teacher-choices-trial | Does using Aila, an AI lesson-planning assistant, reduce the time teachers spend planning lessons? |  | https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/aila-teacher-choices-trial | education | medium | catalogued |
 | web:faros.ai/blog/ai-acceleration-whiplash-takeaways | Ten takeaways from the AI Engineering Report 2026: The Acceleration Whiplash |  | https://faros.ai/blog/ai-acceleration-whiplash-takeaways | agentic-software-development, practice | high | noted |
 | web:huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 | State of Open Source on Hugging Face: Fall 2026 |  | https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026 | companies, models-for-agents, operations-and-cost | high | noted |
 | web:huggingface.co/docs/smolagents/index | smolagents documentation |  | https://huggingface.co/docs/smolagents/index | frameworks-and-platforms | high | noted |

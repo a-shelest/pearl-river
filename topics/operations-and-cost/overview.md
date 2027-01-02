@@ -73,7 +73,7 @@ Measure cost per finished task, not per token. Most of the cost comes from sendi
 | Cap the length of tool output | 14 to 26% lower cost, no loss that could be shown | Very low caps may hide facts | [HarnessTax](../../sources/papers/2612.05657.md) |
 | Only add to the end of the prompt | Most text at 10 to 50 times lower price | Tools listed in changing order break it | [lost cache](../../sources/papers/2612.11419.md), [MCP changes](../../sources/articles/modelcontextprotocol.io-specification-2026-07-28-changelog-3c3c45.md) |
 | Clear old results rarely | Close to the best possible | Depends on the cache price | [clearing context](../../sources/papers/2612.28038.md) |
-| Turn repeated jobs into workflows | 98 times cheaper on simple tasks | Only for jobs that repeat | [compiled workflows](../../sources/papers/2611.36322.md) |
+| Turn repeated jobs into workflows | 49 times cheaper than the agent on simple tasks, after 12 to 34 runs | Only for jobs that repeat | [compiled workflows](../../sources/papers/2611.36322.md) |
 | A cheaper model | Only if it finishes the task | More steps can cost more | [energy per task](../../sources/papers/2610.32417.md), [routers](../../sources/papers/2612.09311.md) |
 
 ## Best choice for each type of job
