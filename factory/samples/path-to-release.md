@@ -33,7 +33,7 @@ OpenSpec was chosen because it was the quickest of the four processes in that te
 
 ## Control
 
-The guided process, because requirements, a plan and small tasks are what teams of people would normally choose. That is a proposal from the sample list. No study of teams of people was read that shows it is best for them, so this sample can say what works with agents, but not that anything has changed.
+The guided process is the reference option for this comparison, as proposed in the sample list. Neither option includes a human team, so the experiment cannot establish which process works better for people or whether an advantage transfers from people to agents. The question about people stays in the queue under `gap:sample-1-people`.
 
 ## What is measured
 
@@ -94,9 +94,11 @@ The daily schedule is [expected to take about 55%](../../docs/superpowers/plans/
 
 | Result of the full experiment | What we would advise |
 |---|---|
-| The guided process is better | Requirements, a plan and small tasks for a new application. Here the usual practice of people also holds for agents |
-| The direct request is better | One direct request for a new application of this size, and the guided process for larger work |
-| Not shown | The guided process stays the default, because it is the control. The page says how large a difference could have been missed, and what the process costs in tokens and time |
+| The guided process is better | Prefer the guided process for the tested kind of application, agent, model, tool and budget. Report the size and uncertainty of the difference. No conclusion about human teams or larger applications follows |
+| The direct request is better | Prefer the direct request for the tested conditions. The best process for larger work remains an open question |
+| Not shown | Keep the existing default provisional, not validated by this experiment. Report the interval, the difference that may have been missed, and token and time cost. This does not show that the two options are equivalent |
+
+These are conclusions about the discovery measure, not evidence that the knowledge base predicts outcomes on unseen kinds of work. A separate, independently scored evaluation would be needed to test that learning claim.
 
 The pilot alone changes no advice. Whatever it shows, one of its builds becomes the application that the other samples start from, with its pipeline, release and logging. It is chosen by its score on the hidden tests.
 
